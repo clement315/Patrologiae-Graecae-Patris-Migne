@@ -37,9 +37,29 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.54"
+VERSION = "1.55"
 
 WORKS = {
+    81: [
+        # Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae).  Main scan IA patrologiae_cursus_completus_gr_vol_081; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_81_provisional", "title": "PG 81: Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae) (provisional, to be split after the OCR)", "col": 0, "pages": [21, 1021], "kind": "sections"},
+    ],
+    82: [
+        # Theodoretus Cyrensis III: Interpretatio XIV epistolarum S. Pauli; Historia ecclesiastica.  Main scan IA patrologiae_cursus_completus_gr_vol_082; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_82_provisional", "title": "PG 82: Theodoretus Cyrensis III: Interpretatio XIV epistolarum S. Pauli; Historia ecclesiastica (provisional, to be split after the OCR)", "col": 0, "pages": [32, 849], "kind": "sections"},
+    ],
+    83: [
+        # Theodoretus Cyrensis IV: Eranistes, Graecarum affectionum curatio, Historia religiosa, Haereticarum fabularum compendium and other works.  Main scan IA patrologiae_cursus_completus_gr_vol_083; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_83_provisional", "title": "PG 83: Theodoretus Cyrensis IV: Eranistes, Graecarum affectionum curatio, Historia religiosa, Haereticarum fabularum compendium and other works (provisional, to be split after the OCR)", "col": 0, "pages": [19, 784], "kind": "sections"},
+    ],
+    84: [
+        # Theodoretus Cyrensis V: Garnier's Auctarium (letters, sermons, fragments), Synodicon adversus tragoediam Irenaei.  Main scan IA patrologiae_cursus_completus_gr_vol_084; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_84_provisional", "title": "PG 84: Theodoretus Cyrensis V: Garnier's Auctarium (letters, sermons, fragments), Synodicon adversus tragoediam Irenaei (provisional, to be split after the OCR)", "col": 0, "pages": [15, 437], "kind": "sections"},
+    ],
+    85: [
+        # Basilius Seleuciensis and other authors of the fifth and sixth centuries.  Main scan IA patrologiae_cursus_completus_gr_vol_085; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_85_provisional", "title": "PG 85: Basilius Seleuciensis and other authors of the fifth and sixth centuries (provisional, to be split after the OCR)", "col": 0, "pages": [17, 1005], "kind": "sections"},
+    ],
     78: [
         # S. Isidorus Pelusiota, Zosimus abbas (from the book titles; Latin prolegomena and the Collatio epistolarum not included)
         {"slug": "epistolae_1", "title": "S. Isidorus Pelusiota, Epistolae, liber I", "col": 0, "pages": [89, 228], "kind": "sections"},
@@ -1825,6 +1845,12 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 81-85: Google scans (IA gr_vol series), second scan PatrologiaGraeca; repeated pages and anchors after the OCR
+    81: {"in_order": True, "drop": [], "cols": {}},
+    82: {"in_order": True, "drop": [], "cols": {}},
+    83: {"in_order": True, "drop": [], "cols": {}},
+    84: {"in_order": True, "drop": [], "cols": {}},
+    85: {"in_order": True, "drop": [], "cols": {}},
     # PG 78-80: runs of pages photographed twice dropped (found by comparing the OCR text of all pages)
     78: {"in_order": True, "drop": list(range(576, 586)) + list(range(816, 826)),
          "cols": {89: 177, 92: 183, 402: 803, 701: 1381, 861: 1681}},

@@ -182,6 +182,11 @@ default_url() {
         78) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20078.pdf" ;;
         79) echo "https://archive.org/download/patrologiaecurs33hopfgoog/patrologiaecurs33hopfgoog.pdf" ;;
         80) echo "https://archive.org/download/patrologiaecurs143unkngoog/patrologiaecurs143unkngoog.pdf" ;;
+        81) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_081/patrologiae_cursus_completus_gr_vol_081.pdf" ;;
+        82) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_082/patrologiae_cursus_completus_gr_vol_082.pdf" ;;
+        83) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_083/patrologiae_cursus_completus_gr_vol_083.pdf" ;;
+        84) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_084/patrologiae_cursus_completus_gr_vol_084.pdf" ;;
+        85) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_085/patrologiae_cursus_completus_gr_vol_085.pdf" ;;
         25) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_025/patrologiae_cursus_completus_gr_vol_025.pdf" ;;
         26) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_026/patrologiae_cursus_completus_gr_vol_026.pdf" ;;
         27) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_027/patrologiae_cursus_completus_gr_vol_027.pdf" ;;
