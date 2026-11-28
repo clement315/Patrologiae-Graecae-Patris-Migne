@@ -37,20 +37,59 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.51"
+VERSION = "1.54"
 
 WORKS = {
     78: [
-        # S. Isidorus Pelusiota: Epistolae (libri V); Zosimus abbas: Alloquia.  main scan IA PatrologiaGraeca, Patrologia Graeca Vol. 078 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_78_provisional", "title": "PG 78: S. Isidorus Pelusiota: Epistolae (libri V); Zosimus abbas: Alloquia (provisional, to be split after the OCR)", "col": 0, "pages": [6, 870], "kind": "sections"},
+        # S. Isidorus Pelusiota, Zosimus abbas (from the book titles; Latin prolegomena and the Collatio epistolarum not included)
+        {"slug": "epistolae_1", "title": "S. Isidorus Pelusiota, Epistolae, liber I", "col": 0, "pages": [89, 228], "kind": "sections"},
+        {"slug": "epistolae_2", "title": "S. Isidorus Pelusiota, Epistolae, liber II", "col": 0, "pages": [228, 364], "kind": "sections", "cut": True},
+        {"slug": "epistolae_3", "title": "S. Isidorus Pelusiota, Epistolae, liber III", "col": 0, "pages": [364, 524], "kind": "sections", "cut": True},
+        {"slug": "epistolae_4", "title": "S. Isidorus Pelusiota, Epistolae, liber IV", "col": 0, "pages": [524, 673], "kind": "sections", "cut": True},
+        {"slug": "epistolae_5", "title": "S. Isidorus Pelusiota, Epistolae, liber V", "col": 0, "pages": [673, 843], "kind": "sections", "cut": True},
+        {"slug": "zosimus_alloquia", "title": "Zosimus abbas, Alloquia", "col": 0, "pages": [858, 870], "kind": "sections"},
     ],
     79: [
-        # S. Nilus Ancyranus: Opera (ascetica, epistolae, sermones); Hyperechius.  main scan IA patrologiaecurs33hopfgoog; second scan PatrologiaGraeca; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_79_provisional", "title": "PG 79: S. Nilus Ancyranus: Opera (ascetica, epistolae, sermones); Hyperechius (provisional, to be split after the OCR)", "col": 0, "pages": [11, 823], "kind": "sections"},
+        # S. Nilus (from the running heads; Suarez' dissertations, pp. 723-789, not included)
+        {"slug": "epistolae_1", "title": "S. Nilus, Epistolarum liber I", "col": 0, "pages": [35, 116], "kind": "sections"},
+        {"slug": "epistolae_2", "title": "S. Nilus, Epistolarum liber II", "col": 0, "pages": [116, 232], "kind": "sections", "cut": True},
+        {"slug": "epistolae_3", "title": "S. Nilus, Epistolarum liber III", "col": 0, "pages": [232, 326], "kind": "sections", "cut": True},
+        {"slug": "epistolae_4", "title": "S. Nilus, Epistolarum liber IV", "col": 0, "pages": [326, 336], "kind": "sections", "cut": True},
+        {"slug": "narrationes", "title": "S. Nilus, Narrationes de caede monachorum in monte Sina", "col": 0, "pages": [336, 402], "kind": "sections", "cut": True},
+        {"slug": "oratio_in_albianum", "title": "S. Nilus, Oratio in Albianum", "col": 0, "pages": [402, 411], "kind": "sections", "cut": True},
+        {"slug": "de_monastica_exercitatione", "title": "S. Nilus, Liber de monastica exercitatione", "col": 0, "pages": [414, 460], "kind": "sections", "cut": True},
+        {"slug": "peristeria", "title": "S. Nilus, Peristeria", "col": 0, "pages": [460, 548], "kind": "sections", "cut": True},
+        {"slug": "de_voluntaria_paupertate", "title": "S. Nilus, De voluntaria paupertate ad Magnam", "col": 0, "pages": [548, 594], "kind": "sections", "cut": True},
+        {"slug": "de_monachorum_praestantia", "title": "S. Nilus, De monachorum praestantia", "col": 0, "pages": [594, 610], "kind": "sections", "cut": True},
+        {"slug": "tractatus_ad_eulogium", "title": "S. Nilus, Tractatus ad Eulogium monachum", "col": 0, "pages": [610, 636], "kind": "sections", "cut": True},
+        {"slug": "de_octo_spiritibus_malitiae", "title": "S. Nilus, De octo spiritibus malitiae", "col": 0, "pages": [636, 646], "kind": "sections", "cut": True},
+        {"slug": "de_oratione", "title": "S. Nilus (Evagrius), De oratione", "col": 0, "pages": [646, 666], "kind": "sections", "cut": True},
+        {"slug": "de_malignis_cogitationibus", "title": "S. Nilus (Evagrius), De malignis cogitationibus", "col": 0, "pages": [666, 682], "kind": "sections", "cut": True},
+        {"slug": "institutio_ad_monachos", "title": "S. Nilus, Institutio ad monachos", "col": 0, "pages": [682, 685], "kind": "sections", "cut": True},
+        {"slug": "sententiae", "title": "S. Nilus, Sententiae", "col": 0, "pages": [685, 689], "kind": "sections", "cut": True},
+        {"slug": "capita_paraenetica", "title": "S. Nilus, Capita paraenetica", "col": 0, "pages": [689, 697], "kind": "sections", "cut": True},
+        {"slug": "sermo", "title": "S. Nilus, Sermo", "col": 0, "pages": [697, 704], "kind": "sections", "cut": True},
+        {"slug": "spuria_tractatus_moralis", "title": "Spuria: Tractatus moralis", "col": 0, "pages": [704, 707], "kind": "sections", "cut": True},
+        {"slug": "spuria_epicteti_manuale", "title": "Spuria: Epicteti manuale (christianised paraphrase)", "col": 0, "pages": [707, 723], "kind": "sections", "cut": True},
+        {"slug": "de_octo_vitiis", "title": "S. Nilus, De octo vitiis", "col": 0, "pages": [790, 821], "kind": "sections"},
+        {"slug": "orationum_fragmenta", "title": "S. Nilus, Orationum et homiliarum fragmenta", "col": 0, "pages": [821, 823], "kind": "sections", "cut": True},
     ],
     80: [
-        # Theodoretus Cyrensis I: Quaestiones in Octateuchum, in libros Regnorum et Paralipomenon; Interpretatio in Psalmos.  main scan IA patrologiaecurs143unkngoog; second scan PatrologiaGraeca; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_80_provisional", "title": "PG 80: Theodoretus Cyrensis I: Quaestiones in Octateuchum, in libros Regnorum et Paralipomenon; Interpretatio in Psalmos (provisional, to be split after the OCR)", "col": 0, "pages": [15, 1051], "kind": "sections"},
+        # Theodoretus Cyrensis I (from the running heads; Latin prolegomena not included)
+        {"slug": "quaestiones_in_genesin", "title": "Theodoretus, Quaestiones in Genesin", "col": 0, "pages": [86, 164], "kind": "sections"},
+        {"slug": "quaestiones_in_exodum", "title": "Theodoretus, Quaestiones in Exodum", "col": 0, "pages": [164, 200], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_leviticum", "title": "Theodoretus, Quaestiones in Leviticum", "col": 0, "pages": [200, 228], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_numeros", "title": "Theodoretus, Quaestiones in Numeros", "col": 0, "pages": [228, 252], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_deuteronomium", "title": "Theodoretus, Quaestiones in Deuteronomium", "col": 0, "pages": [252, 280], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_josue", "title": "Theodoretus, Quaestiones in Josue", "col": 0, "pages": [280, 294], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_judices", "title": "Theodoretus, Quaestiones in Judices", "col": 0, "pages": [294, 310], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_ruth", "title": "Theodoretus, Quaestiones in Ruth", "col": 0, "pages": [310, 317], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_1_regnorum", "title": "Theodoretus, Quaestiones in I Regnorum", "col": 0, "pages": [317, 352], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_2_regnorum", "title": "Theodoretus, Quaestiones in II Regnorum", "col": 0, "pages": [352, 386], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_3_regnorum", "title": "Theodoretus, Quaestiones in III Regnorum", "col": 0, "pages": [386, 429], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_4_regnorum", "title": "Theodoretus, Quaestiones in IV Regnorum", "col": 0, "pages": [429, 452], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_paralipomenon", "title": "Theodoretus, Quaestiones in Paralipomenon", "col": 0, "pages": [452, 480], "kind": "sections", "cut": True},
+        {"slug": "interpretatio_in_psalmos", "title": "Theodoretus, Interpretatio in Psalmos", "col": 0, "pages": [480, 1051], "kind": "sections", "cut": True},
     ],
     20: [
         # Eusebius Caesariensis II (from the book titles in the main scan)
@@ -1786,10 +1825,13 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
-    # PG 78-80: repeated pages and anchors after the OCR
-    78: {"in_order": True, "drop": [], "cols": {}},
-    79: {"in_order": True, "drop": [], "cols": {}},
-    80: {"in_order": True, "drop": [], "cols": {}},
+    # PG 78-80: runs of pages photographed twice dropped (found by comparing the OCR text of all pages)
+    78: {"in_order": True, "drop": list(range(576, 586)) + list(range(816, 826)),
+         "cols": {89: 177, 92: 183, 402: 803, 701: 1381, 861: 1681}},
+    79: {"in_order": True, "drop": list(range(122, 134)) + list(range(204, 216)) + list(range(274, 288))
+                                   + list(range(342, 352)) + list(range(504, 514)),
+         "cols": {301: 513, 501: 893, 643: 1157, 820: 1495}},
+    80: {"in_order": True, "drop": [], "cols": {86: 75, 88: 79, 481: 857, 1050: 1995}},   # anchors from the running heads
     # PG 20-22 (Eusebius): Google scans (IA gr_vol series), second scan PatrologiaGraeca; runs of pages photographed
     # twice dropped (found by comparing the OCR text of all pages)
     # PG 20, 21: the leaves of the second scan added by fix_20_21.sh (p10xxx) turned out to be copies of main-scan

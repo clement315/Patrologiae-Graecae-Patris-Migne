@@ -7,7 +7,7 @@ text with books, chapters and Migne column numbers.
 
 ## Texts
 
-Greek text of 58 volumes, split into 1398 works with Migne column numbers, in
+Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
 [`texts/`](texts) (format described in [`texts/README.md`](texts/README.md)):
 
 | Volume | Contents | Works | PDF pages | Lines | Mean line confidence |
@@ -67,6 +67,9 @@ Greek text of 58 volumes, split into 1398 works with Migne column numbers, in
 | [PG 75](texts/PG075) | Cyril of Alexandria VIII: Thesaurus, De Trinitate dialogi I-VII, De incarnatione Unigeniti, Quod unus sit Christus, Scholia | 15 | 715 | 37,752 | 0.9819 |
 | [PG 76](texts/PG076) | Cyril of Alexandria IX: Adversus Nestorium, the Twelve Chapters, Contra Julianum I-X, De recta fide | 27 | 742 | 38,551 | 0.9866 |
 | [PG 77](texts/PG077) | Cyril of Alexandria X: Epistolae, Homiliae paschales, Homiliae diversae; Theodotus of Ancyra, Paul of Emesa, John of Antioch, Acacius, Memnon, Firmus | 13 | 701 | 35,605 | 0.9808 |
+| [PG 78](texts/PG078) | Isidore of Pelusium: Epistolae I–V; Zosimus abbas, Alloquia (main scan only) | 6 | 802 | 33,303 | 0.9786 |
+| [PG 79](texts/PG079) | Nilus of Ancyra: Epistolae I–IV, Narrationes, ascetic treatises, De oratione, spuria | 22 | 742 | 36,339 | 0.9819 |
+| [PG 80](texts/PG080) | Theodoret of Cyrrhus I: Quaestiones in Octateuchum, in Regnorum et Paralipomenon libros; Interpretatio in Psalmos | 14 | 968 | 44,176 | 0.9833 |
 | [PG 94](texts/PG094) | John of Damascus I | 11 | 664 | 24,875 | 0.9763 |
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
 | [PG 96](texts/PG096) | John of Damascus III | 16 | 743 | 37,148 | 0.9803 |
