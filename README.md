@@ -80,6 +80,21 @@ aid, not as a critical text. Corrections are welcome (issues or pull requests).
 
 PG 8 also has a [side-by-side book proof](texts/PG008/README.md) with the Migne facsimile, Greek OCR transcription, and critical-edition references.
 
+### Column concordance
+
+For PG 20, 21, 22, 78, 79 and 80 `texts/PGxxx/columns/` also holds the Greek text
+column by column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
+
+- `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with
+  Migne's section letters before the line beside them: `|ᴬ| |ᴮ| |ᶜ| |ᴰ|` (found on the
+  page image), `|ᴮ?|` (not found, placed from the quarter height); `⟦?⟧` = uncertain line.
+- `PGxxx_columns.tsv`: one row per column (PDF page, scan, image file, box on the page,
+  lines, line numbers of A–D, mean confidence).
+- `PGxxx_lines.jsonl`: one row per line (column, line, section letter, text, confidence,
+  position in the column image and on the page).
+
+The column images themselves (one grey JPEG per column) are not in the repository.
+
 ## Usage
 
 ```bash
