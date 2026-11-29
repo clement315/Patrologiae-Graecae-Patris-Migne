@@ -37,9 +37,41 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.55"
+VERSION = "1.56"
 
 WORKS = {
+    861: [
+        # PG 86, pars I: authors of the sixth century.  main scan PatrologiaGraeca Vol. 086-1 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_861_provisional", "title": "PG 86, pars I: authors of the sixth century (provisional, to be split after the OCR)", "col": 0, "pages": [12, 931], "kind": "sections"},
+    ],
+    862: [
+        # PG 86, pars II: authors of the sixth century (Leontius Byzantinus and others).  main scan PatrologiaGraeca Vol. 086-2 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_862_provisional", "title": "PG 86, pars II: authors of the sixth century (Leontius Byzantinus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [10, 791], "kind": "sections"},
+    ],
+    871: [
+        # PG 87, pars I: Procopius Gazaeus.  main scan IA patrologiae_cursus_completus_gr_vol_087_1; second scan PatrologiaGraeca Vol. 087-1; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_871_provisional", "title": "PG 87, pars I: Procopius Gazaeus (provisional, to be split after the OCR)", "col": 0, "pages": [17, 797], "kind": "sections"},
+    ],
+    872: [
+        # PG 87, pars II: Procopius Gazaeus.  main scan IA patrologiae_cursus_completus_gr_vol_087_2; second scan PatrologiaGraeca Vol. 087-2; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_872_provisional", "title": "PG 87, pars II: Procopius Gazaeus (provisional, to be split after the OCR)", "col": 0, "pages": [11, 639], "kind": "sections"},
+    ],
+    873: [
+        # PG 87, pars III: Procopius Gazaeus, Joannes Moschus, Sophronius Hierosolymitanus, Alexander monachus and others.  main scan IA patrologicursus97migngoog; second scan PatrologiaGraeca Vol. 087-3; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_873_provisional", "title": "PG 87, pars III: Procopius Gazaeus, Joannes Moschus, Sophronius Hierosolymitanus, Alexander monachus and others (provisional, to be split after the OCR)", "col": 0, "pages": [10, 654], "kind": "sections"},
+    ],
+    88: [
+        # PG 88: authors of the sixth and seventh centuries (Cosmas Indicopleustes, Joannes Climacus and others).  main scan PatrologiaGraeca Vol. 088 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_88_provisional", "title": "PG 88: authors of the sixth and seventh centuries (Cosmas Indicopleustes, Joannes Climacus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [28, 1061], "kind": "sections"},
+    ],
+    89: [
+        # PG 89: Anastasius Sinaita, Anastasii alii quatuor, Antiochus monachus.  main scan IA patrologiaecurs55hopfgoog; second scan PatrologiaGraeca Vol. 089; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_89_provisional", "title": "PG 89: Anastasius Sinaita, Anastasii alii quatuor, Antiochus monachus (provisional, to be split after the OCR)", "col": 0, "pages": [25, 950], "kind": "sections"},
+    ],
+    90: [
+        # PG 90: S. Maximus Confessor I.  main scan IA patrologiaecurs34hopfgoog; second scan PatrologiaGraeca Vol. 090; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_90_provisional", "title": "PG 90: S. Maximus Confessor I (provisional, to be split after the OCR)", "col": 0, "pages": [37, 738], "kind": "sections"},
+    ],
     81: [
         # Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae).  Main scan IA patrologiae_cursus_completus_gr_vol_081; Greek and Latin in parallel columns - provisional, split after the OCR
         {"slug": "opera_vol_81_provisional", "title": "PG 81: Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae) (provisional, to be split after the OCR)", "col": 0, "pages": [21, 1021], "kind": "sections"},
@@ -1845,6 +1877,15 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 86-90 (86 and 87 in parts: 861, 862, 871-873); repeated pages and anchors after the OCR
+    861: {"in_order": True, "drop": [], "cols": {}},
+    862: {"in_order": True, "drop": [], "cols": {}},
+    871: {"in_order": True, "drop": [], "cols": {}},
+    872: {"in_order": True, "drop": [], "cols": {}},
+    873: {"in_order": True, "drop": [], "cols": {}},
+    88: {"in_order": True, "drop": [], "cols": {}},
+    89: {"in_order": True, "drop": [], "cols": {}},
+    90: {"in_order": True, "drop": [], "cols": {}},
     # PG 81-85: Google scans (IA gr_vol series), second scan PatrologiaGraeca; repeated pages and anchors after the OCR
     81: {"in_order": True, "drop": [], "cols": {}},
     82: {"in_order": True, "drop": [], "cols": {}},

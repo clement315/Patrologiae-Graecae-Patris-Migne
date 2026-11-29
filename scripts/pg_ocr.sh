@@ -115,6 +115,9 @@ main() {
     if [ "$SOURCE" = "alt" ] && [ -z "${ALT_ITEM:-}" ]; then
         ALT_ITEM="$(alt_item "$VOL")"          # volumes missing in "PatrologiaGraeca"
     fi
+    if [ "${ALT_ITEM:-}" != "${ALT_ITEM#*|}" ]; then   # "item|file prefix"
+        ALT_PREFIX="${ALT_ITEM#*|}"; ALT_ITEM="${ALT_ITEM%%|*}"
+    fi
     if [ "$SOURCE" = "alt" ] && [ "${ALT_ITEM:-}" = "none" ]; then
         echo "PG $VOL: no second scan available - the main scan alone is used"
         exit 1
@@ -162,6 +165,13 @@ alt_item() {
         14) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1857_14" ;;
         17) printf '%s\n' "bim_early-english-books-1641-1700_1857_17" ;;
         78) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 078 is the main scan; no other copy with Greek OCR
+        # parts of PG 86 and 87 (internal numbers 861, 862, 871-873): "item|file prefix"
+        861) printf '%s\n' "none" ;;         # PatrologiaGraeca Vol. 086-1 is the main scan
+        862) printf '%s\n' "none" ;;         # PatrologiaGraeca Vol. 086-2 is the main scan
+        871) printf '%s\n' "PatrologiaGraeca|Patrologia Graeca Vol. 087-1" ;;
+        872) printf '%s\n' "PatrologiaGraeca|Patrologia Graeca Vol. 087-2" ;;
+        873) printf '%s\n' "PatrologiaGraeca|Patrologia Graeca Vol. 087-3" ;;
+        88) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 088 is the main scan; the microfilm copies have no Greek OCR
         *)  echo "" ;;
     esac
 }
@@ -187,6 +197,14 @@ default_url() {
         83) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_083/patrologiae_cursus_completus_gr_vol_083.pdf" ;;
         84) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_084/patrologiae_cursus_completus_gr_vol_084.pdf" ;;
         85) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_085/patrologiae_cursus_completus_gr_vol_085.pdf" ;;
+        861) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20086-1.pdf" ;;
+        862) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20086-2.pdf" ;;
+        871) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_087_1/patrologiae_cursus_completus_gr_vol_087_1.pdf" ;;
+        872) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_087_2/patrologiae_cursus_completus_gr_vol_087_2.pdf" ;;
+        873) echo "https://archive.org/download/patrologicursus97migngoog/patrologicursus97migngoog.pdf" ;;
+        88) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20088.pdf" ;;
+        89) echo "https://archive.org/download/patrologiaecurs55hopfgoog/patrologiaecurs55hopfgoog.pdf" ;;
+        90) echo "https://archive.org/download/patrologiaecurs34hopfgoog/patrologiaecurs34hopfgoog.pdf" ;;
         25) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_025/patrologiae_cursus_completus_gr_vol_025.pdf" ;;
         26) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_026/patrologiae_cursus_completus_gr_vol_026.pdf" ;;
         27) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_027/patrologiae_cursus_completus_gr_vol_027.pdf" ;;
