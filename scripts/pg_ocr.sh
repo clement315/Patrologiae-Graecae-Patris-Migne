@@ -115,8 +115,9 @@ main() {
     if [ "$SOURCE" = "alt" ] && [ -z "${ALT_ITEM:-}" ]; then
         ALT_ITEM="$(alt_item "$VOL")"          # volumes missing in "PatrologiaGraeca"
     fi
-    if [ "${ALT_ITEM:-}" != "${ALT_ITEM#*|}" ]; then   # "item|file prefix"
-        ALT_PREFIX="${ALT_ITEM#*|}"; ALT_ITEM="${ALT_ITEM%%|*}"
+    local _ai="${ALT_ITEM:-}"
+    if [ "$_ai" != "${_ai#*|}" ]; then                   # "item|file prefix"
+        ALT_PREFIX="${_ai#*|}"; ALT_ITEM="${_ai%%|*}"
     fi
     if [ "$SOURCE" = "alt" ] && [ "${ALT_ITEM:-}" = "none" ]; then
         echo "PG $VOL: no second scan available - the main scan alone is used"
