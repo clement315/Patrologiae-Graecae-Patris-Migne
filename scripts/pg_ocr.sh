@@ -23,6 +23,9 @@
 #    SOURCE=pdf2 ALT_PDF=/mnt/e/PG_OCR/data/pdf/<other copy>.pdf RUN=v6 bash pg_ocr.sh 95 10-825
 #                                                     second scan from a local PDF (e.g. Google Books);
 #                                                     pages matched through its text layer
+#    bash pg_ocr.sh 161 hexapla [pages]               PG 15-16 (161-163 = parts of PG 16): the Hexapla
+#                                                     tables cell by cell, linked to Field (Itkin's
+#                                                     field-hexapla) -> output/PGxxx/hexapla/
 #    bash pg_ocr.sh 94 structure                      (older: one work only)
 #  Optional:
 #    RUN=v6 ...      name of the result folder (default v4)
@@ -74,6 +77,27 @@ main() {
         PYTHONUNBUFFERED=1 python "$ROOT/scripts/pg_columns.py" --vol "$VOL" --root "$ROOT" \
             --text-tag "${3:-best}" ${NO_IMAGES:+--no-images}
         echo "columns:        $ROOT/output/$TAG/columns/${TAG}_columns.md   (+ .tsv, _lines.jsonl, img/)"
+        return 0
+    fi
+
+    if [ "$PAGES" = "hexapla" ]; then          # PG 15-16: the Hexapla tables cell by cell, linked to Field
+        if ! command -v tesseract >/dev/null 2>&1 || ! tesseract --list-langs 2>/dev/null | grep -qx lat \
+           || ! tesseract --list-langs 2>/dev/null | grep -qx heb; then
+            echo "tesseract (Latin and Hebrew) is needed for the Hexapla layout (asks for your Ubuntu password once):"
+            sudo apt-get install -y tesseract-ocr tesseract-ocr-lat tesseract-ocr-heb
+        fi
+        if [ ! -s "$PDF" ]; then
+            local url="${PDF_URL:-$(default_url "$VOL")}"
+            [ -n "$url" ] || die "no download address known for PG $VOL"
+            curl -L --fail --retry 3 -o "$PDF.part" "$url" && mv "$PDF.part" "$PDF"
+        fi
+        MODEL="${MODEL:-$(ls -1t "$ROOT"/models/rec/run_*/best_*.safetensors 2>/dev/null | grep -v '_failed' | head -n1 || true)}"
+        PYTHONUNBUFFERED=1 python "$ROOT/scripts/pg_hexapla.py" --vol "$VOL" --root "$ROOT" --model "$MODEL" \
+            --pages "${3:-all}" ${STAGES:+--stages "$STAGES"} ${JOBS:+--jobs "$JOBS"} ${PREVIEWS:+--previews} \
+            ${NO_IMAGES:+--no-images}
+        echo "Hexapla:        $ROOT/output/$TAG/hexapla/${TAG}_hexapla.md   (+ .tsv, .jsonl, _field_diff.tsv, img/)"
+        echo "report:         $ROOT/output/$TAG/hexapla/report.txt"
+        echo "prose pages:    $ROOT/output/$TAG/hexapla/prose_pages.txt   (run these with the normal pipeline)"
         return 0
     fi
 
@@ -187,6 +211,10 @@ default_url() {
         13) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_013/patrologiae_cursus_completus_gr_vol_013.pdf" ;;
         14) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_014/patrologiae_cursus_completus_gr_vol_014.pdf" ;;
         17) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_017/patrologiae_cursus_completus_gr_vol_017.pdf" ;;
+        15) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_015/patrologiae_cursus_completus_gr_vol_015.pdf" ;;
+        161) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016a/patrologiae_cursus_completus_gr_vol_016a.pdf" ;;
+        162) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016b/patrologiae_cursus_completus_gr_vol_016b.pdf" ;;
+        163) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016c/patrologiae_cursus_completus_gr_vol_016c.pdf" ;;
         20) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_020/patrologiae_cursus_completus_gr_vol_020.pdf" ;;
         21) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_021/patrologiae_cursus_completus_gr_vol_021.pdf" ;;
         22) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_022/patrologiae_cursus_completus_gr_vol_022.pdf" ;;
