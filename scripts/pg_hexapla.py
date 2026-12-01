@@ -60,7 +60,8 @@ import time
 import unicodedata
 from pathlib import Path
 
-VERSION = "1.0"
+VERSION = "1.0"           # layout records of 1.0 stay valid
+TEXT_VERSION = "1.1"
 
 ROLES = {"gr_soth": ["Σ", "Ο΄", "Θ"], "gr_hebaq": ["Hebr", "Hebr-gr", "Ἀ"]}
 LATIN_ROLES = {"la_soth": ["Symm.", "LXX", "Theod."], "la_hebaq": ["Hebr.", "Vulg.", "Aq."]}
@@ -137,16 +138,20 @@ def number_candidates(tok):
     if not re.fullmatch(r"\d{1,3}", t):
         return {}
     out = {int(t): 1.0}
-    pos = [i for i, c in enumerate(t) if c == "4"]
-    for mask in range(1, 1 << len(pos)):
-        u = list(t)
-        for j, i in enumerate(pos):
-            if mask >> j & 1:
-                u[i] = "1"
-        v = int("".join(u))
-        out[v] = max(out.get(v, 0), 0.7)
-    out = {v: w for v, w in out.items() if 0 < v < 200}
-    return out
+    # digits tesseract confuses in Migne's bold figures: 1 -> 4, 2 -> 9, 3 <-> 5, 3 -> 8
+    alt = {"4": [("1", 0.7)], "9": [("2", 0.6)], "5": [("3", 0.45)], "3": [("5", 0.45)], "8": [("3", 0.4)]}
+    variants = [("", 1.0)]
+    for ch in t:
+        nxt = []
+        for pre, w in variants:
+            nxt.append((pre + ch, w))
+            for a, wa in alt.get(ch, []):
+                nxt.append((pre + a, min(w, wa) * (0.9 if w < 1 else 1)))
+        variants = nxt
+    for u, w in variants:
+        v = int(u)
+        out[v] = max(out.get(v, 0), w)
+    return {v: w for v, w in out.items() if 0 < v < 200}
 
 
 def is_number_token(t):
@@ -308,10 +313,32 @@ def is_notes_heading(l, W):
     return keys >= 1 and centred and bool(re.search(r"N[O0][LI]?T[AEZ]|ADCAP|CAP[IVXL]|ADPSAL", u))
 
 
+NUMBERED = {"REG": ["I Samuel", "II Samuel", "I Kings", "II Kings"], "PARALIP": ["I Chronicles", "II Chronicles"],
+            "ESDR": ["Ezra", "Nehemiah"]}
+
+
+def numbered_book(u):
+    """ "LIB. II REGUM", "REGUM LIB. III", "I PARALIPOMENON" -> book of the Field data."""
+    for key, names in NUMBERED.items():
+        m = re.search(key, u)
+        if not m:
+            continue
+        near = u[max(0, m.start() - 14):m.end() + 16]
+        for tok in re.findall(r"\b([IVX1l]{1,4}|\d)\b", near):
+            n = len(tok) if re.fullmatch(r"[1l]+", tok) else roman_value(tok) if not tok.isdigit() else int(tok)
+            if n and 1 <= n <= len(names):
+                return names[n - 1]
+        return None
+    return False
+
+
 def parse_head(band_text):
     u = band_text.upper().replace("Æ", "AE").replace("Œ", "OE")
     book = None
-    for pat, name in BOOKS:
+    nb = numbered_book(u)
+    if nb is not False:
+        book = nb
+    for pat, name in ([] if nb is not False else BOOKS):
         if re.search(pat, re.sub(r"[^A-Z ]", "", u)):
             book = name
             break
@@ -836,9 +863,9 @@ class Field:
             if near and near[0]:
                 chs = {int(x.split(":")[0]) for x in (e["key"], e["field"]) if re.match(r"\d+:", str(x))}
                 if any(abs(c - near[0]) <= 1 for c in chs):
-                    bonus += 0.06
+                    bonus += 0.12
                     if near[1] and any(str(x) == f"{c}:{near[1]}" for x in (e["key"], e["field"]) for c in chs):
-                        bonus += 0.06
+                        bonus += 0.1
             if sc + bonus > best[0] + best[2]:
                 best = (sc, i, bonus)
         return best[0], best[1]
@@ -975,8 +1002,9 @@ def pagecols_fit(layout):
     cols = {}
     for k, p in enumerate(pages):
         tot = collections.Counter()
-        for q in pages[max(0, k - 12):k + 13]:
-            tot.update(votes[q])
+        for q in pages:
+            if abs(q - p) <= 12:
+                tot.update(votes[q])
         if tot:
             c, _ = tot.most_common(1)[0]
             cols[p] = (2 * p + c, 2 * p + c + 1)
@@ -1069,6 +1097,9 @@ def stage_text(args, pages, work, outdir):
                     anchor = ri is not None and -30 <= ln["y"] - rows[ri]["ybot"] <= 12 and \
                         any(col == c["col"] for col, _ in rows[ri]["toks"])
                     t = ln["t"]
+                    if ri is not None and -30 <= ln["y"] - rows[ri]["ybot"] <= 12 and \
+                            re.fullmatch(r"\S{1,4}[.,·]*", t.strip()) and c["role"] != "Hebr":
+                        continue        # only the verse number (e.g. "16." read as "Τβ.") on this line
                     if anchor and c["role"] != "Hebr":
                         t, _ = strip_number(t, table)
                         sub[ri] = 0
@@ -1092,8 +1123,11 @@ def stage_text(args, pages, work, outdir):
                         verse = rows[ri]["verse"] if ri is not None else last_verse.get(ckey)
                         hebrew_rows.append([p, r["id"], verse, " | ".join(l["t"] for l in lns)])
                         continue
-                    if not letters_only(text) or (c["role"] == "Hebr-gr" and re.search(r"ελληνικ|γραμμασ", letters_only(text))):
-                        continue        # (the second line of the heading "Ἑλληνικοῖς γράμμασι")
+                    lo = letters_only(text)
+                    if len(lo) < 2 or lo in ("ο", "οο") or (c["role"] == "Hebr-gr" and (
+                            re.search(r"ελληνικ|γραμμασ", lo) or
+                            difflib.SequenceMatcher(None, lo[:20], "ελληνικοισγραμμασι").ratio() >= 0.45)):
+                        continue        # headings: "Ο΄." and the second line "Ἑλληνικοῖς γράμμασι"
                     if sb:
                         verse, how = None, "not read"
                     elif ri is None:
@@ -1130,8 +1164,14 @@ def stage_text(args, pages, work, outdir):
             b, sc = field.global_book(n)
             if b and sc >= 0.75:
                 votes[c["page"]][b] += 1
-        if c["book_head"]:
-            votes[c["page"]][c["book_head"]] += 0.5
+    last_head = None
+    for p in plist:
+        hb = layout[p]["head"].get("book") or next((r.get("book") for r in layout[p]["regions"] if r.get("book")), None)
+        if hb:
+            votes[p][hb] += 3
+            last_head = (p, hb)
+        elif last_head and p - last_head[0] <= 3:
+            votes[p][last_head[1]] += 1.5          # the HebAq page has no book in its running head
     page_books = {}
     cp = sorted({c["page"] for c in cells})
     for k, p in enumerate(cp):
@@ -1153,6 +1193,12 @@ def stage_text(args, pages, work, outdir):
         c.update({"field": {"book": e["book"], "key": e["key"], "printed": e["field"], "vol": e["vol"],
                             "page": e["pg"], "leaf": e["leaf"], "fn": e["fn"], "entry": e["t"], "reading": seg},
                   "field_score": round(sc, 3), "field_seg_score": round(seg_sc, 3)})
+        if seg_sc < 0.4:
+            # nothing in Field resembles this cell (names in Chronicles, readings Field dropped):
+            # no link, the nearest entry is kept only as a hint
+            c["field_hint"] = c.pop("field")
+            c["field"] = None
+            continue
         if seg_sc < 0.995:
             c["diff"] = word_diff(c["text"], seg)
             # suggestions: an uncertain OCR word that Field has almost the same (never applied)
@@ -1202,6 +1248,7 @@ def stage_text(args, pages, work, outdir):
                     filled += 1
     if fixed or filled:
         log(f"[text] verse numbers from the matching Field readings: {fixed} corrected, {filled} supplied")
+    outdir.mkdir(parents=True, exist_ok=True)
     (outdir / f"{tag}_prose.txt").write_text("".join(
         f"[{tag} p.{p} region {rid} - {cols.get(p, ('?', '?'))[0]}-{cols.get(p, ('?', '?'))[1]}, mean conf {cf:.3f}]\n{t}\n\n"
         for p, rid, im, t, cf in prose_rows), encoding="utf-8")
@@ -1305,7 +1352,7 @@ def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, l
                                for s in sc)
     vers = collections.Counter(c["version"] for c in cells)
     vfrom = collections.Counter(c["verse_from"] for c in cells)
-    rep = [f"pg_hexapla.py {VERSION} - {label} ({tag}), {len(plist)} pages", "",
+    rep = [f"pg_hexapla.py {VERSION}/{TEXT_VERSION} - {label} ({tag}), {len(plist)} pages", "",
            "page kinds: " + ", ".join(f"{k} {v}" for k, v in kinds.most_common()),
            "regions:    " + ", ".join(f"{k} {v}" for k, v in regs.most_common()),
            f"prose pages (normal pipeline): {rtxt or '-'}", "",
