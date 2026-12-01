@@ -170,8 +170,11 @@ def tesseract(img, lang, psm=3, extra=()):
     """Words of an image: [{t, x0, y0, x1, y1, c, k=(block, par, line)}]."""
     buf = io.BytesIO()
     img.save(buf, format="PNG")
-    p = subprocess.run(["tesseract", "stdin", "stdout", "--psm", str(psm), "-l", lang, *extra, "tsv"],
-                       input=buf.getvalue(), capture_output=True)
+    try:
+        p = subprocess.run(["tesseract", "stdin", "stdout", "--psm", str(psm), "-l", lang, *extra, "tsv"],
+                           input=buf.getvalue(), capture_output=True, timeout=180)
+    except subprocess.TimeoutExpired:
+        return []                       # (a page tesseract cannot finish: treated as having no text)
     rows = csv.DictReader(io.StringIO(p.stdout.decode("utf-8", "replace")), delimiter="\t",
                           quoting=csv.QUOTE_NONE)
     words = []
@@ -730,23 +733,39 @@ def stage_layout(args, pages, work, outdir):
               "langs": sorted(langs)}
     geom = {}
     t0 = time.time()
-    from concurrent.futures import ProcessPoolExecutor
+    from concurrent.futures import ProcessPoolExecutor, as_completed
+    n_done, failed = 0, []
     with open(lf, "a", encoding="utf-8") as fh, ProcessPoolExecutor(max_workers=args.jobs) as ex:
-        for i in range(0, len(todo), args.jobs * 4):
-            batch = todo[i:i + args.jobs * 4]
-            for rec in ex.map(layout_one, [args_d] * len(batch), batch, [geom] * len(batch)):
-                fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                fh.flush()
-                for r in rec["regions"]:
-                    if r.get("lefts") and r.get("lefts_read"):      # typical column positions
-                        g = geom.setdefault(r["kind"], {"all": []})
-                        g["all"].append(r["lefts"])
-                        last = g["all"][-40:]
-                        g["lefts"] = [None] + [sorted(v[j] for v in last)[len(last) // 2] for j in (1, 2)]
-            n = i + len(batch)
-            el = time.time() - t0
-            log(f"[layout] {n}/{len(todo)} pages  ({el / n:.1f} s/page)  last: p{batch[-1]} ({rec['kind']}, "
-                f"{len(rec['regions'])} regions, {sum(1 for c in rec['crops'] if c.get('ocr'))} Greek columns)")
+        # pages are handed out a few at a time; every finished page is written at once (a re-run resumes)
+        pending = {}
+        queue = list(todo)
+        while queue or pending:
+            while queue and len(pending) < args.jobs * 3:
+                p = queue.pop(0)
+                pending[ex.submit(layout_one, args_d, p, dict(geom))] = p
+            done_f = next(as_completed(pending))
+            p = pending.pop(done_f)
+            try:
+                rec = done_f.result()
+            except Exception as e:
+                failed.append(p)
+                log(f"[layout] p{p}: {type(e).__name__}: {e} - left out (a re-run tries it again)")
+                continue
+            fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+            fh.flush()
+            n_done += 1
+            for r in rec["regions"]:
+                if r.get("lefts") and r.get("lefts_read"):      # typical column positions
+                    g = geom.setdefault(r["kind"], {"all": []})
+                    g["all"].append(r["lefts"])
+                    last = g["all"][-40:]
+                    g["lefts"] = [None] + [sorted(v[j] for v in last)[len(last) // 2] for j in (1, 2)]
+            if n_done % 10 == 0 or n_done == len(todo) or n_done <= 2:
+                el = time.time() - t0
+                log(f"[layout] {n_done}/{len(todo)} pages  ({el / n_done:.1f} s/page)  last: p{p} ({rec['kind']}, "
+                    f"{len(rec['regions'])} regions, {sum(1 for c in rec['crops'] if c.get('ocr'))} Greek columns)")
+    if failed:
+        log(f"[layout] WARNING: {len(failed)} page(s) failed: {failed[:20]}")
 
 
 # ----------------------------------------------------------------- stage 2: kraken
