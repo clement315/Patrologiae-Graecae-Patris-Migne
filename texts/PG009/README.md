@@ -4,9 +4,9 @@
 
 [Monochrome print PDF · Schwarzweiß-Druckfassung](PG009_Clemens_Alexandrinus_II_Print.pdf) · [Greek corpus · Griechisches Korpus](PG009_Greek_Text_CCBY4.zip) · [SHA-256](SHA256SUMS.txt)
 
-Version 1.0.0 presents the Migne facsimile alongside the reviewed Greek transcription. The monochrome edition spans 414 pages and covers 400 columns. The corpus contains 15,388 lines in plain text and column-indexed JSONL. The project's transcription and editorial contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Edition 1.1.0 presents the Migne facsimile alongside the Greek transcription reviewed against it. The monochrome edition spans 416 pages: an editorial preface, then 414 pages covering 400 columns. The review log records 2,330 lines decided individually against the facsimile (1,293 corrected, 1,028 confirmed as Migne's reading, 9 left marked as doubtful). The corpus is unchanged since version 1.0.0. The corpus contains 15,388 lines in plain text and column-indexed JSONL. The project's transcription and editorial contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-*Deutsch:* Version 1.0.0 stellt das Faksimile der Migne-Ausgabe neben die geprüfte griechische Transkription. Die Schwarzweiß-Ausgabe umfasst 414 Seiten und 400 Spalten. Das Korpus enthält 15.388 Zeilen als reinen Text und als nach Druckspalten geordnetes JSONL. Transkription und editorische Beigaben des Projekts stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
+*Deutsch:* Ausgabe 1.1.0 stellt das Faksimile der Migne-Ausgabe neben die daran geprüfte griechische Transkription. Die Schwarzweiß-Ausgabe umfasst 416 Seiten: ein editorisches Vorwort, dann 414 Seiten mit 400 Spalten. Das Prüfprotokoll verzeichnet 2.330 einzeln am Faksimile entschiedene Zeilen (1.293 korrigiert, 1.028 als Mignes Lesart bestätigt, 9 als zweifelhaft markiert). Das Korpus ist seit Version 1.0.0 unverändert. Das Korpus enthält 15.388 Zeilen als reinen Text und als nach Druckspalten geordnetes JSONL. Transkription und editorische Beigaben des Projekts stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 
 The reviewed text is the one in the print PDF and the corpus. `PG009_text.txt` and `works/` contain the earlier, uncorrected OCR of the volume.
 
@@ -24,7 +24,7 @@ The *Concordantia* footnotes identify the corresponding locations in the critica
 
 ## How to cite · Zitiervorschlag
 
-PG_OCR project (clement315), *Clement of Alexandria II: Greek text of PG 9 with facsimile*, version 1.0.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
+PG_OCR project (clement315), *Clement of Alexandria II: Greek text of PG 9 with facsimile*, edition 1.1.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
 
 Cite the text by Migne's column and section letter (e.g. PG 9, 9 A) · Zitiert wird nach Mignes Spalte und Abschnittsbuchstaben (z. B. PG 9, 9 A).
 

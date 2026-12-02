@@ -1,12 +1,12 @@
 # Texts · Texte
 
 One folder per volume (`PG025`, …). The Greek text only; the Latin translation, prefaces and notes
-are not included. All volumes are uncorrected OCR except PG 9 (transcription reviewed line by line,
-v1.0.0) and PG 8 (specimen edition 0.9.0 with facsimile, OCR not yet proofread).
+are not included. All volumes are uncorrected OCR except PG 9 (transcription reviewed against the facsimile,
+edition 1.1.0) and PG 8 (specimen edition 0.9.0 with facsimile, OCR not yet proofread).
 
 *Deutsch:* Ein Ordner je Band (`PG025`, …). Nur der griechische Text; lateinische Übersetzung,
 Vorreden und Anmerkungen sind nicht enthalten. Alle Bände sind unkorrigierte OCR, außer PG 9
-(Transkription zeilenweise geprüft, v1.0.0) und PG 8 (Probeband 0.9.0 mit Faksimile, OCR noch
+(Transkription am Faksimile geprüft, Ausgabe 1.1.0) und PG 8 (Probeband 0.9.0 mit Faksimile, OCR noch
 nicht korrigiert).
 
 | File / Datei | Contents | Inhalt |

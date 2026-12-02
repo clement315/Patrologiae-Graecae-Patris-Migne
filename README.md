@@ -17,7 +17,7 @@ Mignes Spaltenzählung.
 
 | Volume / Band | Form / Form | Status / Stand |
 |---|---|---|
-| [PG 9](texts/PG009) | Print edition with facsimile, Greek corpus · Druckausgabe mit Faksimile, griechisches Korpus | **v1.0.0**, transcription reviewed line by line · Transkription zeilenweise geprüft |
+| [PG 9](texts/PG009) | Print edition with facsimile, Greek corpus · Druckausgabe mit Faksimile, griechisches Korpus | **1.1.0**, transcription reviewed against the facsimile · Transkription am Faksimile geprüft |
 | [PG 8](texts/PG008) | Specimen edition with facsimile, Greek corpus · Probeband mit Faksimile, griechisches Korpus | **0.9.0**, OCR not yet proofread · OCR noch nicht korrigiert |
 | all other volumes · alle übrigen Bände | Text files by work · Textdateien nach Werken | uncorrected OCR · unkorrigierte OCR |
 
@@ -145,7 +145,7 @@ Texte weiter überarbeitet werden. Die Schaltfläche „Cite this repository“ 
 A single edition / eine einzelne Ausgabe:
 
 > PG_OCR project (clement315), *Clement of Alexandria II: Greek text of PG 9 with facsimile*,
-> version 1.0.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
+> edition 1.1.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
 
 ## Usage · Verwendung
 
