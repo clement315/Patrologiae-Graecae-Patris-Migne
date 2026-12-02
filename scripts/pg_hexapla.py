@@ -61,7 +61,7 @@ import unicodedata
 from pathlib import Path
 
 VERSION = "1.0"           # layout records of 1.0 stay valid
-TEXT_VERSION = "1.1"
+TEXT_VERSION = "1.2"
 
 ROLES = {"gr_soth": ["Σ", "Ο΄", "Θ"], "gr_hebaq": ["Hebr", "Hebr-gr", "Ἀ"]}
 LATIN_ROLES = {"la_soth": ["Symm.", "LXX", "Theod."], "la_hebaq": ["Hebr.", "Vulg.", "Aq."]}
@@ -88,6 +88,12 @@ BOOKS = [  # Montfaucon's Latin names in the running heads -> book names of the 
 ]
 SIGLA_RE = re.compile(r"(Ο΄\.?|Οʹ[.,]?|Ἀ\.|Α΄\.|Σ\.|Θ\.|Οἱ λοιποί[·.,]?|Οἱ Γ΄[.,]?|Ἄλλος[·.,]?|Ε΄\.|ς΄\.|Ζ΄\.|"
                       r"Ἑβρ\.|Alia exempl\.|Aliter:)")
+# sigla as kraken reads them in the Minor Prophets ("Ἄλλος," "άλλος," "Οʹ." "Ο." "Σ,")
+OCR_SIGLUM = re.compile(r"(?:^|(?<=[\s.,;·)\]]))(?:(Ἀ[ʹ΄]?[.,]|Α[ʹ΄]?[.,]|Σ[ʹ΄]?[.,]|Θ[ʹ΄]?[.,]|Ο[ʹ΄'][.,]?|Ο\.|"
+                        r"Οἱ λοιποί[·.,]?|Οἱ Γ[ʹ΄][.,]?|[ἌἈάΆΑἀ]λλος[·.,:]|Ε[ʹ΄][.,]?|[ςϛ][ʹ΄][.,]?)|"
+                        r"(Θ|Σ|Ἀ)(?=\s+[α-ωἀ-ῷ]))")
+OCR_SIGLUM_NORM = [(r"^[ἌἈάΆΑἀ]λλος", "Ἄλλος"), (r"^Οἱ λοιπ", "λοιποί"), (r"^Οἱ Γ", "Γ΄"), (r"^(Ἀ|Α)", "Ἀ"),
+                   (r"^Σ", "Σ"), (r"^Θ", "Θ"), (r"^Ο", "Ο΄"), (r"^Ε", "Ε΄"), (r"^[ςϛ]", "ς΄")]
 SIGLUM_OF = {"Ο΄": "Ο΄", "Οʹ": "Ο΄", "Ἀ": "Ἀ", "Α΄": "Ἀ", "Σ": "Σ", "Θ": "Θ", "Οἱ λοιποί": "λοιποί",
              "Οἱ Γ΄": "Γ΄", "Ἄλλος": "Ἄλλος", "Ε΄": "Ε΄", "ς΄": "ς΄", "Ζ΄": "Ζ΄"}
 
@@ -893,18 +899,94 @@ class Field:
         sc, i = self.best(n, self.books, k=8)
         return (self.entries[i]["book"], sc) if i is not None else (None, 0)
 
-    def segment_for(self, i, version, n):
+    @classmethod
+    def window(cls, n, txt):
+        """The run of words of txt most like the OCR letters n (Montfaucon often cites only part of
+        the reading Field gives in full)."""
+        w = txt.split()
+        lw = [letters_only(x) for x in w]
+        best = (0.0, txt)
+        target = len(n)
+        for i in range(len(w)):
+            acc = ""
+            for j in range(i, len(w)):
+                acc += lw[j]
+                if len(acc) > 1.6 * target + 6:
+                    break
+                if len(acc) >= 0.5 * target:
+                    sc = cls.sym(n, acc)
+                    if sc > best[0]:
+                        best = (sc, " ".join(w[i:j + 1]).strip(" ,;·(")
+                                if j + 1 < len(w) else " ".join(w[i:]))
+        return best
+
+    def segment_for(self, i, version, n, partial=False):
         """The reading of entry i for this version (Σ, Ο΄, Θ, Ἀ) and its similarity to the cell;
         the whole entry if no single reading fits better."""
         e = self.entries[i]
         best = (self.sym(n, e["n"]), re.sub(r"\^\d+", "", e["t"]))
+        vs = version.split("+")
         for sig, txt, sn in e["segs"]:
-            if version == "mixed" or version in sig or "?" in sig or \
-                    (version != "Ο΄" and ("λοιποί" in sig or "Γ΄" in sig)) or "Ἄλλος" in sig:
+            if version == "mixed" or "?" in vs or "Ἄλλος" in vs or any(v in sig for v in vs) or "?" in sig or \
+                    ("Ο΄" not in vs and ("λοιποί" in sig or "Γ΄" in sig)) or "Ἄλλος" in sig or \
+                    ("λοιποί" in vs and "Ο΄" not in sig):
                 sc = self.sym(n, sn)
                 if sc > best[0]:
                     best = (sc, txt)
+                if partial and len(n) >= 6 and len(sn) > len(n) * 1.3:
+                    wsc, wtxt = self.window(n, txt)
+                    if wsc > best[0] + 0.05:
+                        best = (wsc, wtxt)
         return best
+
+
+def siglum_name(s):
+    for pat, name in OCR_SIGLUM_NORM:
+        if re.match(pat, s):
+            return name
+    return s
+
+
+def split_prophets(c):
+    """A Minor Prophets cell holds the readings of several versions ("Ἀ. ... Σ. ... Ο΄. ..."): one cell per
+    reading, version = its siglum ("Ἀ+Σ" where one reading has two).  A short garbled start before the
+    first siglum (Hebrew read as Greek, "εανηγ τῶν") is set aside as hebrew_residue."""
+    t = c["text"]
+    ms = list(OCR_SIGLUM.finditer(t))
+    if not ms:
+        return [c]
+    parts, residue = [], ""
+    pre = t[:ms[0].start()].strip(" ,;·")
+    if pre:
+        first = c["lines"][0] if c.get("lines") else None
+        garbled = first is not None and first[2] < 0.8 and pre in first[1]
+        if garbled or (len(pre) <= 12 and len(pre.split()) <= 2):
+            residue = pre
+        else:
+            parts.append((["?"], "", pre))
+    sigs, raw = [], ""
+    for k, m in enumerate(ms):
+        end = ms[k + 1].start() if k + 1 < len(ms) else len(t)
+        body = t[m.end():end].strip(" ,;·")
+        g = m.group(1) or m.group(2)
+        sigs.append(siglum_name(g))
+        raw = (raw + " " + g).strip()
+        if letters_only(body):
+            parts.append((sigs, raw, body))
+            sigs, raw = [], ""
+    if sigs and parts:          # siglum at the very end: belongs to nothing that was read
+        residue = (residue + " " + raw).strip()
+    if not parts:
+        return [c]
+    out = []
+    for k, (sg, raw, body) in enumerate(parts):
+        toks = set(body.split())
+        d = {**c, "text": body, "version": "+".join(dict.fromkeys(sg)), "siglum": raw, "part": k,
+             "words": [w for w in c.get("words", []) if w[0] in toks], "_ctx": letters_only(t)}
+        if k == 0 and residue:
+            d["hebrew_residue"] = residue
+        out.append(d)
+    return out
 
 
 def word_diff(ocr, field_txt):
@@ -1175,6 +1257,10 @@ def stage_text(args, pages, work, outdir):
                     last_verse[ckey] = vs[-1]
     log(f"[text] {len(cells)} Greek cells on {len({c['page'] for c in cells})} pages")
 
+    link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, latin_rows, suspect, cols, field, prose_rows)
+
+
+def link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, latin_rows, suspect, cols, field, prose_rows):
     # book of every page: Field votes (long cells, all books), smoothed; the running head counts twice
     votes = collections.defaultdict(collections.Counter)
     for c in cells:
@@ -1198,17 +1284,41 @@ def stage_text(args, pages, work, outdir):
         for q in cp[max(0, k - 2):k + 3]:
             for b, v in votes[q].items():
                 tot[b] += v * (2 if q == p else 1)
-        page_books[p] = [b for b, _ in tot.most_common(2)] if tot else []
+        top = tot.most_common(2)
+        page_books[p] = [b for b, v in top if v >= 0.3 * top[0][1]] if top else []
+    # Minor Prophets: a row "read" as 0./O. is a siglum Ο΄ in the number column - the verse goes on;
+    # then every cell is split into its readings
+    prev = {}
+    for c in cells:
+        if c["kind"] != "prophets":
+            continue
+        k = (c["page"], c["region"])
+        if c["verse"] is None and re.fullmatch(r"[0OoΟο][.,]?", c["verse_raw"] or "") and prev.get(k):
+            c["verse"], c["verse_from"] = prev[k], "continued"
+        if c["verse"]:
+            prev[k] = c["verse"]
+    n_before = len(cells)
+    cells = [d for c in cells for d in (split_prophets(c) if c["kind"] == "prophets" else [c])]
+    if len(cells) != n_before:
+        log(f"[text] Minor Prophets: cells split by siglum, {n_before} -> {len(cells)}")
     # every cell -> closest Field reading
     for c in cells:
         n = letters_only(c["text"])
+        ctx = c.pop("_ctx", None) or n          # a split reading: the entry is found with the whole cell
         books = page_books.get(c["page"]) or field.books
-        sc, i = field.best(n, books, near=(c["chapter_migne"], c["verse"]))
-        if i is None or (len(n) < 12 and sc < 0.9):
+        sc, i = field.best(ctx, books, near=(c["chapter_migne"], c["verse"]))
+        if i is None or (len(ctx) < 12 and sc < 0.9) or len(n) < 2:
             c.update({"field": None, "field_score": round(sc, 3)})
             continue
+        seg_sc, seg = field.segment_for(i, c["version"], n, partial=c["kind"] == "prophets")
+        if ctx is not n and seg_sc < 0.6 and len(n) >= 10:
+            # a reading of a split cell may belong to the next verse: try it on its own
+            sc2, i2 = field.best(n, books, near=(c["chapter_migne"], c["verse"]))
+            if i2 is not None and i2 != i:
+                s2, g2 = field.segment_for(i2, c["version"], n, partial=True)
+                if s2 > seg_sc + 0.1:
+                    sc, i, seg_sc, seg = sc2, i2, s2, g2
         e = field.entries[i]
-        seg_sc, seg = field.segment_for(i, c["version"], n)
         c.update({"field": {"book": e["book"], "key": e["key"], "printed": e["field"], "vol": e["vol"],
                             "page": e["pg"], "leaf": e["leaf"], "fn": e["fn"], "entry": e["t"], "reading": seg},
                   "field_score": round(sc, 3), "field_seg_score": round(seg_sc, 3)})
@@ -1324,7 +1434,7 @@ def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, l
         for rid in sorted({c["region"] for c in cs}):
             rcs = [c for c in cs if c["region"] == rid]
             kind = rcs[0]["kind"]
-            versions = ROLES.get(kind, ["mixed"])
+            versions = ROLES.get(kind, ["readings"])
             md.append("")
             md.append(f"*{kind}*, chapter (Migne) {rcs[0]['chapter_migne'] or '?'}")
             md.append("")
@@ -1344,7 +1454,8 @@ def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, l
                 for v in versions:
                     if v == "Hebr":
                         continue
-                    t = " ".join(c["text"] for c in rcells if c["version"] == v)
+                    t = " ".join(c["text"] for c in rcells if c["version"] == v) if v != "readings" else \
+                        " ".join(f"{c.get('siglum') or ''} {c['text']}".strip() for c in rcells)
                     cellt.append(t.replace("|", "/"))
                 md.append(f"| {verse}{'…' if rk == -1 else ''}{'?' if any(c['verse_from'] == 'from Field' for c in rcells) else ''} | " + " | ".join(cellt) + " | " + "; ".join(refs) + " |")
         md.append("")
