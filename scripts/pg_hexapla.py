@@ -61,7 +61,7 @@ import unicodedata
 from pathlib import Path
 
 VERSION = "1.0"           # layout records of 1.0 stay valid
-TEXT_VERSION = "1.2"
+TEXT_VERSION = "1.3"
 
 ROLES = {"gr_soth": ["Σ", "Ο΄", "Θ"], "gr_hebaq": ["Hebr", "Hebr-gr", "Ἀ"]}
 LATIN_ROLES = {"la_soth": ["Symm.", "LXX", "Theod."], "la_hebaq": ["Hebr.", "Vulg.", "Aq."]}
@@ -824,7 +824,7 @@ class Field:
                     i = len(self.entries)
                     self.entries.append({"book": d["book"], "key": key, "field": e.get("field", key), "vol": d.get("vol"),
                                          "pg": e.get("pg"), "leaf": e.get("leaf"), "fn": e.get("fn", []),
-                                         "t": t, "n": n, "segs": self.segments(t)})
+                                         "t": t, "n": n, "segs": self.segments(t) + self.segments_main(t)})
                     self.by_book[d["book"]].append(i)
         self.index = {}
         for b, ids in self.by_book.items():
@@ -853,6 +853,17 @@ class Field:
                 out.append((tuple(cur) or ("?",), p.strip(" ,;·")))
                 cur = []
         return [(s, x, letters_only(x)) for s, x in out if letters_only(x)]
+
+    @classmethod
+    def segments_main(cls, t):
+        """The readings without Field's insertions in brackets ("σὲ αἰνέσαισαν (Ἀ. ...) οἱ ἀδελφοί"):
+        Montfaucon prints the reading itself and the other versions apart."""
+        t2 = re.sub(r"\^\d+", "", t)
+        for _ in range(3):
+            t2 = re.sub(r"[(\[][^()\[\]]*[)\]]", " ", t2)
+        if t2 == re.sub(r"\^\d+", "", t):
+            return []
+        return cls.segments(t2)
 
     @staticmethod
     def matched(n, m):
@@ -945,6 +956,76 @@ def siglum_name(s):
         if re.match(pat, s):
             return name
     return s
+
+
+# "Ἄλλος," (another version) and "Οἱ λοιποί" inside a cell of the tables, as kraken reads them
+TABLE_MARK = re.compile(r"(?:^|(?<=[\s.,;·]))([ἌἈἊἃἍΑἀἄά]\s?λ[λδ]?(?:ος|ως)?[.,·:]|[ΛA]λλος[.,·]|Οἱ\s?[ΛλΧ]οιπο[ὶί][.,·]?)(?=\s|$)")
+
+
+def split_table_cell(c):
+    """A cell of the tables: the column's reading, then readings of other versions ("Ἄλλος, ...") -
+    one part each; the version stays the column's, the siglum is kept, Field is matched freely."""
+    t = c["text"]
+    ms = [m for m in TABLE_MARK.finditer(t) if m.start() > 0]
+    if not ms:
+        return [c]
+    out = []
+    bounds = [(0, ms[0].start(), "", None)] + [
+        (m.end(), ms[k + 1].start() if k + 1 < len(ms) else len(t), m.group(1),
+         "λοιποί" if "οιπ" in m.group(1) else "Ἄλλος") for k, m in enumerate(ms)]
+    for k, (a, b, raw, mv) in enumerate(bounds):
+        body = t[a:b].strip(" ,;·")
+        if not letters_only(body):
+            continue
+        toks = set(body.split())
+        out.append({**c, "text": body, "siglum": raw, "part": k, "match_version": mv or c["version"],
+                    "words": [w for w in c.get("words", []) if w[0] in toks], "_ctx": letters_only(t)})
+    return out or [c]
+
+
+def suspect_regions(layout, cells):
+    """Regions laid out as a Greek table that are something else: the notes running on from the
+    previous page, or a block of text (Montfaucon's prefaces, "Ex versione LXX ... ex cod. Colb.")
+    after a chapter heading.  Only regions without a table heading directly above are judged."""
+    by = collections.defaultdict(list)
+    for c in cells:
+        by[(c["page"], c["region"])].append(c)
+    bad = {}
+    for (p, rid), cs in by.items():
+        rec = layout[p]
+        reg = next((r for r in rec["regions"] if r["id"] == rid), None)
+        if reg is None or not reg["kind"].startswith("gr_"):
+            continue
+        above = [b for b in rec.get("bands", []) if b["y1"] <= reg["y0"] + 5]
+        if above and above[-1]["kind"].startswith("GR_"):
+            continue
+        cs2 = [c for c in cs if c["version"] != "Hebr-gr"] or cs
+        mean_len = sum(len(c["text"]) for c in cs2) / len(cs2)
+        segs = sorted(c.get("field_seg_score") or 0 for c in cs2)
+        med = segs[len(segs) // 2]
+        prev = layout.get(p - 1)
+        if not above and prev and prev["regions"] and prev["regions"][-1]["kind"] == "notes" and med < 0.5:
+            bad[(p, rid)] = f"continues the notes of p. {p - 1}"
+        elif mean_len >= 45 and med < 0.3:
+            bad[(p, rid)] = "text block, not a table (no table heading above; nothing like Field)"
+    return bad
+
+
+def merge_continuations(cells):
+    """A table cell broken over a row whose number was not resolved ("πορ-" / "φύρα ..."): joined again."""
+    out = []
+    for c in cells:
+        p = out[-1] if out else None
+        if p and c["kind"].startswith("gr_") and p["crop"] == c["crop"] and c["verse"] is None and \
+                c["verse_from"] in ("read", "continued") and \
+                (p["text"].endswith("-") or (not re.search(r"[.·;:)\]]$", p["text"]) and c["text"][:1].islower())):
+            p["text"] = join_lines([p["text"], c["text"]])
+            p["lines"] = p["lines"] + c["lines"]
+            p["words"] = p.get("words", []) + c.get("words", [])
+            p["merged"] = p.get("merged", 0) + 1
+            continue
+        out.append(c)
+    return out
 
 
 def split_prophets(c):
@@ -1298,9 +1379,10 @@ def link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, 
         if c["verse"]:
             prev[k] = c["verse"]
     n_before = len(cells)
-    cells = [d for c in cells for d in (split_prophets(c) if c["kind"] == "prophets" else [c])]
-    if len(cells) != n_before:
-        log(f"[text] Minor Prophets: cells split by siglum, {n_before} -> {len(cells)}")
+    cells = merge_continuations(cells)
+    n_merged = len(cells)
+    cells = [d for c in cells for d in (split_prophets(c) if c["kind"] == "prophets" else split_table_cell(c))]
+    log(f"[text] cells: {n_before}, broken cells joined -> {n_merged}, split by siglum -> {len(cells)}")
     # every cell -> closest Field reading
     for c in cells:
         n = letters_only(c["text"])
@@ -1310,12 +1392,13 @@ def link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, 
         if i is None or (len(ctx) < 12 and sc < 0.9) or len(n) < 2:
             c.update({"field": None, "field_score": round(sc, 3)})
             continue
-        seg_sc, seg = field.segment_for(i, c["version"], n, partial=c["kind"] == "prophets")
+        mv = c.get("match_version") or c["version"]
+        seg_sc, seg = field.segment_for(i, mv, n, partial=True)
         if ctx is not n and seg_sc < 0.6 and len(n) >= 10:
             # a reading of a split cell may belong to the next verse: try it on its own
             sc2, i2 = field.best(n, books, near=(c["chapter_migne"], c["verse"]))
             if i2 is not None and i2 != i:
-                s2, g2 = field.segment_for(i2, c["version"], n, partial=True)
+                s2, g2 = field.segment_for(i2, mv, n, partial=True)
                 if s2 > seg_sc + 0.1:
                     sc, i, seg_sc, seg = sc2, i2, s2, g2
         e = field.entries[i]
@@ -1340,6 +1423,21 @@ def link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, 
                         if r_ >= 0.6 and wc.get(o, 0) < 0.95:
                             sug.append([o, f, round(r_, 2)])
             c["suggest"] = sug
+    # regions that are not tables: out of the cells, listed for the normal (prose) recognition
+    bad = suspect_regions(layout, cells)
+    if bad:
+        rows_ = ["pdf_page\tregion\ty0\ty1\treason\tcells\timages\ttext (kraken, cut by the table columns)"]
+        for (p, rid), why in sorted(bad.items()):
+            cs = [c for c in cells if c["page"] == p and c["region"] == rid]
+            reg = next(r for r in layout[p]["regions"] if r["id"] == rid)
+            rows_.append("\t".join(str(x) for x in [p, rid, reg["y0"], reg["y1"], why, len(cs),
+                                                  " ".join(sorted({c["img"] for c in cs})),
+                                                  " / ".join(c["text"] for c in cs).replace("\t", " ")]))
+        outdir.mkdir(parents=True, exist_ok=True)
+        (outdir / f"{tag}_layout_suspect.tsv").write_text("\n".join(rows_) + "\n", encoding="utf-8")
+        n0 = len(cells)
+        cells = [c for c in cells if (c["page"], c["region"]) not in bad]
+        log(f"[text] {len(bad)} regions are not tables ({n0 - len(cells)} cells) -> {tag}_layout_suspect.tsv")
     # verse numbers misread although every column voted (31 read as 34): where the cells of a row
     # match Field readings of one verse and that verse is one of the readings of the number, it is taken
     by_row = collections.defaultdict(list)
@@ -1382,18 +1480,23 @@ def link_and_write(args, outdir, tag, label, layout, plist, cells, hebrew_rows, 
         f"[{tag} p.{p} region {rid} - {cols.get(p, ('?', '?'))[0]}-{cols.get(p, ('?', '?'))[1]}, mean conf {cf:.3f}]\n{t}\n\n"
         for p, rid, im, t, cf in prose_rows), encoding="utf-8")
     write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, latin_rows, suspect, cols, field)
+    if bad:
+        with open(outdir / "report.txt", "a", encoding="utf-8") as fh:
+            fh.write(f"regions laid out as tables that are not ({tag}_layout_suspect.tsv): {len(bad)} - "
+                     + ", ".join(f"p.{p}/{r}" for p, r in sorted(bad)) + "\n")
 
 
 def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, latin_rows, suspect, cols, field):
     outdir.mkdir(parents=True, exist_ok=True)
-    head = ["pdf_page", "migne_col", "quarter", "region", "kind", "version", "verse", "verse_from", "verse_raw",
+    head = ["pdf_page", "migne_col", "quarter", "region", "kind", "version", "siglum", "verse", "verse_from", "verse_raw",
             "chapter_migne", "text", "conf", "field_book", "field_key", "field_printed", "field_vol", "field_page",
             "field_score", "field_seg_score", "field_reading", "img"]
     rows = ["\t".join(head)]
     for c in cells:
         f = c.get("field") or {}
         rows.append("\t".join(str(x if x is not None else "") for x in [
-            c["page"], c["migne_col"], c["quarter"], c["region"], c["kind"], c["version"], c["verse"], c["verse_from"],
+            c["page"], c["migne_col"], c["quarter"], c["region"], c["kind"], c["version"], c.get("siglum", ""),
+            c["verse"], c["verse_from"],
             c["verse_raw"], c["chapter_migne"], c["text"], c["conf"], f.get("book"), f.get("key"), f.get("printed"),
             f.get("vol"), f.get("page"), c.get("field_score"), c.get("field_seg_score"),
             (f.get("reading") or "").replace("\t", " "), c["img"]]))
@@ -1454,7 +1557,8 @@ def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, l
                 for v in versions:
                     if v == "Hebr":
                         continue
-                    t = " ".join(c["text"] for c in rcells if c["version"] == v) if v != "readings" else \
+                    t = " ".join(f"{c.get('siglum') or ''} {c['text']}".strip() for c in rcells if c["version"] == v) \
+                        if v != "readings" else \
                         " ".join(f"{c.get('siglum') or ''} {c['text']}".strip() for c in rcells)
                     cellt.append(t.replace("|", "/"))
                 md.append(f"| {verse}{'…' if rk == -1 else ''}{'?' if any(c['verse_from'] == 'from Field' for c in rcells) else ''} | " + " | ".join(cellt) + " | " + "; ".join(refs) + " |")
