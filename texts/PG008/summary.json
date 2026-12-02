@@ -2,10 +2,12 @@
   "volume": 8,
   "source": "audited Migne OCR (v4/v5 and locally verified scan corrections)",
   "pages": 667,
-  "lines": 23173,
+  "lines": 23156,
   "mean_line_conf": 0.9888,
   "lines_below_0.80": 36,
   "lines_below_0.90": 96,
   "works": 3,
-  "scope": "Greek OCR in the indexed works; uncertain and absent passages are possible."
+  "scope": "Greek OCR in the indexed works; uncertain and absent passages are possible.",
+  "latin_lines_removed": 17,
+  "note": "2026-12-02: 17 lines of Migne's Latin read as Greek removed from the text and works files (see PG008_latin_removed.tsv); the confidence statistics are those before the removal."
 }

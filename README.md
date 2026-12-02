@@ -12,7 +12,7 @@ Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
 
 | Volume | Contents | Works | PDF pages | Lines | Mean line confidence |
 |---|---|---|---|---|---|
-| [PG 8](texts/PG008) | Clement of Alexandria I: Protrepticus, Paedagogus, Stromata I–IV | 3 | 667 | 23,173 | 0.9888 |
+| [PG 8](texts/PG008) | Clement of Alexandria I: Protrepticus, Paedagogus, Stromata I–IV | 3 | 667 | 23,156 | 0.9888 |
 | [PG 9](texts/PG009) | Clement of Alexandria II: Stromata V–VIII, Quis dives salvetur, Excerpta ex Theodoto, Eclogae propheticae, fragments | 5 | 379 | 14,334 | 0.9861 |
 | [PG 11](texts/PG011) | Origen I: On First Principles (Greek excerpts), On Prayer, Exhortation to Martyrdom, Against Celsus, other works | 7 | 786 | 33,597 | 0.9854 |
 | [PG 12](texts/PG012) | Origen II: Greek Old Testament exegesis, from Genesis to the Psalms | 16 | 397 | 19,261 | 0.9761 |
