@@ -1350,7 +1350,9 @@ def write_outputs(args, outdir, tag, label, layout, plist, cells, hebrew_rows, l
         md.append("")
     (outdir / f"{tag}_hexapla.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     # pages without the Hexapla layout
-    prose = [p for p in plist if not layout[p]["hexapla"]]
+    # pages without the Hexapla layout; the Codex Syro-hexaplaris (Latin only) needs no Greek recognition
+    prose = [p for p in plist if not layout[p]["hexapla"]
+             and not re.search(r"SYR[IO]|SYHI|XAPLARIS", up(layout[p]["head"]["text"]))]
     ranges = []
     for p in prose:
         if ranges and p == ranges[-1][1] + 1:
