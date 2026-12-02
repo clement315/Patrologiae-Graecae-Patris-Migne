@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use these texts or this software, please cite it as below, giving the version (release or commit) and the Migne volume and column of the passages used."
+title: "Patrologiae Graecae Patris Migne: OCR pipeline and Greek text of the Patrologia Graeca"
+type: dataset
+authors:
+  - alias: clement315
+repository-code: "https://github.com/clement315/Patrologiae-Graecae-Patris-Migne"
+url: "https://github.com/clement315/Patrologiae-Graecae-Patris-Migne"
+license: CC-BY-4.0
+keywords:
+  - Patrologia Graeca
+  - Migne
+  - Greek Fathers
+  - polytonic Greek
+  - OCR
+  - kraken
+references:
+  - type: book
+    title: "Patrologiae cursus completus, series Graeca"
+    editors:
+      - family-names: Migne
+        given-names: Jacques-Paul
+    publisher:
+      name: Migne
+    location:
+      name: Paris
+    year: 1857
+    notes: "161 vols. in 166, Paris 1857-1866; public domain."
+  - type: dataset
+    title: "Patrologia Graeca (OCR ground truth)"
+    authors:
+      - family-names: Vidal-Gorène
+        given-names: Chahan
+      - family-names: Kindt
+        given-names: Bastien
+    year: 2026
+    version: "v2"
+    doi: "10.5281/zenodo.20008699"
+    license: CC-BY-4.0
+  - type: conference-paper
+    title: "The Patrologia Graeca Corpus: OCR, Annotation, and Open Release of Noisy Nineteenth-Century Polytonic Greek Editions"
+    authors:
+      - family-names: Vidal-Gorène
+        given-names: Chahan
+      - family-names: Kindt
+        given-names: Bastien
+    collection-title: "Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)"
+    publisher:
+      name: ELRA
+    year: 2026
+    start: 6519
+    end: 6527
+    doi: "10.63317/2gvtaxwvjtc7"
+  - type: conference-paper
+    title: "Kraken - an Universal Text Recognizer for the Humanities"
+    authors:
+      - family-names: Kiessling
+        given-names: Benjamin
+    collection-title: "Digital Humanities 2019 (DH2019), Utrecht"
+    year: 2019

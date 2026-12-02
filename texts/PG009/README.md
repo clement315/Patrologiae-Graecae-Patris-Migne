@@ -1,19 +1,31 @@
-# PG 9 — Clement of Alexandria II / 亚历山大的革利免（下）
+# PG 9 — Clement of Alexandria II · Clemens von Alexandrien II
 
-## 双栏对照本 · Side-by-side edition
+## Side-by-side edition · Paralleldruck
 
-[白底黑白打印版 / Monochrome print PDF](PG009_Clemens_Alexandrinus_II_Print.pdf) · [希腊文语料 / Greek corpus](PG009_Greek_Text_CCBY4.zip) · [SHA-256](SHA256SUMS.txt)
+[Monochrome print PDF · Schwarzweiß-Druckfassung](PG009_Clemens_Alexandrinus_II_Print.pdf) · [Greek corpus · Griechisches Korpus](PG009_Greek_Text_CCBY4.zip) · [SHA-256](SHA256SUMS.txt)
 
-v1.0.0 共 414 页，覆盖 400 个栏位。左栏为米涅《希腊教父集成》影印，右栏为已逐行校对的米涅希腊文转录。语料包含 15,388 行，提供 TXT 和按印本栏组织的 JSONL 格式，以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权本项目的转录与编辑成果。
+Version 1.0.0 presents the Migne facsimile alongside the reviewed Greek transcription. The monochrome edition spans 414 pages and covers 400 columns. The corpus contains 15,388 lines in plain text and column-indexed JSONL. The project's transcription and editorial contributions are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-Version 1.0.0 presents the Migne facsimile alongside the reviewed Greek transcription. The monochrome edition spans 414 pages and covers 400 columns. The corpus contains 15,388 lines in plain text and column-indexed JSONL. The project's transcription and editorial contributions are available under CC BY 4.0.
+*Deutsch:* Version 1.0.0 stellt das Faksimile der Migne-Ausgabe neben die geprüfte griechische Transkription. Die Schwarzweiß-Ausgabe umfasst 414 Seiten und 400 Spalten. Das Korpus enthält 15.388 Zeilen als reinen Text und als nach Druckspalten geordnetes JSONL. Transkription und editorische Beigaben des Projekts stehen unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de).
 
-## 校订本对照 · Concordantia
+The reviewed text is the one in the print PDF and the corpus. `PG009_text.txt` and `works/` contain the earlier, uncorrected OCR of the volume.
 
-页底 *Concordantia* 给出对应校订本的定位坐标。《杂记》卷 V–VI 用 GCS 52[^gcs52]，卷 VII–VIII、《什么样的富人能得救》和《先知选集》用 GCS 17[^gcs17]，《狄奥多托摘录》用 SC 23[^sc23]。残篇与古注保留米涅排版及转录。
+*Deutsch:* Der geprüfte Text ist der der Druckfassung und des Korpus. `PG009_text.txt` und `works/` enthalten die frühere, unkorrigierte OCR des Bandes.
 
-The *Concordantia* footnotes identify the corresponding locations in the critical editions. They cite GCS 52 for *Stromata* V–VI, GCS 17 for *Stromata* VII–VIII, *Quis dives salvetur*, and *Eclogae propheticae*, and SC 23 for *Excerpta ex Theodoto*.
+## Concordantia · Konkordanz
 
-[^gcs52]: [GCS 52 · Stromata I–VI — BBAW digital facsimile](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=/silo10/GCS/GCS_52/)
-[^gcs17]: [GCS catalogue — Berlin-Brandenburg Academy of Sciences and Humanities](https://bibelexegese.bbaw.de/publikationsreihen/gcs/) · [GCS 17 · Clemens Alexandrinus III, digital facsimile](https://archive.org/details/clemensalexandri17clemuoft)
-[^sc23]: [SC 23 · Extraits de Théodote — Éditions du Cerf](https://www.editionsducerf.fr/librairie/sc-23-extraits-de-theodote/)
+The *Concordantia* footnotes identify the corresponding locations in the critical editions: GCS 52 for *Stromata* V–VI[^gcs52], GCS 17 for *Stromata* VII–VIII, *Quis dives salvetur* and *Eclogae propheticae*[^gcs17], and SC 23 for the *Excerpta ex Theodoto*[^sc23]. Fragments and scholia keep Migne's layout and transcription.
+
+*Deutsch:* Die Fußnoten *Concordantia* geben die entsprechenden Stellen in den kritischen Ausgaben an: GCS 52 für *Stromata* V–VI, GCS 17 für *Stromata* VII–VIII, *Quis dives salvetur* und *Eclogae propheticae* sowie SC 23 für die *Excerpta ex Theodoto*. Fragmente und Scholien folgen Mignes Satz und Transkription.
+
+[^gcs52]: O. Stählin, L. Früchtel, *Clemens Alexandrinus II: Stromata I–VI*, 3rd edn (GCS 52 [15]), Berlin 1960 · [GCS — BBAW](https://bibelexegese.bbaw.de/publikationsreihen/gcs/) · [digital facsimile](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=/silo10/GCS/GCS_52/)
+[^gcs17]: O. Stählin, L. Früchtel, U. Treu, *Clemens Alexandrinus III: Stromata VII–VIII, Excerpta ex Theodoto, Eclogae propheticae, Quis dives salvetur, Fragmente*, 2nd edn (GCS 17), Berlin 1970 · [GCS — BBAW](https://bibelexegese.bbaw.de/publikationsreihen/gcs/) · [1st edn 1909, Internet Archive](https://archive.org/details/clemensalexandri17clemuoft)
+[^sc23]: F. Sagnard, *Clément d'Alexandrie. Extraits de Théodote* (SC 23), Paris 1948 · [Éditions du Cerf](https://www.editionsducerf.fr/librairie/sc-23-extraits-de-theodote/)
+
+## How to cite · Zitiervorschlag
+
+PG_OCR project (clement315), *Clement of Alexandria II: Greek text of PG 9 with facsimile*, version 1.0.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
+
+Cite the text by Migne's column and section letter (e.g. PG 9, 9 A) · Zitiert wird nach Mignes Spalte und Abschnittsbuchstaben (z. B. PG 9, 9 A).
+
+Source · Vorlage: J.-P. Migne, *Patrologiae cursus completus, series Graeca*, t. 9, Paris 1857.

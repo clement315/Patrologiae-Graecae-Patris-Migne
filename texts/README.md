@@ -1,16 +1,25 @@
-# Texts
+# Texts · Texte
 
-One folder per volume (`PG025`, …). Uncorrected OCR of the Greek text; the Latin translation,
-prefaces and notes are not included.
+One folder per volume (`PG025`, …). The Greek text only; the Latin translation, prefaces and notes
+are not included. All volumes are uncorrected OCR except PG 9 (transcription reviewed line by line,
+v1.0.0) and PG 8 (specimen edition 0.9.0 with facsimile, OCR not yet proofread).
 
-| File | Contents |
-|---|---|
-| `works/<work>.md` | One work: title, PDF pages, sections or chapters, `[col. N]` = start of Migne column N, ⟦?⟧ = uncertain line |
-| `works.tsv` | List of the works: slug, title, PDF pages, Migne columns, number of units, number of lines |
-| `coverage.txt` | Checks of the volume: pages repeated in the scan, gaps in the Migne column sequence, pages of the second scan not found |
-| `PGxxx_text.txt` | The whole merged Greek text of the volume, page by page |
-| `summary.json` | Statistics of the merge (pages, lines, mean line confidence, words taken from the second scan) |
+*Deutsch:* Ein Ordner je Band (`PG025`, …). Nur der griechische Text; lateinische Übersetzung,
+Vorreden und Anmerkungen sind nicht enthalten. Alle Bände sind unkorrigierte OCR, außer PG 9
+(Transkription zeilenweise geprüft, v1.0.0) und PG 8 (Probeband 0.9.0 mit Faksimile, OCR noch
+nicht korrigiert).
+
+| File / Datei | Contents | Inhalt |
+|---|---|---|
+| `works/<work>.md` | One work: title, PDF pages, sections or chapters, `[col. N]` = start of Migne column N, ⟦?⟧ = uncertain line | Ein Werk: Titel, PDF-Seiten, Abschnitte oder Kapitel, `[col. N]` = Beginn von Mignes Spalte N, ⟦?⟧ = unsichere Zeile |
+| `works.tsv` | List of the works: slug, title, PDF pages, Migne columns, number of units, number of lines | Liste der Werke: Kurzname, Titel, PDF-Seiten, Migne-Spalten, Zahl der Einheiten und Zeilen |
+| `coverage.txt` | Checks of the volume: pages repeated in the scan, gaps in the Migne column sequence, pages of the second scan not found | Prüfungen des Bandes: doppelte Seiten im Scan, Lücken in der Spaltenfolge, nicht gefundene Seiten des zweiten Scans |
+| `PGxxx_text.txt` | The whole merged Greek text of the volume, page by page | Der gesamte zusammengeführte griechische Text des Bandes, Seite für Seite |
+| `summary.json` | Statistics of the merge (pages, lines, mean line confidence, words taken from the second scan) | Statistik der Zusammenführung (Seiten, Zeilen, mittlere Zeilenkonfidenz, aus dem zweiten Scan übernommene Wörter) |
 
 "PDF pages" refer to the main scan of each volume (named in `coverage.txt` and in
-`scripts/pg_works.py`). For citation use the Migne column numbers, which are the same in every
-copy.
+`scripts/pg_works.py`). For citation use the Migne column numbers, which are the same in every copy.
+
+*Deutsch:* „PDF-Seiten“ beziehen sich auf den Hauptscan des jeweiligen Bandes (genannt in
+`coverage.txt` und in `scripts/pg_works.py`). Zitiert wird nach Mignes Spaltenzählung, die in jedem
+Exemplar gleich ist.

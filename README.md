@@ -1,16 +1,44 @@
 # Patrologiae Graecae Patris Migne
 
-OCR pipeline for the Greek text of J.-P. Migne, *Patrologia Graeca* (PG): a
-[kraken](https://kraken.re) model trained on published PG ground truth, recognition of whole
-volumes from public-domain scans, word-level merging of two independent scans, and a structured
-text with books, chapters and Migne column numbers.
+*English · Deutsch*
 
-## Texts
+OCR pipeline and Greek text of J.-P. Migne, *Patrologiae cursus completus, series Graeca* (PG):
+a [kraken](https://kraken.re) recognition model trained on published PG ground truth, recognition
+of whole volumes from public-domain scans, word-level merging of two independent scans, and a
+structured text divided into works, with Migne's column numbers.
+
+*Deutsch:* OCR-Pipeline und griechischer Text von J.-P. Migne, *Patrologiae cursus completus,
+series Graeca* (PG): ein mit veröffentlichter PG-Ground-Truth trainiertes
+[kraken](https://kraken.re)-Erkennungsmodell, die Erkennung ganzer Bände aus gemeinfreien Scans,
+die wortweise Zusammenführung zweier unabhängiger Scans und ein in Werke gegliederter Text mit
+Mignes Spaltenzählung.
+
+## Status of the texts · Stand der Texte
+
+| Volume / Band | Form / Form | Status / Stand |
+|---|---|---|
+| [PG 9](texts/PG009) | Print edition with facsimile, Greek corpus · Druckausgabe mit Faksimile, griechisches Korpus | **v1.0.0**, transcription reviewed line by line · Transkription zeilenweise geprüft |
+| [PG 8](texts/PG008) | Specimen edition with facsimile, Greek corpus · Probeband mit Faksimile, griechisches Korpus | **0.9.0**, OCR not yet proofread · OCR noch nicht korrigiert |
+| all other volumes · alle übrigen Bände | Text files by work · Textdateien nach Werken | uncorrected OCR · unkorrigierte OCR |
+
+The uncorrected texts have about 0.5–1 % character errors on clean pages; lines marked ⟦?⟧ in the
+works files are uncertain. They are a searchable reading and translation aid, not a critical
+text. Corrections are welcome (issues or pull requests).
+
+*Deutsch:* Die unkorrigierten Texte haben auf sauberen Seiten etwa 0,5–1 % Zeichenfehler; mit ⟦?⟧
+markierte Zeilen in den Werkdateien sind unsicher. Sie dienen als durchsuchbare Lese- und
+Übersetzungshilfe, nicht als kritischer Text. Korrekturen sind willkommen (Issues oder Pull
+Requests).
+
+## Texts · Texte
 
 Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
-[`texts/`](texts) (format described in [`texts/README.md`](texts/README.md)):
+[`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-| Volume | Contents | Works | PDF pages | Lines | Mean line confidence |
+*Deutsch:* Griechischer Text von 61 Bänden, gegliedert in 1440 Werke mit Mignes Spaltenzählung, in
+[`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
+
+| Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
 |---|---|---|---|---|---|
 | [PG 8](texts/PG008) | Clement of Alexandria I: Protrepticus, Paedagogus, Stromata I–IV | 3 | 667 | 23,156 | 0.9888 |
 | [PG 9](texts/PG009) | Clement of Alexandria II: Stromata V–VIII, Quis dives salvetur, Excerpta ex Theodoto, Eclogae propheticae, fragments | 5 | 379 | 14,334 | 0.9861 |
@@ -74,28 +102,61 @@ Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
 | [PG 96](texts/PG096) | John of Damascus III | 16 | 743 | 37,148 | 0.9803 |
 
-The texts are **uncorrected OCR** (about 0.5–1 % character errors on clean pages; lines marked
-⟦?⟧ in the works files are uncertain). They are meant as a searchable reading and translation
-aid, not as a critical text. Corrections are welcome (issues or pull requests).
+### Column concordance · Spaltenkonkordanz
 
-PG 8 also has a [side-by-side book proof](texts/PG008/README.md) with the Migne facsimile, Greek OCR transcription, and critical-edition references.
+For PG 20, 21, 22, 78, 79 and 80, `texts/PGxxx/columns/` also holds the Greek text column by
+column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
-### Column concordance
-
-For PG 20, 21, 22, 78, 79 and 80 `texts/PGxxx/columns/` also holds the Greek text
-column by column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
-
-- `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with
-  Migne's section letters before the line beside them: `|ᴬ| |ᴮ| |ᶜ| |ᴰ|` (found on the
-  page image), `|ᴮ?|` (not found, placed from the quarter height); `⟦?⟧` = uncertain line.
-- `PGxxx_columns.tsv`: one row per column (PDF page, scan, image file, box on the page,
-  lines, line numbers of A–D, mean confidence).
+- `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
+  section letters before the line beside them: `|ᴬ| |ᴮ| |ᶜ| |ᴰ|` (found on the page image),
+  `|ᴮ?|` (not found, placed from the quarter height); `⟦?⟧` = uncertain line.
+- `PGxxx_columns.tsv`: one row per column (PDF page, scan, image file, box on the page, lines,
+  line numbers of A–D, mean confidence).
 - `PGxxx_lines.jsonl`: one row per line (column, line, section letter, text, confidence,
   position in the column image and on the page).
 
-The column images themselves (one grey JPEG per column) are not in the repository.
+The column images themselves are not in the repository.
 
-## Usage
+*Deutsch:* Für PG 20, 21, 22, 78, 79 und 80 enthält `texts/PGxxx/columns/` den griechischen Text
+zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
+Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
+`PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
+Konfidenz und Position). Die Spaltenbilder selbst sind nicht im Repositorium.
+
+## How to cite · Zitiervorschlag
+
+Cite the Greek text by **Migne's volume, column and section letter** (e.g. PG 8, 64 B), which
+are the same in every copy of the print; the PDF pages refer only to the scans used here. When
+you cite this repository, give the version (release or commit) and the date of access, because
+the uncorrected texts are still being revised. GitHub's "Cite this repository" button uses
+[`CITATION.cff`](CITATION.cff).
+
+*Deutsch:* Zitieren Sie den griechischen Text nach **Mignes Band, Spalte und
+Abschnittsbuchstaben** (z. B. PG 8, 64 B); diese sind in jedem Exemplar des Drucks gleich, die
+PDF-Seiten beziehen sich nur auf die hier verwendeten Scans. Geben Sie beim Zitieren des
+Repositoriums die Version (Release oder Commit) und das Zugriffsdatum an, da die unkorrigierten
+Texte weiter überarbeitet werden. Die Schaltfläche „Cite this repository“ auf GitHub verwendet
+[`CITATION.cff`](CITATION.cff).
+
+> clement315, *Patrologiae Graecae Patris Migne: OCR pipeline and Greek text of the Patrologia
+> Graeca*, GitHub repository, commit ⟨hash⟩, https://github.com/clement315/Patrologiae-Graecae-Patris-Migne
+> (accessed ⟨date⟩ · abgerufen am ⟨Datum⟩).
+
+A single edition / eine einzelne Ausgabe:
+
+> PG_OCR project (clement315), *Clement of Alexandria II: Greek text of PG 9 with facsimile*,
+> version 1.0.0 (2026), https://github.com/clement315/Patrologiae-Graecae-Patris-Migne/tree/main/texts/PG009.
+
+## Usage · Verwendung
+
+The project folder defaults to `/mnt/e/PG_OCR` (set `PG_ROOT` to change it). All steps are
+resumable. Pages without Greek text (Latin prefaces, title pages, index) can be listed in
+`work/PGxxx/exclude_pages.txt`; recognition and merge leave them out.
+
+*Deutsch:* Der Projektordner ist standardmäßig `/mnt/e/PG_OCR` (änderbar über `PG_ROOT`). Alle
+Schritte lassen sich fortsetzen. Seiten ohne griechischen Text (lateinische Vorreden, Titelseiten,
+Register) können in `work/PGxxx/exclude_pages.txt` aufgeführt werden; Erkennung und Zusammenführung
+lassen sie aus.
 
 ```bash
 powershell -ExecutionPolicy Bypass -File setup\setup_pg_ocr.ps1   # Windows: data, layout model
@@ -112,23 +173,22 @@ SOURCE=pdf2 ALT_PDF=other_copy.pdf RUN=v6 bash scripts/pg_ocr.sh 95 10-825  # se
 bash scripts/pg_ocr.sh 95 merge v4,v6+patch             # '+patch': pages taken from another copy (map:)
 ```
 
-Pages without Greek text (Latin prefaces, title pages, index) can be listed in
-`work/PGxxx/exclude_pages.txt`; recognition and merge leave them out. All steps are resumable. The project folder defaults to `/mnt/e/PG_OCR` (set `PG_ROOT` to change it).
+## Scripts · Skripte
 
-## Scripts
+| Script / Skript | Purpose | Zweck |
+|---|---|---|
+| `scripts/prepare_gt.py` | Normalise the ground truth and split it into train / val / test | Ground Truth normalisieren und in Training / Validierung / Test aufteilen |
+| `scripts/pg_train.sh` | Train the kraken recognition model (watchdog, OOM fallback) | kraken-Erkennungsmodell trainieren (Watchdog, Rückfall bei Speichermangel) |
+| `scripts/run_pg_volume.sh` | One volume start to finish: checks, download and title-page check, both scans, merge, report | Ein Band von Anfang bis Ende: Prüfungen, Download und Titelblattkontrolle, beide Scans, Zusammenführung, Bericht |
+| `scripts/pg_ocr.sh` | Entry point: recognise, merge, structure | Einstieg: erkennen, zusammenführen, gliedern |
+| `scripts/pg_ocr_volume.py` | Layout → column crops → kraken → text with line and word confidences | Layout → Spaltenausschnitte → kraken → Text mit Zeilen- und Wortkonfidenzen |
+| `scripts/pg_merge.py` | Combine two runs word by word (confidence and in-volume frequency) | Zwei Durchläufe wortweise kombinieren (Konfidenz und Häufigkeit im Band) |
+| `scripts/pg_works.py` | Split the volume into its works, restore the page order, find pages missing from the main scan, structure each work (books / chapters / sections / orations / dialogue) | Band in Werke teilen, Seitenfolge wiederherstellen, im Hauptscan fehlende Seiten finden, jedes Werk gliedern (Bücher / Kapitel / Abschnitte / Reden / Dialog) |
+| `scripts/pg_structure.py` | Chapter detection and numbering, Migne columns (used by `pg_works.py`) | Kapitelerkennung und -zählung, Migne-Spalten (von `pg_works.py` verwendet) |
+| `scripts/pg_hexapla.py` | Origen's Hexapla (PG 15–16): table layout, versions, link to Field's edition | Origenes' Hexapla (PG 15–16): Tabellenlayout, Versionen, Verknüpfung mit Fields Ausgabe |
+| `scripts/pg_concord_tlg.py` | Concordance of Migne columns with critical editions (citations only) | Konkordanz der Migne-Spalten mit kritischen Ausgaben (nur Stellenangaben) |
 
-| Script | Purpose |
-|---|---|
-| `scripts/prepare_gt.py` | Normalise the ground truth and split it into train / val / test |
-| `scripts/pg_train.sh` | Train the kraken recognition model (watchdog, OOM fallback) |
-| `scripts/run_pg_volume.sh` | One volume start to finish: checks, download and title-page check, both scans, merge, report |
-| `scripts/pg_ocr.sh` | Entry point: recognise, merge, structure |
-| `scripts/pg_ocr_volume.py` | Layout → column crops → kraken → text with line and word confidences |
-| `scripts/pg_merge.py` | Combine two runs word by word (confidence and in-volume frequency) |
-| `scripts/pg_works.py` | Splits the volume into its works, restores the page order, finds pages missing from the main scan, structures each work (books / chapters / sections / orations / dialogue) |
-| `scripts/pg_structure.py` | Chapter detection and numbering, Migne columns (used by `pg_works.py`) |
-
-## Results
+## Results · Ergebnisse
 
 - Recognition model, test set: **CER 0.96 %**, WER 4.66 %.
 - Most volumes are read from two independent scans, merged word by word (PG 30 from one scan,
@@ -137,18 +197,57 @@ Pages without Greek text (Latin prefaces, title pages, index) can be listed in
 - PG 94, *Expositio fidei* (cols. 789–1228): about 0.5 % character errors in a manual sample;
   99 of 100 chapters detected.
 
-Development notes: [`docs/NOTES.md`](docs/NOTES.md).
+*Deutsch:* Erkennungsmodell auf dem Testset: **CER 0,96 %**, WER 4,66 %. Die meisten Bände werden
+aus zwei unabhängigen Scans gelesen und wortweise zusammengeführt (PG 30 aus einem Scan, zwei
+fehlende Blätter aus einer Mikrofilmkopie); in den Scans fehlende oder doppelte Seiten werden über
+Mignes Kolumnentitel erkannt und behoben (siehe `coverage.txt` jedes Bandes). PG 94, *Expositio
+fidei* (Sp. 789–1228): etwa 0,5 % Zeichenfehler in einer manuellen Stichprobe; 99 von 100 Kapiteln
+erkannt.
 
-## Credits
+Development notes / Entwicklungsnotizen: [`docs/NOTES.md`](docs/NOTES.md).
 
-Ground truth: Calfa / GREgORI, CGPG project (Zenodo record 20008699, CC BY 4.0). Layout model:
-Calfa REG-YOLOv12s. Scans: Google Books and Internet Archive (`patrologiae_cursus_completus_gr_vol_0NN`,
-`patrologicursus53migngoog`, `PatrologiaGraeca`). OCR: kraken; layout inference: Ultralytics YOLO.
-Source scan files, models and intermediate OCR data are not included here.
+## Sources and references · Quellen und Literatur
 
-## License
+**Edition · Ausgabe.** J.-P. Migne (ed.), *Patrologiae cursus completus, series Graeca*, 161 vols.
+in 166, Paris: Migne, 1857–1866. Public domain · gemeinfrei.
+
+**Scans · Scans.** Internet Archive (`patrologiae_cursus_completus_gr_vol_0NN_…`, `PatrologiaGraeca`)
+and Google Books (e.g. `patrologicursus53migngoog`); the scan of each volume is named in its
+`coverage.txt` · der Scan jedes Bandes ist in seiner `coverage.txt` genannt.
+
+**Ground truth and layout model · Ground Truth und Layoutmodell.**
+- C. Vidal-Gorène, B. Kindt, *Patrologia Graeca (OCR ground truth)*, Zenodo, v2, 2026,
+  [doi:10.5281/zenodo.20008699](https://doi.org/10.5281/zenodo.20008699), CC BY 4.0.
+- C. Vidal-Gorène, B. Kindt, “The Patrologia Graeca Corpus: OCR, Annotation, and Open Release of
+  Noisy Nineteenth-Century Polytonic Greek Editions”, in *Proceedings of the Fifteenth Language
+  Resources and Evaluation Conference (LREC 2026)*, Palma de Mallorca: ELRA, 2026, 6519–6527,
+  [doi:10.63317/2gvtaxwvjtc7](https://doi.org/10.63317/2gvtaxwvjtc7).
+- Layout model `REG-YOLOv12s.pt` from Calfa,
+  [github.com/calfa-co/Patrologia-Graeca](https://github.com/calfa-co/Patrologia-Graeca) (CC BY 4.0),
+  run with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics).
+
+**Software.** B. Kiessling, “Kraken – an Universal Text Recognizer for the Humanities”, in
+*Digital Humanities 2019 (DH2019), Utrecht*, ADHO, 2019; [kraken.re](https://kraken.re).
+
+**Critical editions · Kritische Ausgaben.** The concordances of PG 8 and PG 9 give places in the
+editions of the *Sources Chrétiennes* and the *Griechische Christliche Schriftsteller*; full
+references are in the README of each volume. No text of these editions is included · Die
+Konkordanzen zu PG 8 und PG 9 verweisen auf die Ausgaben der *Sources Chrétiennes* und der
+*Griechischen Christlichen Schriftsteller*; die vollständigen Angaben stehen im README des
+jeweiligen Bandes. Text dieser Ausgaben ist nicht enthalten.
+
+Source scan files, models and intermediate OCR data are not included here · Scandateien, Modelle
+und OCR-Zwischendaten sind nicht enthalten.
+
+## License · Lizenz
 
 - Code (`scripts/`, `setup/`): MIT, see [`LICENSE`](LICENSE).
-- Texts (`texts/`): the edition of J.-P. Migne is in the public domain; the OCR, merging, page
-  repairs and division into works are released under CC BY-SA 4.0, see
-  [`texts/LICENSE.md`](texts/LICENSE.md).
+- Texts (`texts/`): Migne's edition is in the public domain; the OCR, merging, page repairs,
+  division into works, transcriptions and editorial matter are licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [`texts/LICENSE.md`](texts/LICENSE.md).
+
+*Deutsch:* Code (`scripts/`, `setup/`): MIT, siehe [`LICENSE`](LICENSE). Texte (`texts/`): Mignes
+Ausgabe ist gemeinfrei; OCR, Zusammenführung, Seitenreparaturen, Gliederung in Werke,
+Transkriptionen und editorische Beigaben stehen unter
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe
+[`texts/LICENSE.md`](texts/LICENSE.md).
