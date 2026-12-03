@@ -37,9 +37,21 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.57"
+VERSION = "1.58"
 
 WORKS = {
+    91: [
+        # PG 91: S. Maximus Confessor II.  main scan PatrologiaGraeca Vol. 091 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_91_provisional", "title": "PG 91: S. Maximus Confessor II (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    92: [
+        # PG 92: Chronicon paschale, Georgius Pisida and others.  main scan PatrologiaGraeca Vol. 092 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_92_provisional", "title": "PG 92: Chronicon paschale, Georgius Pisida and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    93: [
+        # PG 93: Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus.  main scan IA patrologiaecursu93mignuoft (Toronto); second scan PatrologiaGraeca Vol. 093; Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_93_provisional", "title": "PG 93: Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
     861: [
         # PG 86, pars I (from the running heads and the Greek titles; Latin pieces (Joannes Maxentius) not included)
         {"slug": "timotheus_de_receptione", "title": "Timotheus presbyter CP, De iis qui ad Ecclesiam accedunt", "col": 0, "pages": [12, 43], "kind": "sections"},
@@ -2015,6 +2027,10 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 91-93: 91 and 92 one scan (PatrologiaGraeca), 93 Toronto copy with PatrologiaGraeca as second scan; anchors after the OCR
+    91: {"in_order": True, "drop": [], "cols": {}},
+    92: {"in_order": True, "drop": [], "cols": {}},
+    93: {"in_order": True, "drop": [], "cols": {}},
     # PG 86-90 (86 and 87 in parts: 861, 862, 871-873); repeated pages and anchors after the OCR
     861: {"in_order": True, "drop": [], "cols": {}},
     862: {"in_order": True, "drop": [], "cols": {12: 1771, 30: 1807}},   # anchors from the running heads

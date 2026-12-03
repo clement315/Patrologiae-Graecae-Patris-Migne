@@ -197,6 +197,8 @@ alt_item() {
         872) printf '%s\n' "PatrologiaGraeca|Patrologia Graeca Vol. 087-2" ;;
         873) printf '%s\n' "PatrologiaGraeca|Patrologia Graeca Vol. 087-3" ;;
         88) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 088 is the main scan; the microfilm copies have no Greek OCR
+        91) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 091 is the main scan; no other copy with Greek OCR found
+        92) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 092 is the main scan; no other copy with Greek OCR found
         *)  echo "" ;;
     esac
 }
@@ -234,6 +236,9 @@ default_url() {
         88) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20088.pdf" ;;
         89) echo "https://archive.org/download/patrologiaecurs55hopfgoog/patrologiaecurs55hopfgoog.pdf" ;;
         90) echo "https://archive.org/download/patrologiaecurs34hopfgoog/patrologiaecurs34hopfgoog.pdf" ;;
+        91) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20091.pdf" ;;
+        92) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20092.pdf" ;;
+        93) echo "https://archive.org/download/patrologiaecursu93mignuoft/patrologiaecursu93mignuoft.pdf" ;;   # University of Toronto copy; second scan PatrologiaGraeca Vol. 093
         25) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_025/patrologiae_cursus_completus_gr_vol_025.pdf" ;;
         26) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_026/patrologiae_cursus_completus_gr_vol_026.pdf" ;;
         27) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_027/patrologiae_cursus_completus_gr_vol_027.pdf" ;;
