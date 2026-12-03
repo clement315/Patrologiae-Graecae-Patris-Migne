@@ -2022,7 +2022,7 @@ SCAN_FIXES = {
     872: {"in_order": True, "drop": [], "cols": {}},
     873: {"in_order": True, "drop": [], "cols": {11: 2795, 123: 3019, 392: 3561, 685: 4151}},   # anchors from the running heads
     88: {"in_order": True, "drop": [], "cols": {}},
-    89: {"in_order": True, "drop": [], "cols": {37: 59, 314: 613, 872: 1705, 928: 1817}},   # anchors from the running heads
+    89: {"in_order": True, "drop": [], "cols": {25: 35, 37: 59, 314: 613, 872: 1705, 928: 1817}},   # anchors from the running heads
     90: {"in_order": True, "drop": [], "cols": {37: 59, 111: 207}},   # anchors from the running heads
     # PG 81-85: Google scans (IA gr_vol series), second scan PatrologiaGraeca; repeated pages and anchors after the OCR
     81: {"in_order": True, "drop": [], "cols": {}},
