@@ -37,60 +37,198 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.56"
+VERSION = "1.57"
 
 WORKS = {
     861: [
-        # PG 86, pars I: authors of the sixth century.  main scan PatrologiaGraeca Vol. 086-1 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_861_provisional", "title": "PG 86, pars I: authors of the sixth century (provisional, to be split after the OCR)", "col": 0, "pages": [12, 931], "kind": "sections"},
+        # PG 86, pars I (from the running heads and the Greek titles; Latin pieces (Joannes Maxentius) not included)
+        {"slug": "timotheus_de_receptione", "title": "Timotheus presbyter CP, De iis qui ad Ecclesiam accedunt", "col": 0, "pages": [12, 43], "kind": "sections"},
+        {"slug": "theodorus_lector_historia", "title": "Theodorus Lector, Excerpta ex historia ecclesiastica", "col": 0, "pages": [100, 139], "kind": "sections"},
+        {"slug": "timotheus_hierosol_in_symeonem", "title": "Timotheus Hierosolymitanus, Oratio in Symeonem", "col": 0, "pages": [139, 146], "kind": "sections", "cut": True},
+        {"slug": "dialogus_timothei_et_aquilae", "title": "Dialogus Timothei christiani et Aquilae judaei", "col": 0, "pages": [146, 148], "kind": "sections", "cut": True},
+        {"slug": "timotheus_antioch_in_crucem", "title": "Timotheus Antiochenus, In crucem et transfigurationem", "col": 0, "pages": [148, 156], "kind": "sections", "cut": True},
+        {"slug": "timotheus_alexandrinus", "title": "Timotheus Alexandrinus, fragmenta", "col": 0, "pages": [156, 165], "kind": "sections", "cut": True},
+        {"slug": "eusebius_alexandrinus_sermones", "title": "Eusebius Alexandrinus, Sermones", "col": 0, "pages": [168, 252], "kind": "sections"},
+        {"slug": "eusebius_emesenus", "title": "Eusebius Emesenus, Orationes et fragmenta", "col": 0, "pages": [254, 302], "kind": "sections"},
+        {"slug": "gregentius_leges_homeritarum", "title": "Gregentius Taphrensis, Leges Homeritarum", "col": 0, "pages": [304, 330], "kind": "sections"},
+        {"slug": "gregentius_disputatio", "title": "Gregentius Taphrensis, Disputatio cum Herbano judaeo", "col": 0, "pages": [331, 411], "kind": "sections"},
+        {"slug": "epiphanius_cp_sententia", "title": "Epiphanius Constantinopolitanus, Sententia synodi contra Severum", "col": 0, "pages": [412, 420], "kind": "sections"},
+        {"slug": "isaac_syrus", "title": "Isaac Syrus, De cogitationibus", "col": 0, "pages": [463, 466], "kind": "sections"},
+        {"slug": "barsanuphius_doctrina", "title": "Barsanuphius, Doctrina", "col": 0, "pages": [466, 477], "kind": "sections", "cut": True},
+        {"slug": "eustathius_monachus_epistola", "title": "Eustathius monachus, Epistola ad Timotheum scholasticum de duabus naturis", "col": 0, "pages": [477, 497], "kind": "sections", "cut": True},
+        {"slug": "justinianus_imperator", "title": "Justinianus imperator, Scripta (edicta, epistolae, constitutiones)", "col": 0, "pages": [500, 614], "kind": "sections"},
+        {"slug": "agapetus_capitula", "title": "Agapetus diaconus, Capitula admonitoria ad Justinianum", "col": 0, "pages": [614, 629], "kind": "sections", "cut": True},
+        {"slug": "leontius_de_sectis", "title": "Leontius Byzantinus (scholasticus), De sectis", "col": 0, "pages": [629, 666], "kind": "sections", "cut": True},
+        {"slug": "leontius_contra_nestorianos_et_eutychianos", "title": "Leontius Byzantinus, Contra Nestorianos et Eutychianos libri III", "col": 0, "pages": [666, 736], "kind": "sections", "cut": True},
+        {"slug": "leontius_hierosol_adversus_nestorianos", "title": "Leontius Hierosolymitanus, Adversus Nestorianos", "col": 0, "pages": [736, 931], "kind": "sections", "cut": True},
     ],
     862: [
-        # PG 86, pars II: authors of the sixth century (Leontius Byzantinus and others).  main scan PatrologiaGraeca Vol. 086-2 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_862_provisional", "title": "PG 86, pars II: authors of the sixth century (Leontius Byzantinus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [10, 791], "kind": "sections"},
+        # PG 86, pars II (from the running heads and the Greek titles; Latin notes not included)
+        {"slug": "leontius_contra_monophysitas", "title": "Leontius Hierosolymitanus, Contra Monophysitas (aporiae)", "col": 0, "pages": [11, 77], "kind": "sections"},
+        {"slug": "leontius_capita_contra_severum", "title": "Leontius Byzantinus, Triginta capita contra Severum", "col": 0, "pages": [77, 84], "kind": "sections", "cut": True},
+        {"slug": "leontius_epilysis", "title": "Leontius Byzantinus, Epilysis (solutio argumentorum Severi)", "col": 0, "pages": [84, 100], "kind": "sections", "cut": True},
+        {"slug": "leontius_adversus_fraudes_apollinaristarum", "title": "Leontius Byzantinus, Adversus fraudes Apollinaristarum", "col": 0, "pages": [100, 136], "kind": "sections", "cut": True},
+        {"slug": "leontius_et_joannes_de_sacris", "title": "Leontius presbyter et Joannes, Rerum sacrarum liber II (fragmenta)", "col": 0, "pages": [136, 185], "kind": "sections"},
+        {"slug": "paulus_silentiarius_descriptio_sophiae", "title": "Paulus Silentiarius, Descriptio S. Sophiae", "col": 0, "pages": [186, 252], "kind": "sections"},
+        {"slug": "paulus_silentiarius_descriptio_ambonis", "title": "Paulus Silentiarius, Descriptio ambonis", "col": 0, "pages": [252, 263], "kind": "sections", "cut": True},
+        {"slug": "eustratius_vita_eutychii", "title": "Eustratius presbyter, Vita Eutychii patriarchae CP", "col": 0, "pages": [263, 319], "kind": "sections", "cut": True},
+        {"slug": "eutychius_de_paschate", "title": "Eutychius Constantinopolitanus, Sermo de Paschate et de eucharistia", "col": 0, "pages": [319, 330], "kind": "sections", "cut": True},
+        {"slug": "evagrius_historia_ecclesiastica", "title": "Evagrius Scholasticus, Historia ecclesiastica", "col": 0, "pages": [330, 568], "kind": "sections"},
+        {"slug": "eulogius_alexandrinus", "title": "Eulogius Alexandrinus, Sermo in ramos palmarum, capita de duabus naturis, fragmenta", "col": 0, "pages": [581, 608], "kind": "sections"},
+        {"slug": "symeon_stylita_junior", "title": "Symeon Stylita junior, Sermones et epistolae", "col": 0, "pages": [608, 734], "kind": "sections"},
+        {"slug": "zacharias_hierosol_epistola", "title": "Zacharias Hierosolymitanus, Epistola", "col": 0, "pages": [734, 742], "kind": "sections"},
+        {"slug": "de_persica_captivitate", "title": "Incerti, De Persica captivitate opusculum", "col": 0, "pages": [742, 758], "kind": "sections"},
+        {"slug": "modestus_hierosol", "title": "Modestus Hierosolymitanus, Encomium in sanctas myrophoras et in dormitionem Deiparae", "col": 0, "pages": [758, 781], "kind": "sections"},
+        {"slug": "jobius_monachus", "title": "Jobius monachus, De Verbi incarnatione (fragmentum)", "col": 0, "pages": [781, 786], "kind": "sections"},
+        {"slug": "petrus_laodicenus", "title": "Petrus Laodicenus, Expositio in orationem dominicam", "col": 0, "pages": [786, 791], "kind": "sections"},
     ],
     871: [
-        # PG 87, pars I: Procopius Gazaeus.  main scan IA patrologiae_cursus_completus_gr_vol_087_1; second scan PatrologiaGraeca Vol. 087-1; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_871_provisional", "title": "PG 87, pars I: Procopius Gazaeus (provisional, to be split after the OCR)", "col": 0, "pages": [17, 797], "kind": "sections"},
+        # Procopius Gazaeus, Commentarii in Octateuchum, in Regum et Paralipomenon libros, in Proverbia (from the running heads and the Greek titles)
+        {"slug": "in_genesin", "title": "Procopius Gazaeus, Commentarii in Genesin", "col": 0, "pages": [18, 273], "kind": "sections"},
+        {"slug": "in_exodum", "title": "Procopius Gazaeus, Commentarii in Exodum", "col": 0, "pages": [273, 361], "kind": "sections", "cut": True},
+        {"slug": "in_leviticum", "title": "Procopius Gazaeus, Commentarii in Leviticum", "col": 0, "pages": [361, 417], "kind": "sections", "cut": True},
+        {"slug": "in_numeros", "title": "Procopius Gazaeus, Commentarii in Numeros", "col": 0, "pages": [417, 467], "kind": "sections", "cut": True},
+        {"slug": "in_deuteronomium", "title": "Procopius Gazaeus, Commentarii in Deuteronomium", "col": 0, "pages": [467, 519], "kind": "sections", "cut": True},
+        {"slug": "in_josue", "title": "Procopius Gazaeus, Commentarii in Josue", "col": 0, "pages": [519, 543], "kind": "sections", "cut": True},
+        {"slug": "in_judices", "title": "Procopius Gazaeus, Commentarii in Judices (et Ruth)", "col": 0, "pages": [543, 563], "kind": "sections", "cut": True},
+        {"slug": "in_1_regnorum", "title": "Procopius Gazaeus, Scholia in I Regnorum", "col": 0, "pages": [563, 583], "kind": "sections", "cut": True},
+        {"slug": "in_2_regnorum", "title": "Procopius Gazaeus, Scholia in II Regnorum", "col": 0, "pages": [583, 597], "kind": "sections", "cut": True},
+        {"slug": "in_3_regnorum", "title": "Procopius Gazaeus, Scholia in III Regnorum", "col": 0, "pages": [597, 613], "kind": "sections", "cut": True},
+        {"slug": "in_4_regnorum", "title": "Procopius Gazaeus, Scholia in IV Regnorum", "col": 0, "pages": [613, 624], "kind": "sections", "cut": True},
+        {"slug": "in_1_paralipomenon", "title": "Procopius Gazaeus, Scholia in I Paralipomenon", "col": 0, "pages": [624, 630], "kind": "sections", "cut": True},
+        {"slug": "in_2_paralipomenon", "title": "Procopius Gazaeus, Scholia in II Paralipomenon", "col": 0, "pages": [630, 636], "kind": "sections", "cut": True},
+        {"slug": "in_proverbia", "title": "Procopius Gazaeus, Commentarii in Proverbia", "col": 0, "pages": [636, 797], "kind": "sections", "cut": True},
     ],
     872: [
-        # PG 87, pars II: Procopius Gazaeus.  main scan IA patrologiae_cursus_completus_gr_vol_087_2; second scan PatrologiaGraeca Vol. 087-2; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_872_provisional", "title": "PG 87, pars II: Procopius Gazaeus (provisional, to be split after the OCR)", "col": 0, "pages": [11, 639], "kind": "sections"},
+        # Procopius Gazaeus (from the running heads and the Greek titles; the Latin supplement to the Proverbs not included)
+        {"slug": "in_canticum", "title": "Procopius Gazaeus, Catena in Canticum canticorum", "col": 0, "pages": [12, 129], "kind": "sections"},
+        {"slug": "in_isaiam", "title": "Procopius Gazaeus, Commentarii in Isaiam", "col": 0, "pages": [148, 597], "kind": "sections"},
+        {"slug": "epistolae", "title": "Procopius Gazaeus, Epistolae", "col": 0, "pages": [597, 639], "kind": "sections", "cut": True},
     ],
     873: [
-        # PG 87, pars III: Procopius Gazaeus, Joannes Moschus, Sophronius Hierosolymitanus, Alexander monachus and others.  main scan IA patrologicursus97migngoog; second scan PatrologiaGraeca Vol. 087-3; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_873_provisional", "title": "PG 87, pars III: Procopius Gazaeus, Joannes Moschus, Sophronius Hierosolymitanus, Alexander monachus and others (provisional, to be split after the OCR)", "col": 0, "pages": [10, 654], "kind": "sections"},
+        # PG 87, pars III (from the running heads and the Greek titles)
+        {"slug": "procopius_panegyricus", "title": "Procopius Gazaeus, Panegyricus in imperatorem Anastasium (et descriptio S. Sophiae)", "col": 0, "pages": [11, 38], "kind": "sections"},
+        {"slug": "moschus_pratum_spirituale", "title": "Joannes Moschus, Pratum spirituale", "col": 0, "pages": [39, 170], "kind": "sections"},
+        {"slug": "sophronius_epistola_synodica", "title": "Sophronius Hierosolymitanus, Epistola synodica ad Sergium", "col": 0, "pages": [171, 213], "kind": "sections"},
+        {"slug": "sophronius_orationes", "title": "Sophronius Hierosolymitanus, Orationes", "col": 0, "pages": [214, 300], "kind": "sections"},
+        {"slug": "sophronius_miracula_cyri_et_joannis", "title": "Sophronius Hierosolymitanus, Laudes et miracula SS. Cyri et Joannis", "col": 0, "pages": [300, 474], "kind": "sections"},
+        {"slug": "sophronius_anacreontica", "title": "Sophronius Hierosolymitanus, Anacreontica", "col": 0, "pages": [474, 532], "kind": "sections"},
+        {"slug": "sophronius_triodium", "title": "Sophronius Hierosolymitanus, Triodium et alia liturgica", "col": 0, "pages": [532, 604], "kind": "sections"},
+        {"slug": "sophronius_commentarius_liturgicus", "title": "Sophronius Hierosolymitanus, Commentarius liturgicus", "col": 0, "pages": [604, 621], "kind": "sections"},
+        {"slug": "alexander_de_inventione_crucis", "title": "Alexander monachus, De inventione sanctae crucis", "col": 0, "pages": [621, 655], "kind": "sections"},
     ],
     88: [
-        # PG 88: authors of the sixth and seventh centuries (Cosmas Indicopleustes, Joannes Climacus and others).  main scan PatrologiaGraeca Vol. 088 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_88_provisional", "title": "PG 88: authors of the sixth and seventh centuries (Cosmas Indicopleustes, Joannes Climacus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [28, 1061], "kind": "sections"},
+        # PG 88 (from the running heads and the Greek titles; Rader's Latin notes, Joannes Raithensis (Latin) and the Latin testimonia not included)
+        {"slug": "cosmas_topographia", "title": "Cosmas Indicopleustes, Topographia christiana", "col": 0, "pages": [29, 243], "kind": "sections"},
+        {"slug": "constantinus_cp_laudatio_martyrum", "title": "Constantinus diaconus CP, Laudatio omnium martyrum", "col": 0, "pages": [244, 270], "kind": "sections"},
+        {"slug": "disputatio_photini_et_pauli", "title": "Disputatio Photini manichaei cum Paulo christiano", "col": 0, "pages": [270, 294], "kind": "sections"},
+        {"slug": "climacus_scala_paradisi", "title": "Joannes Climacus, Scala paradisi (cum vita et scholiis)", "col": 0, "pages": [316, 597], "kind": "sections"},
+        {"slug": "climacus_ad_pastorem", "title": "Joannes Climacus, Liber ad pastorem", "col": 0, "pages": [597, 620], "kind": "sections", "cut": True},
+        {"slug": "agathias_historiae", "title": "Agathias Scholasticus, Historiae", "col": 0, "pages": [655, 843], "kind": "sections"},
+        {"slug": "dorotheus_doctrinae", "title": "Dorotheus abbas, Doctrinae diversae et epistolae", "col": 0, "pages": [844, 984], "kind": "sections", "cut": True},
+        {"slug": "gregorius_antiochenus", "title": "Gregorius Antiochenus, Orationes et demegoria ad exercitum", "col": 0, "pages": [984, 1010], "kind": "sections"},
+        {"slug": "joannes_jejunator", "title": "Joannes Jejunator, De poenitentia et alia", "col": 0, "pages": [1010, 1061], "kind": "sections"},
     ],
     89: [
-        # PG 89: Anastasius Sinaita, Anastasii alii quatuor, Antiochus monachus.  main scan IA patrologiaecurs55hopfgoog; second scan PatrologiaGraeca Vol. 089; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_89_provisional", "title": "PG 89: Anastasius Sinaita, Anastasii alii quatuor, Antiochus monachus (provisional, to be split after the OCR)", "col": 0, "pages": [25, 950], "kind": "sections"},
+        # Anastasius Sinaita, Anastasii alii, Antiochus monachus (from the running heads and the Greek titles)
+        {"slug": "anastasius_viae_dux", "title": "Anastasius Sinaita, Viae dux (Hodegos)", "col": 0, "pages": [25, 164], "kind": "sections"},
+        {"slug": "anastasius_quaestiones", "title": "Anastasius Sinaita, Interrogationes et responsiones", "col": 0, "pages": [164, 420], "kind": "sections"},
+        {"slug": "anastasius_de_synaxi", "title": "Anastasius Sinaita, Oratio de sacra synaxi", "col": 0, "pages": [420, 434], "kind": "sections", "cut": True},
+        {"slug": "anastasius_in_hexaemeron", "title": "Anastasius Sinaita, Anagogicae contemplationes in Hexaemeron", "col": 0, "pages": [434, 546], "kind": "sections"},
+        {"slug": "anastasius_in_psalmum_vi", "title": "Anastasius Sinaita, Oratio in Psalmum VI", "col": 0, "pages": [546, 582], "kind": "sections"},
+        {"slug": "anastasius_sermones", "title": "Anastasius Sinaita, Sermones", "col": 0, "pages": [582, 610], "kind": "sections"},
+        {"slug": "anastasius_adversus_judaeos", "title": "Anastasius Sinaita, Disputatio adversus Judaeos", "col": 0, "pages": [610, 662], "kind": "sections"},
+        {"slug": "anastasii_antiocheni", "title": "Anastasius I Antiochenus et alii, Orationes, sermones, expositio fidei", "col": 0, "pages": [662, 727], "kind": "sections"},
+        {"slug": "antiochus_pandectes", "title": "Antiochus monachus, Pandectes (homiliae CXXX) et exomologesis", "col": 0, "pages": [727, 947], "kind": "sections"},
     ],
     90: [
-        # PG 90: S. Maximus Confessor I.  main scan IA patrologiaecurs34hopfgoog; second scan PatrologiaGraeca Vol. 090; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_90_provisional", "title": "PG 90: S. Maximus Confessor I (provisional, to be split after the OCR)", "col": 0, "pages": [37, 738], "kind": "sections"},
+        # S. Maximus Confessor I (from the running heads and the Greek titles; Combefis' Latin notes not included)
+        {"slug": "vita_maximi", "title": "Vita ac certamen S. Maximi", "col": 0, "pages": [41, 61], "kind": "sections"},
+        {"slug": "acta_maximi", "title": "Acta S. Maximi (relatio motionis, disputatio, epistolae)", "col": 0, "pages": [61, 118], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_ad_thalassium", "title": "S. Maximus, Quaestiones ad Thalassium (cum scholiis)", "col": 0, "pages": [128, 400], "kind": "sections"},
+        {"slug": "quaestiones_et_dubia", "title": "S. Maximus, Quaestiones et dubia", "col": 0, "pages": [400, 435], "kind": "sections", "cut": True},
+        {"slug": "expositio_in_psalmum_lix", "title": "S. Maximus, Expositio in Psalmum LIX", "col": 0, "pages": [435, 443], "kind": "sections", "cut": True},
+        {"slug": "expositio_orationis_dominicae", "title": "S. Maximus, Expositio orationis dominicae", "col": 0, "pages": [443, 463], "kind": "sections", "cut": True},
+        {"slug": "liber_asceticus", "title": "S. Maximus, Liber asceticus", "col": 0, "pages": [463, 487], "kind": "sections", "cut": True},
+        {"slug": "capita_de_caritate", "title": "S. Maximus, Capita de caritate (centuriae I-IV)", "col": 0, "pages": [487, 548], "kind": "sections", "cut": True},
+        {"slug": "capita_theologica_et_oeconomica", "title": "S. Maximus, Capita theologica et oeconomica (centuriae I-II)", "col": 0, "pages": [548, 595], "kind": "sections", "cut": True},
+        {"slug": "capita_quinquies_centena", "title": "S. Maximus, Capitum quinquies centenorum centuriae I-V", "col": 0, "pages": [595, 704], "kind": "sections", "cut": True},
+        {"slug": "ad_theopemptum", "title": "S. Maximus, Quaestiones ad Theopemptum", "col": 0, "pages": [704, 708], "kind": "sections"},
+        {"slug": "capita_alia", "title": "S. Maximus, Alia capita (ex codicibus Vaticanis) et ex opere dubiorum", "col": 0, "pages": [708, 738], "kind": "sections", "cut": True},
     ],
     81: [
-        # Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae).  Main scan IA patrologiae_cursus_completus_gr_vol_081; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_81_provisional", "title": "PG 81: Theodoretus Cyrensis II: In Canticum, in prophetas (Jeremias, Ezechiel, Daniel, XII prophetae) (provisional, to be split after the OCR)", "col": 0, "pages": [21, 1021], "kind": "sections"},
+        # Theodoretus Cyrensis II (from the running heads and the Greek titles; Latin prolegomena not included)
+        {"slug": "in_canticum", "title": "Theodoretus, Interpretatio in Canticum canticorum", "col": 0, "pages": [21, 115], "kind": "sections"},
+        {"slug": "in_isaiam", "title": "Theodoretus, Interpretatio in Isaiam", "col": 0, "pages": [115, 257], "kind": "sections", "cut": True},
+        {"slug": "in_jeremiam", "title": "Theodoretus, Interpretatio in Jeremiam (cum Baruch et Threnis)", "col": 0, "pages": [257, 415], "kind": "sections"},
+        {"slug": "in_ezechielem", "title": "Theodoretus, Interpretatio in Ezechielem", "col": 0, "pages": [415, 655], "kind": "sections", "cut": True},
+        {"slug": "in_danielem", "title": "Theodoretus, Commentarius in visiones Danielis", "col": 0, "pages": [655, 800], "kind": "sections", "cut": True},
+        {"slug": "in_xii_prophetas_praefatio", "title": "Theodoretus, Interpretatio in XII prophetas minores, praefatio", "col": 0, "pages": [800, 803], "kind": "sections", "cut": True},
+        {"slug": "in_osee", "title": "Theodoretus, Interpretatio in Osee", "col": 0, "pages": [803, 844], "kind": "sections", "cut": True},
+        {"slug": "in_joel", "title": "Theodoretus, Interpretatio in Joel", "col": 0, "pages": [844, 859], "kind": "sections", "cut": True},
+        {"slug": "in_amos", "title": "Theodoretus, Interpretatio in Amos", "col": 0, "pages": [859, 882], "kind": "sections", "cut": True},
+        {"slug": "in_abdiam", "title": "Theodoretus, Interpretatio in Abdiam", "col": 0, "pages": [882, 887], "kind": "sections", "cut": True},
+        {"slug": "in_jonam", "title": "Theodoretus, Interpretatio in Jonam", "col": 0, "pages": [887, 898], "kind": "sections", "cut": True},
+        {"slug": "in_michaeam", "title": "Theodoretus, Interpretatio in Michaeam", "col": 0, "pages": [898, 921], "kind": "sections", "cut": True},
+        {"slug": "in_nahum", "title": "Theodoretus, Interpretatio in Nahum", "col": 0, "pages": [921, 932], "kind": "sections", "cut": True},
+        {"slug": "in_habacuc", "title": "Theodoretus, Interpretatio in Habacuc", "col": 0, "pages": [932, 946], "kind": "sections", "cut": True},
+        {"slug": "in_sophoniam", "title": "Theodoretus, Interpretatio in Sophoniam", "col": 0, "pages": [946, 957], "kind": "sections", "cut": True},
+        {"slug": "in_aggaeum", "title": "Theodoretus, Interpretatio in Aggaeum", "col": 0, "pages": [957, 964], "kind": "sections", "cut": True},
+        {"slug": "in_zachariam", "title": "Theodoretus, Interpretatio in Zachariam", "col": 0, "pages": [964, 1007], "kind": "sections", "cut": True},
+        {"slug": "in_malachiam", "title": "Theodoretus, Interpretatio in Malachiam", "col": 0, "pages": [1007, 1021], "kind": "sections", "cut": True},
     ],
     82: [
-        # Theodoretus Cyrensis III: Interpretatio XIV epistolarum S. Pauli; Historia ecclesiastica.  Main scan IA patrologiae_cursus_completus_gr_vol_082; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_82_provisional", "title": "PG 82: Theodoretus Cyrensis III: Interpretatio XIV epistolarum S. Pauli; Historia ecclesiastica (provisional, to be split after the OCR)", "col": 0, "pages": [32, 849], "kind": "sections"},
+        # Theodoretus Cyrensis III (from the running heads and the Greek titles; Valesius' notes not included)
+        {"slug": "in_romanos", "title": "Theodoretus, Interpretatio epistolae ad Romanos (cum praefatione in XIV epistolas)", "col": 0, "pages": [33, 130], "kind": "sections"},
+        {"slug": "in_1_corinthios", "title": "Theodoretus, Interpretatio epistolae I ad Corinthios", "col": 0, "pages": [130, 209], "kind": "sections", "cut": True},
+        {"slug": "in_2_corinthios", "title": "Theodoretus, Interpretatio epistolae II ad Corinthios", "col": 0, "pages": [209, 253], "kind": "sections", "cut": True},
+        {"slug": "in_galatas", "title": "Theodoretus, Interpretatio epistolae ad Galatas", "col": 0, "pages": [253, 276], "kind": "sections", "cut": True},
+        {"slug": "in_ephesios", "title": "Theodoretus, Interpretatio epistolae ad Ephesios", "col": 0, "pages": [276, 302], "kind": "sections", "cut": True},
+        {"slug": "in_philippenses", "title": "Theodoretus, Interpretatio epistolae ad Philippenses", "col": 0, "pages": [302, 319], "kind": "sections", "cut": True},
+        {"slug": "in_colossenses", "title": "Theodoretus, Interpretatio epistolae ad Colossenses", "col": 0, "pages": [319, 339], "kind": "sections", "cut": True},
+        {"slug": "in_1_thessalonicenses", "title": "Theodoretus, Interpretatio epistolae I ad Thessalonicenses", "col": 0, "pages": [339, 358], "kind": "sections", "cut": True},
+        {"slug": "in_2_thessalonicenses", "title": "Theodoretus, Interpretatio epistolae II ad Thessalonicenses", "col": 0, "pages": [358, 366], "kind": "sections", "cut": True},
+        {"slug": "in_hebraeos", "title": "Theodoretus, Interpretatio epistolae ad Hebraeos", "col": 0, "pages": [366, 425], "kind": "sections", "cut": True},
+        {"slug": "in_1_timotheum", "title": "Theodoretus, Interpretatio epistolae I ad Timotheum", "col": 0, "pages": [425, 447], "kind": "sections", "cut": True},
+        {"slug": "in_2_timotheum", "title": "Theodoretus, Interpretatio epistolae II ad Timotheum", "col": 0, "pages": [447, 460], "kind": "sections", "cut": True},
+        {"slug": "in_titum", "title": "Theodoretus, Interpretatio epistolae ad Titum", "col": 0, "pages": [460, 467], "kind": "sections", "cut": True},
+        {"slug": "in_philemonem", "title": "Theodoretus, Interpretatio epistolae ad Philemonem", "col": 0, "pages": [467, 472], "kind": "sections", "cut": True},
+        {"slug": "historia_ecclesiastica", "title": "Theodoretus, Historia ecclesiastica", "col": 0, "pages": [472, 685], "kind": "sections", "cut": True},
+        {"slug": "historia_religiosa", "title": "Theodoretus, Historia religiosa (Philotheus)", "col": 0, "pages": [685, 794], "kind": "sections", "cut": True},
+        {"slug": "de_divina_caritate", "title": "Theodoretus, Oratio de divina et sancta caritate", "col": 0, "pages": [794, 806], "kind": "sections", "cut": True},
     ],
     83: [
-        # Theodoretus Cyrensis IV: Eranistes, Graecarum affectionum curatio, Historia religiosa, Haereticarum fabularum compendium and other works.  Main scan IA patrologiae_cursus_completus_gr_vol_083; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_83_provisional", "title": "PG 83: Theodoretus Cyrensis IV: Eranistes, Graecarum affectionum curatio, Historia religiosa, Haereticarum fabularum compendium and other works (provisional, to be split after the OCR)", "col": 0, "pages": [19, 784], "kind": "sections"},
+        # Theodoretus Cyrensis IV (from the running heads and the Greek titles; the Latin indices not included)
+        {"slug": "eranistes", "title": "Theodoretus, Eranistes (dialogi I-III)", "col": 0, "pages": [19, 173], "kind": "sections"},
+        {"slug": "haereticarum_fabularum_compendium", "title": "Theodoretus, Haereticarum fabularum compendium", "col": 0, "pages": [173, 283], "kind": "sections", "cut": True},
+        {"slug": "de_providentia", "title": "Theodoretus, De providentia orationes X", "col": 0, "pages": [283, 409], "kind": "sections", "cut": True},
+        {"slug": "graecarum_affectionum_curatio", "title": "Theodoretus, Graecarum affectionum curatio", "col": 0, "pages": [409, 600], "kind": "sections", "cut": True},
+        {"slug": "contra_nestorium_ad_sporacium", "title": "Theodoretus, Contra Nestorium ad Sporacium", "col": 0, "pages": [600, 605], "kind": "sections", "cut": True},
+        {"slug": "orationes_xxvii", "title": "Theodoretus, Pentalogium et orationes (fragmenta: Logoi xz' pros diaphorous theseis)", "col": 0, "pages": [605, 610], "kind": "sections", "cut": True},
+        {"slug": "epistolae", "title": "Theodoretus, Epistolae", "col": 0, "pages": [610, 766], "kind": "sections", "cut": True},
     ],
     84: [
-        # Theodoretus Cyrensis V: Garnier's Auctarium (letters, sermons, fragments), Synodicon adversus tragoediam Irenaei.  Main scan IA patrologiae_cursus_completus_gr_vol_084; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_84_provisional", "title": "PG 84: Theodoretus Cyrensis V: Garnier's Auctarium (letters, sermons, fragments), Synodicon adversus tragoediam Irenaei (provisional, to be split after the OCR)", "col": 0, "pages": [15, 437], "kind": "sections"},
+        # Theodoretus Cyrensis V: only the Greek of Garnier's Auctarium and of the Synodicon (Garnier's Latin dissertations not included)
+        {"slug": "auctarium", "title": "Theodoretus, Auctarium (Garnier): sermones, homiliae, epistolae et fragmenta", "col": 0, "pages": [15, 54], "kind": "sections"},
+        {"slug": "synodicon_graeca", "title": "Synodicon adversus tragoediam Irenaei (Greek passages)", "col": 0, "pages": [280, 437], "kind": "sections"},
     ],
     85: [
-        # Basilius Seleuciensis and other authors of the fifth and sixth centuries.  Main scan IA patrologiae_cursus_completus_gr_vol_085; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_85_provisional", "title": "PG 85: Basilius Seleuciensis and other authors of the fifth and sixth centuries (provisional, to be split after the OCR)", "col": 0, "pages": [17, 1005], "kind": "sections"},
+        # Basilius Seleuciensis and other authors (from the running heads and the Greek titles; Latin pieces not included)
+        {"slug": "basilius_orationes", "title": "Basilius Seleuciensis, Orationes", "col": 0, "pages": [19, 259], "kind": "sections"},
+        {"slug": "basilius_vita_theclae", "title": "Basilius Seleuciensis, De vita et miraculis S. Theclae, liber I", "col": 0, "pages": [260, 302], "kind": "sections"},
+        {"slug": "basilius_miracula_theclae", "title": "Basilius Seleuciensis, De vita et miraculis S. Theclae, liber II (miracula)", "col": 0, "pages": [302, 345], "kind": "sections", "cut": True},
+        {"slug": "euthalius_acta", "title": "Euthalius, Editio Actuum apostolorum", "col": 0, "pages": [349, 368], "kind": "sections"},
+        {"slug": "euthalius_epistolae_catholicae", "title": "Euthalius, Editio epistolarum catholicarum", "col": 0, "pages": [368, 382], "kind": "sections", "cut": True},
+        {"slug": "euthalius_epistolae_pauli", "title": "Euthalius, Editio epistolarum S. Pauli", "col": 0, "pages": [382, 432], "kind": "sections", "cut": True},
+        {"slug": "eudocia_de_cypriano", "title": "Eudocia Augusta, De S. Cypriano libri II", "col": 0, "pages": [461, 481], "kind": "sections"},
+        {"slug": "aeneas_theophrastus", "title": "Aeneas Gazaeus, Theophrastus (de immortalitate animae)", "col": 0, "pages": [481, 553], "kind": "sections", "cut": True},
+        {"slug": "zacharias_ammonius", "title": "Zacharias Mitylenaeus, Ammonius (de mundi opificio)", "col": 0, "pages": [553, 623], "kind": "sections", "cut": True},
+        {"slug": "gelasius_historia_nicaeni", "title": "Gelasius Cyzicenus, Historia concilii Nicaeni", "col": 0, "pages": [644, 743], "kind": "sections"},
+        {"slug": "ammonius_fragmenta", "title": "Ammonius Alexandrinus, Fragmenta (in Danielem, in Joannem, in Acta)", "col": 0, "pages": [745, 875], "kind": "sections"},
+        {"slug": "gennadius", "title": "Gennadius Constantinopolitanus, Epistola encyclica et fragmenta", "col": 0, "pages": [875, 950], "kind": "sections", "cut": True},
+        {"slug": "antipater_homiliae", "title": "Antipater Bostrensis, Homiliae", "col": 0, "pages": [951, 991], "kind": "sections"},
+        {"slug": "joannes_carpathius_ad_monachos", "title": "Joannes Carpathius, Ad monachos in India capita", "col": 0, "pages": [992, 1002], "kind": "sections"},
+        {"slug": "joannes_carpathius_logos_asceticus", "title": "Joannes Carpathius, Sermo asceticus", "col": 0, "pages": [1002, 1003], "kind": "sections", "cut": True},
     ],
     78: [
         # S. Isidorus Pelusiota, Zosimus abbas (from the book titles; Latin prolegomena and the Collatio epistolarum not included)
@@ -1879,18 +2017,18 @@ WORKS = {
 SCAN_FIXES = {
     # PG 86-90 (86 and 87 in parts: 861, 862, 871-873); repeated pages and anchors after the OCR
     861: {"in_order": True, "drop": [], "cols": {}},
-    862: {"in_order": True, "drop": [], "cols": {}},
+    862: {"in_order": True, "drop": [], "cols": {12: 1771, 30: 1807}},   # anchors from the running heads
     871: {"in_order": True, "drop": [], "cols": {}},
     872: {"in_order": True, "drop": [], "cols": {}},
-    873: {"in_order": True, "drop": [], "cols": {}},
+    873: {"in_order": True, "drop": [], "cols": {11: 2795, 123: 3019, 392: 3561, 685: 4151}},   # anchors from the running heads
     88: {"in_order": True, "drop": [], "cols": {}},
-    89: {"in_order": True, "drop": [], "cols": {}},
-    90: {"in_order": True, "drop": [], "cols": {}},
+    89: {"in_order": True, "drop": [], "cols": {37: 59, 314: 613, 872: 1705, 928: 1817}},   # anchors from the running heads
+    90: {"in_order": True, "drop": [], "cols": {37: 59, 111: 207}},   # anchors from the running heads
     # PG 81-85: Google scans (IA gr_vol series), second scan PatrologiaGraeca; repeated pages and anchors after the OCR
     81: {"in_order": True, "drop": [], "cols": {}},
     82: {"in_order": True, "drop": [], "cols": {}},
     83: {"in_order": True, "drop": [], "cols": {}},
-    84: {"in_order": True, "drop": [], "cols": {}},
+    84: {"in_order": True, "drop": [], "cols": {15: 19, 107: 203}},   # anchors from the running heads
     85: {"in_order": True, "drop": [], "cols": {}},
     # PG 78-80: runs of pages photographed twice dropped (found by comparing the OCR text of all pages)
     78: {"in_order": True, "drop": list(range(576, 586)) + list(range(816, 826)),
