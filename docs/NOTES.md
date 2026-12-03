@@ -74,3 +74,10 @@ Chronological notes on decisions, test runs and errors found while building the 
 ## Zenodo ground truth (record 20008699)
 - Use v2 only (266 pages with text, 11,058 lines; 34 layout-only). NFC unifies oxia/tonos. Footnote call numbers omitted in labels.
 - Split (seed 42): train 212 / val 24 / test 30 pages.
+
+## Works tables of PG 81-90 (pg_works.py 1.57, 2026-12-03)
+- Built from the running heads of the IA OCR (main item; Latin heads often read as Greek letters, e.g. ΟΒΑΤΙΟ = ORATIO) and the Greek titles in the same OCR; a work that starts mid-page shares that page with the one before (`"cut": True`).
+- Column anchors added from the printed column numbers in the heads where the column count had drifted: PG 84, 86.2, 87.3, 89, 90 (`SCAN_FIXES[...]["cols"]`).
+- **Reference for later volumes:** Documenta Catholica Omnia gives, for each PG volume, a "Rerum conspectus pro columnis ordinatus" (works with their first column), e.g.
+  `https://www.documentacatholicaomnia.eu/1815-1875,_Migne,_PG_Volumen_098_Rerum_Conspectus_Pro_Columnis_Ordinatus,_MGR.html`
+  (change the volume number). Use it to name the works and check their column limits before the split; the page numbers still come from `works/pagecols.tsv`. In December 2026 the site's TLS certificate had expired, so it could not be read automatically; save the page locally (e.g. `E:\PG_OCR\data\dco\PG098.html`) if needed.
