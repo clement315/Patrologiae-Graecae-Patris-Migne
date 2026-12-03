@@ -1,10 +1,14 @@
 # Texts · Texte
 
-One folder per volume (`PG025`, …). The Greek text only; the Latin translation, prefaces and notes
+One folder per volume (`PG025`, …); volumes bound in parts have one folder per part (`PG086_1`,
+`PG086_2`, `PG087_1` … `PG087_3` for PG 86, pars I-II and PG 87, pars I-III; Migne numbers the columns
+continuously through the parts). The Greek text only; the Latin translation, prefaces and notes
 are not included. All volumes are uncorrected OCR except PG 9 (transcription reviewed against the facsimile,
 edition 1.1.0) and PG 8 (specimen edition 0.9.0 with facsimile, OCR not yet proofread).
 
-*Deutsch:* Ein Ordner je Band (`PG025`, …). Nur der griechische Text; lateinische Übersetzung,
+*Deutsch:* Ein Ordner je Band (`PG025`, …); in Teilen gebundene Bände haben einen Ordner je Teil
+(`PG086_1`, `PG086_2`, `PG087_1` … `PG087_3` für PG 86, pars I-II und PG 87, pars I-III; Migne zählt die
+Spalten über die Teile hinweg durch). Nur der griechische Text; lateinische Übersetzung,
 Vorreden und Anmerkungen sind nicht enthalten. Alle Bände sind unkorrigierte OCR, außer PG 9
 (Transkription am Faksimile geprüft, Ausgabe 1.1.0) und PG 8 (Probeband 0.9.0 mit Faksimile, OCR noch
 nicht korrigiert).

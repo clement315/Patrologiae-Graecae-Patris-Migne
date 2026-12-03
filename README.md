@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
+Greek text of 70 volumes, split into 1582 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 61 Bänden, gegliedert in 1440 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 70 Bänden, gegliedert in 1582 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -98,13 +98,25 @@ Greek text of 61 volumes, split into 1440 works with Migne column numbers, in
 | [PG 78](texts/PG078) | Isidore of Pelusium: Epistolae I–V; Zosimus abbas, Alloquia (main scan only) | 6 | 802 | 33,303 | 0.9786 |
 | [PG 79](texts/PG079) | Nilus of Ancyra: Epistolae I–IV, Narrationes, ascetic treatises, De oratione, spuria | 22 | 742 | 36,339 | 0.9819 |
 | [PG 80](texts/PG080) | Theodoret of Cyrrhus I: Quaestiones in Octateuchum, in Regnorum et Paralipomenon libros; Interpretatio in Psalmos | 14 | 968 | 44,176 | 0.9833 |
+| [PG 81](texts/PG081) | Theodoret of Cyrrhus II: Interpretatio in Canticum, in Isaiam, Jeremiam, Ezechielem, Danielem, XII prophetas minores | 18 | 981 | 48,802 | 0.9832 |
+| [PG 82](texts/PG082) | Theodoret of Cyrrhus III: Interpretatio XIV epistolarum S. Pauli; Historia ecclesiastica; Historia religiosa; De divina caritate | 17 | 774 | 39,269 | 0.9849 |
+| [PG 83](texts/PG083) | Theodoret of Cyrrhus IV: Eranistes, Haereticarum fabularum compendium, De providentia, Graecarum affectionum curatio, Epistolae | 7 | 728 | 37,279 | 0.9830 |
+| [PG 84](texts/PG084) | Theodoret of Cyrrhus V: the Greek pieces of Garnier's Auctarium and of the Synodicon (the rest of the volume is Latin) | 2 | 65 | 1,720 | 0.9181 |
+| [PG 85](texts/PG085) | Basil of Seleucia, Euthalius, Eudocia, Aeneas of Gaza, Zacharias of Mytilene, Gelasius of Cyzicus, Ammonius, Gennadius, Antipater of Bostra, John of Carpathus | 15 | 894 | 40,472 | 0.9863 |
+| [PG 86.1](texts/PG086_1) | Sixth-century authors I: Timothy of Constantinople, Theodore Lector, Eusebius of Alexandria, Gregentius, Barsanuphius, Justinian, Agapetus, Leontius (main scan only) | 19 | 792 | 37,556 | 0.9755 |
+| [PG 86.2](texts/PG086_2) | Sixth-century authors II: Leontius, Paul the Silentiary, Eustratius, Evagrius Scholasticus, Eulogius, Symeon Stylites the Younger, Modestus (main scan only) | 17 | 729 | 32,145 | 0.9775 |
+| [PG 87.1](texts/PG087_1) | Procopius of Gaza I: Commentarii in Octateuchum, in Regum et Paralipomenon libros, in Proverbia | 14 | 707 | 28,978 | 0.9844 |
+| [PG 87.2](texts/PG087_2) | Procopius of Gaza II: In Canticum, In Isaiam, Epistolae | 3 | 611 | 31,972 | 0.9835 |
+| [PG 87.3](texts/PG087_3) | Procopius of Gaza, Panegyricus; John Moschus, Pratum spirituale; Sophronius of Jerusalem; Alexander the Monk | 9 | 604 | 30,058 | 0.9825 |
+| [PG 88](texts/PG088) | Cosmas Indicopleustes, Constantine the Deacon, John Climacus, Agathias, Dorotheus of Gaza, Gregory of Antioch, John the Faster (main scan only) | 9 | 971 | 47,826 | 0.9591 |
+| [PG 90](texts/PG090) | Maximus the Confessor I: Vita et Acta, Quaestiones ad Thalassium, Quaestiones et dubia, Liber asceticus, Capita | 12 | 680 | 33,348 | 0.9824 |
 | [PG 94](texts/PG094) | John of Damascus I | 11 | 664 | 24,875 | 0.9763 |
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
 | [PG 96](texts/PG096) | John of Damascus III | 16 | 743 | 37,148 | 0.9803 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22, 78, 79 and 80, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 20, 21, 22, 78–88 and 90, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -117,7 +129,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22, 78, 79 und 80 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 20, 21, 22, 78–88 und 90 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
