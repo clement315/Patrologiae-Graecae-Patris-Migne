@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 70 volumes, split into 1582 works with Migne column numbers, in
+Greek text of 71 volumes, split into 1591 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 70 Bänden, gegliedert in 1582 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 71 Bänden, gegliedert in 1591 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -109,6 +109,7 @@ Greek text of 70 volumes, split into 1582 works with Migne column numbers, in
 | [PG 87.2](texts/PG087_2) | Procopius of Gaza II: In Canticum, In Isaiam, Epistolae | 3 | 611 | 31,972 | 0.9835 |
 | [PG 87.3](texts/PG087_3) | Procopius of Gaza, Panegyricus; John Moschus, Pratum spirituale; Sophronius of Jerusalem; Alexander the Monk | 9 | 604 | 30,058 | 0.9825 |
 | [PG 88](texts/PG088) | Cosmas Indicopleustes, Constantine the Deacon, John Climacus, Agathias, Dorotheus of Gaza, Gregory of Antioch, John the Faster (main scan only) | 9 | 971 | 47,826 | 0.9591 |
+| [PG 89](texts/PG089) | Anastasius of Sinai; Anastasius I of Antioch and others; Antiochus the Monk | 9 | 782 | 38,644 | 0.9859 |
 | [PG 90](texts/PG090) | Maximus the Confessor I: Vita et Acta, Quaestiones ad Thalassium, Quaestiones et dubia, Liber asceticus, Capita | 12 | 680 | 33,348 | 0.9824 |
 | [PG 94](texts/PG094) | John of Damascus I | 11 | 664 | 24,875 | 0.9763 |
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
@@ -116,7 +117,7 @@ Greek text of 70 volumes, split into 1582 works with Migne column numbers, in
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22, 78–88 and 90, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 20, 21, 22 and 78–90, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -129,7 +130,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22, 78–88 und 90 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 20, 21, 22 und 78–90 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
