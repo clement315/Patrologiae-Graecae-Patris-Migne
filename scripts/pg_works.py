@@ -37,20 +37,49 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.58"
+VERSION = "1.59"
 
 WORKS = {
     91: [
-        # PG 91: S. Maximus Confessor II.  main scan PatrologiaGraeca Vol. 091 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_91_provisional", "title": "PG 91: S. Maximus Confessor II (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # S. Maximus Confessor II (from the running heads and the Greek titles)
+        {"slug": "opuscula_theologica_et_polemica", "title": "S. Maximus, Opuscula theologica et polemica", "col": 0, "pages": [11, 163], "kind": "sections"},
+        {"slug": "disputatio_cum_pyrrho", "title": "S. Maximus, Disputatio cum Pyrrho", "col": 0, "pages": [163, 199], "kind": "sections"},
+        {"slug": "epistolae", "title": "S. Maximus, Epistolae", "col": 0, "pages": [199, 351], "kind": "sections"},
+        {"slug": "mystagogia", "title": "S. Maximus, Mystagogia", "col": 0, "pages": [351, 387], "kind": "sections", "cut": True},
+        {"slug": "loci_communes", "title": "S. Maximus, Loci communes (capita theologica)", "col": 0, "pages": [387, 541], "kind": "sections", "cut": True},
+        {"slug": "expositio_fidei_latinorum", "title": "Expositio fidei Latinorum (appended)", "col": 0, "pages": [541, 546], "kind": "sections", "cut": True},
+        {"slug": "ambigua", "title": "S. Maximus, Ambigua (de variis difficilibus locis Dionysii et Gregorii, ad Thomam et ad Joannem)", "col": 0, "pages": [546, 752], "kind": "sections", "cut": True},
+        {"slug": "thalassius_de_caritate", "title": "Thalassius abbas, De caritate et continentia centuriae IV", "col": 0, "pages": [752, 780], "kind": "sections", "cut": True},
+        {"slug": "theodorus_raithensis", "title": "Theodorus Raithensis, Praeparatio (de incarnatione)", "col": 0, "pages": [780, 806], "kind": "sections"},
     ],
     92: [
-        # PG 92: Chronicon paschale, Georgius Pisida and others.  main scan PatrologiaGraeca Vol. 092 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_92_provisional", "title": "PG 92: Chronicon paschale, Georgius Pisida and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # Chronicon paschale, Georgius Pisida and others (from the running heads and the Greek titles; Du Cange's Latin notes and Rader's notes not included)
+        {"slug": "chronicon_paschale", "title": "Chronicon paschale", "col": 0, "pages": [62, 708], "kind": "sections"},
+        {"slug": "pisida_expeditio_persica", "title": "Georgius Pisida, De expeditione Heraclii imperatoris contra Persas", "col": 0, "pages": [733, 768], "kind": "sections"},
+        {"slug": "pisida_bellum_avaricum", "title": "Georgius Pisida, Bellum Avaricum", "col": 0, "pages": [768, 785], "kind": "sections", "cut": True},
+        {"slug": "pisida_heraclias", "title": "Georgius Pisida, Heraclias", "col": 0, "pages": [785, 807], "kind": "sections", "cut": True},
+        {"slug": "hymnus_acathistus", "title": "Hymnus acathistus", "col": 0, "pages": [807, 823], "kind": "sections"},
+        {"slug": "pisida_in_resurrectionem", "title": "Georgius Pisida, In sanctam Christi resurrectionem", "col": 0, "pages": [823, 829], "kind": "sections", "cut": True},
+        {"slug": "pisida_hexaemeron", "title": "Georgius Pisida, Hexaemeron (de opificio mundi)", "col": 0, "pages": [829, 967], "kind": "sections"},
+        {"slug": "pisida_de_vanitate_vitae", "title": "Georgius Pisida, De vanitate vitae", "col": 0, "pages": [967, 987], "kind": "sections", "cut": True},
+        {"slug": "pisida_contra_severum", "title": "Georgius Pisida, Contra impium Severum Antiochenum", "col": 0, "pages": [987, 1026], "kind": "sections", "cut": True},
+        {"slug": "pisida_vita_anastasii", "title": "Georgius Pisida, Vita et martyrium S. Anastasii Persae", "col": 0, "pages": [1026, 1063], "kind": "sections", "cut": True},
+        {"slug": "tzetzes_exegesis", "title": "Ex Isaacii Tzetzae exegesi (fragmentum)", "col": 0, "pages": [1063, 1076], "kind": "sections", "cut": True},
     ],
     93: [
-        # PG 93: Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus.  main scan IA patrologiaecursu93mignuoft (Toronto); second scan PatrologiaGraeca Vol. 093; Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_93_provisional", "title": "PG 93: Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus (from the running heads and the Greek titles; Hesychius In Leviticum is Latin only and not included)
+        {"slug": "olympiodorus_in_job", "title": "Olympiodorus Alexandrinus, Commentarii in beatum Job", "col": 0, "pages": [13, 252], "kind": "sections"},
+        {"slug": "olympiodorus_in_ecclesiasten", "title": "Olympiodorus Alexandrinus, Commentarii in Ecclesiasten", "col": 0, "pages": [252, 320], "kind": "sections", "cut": True},
+        {"slug": "olympiodorus_in_jeremiam", "title": "Olympiodorus Alexandrinus, Fragmenta in Jeremiam, Baruch et Threnos", "col": 0, "pages": [320, 397], "kind": "sections", "cut": True},
+        {"slug": "hesychius_fragmenta_in_psalmos", "title": "Hesychius Hierosolymitanus, Fragmenta in Psalmos", "col": 0, "pages": [597, 682], "kind": "sections"},
+        {"slug": "hesychius_in_xii_prophetas", "title": "Hesychius Hierosolymitanus, In XII prophetas minores (capita)", "col": 0, "pages": [682, 714], "kind": "sections", "cut": True},
+        {"slug": "hesychius_quaestiones", "title": "Hesychius Hierosolymitanus, Collectio difficultatum et solutionum", "col": 0, "pages": [714, 742], "kind": "sections", "cut": True},
+        {"slug": "hesychius_sermones", "title": "Hesychius Hierosolymitanus, Sermones", "col": 0, "pages": [742, 750], "kind": "sections", "cut": True},
+        {"slug": "hesychius_de_temperantia", "title": "Hesychius presbyter, De temperantia et virtute centuriae", "col": 0, "pages": [750, 784], "kind": "sections", "cut": True},
+        {"slug": "hesychius_martyrium_longini", "title": "Hesychius Hierosolymitanus, Martyrium S. Longini", "col": 0, "pages": [784, 789], "kind": "sections", "cut": True},
+        {"slug": "leontius_sermo_in_symeonem", "title": "Leontius Neapolitanus, Sermo in Symeonem", "col": 0, "pages": [789, 815], "kind": "sections", "cut": True},
+        {"slug": "leontius_vita_joannis_eleemosynarii", "title": "Leontius Neapolitanus, Vita S. Joannis Eleemosynarii", "col": 0, "pages": [815, 843], "kind": "sections", "cut": True},
+        {"slug": "leontius_vita_symeonis_sali", "title": "Leontius Neapolitanus, Vita S. Symeonis Sali", "col": 0, "pages": [843, 896], "kind": "sections", "cut": True},
     ],
     861: [
         # PG 86, pars I (from the running heads and the Greek titles; Latin pieces (Joannes Maxentius) not included)
@@ -2028,9 +2057,9 @@ WORKS = {
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
     # PG 91-93: 91 and 92 one scan (PatrologiaGraeca), 93 Toronto copy with PatrologiaGraeca as second scan; anchors after the OCR
-    91: {"in_order": True, "drop": [], "cols": {}},
-    92: {"in_order": True, "drop": [], "cols": {}},
-    93: {"in_order": True, "drop": [], "cols": {}},
+    91: {"in_order": True, "drop": [], "cols": {173: 309, 557: 1049, 748: 1419}},   # anchors from the running heads
+    92: {"in_order": True, "drop": [], "cols": {54: 51, 265: 349, 391: 601, 512: 833, 557: 913, 627: 1049, 697: 1149, 728: 1187, 902: 1507}},   # anchors from the running heads
+    93: {"in_order": True, "drop": [], "cols": {14: 13, 204: 393, 657: 1295}},   # anchors from the running heads
     # PG 86-90 (86 and 87 in parts: 861, 862, 871-873); repeated pages and anchors after the OCR
     861: {"in_order": True, "drop": [], "cols": {}},
     862: {"in_order": True, "drop": [], "cols": {12: 1771, 30: 1807}},   # anchors from the running heads
