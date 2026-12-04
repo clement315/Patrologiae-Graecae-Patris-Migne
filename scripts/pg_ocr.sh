@@ -199,6 +199,10 @@ alt_item() {
         88) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 088 is the main scan; the microfilm copies have no Greek OCR
         91) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 091 is the main scan; no other copy with Greek OCR found
         92) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 092 is the main scan; no other copy with Greek OCR found
+        97) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 097 is the main scan; no other copy with Greek OCR found
+        98) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 098 is the main scan; no other copy with Greek OCR found
+        99) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 099 is the main scan; no other copy with Greek OCR found
+        100) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 100 is the main scan; no other copy with Greek OCR found
         *)  echo "" ;;
     esac
 }
@@ -239,6 +243,10 @@ default_url() {
         91) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20091.pdf" ;;
         92) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20092.pdf" ;;
         93) echo "https://archive.org/download/patrologiaecursu93mignuoft/patrologiaecursu93mignuoft.pdf" ;;   # University of Toronto copy; second scan PatrologiaGraeca Vol. 093
+        97) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20097.pdf" ;;
+        98) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20098.pdf" ;;
+        99) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20099.pdf" ;;
+        100) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20100.pdf" ;;
         25) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_025/patrologiae_cursus_completus_gr_vol_025.pdf" ;;
         26) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_026/patrologiae_cursus_completus_gr_vol_026.pdf" ;;
         27) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_027/patrologiae_cursus_completus_gr_vol_027.pdf" ;;

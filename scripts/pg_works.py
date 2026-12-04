@@ -37,9 +37,25 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.59"
+VERSION = "1.60"
 
 WORKS = {
+    97: [
+        # PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara.  main scan PatrologiaGraeca Vol. 097 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_97_provisional", "title": "PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    98: [
+        # PG 98: Germanus I of Constantinople, Cosmas of Jerusalem, Gregory of Agrigento, Tarasius and others.  main scan PatrologiaGraeca Vol. 098 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_98_provisional", "title": "PG 98: Germanus I of Constantinople, Cosmas of Jerusalem, Gregory of Agrigento, Tarasius and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    99: [
+        # PG 99: Theodore the Studite.  main scan PatrologiaGraeca Vol. 099 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_99_provisional", "title": "PG 99: Theodore the Studite (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    100: [
+        # PG 100: Nicephorus I of Constantinople, Stephen the Deacon, Gregory Decapolites, Methodius I and others.  main scan PatrologiaGraeca Vol. 100 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_100_provisional", "title": "PG 100: Nicephorus I of Constantinople, Stephen the Deacon, Gregory Decapolites, Methodius I and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
     91: [
         # S. Maximus Confessor II (from the running heads and the Greek titles)
         {"slug": "opuscula_theologica_et_polemica", "title": "S. Maximus, Opuscula theologica et polemica", "col": 0, "pages": [11, 163], "kind": "sections"},
@@ -2056,6 +2072,11 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 97-100: one scan each (PatrologiaGraeca); anchors after the OCR
+    97: {"in_order": True, "drop": [], "cols": {}},
+    98: {"in_order": True, "drop": [], "cols": {}},
+    99: {"in_order": True, "drop": [], "cols": {}},
+    100: {"in_order": True, "drop": [], "cols": {}},
     # PG 91-93: 91 and 92 one scan (PatrologiaGraeca), 93 Toronto copy with PatrologiaGraeca as second scan; anchors after the OCR
     91: {"in_order": True, "drop": [], "cols": {173: 309, 557: 1049, 748: 1419}},   # anchors from the running heads
     92: {"in_order": True, "drop": [], "cols": {54: 51, 265: 349, 391: 601, 512: 833, 557: 913, 627: 1049, 697: 1149, 728: 1187, 902: 1507}},   # anchors from the running heads
