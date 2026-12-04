@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 71 volumes, split into 1591 works with Migne column numbers, in
+Greek text of 74 volumes, split into 1623 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 71 Bänden, gegliedert in 1591 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 74 Bänden, gegliedert in 1623 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -111,13 +111,16 @@ Greek text of 71 volumes, split into 1591 works with Migne column numbers, in
 | [PG 88](texts/PG088) | Cosmas Indicopleustes, Constantine the Deacon, John Climacus, Agathias, Dorotheus of Gaza, Gregory of Antioch, John the Faster (main scan only) | 9 | 971 | 47,826 | 0.9591 |
 | [PG 89](texts/PG089) | Anastasius of Sinai; Anastasius I of Antioch and others; Antiochus the Monk | 9 | 782 | 38,644 | 0.9859 |
 | [PG 90](texts/PG090) | Maximus the Confessor I: Vita et Acta, Quaestiones ad Thalassium, Quaestiones et dubia, Liber asceticus, Capita | 12 | 680 | 33,348 | 0.9824 |
+| [PG 91](texts/PG091) | Maximus the Confessor II: Opuscula theologica et polemica, Disputatio cum Pyrrho, Epistolae, Mystagogia, Loci communes, Ambigua; Thalassius; Theodore of Raithu (main scan only) | 9 | 783 | 37,020 | 0.9697 |
+| [PG 92](texts/PG092) | Chronicon paschale; George of Pisidia; Hymnus acathistus (main scan only) | 11 | 926 | 32,000 | 0.9649 |
+| [PG 93](texts/PG093) | Olympiodorus of Alexandria; Hesychius of Jerusalem; Leontius of Neapolis | 12 | 651 | 33,545 | 0.9815 |
 | [PG 94](texts/PG094) | John of Damascus I | 11 | 664 | 24,875 | 0.9763 |
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
 | [PG 96](texts/PG096) | John of Damascus III | 16 | 743 | 37,148 | 0.9803 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22 and 78–90, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 20, 21, 22 and 78–93, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -130,7 +133,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22 und 78–90 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 20, 21, 22 und 78–93 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
