@@ -1,0 +1,12 @@
+pg_works.py 1.62
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+54 second copies of a page dropped: p30=p28, p68=p66, p69=p67, p82=p80, p83=p81, p84=p80, p85=p81, p106=p104, p107=p105, p160=p158, p161=p159, p194=p192, p195=p193, p228=p226, p229=p227, p246=p244, p247=p245, p336=p334, p337=p335, p364=p362, p365=p363, p370=p368, p371=p369, p476=p474, p477=p475, p510=p508, p511=p509, p514=p512, p515=p513, p516=p512, p517=p513, p594=p592, p595=p593, p634=p632, p635=p633, p638=p636, p639=p637, p658=p656, p659=p657, p672=p670, p673=p671, p680=p678, p681=p679, p682=p678, p683=p679, p694=p692, p695=p693, p710=p708, p711=p709, p736=p734, p737=p735, p911=p909, p919=p917, p921=p917
+left out (blank, unusable or repeated page): p13, p16, p17, p31, p414, p415, p660, p661, p662, p663, p664, p665, p666, p667, p668, p669, p824, p825, p826, p827, p828, p829, p830, p831, p832, p833, p834, p835, p836, p837, p838, p839, p840, p841, p842, p843, p844, p845, p866, p867, p868, p869, p870, p894, p895, p896, p897, p898, p899, p900, p901, p902, p903, p904, p905, p920, p923, p924, p925, p926, p927, p940, p941, p942, p943, p944, p945, p946, p947, p948, p949, p961
+
+Gaps in the Migne column sequence (running heads):
+  none
+  (column count re-synchronised at: p12/p14 (-7); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

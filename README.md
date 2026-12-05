@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 74 volumes, split into 1623 works with Migne column numbers, in
+Greek text of 78 volumes, split into 1673 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 74 Bänden, gegliedert in 1623 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 78 Bänden, gegliedert in 1673 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -117,10 +117,14 @@ Greek text of 74 volumes, split into 1623 works with Migne column numbers, in
 | [PG 94](texts/PG094) | John of Damascus I | 11 | 664 | 24,875 | 0.9763 |
 | [PG 95](texts/PG095) | John of Damascus II | 29 | 785 | 39,875 | 0.9755 |
 | [PG 96](texts/PG096) | John of Damascus III | 16 | 743 | 37,148 | 0.9803 |
+| [PG 97](texts/PG097) | John Malalas, Chronographia; Andrew of Crete: Orationes, Great Canon and other canons; Theodore Abu Qurrah (main scan only; repeated leaves of the scan dropped) | 9 | 840 | 33,681 | 0.9724 |
+| [PG 98](texts/PG098) | Germanus I of Constantinople; Cosmas of Jerusalem; Gregory of Agrigentum (Vita, In Ecclesiasten); Pantaleon, Adrian, Epiphanius of Catania, Pachomius, Tarasius (main scan only; repeated leaves dropped) | 16 | 770 | 30,831 | 0.9812 |
+| [PG 99](texts/PG099) | Theodore the Studite: Vitae, Antirrhetici, Orationes, Epistolae, monastic writings, Testamentum; Naucratius (main scan only; the Latin Parva catechesis not included) | 11 | 958 | 41,762 | 0.9479 |
+| [PG 100](texts/PG100) | Nicephorus I of Constantinople; Stephen the Deacon, Vita Stephani junioris; Procopius, Gregory of Decapolis, Christopher of Alexandria, Methodius I, George of Nicomedia (main scan only; repeated leaves dropped) | 14 | 782 | 34,741 | 0.9787 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22 and 78–93, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 20, 21, 22, 78–93 and 97–100, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -133,7 +137,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22 und 78–93 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 20, 21, 22, 78–93 und 97–100 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
