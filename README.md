@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 81 volumes, split into 1691 works with Migne column numbers, in
+Greek text of 82 volumes, split into 1698 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 81 Bänden, gegliedert in 1691 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 82 Bänden, gegliedert in 1698 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -124,10 +124,11 @@ Greek text of 81 volumes, split into 1691 works with Migne column numbers, in
 | [PG 101](texts/PG101) | Photius I: Amphilochia; fragments on the Gospels and the Pauline Epistles (main scan only; repeated leaves dropped) | 7 | 678 | 30,665 | 0.9811 |
 | [PG 102](texts/PG102) | Photius II: Contra Manichaeos, Mystagogia de Spiritu Sancto, Homiliae, Epistolae (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 5 | 509 | 18,321 | 0.9687 |
 | [PG 103](texts/PG103) | Photius III: Bibliotheca, codd. 1–249 (main scan only; repeated leaves dropped) | 6 | 809 | 38,242 | 0.9696 |
+| [PG 104](texts/PG104) | Photius IV: Bibliotheca, codd. 250–280, Syntagma canonum et Nomocanon; Peter of Sicily, Historia Manichaeorum and Sermones; Peter of Argos; Bartholomew of Edessa (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 7 | 775 | 35,329 | 0.9599 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22, 78–93 and 97–103, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 20, 21, 22, 78–93 and 97–104, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -140,7 +141,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22, 78–93 und 97–103 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 20, 21, 22, 78–93 und 97–104 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
