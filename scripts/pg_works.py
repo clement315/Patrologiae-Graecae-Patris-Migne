@@ -37,24 +37,45 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.62"
+VERSION = "1.63"
 
 WORKS = {
     101: [
-        # PG 101: Photius I.  main scan PatrologiaGraeca Vol. 101 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_101_provisional", "title": "PG 101: Photius I (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
+        {"slug": "amphilochia_q1_36", "title": "Photius, Amphilochia, quaestiones I-XXXVI", "col": 0, "pages": [45, 154], "kind": "sections"},
+        {"slug": "amphilochia_q37_80", "title": "Photius, Amphilochia, quaestiones XXXVII-LXXX", "col": 0, "pages": [154, 294], "kind": "sections", "cut": True},
+        {"slug": "amphilochia_q81_136", "title": "Photius, Amphilochia, quaestiones LXXXI-CXXXVI", "col": 0, "pages": [296, 405], "kind": "sections"},
+        {"slug": "amphilochia_q137_147_in_categorias", "title": "Photius, Amphilochia, quaestiones CXXXVII-CXLVII (in Aristotelis Categorias)", "col": 0, "pages": [406, 432], "kind": "sections"},
+        {"slug": "amphilochia_q148_324", "title": "Photius, Amphilochia, quaestiones CXLVIII-CCCXXIV", "col": 0, "pages": [432, 624], "kind": "sections", "cut": True},
+        {"slug": "fragmenta_in_evangelia_et_paulum", "title": "Photius, Fragmenta in Matthaeum, Marcum, Lucam, Joannem et in Epistolas S. Pauli (ex catenis)", "col": 0, "pages": [633, 666], "kind": "sections"},
+        {"slug": "amphilochia_supplementum", "title": "Photius, Supplementum ad Quaestiones Amphilochianas", "col": 0, "pages": [677, 694], "kind": "sections"},
     ],
     102: [
-        # PG 102: Photius II.  main scan PatrologiaGraeca Vol. 102 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_102_provisional", "title": "PG 102: Photius II (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 102: Photius II (from Migne's column table and the running heads; Wolf's and Hergenroether's prefaces and animadversions, Mai's notes and the indices not included)
+        {"slug": "contra_manichaeos", "title": "Photius, Contra Manichaeos libri IV", "col": 0, "pages": [8, 144], "kind": "sections"},
+        {"slug": "mystagogia_de_spiritu_sancto", "title": "Photius, Mystagogia de Spiritu Sancto", "col": 0, "pages": [152, 210], "kind": "sections"},
+        {"slug": "contra_romanos_libellus", "title": "Photius, Libellus contra veteris Romae asseclas (Spiritum Sanctum ex solo Patre procedere), with its second part", "col": 0, "pages": [210, 214], "kind": "sections", "cut": True},
+        {"slug": "homiliae_et_carmina", "title": "Photius, Homiliae I-IV; Carmina (Sticheron in S. Methodium, Odae in Basilium imperatorem)", "col": 0, "pages": [290, 309], "kind": "sections"},
+        {"slug": "epistolae", "title": "Photius, Epistolae libri III", "col": 0, "pages": [309, 521], "kind": "sections", "cut": True},
     ],
     103: [
-        # PG 103: Photius III.  main scan PatrologiaGraeca Vol. 103 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_103_provisional", "title": "PG 103: Photius III (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 103: Photius III, Bibliotheca, codd. 1-249 (from Migne's column table and the running heads; split by codices; the Latin prolegomena and indices not included)
+        {"slug": "bibliotheca_cod_1_59", "title": "Photius, Bibliotheca (Myriobiblon), epistola ad Tarasium and codd. 1-59", "col": 0, "pages": [25, 75], "kind": "sections"},
+        {"slug": "bibliotheca_cod_60_119", "title": "Photius, Bibliotheca, codd. 60-119", "col": 0, "pages": [75, 237], "kind": "sections", "cut": True},
+        {"slug": "bibliotheca_cod_120_185", "title": "Photius, Bibliotheca, codd. 120-185", "col": 0, "pages": [237, 309], "kind": "sections", "cut": True},
+        {"slug": "bibliotheca_cod_186_222", "title": "Photius, Bibliotheca, codd. 186-222", "col": 0, "pages": [309, 461], "kind": "sections", "cut": True},
+        {"slug": "bibliotheca_cod_223_230", "title": "Photius, Bibliotheca, codd. 223-230", "col": 0, "pages": [461, 603], "kind": "sections", "cut": True},
+        {"slug": "bibliotheca_cod_231_249", "title": "Photius, Bibliotheca, codd. 231-249", "col": 0, "pages": [603, 861], "kind": "sections", "cut": True},
     ],
     104: [
-        # PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa.  main scan PatrologiaGraeca Vol. 104 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_104_provisional", "title": "PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa (from Migne's column table and the running heads; Hoeschel's notes, Latin notices and the indices not included)
+        {"slug": "photius_bibliotheca_cod_250_280", "title": "Photius, Bibliotheca, codd. 250-280", "col": 0, "pages": [9, 186], "kind": "sections"},
+        {"slug": "photius_syntagma_et_nomocanon", "title": "Photius, Syntagma canonum et Nomocanon XIV titulorum", "col": 0, "pages": [224, 676], "kind": "sections"},
+        {"slug": "photius_interrogationes_decem", "title": "Photius, Interrogationes decem cum totidem responsionibus", "col": 0, "pages": [676, 682], "kind": "sections", "cut": True},
+        {"slug": "petrus_siculus_historia_manichaeorum", "title": "Petrus Siculus, Historia utilis et refutatio haeresis Manichaeorum (Paulicianorum)", "col": 0, "pages": [686, 719], "kind": "sections"},
+        {"slug": "petrus_siculus_sermones", "title": "Petrus Siculus, Sermones I-III adversus Manichaeos", "col": 0, "pages": [719, 753], "kind": "sections", "cut": True},
+        {"slug": "petrus_argivus_orationes", "title": "Petrus Argivus, Oratio de conceptione S. Annae; Oratio funebris in S. Athanasium Methonensem", "col": 0, "pages": [754, 769], "kind": "sections"},
+        {"slug": "bartholomaeus_edessenus_confutatio", "title": "Bartholomaeus Edessenus, Confutatio Agareni; Confutatio Muhammedis", "col": 0, "pages": [770, 808], "kind": "sections"},
     ],
     97: [
         # PG 97: Joannes Malalas, Andreas Cretensis, Theodorus Abucara (from Migne's column table and the running heads; Latin prolegomena, Bentley's letter and the indices not included)
@@ -2134,11 +2155,12 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
-    # PG 101-104: one scan each (PatrologiaGraeca); anchors after the OCR
-    101: {"in_order": True, "drop": [], "cols": {}},
-    102: {"in_order": True, "drop": [], "cols": {}},
-    103: {"in_order": True, "drop": [], "cols": {}},
-    104: {"in_order": True, "drop": [], "cols": {}},
+    # PG 101-104: one scan each (PatrologiaGraeca); repeated leaves and blocks dropped as for PG 97-100.  Where a
+    # repeated leaf stands in the place of a missing one the anchors jump (columns missing in the scan, see NOTES).
+    101: {"in_order": True, "drop": [298, 299, 352, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573], "cols": {25: 5, 152: 259, 272: 499, 401: 749, 522: 991, 642: 1207}},
+    102: {"in_order": True, "drop": [74, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 96, 99, 196, 197, 270, 271, 331, 381, 393, 435, 436, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449], "cols": {7: 13, 73: 145, 75: 149, 87: 153, 89: 157, 132: 239, 254: 479, 328: 623, 335: 637, 377: 721, 378: 723, 395: 757, 497: 937}},   # cols 147-148 and 155-156 missing; c. 2 cols before p335, c. 4 before p395
+    103: {"in_order": True, "drop": [47, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 128, 176, 177, 178, 179, 180, 181, 182, 183, 186, 187, 200, 201, 202, 203, 206, 207, 208, 209, 350, 351, 352, 353, 354, 355, 356, 357, 419, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 690, 691, 692, 693, 694, 695, 696, 697], "cols": {10: 11, 127: 217, 161: 285, 282: 491, 404: 719, 476: 859, 498: 879, 503: 889, 524: 931, 648: 1179, 768: 1403}},   # c. 2 cols missing before p161; pp. 486-487 carry no columns
+    104: {"in_order": True, "drop": [128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 211, 388, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731], "cols": {12: 15, 65: 121, 66: 127, 95: 185, 96: 191, 126: 251, 140: 263, 186: 355, 203: 391, 261: 505, 385: 753, 507: 933, 627: 1149, 747: 1337}},   # cols 123-126 and 187-190 missing; c. 4 cols before p140, c. 2 before p203
     # PG 97-100: one scan each (PatrologiaGraeca).  The scans repeat leaves and blocks of 10-20 leaves that the
     # page comparison of the OCR did not catch (found by page images, the Greek text and the running heads):
     # those second copies are dropped.  Anchors from the running heads (columns = 2 per kept page).
