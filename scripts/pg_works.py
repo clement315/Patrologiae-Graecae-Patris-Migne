@@ -37,9 +37,25 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.60"
+VERSION = "1.61"
 
 WORKS = {
+    101: [
+        # PG 101: Photius I.  main scan PatrologiaGraeca Vol. 101 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_101_provisional", "title": "PG 101: Photius I (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    102: [
+        # PG 102: Photius II.  main scan PatrologiaGraeca Vol. 102 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_102_provisional", "title": "PG 102: Photius II (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    103: [
+        # PG 103: Photius III.  main scan PatrologiaGraeca Vol. 103 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_103_provisional", "title": "PG 103: Photius III (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
+    104: [
+        # PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa.  main scan PatrologiaGraeca Vol. 104 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
+        {"slug": "opera_vol_104_provisional", "title": "PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+    ],
     97: [
         # PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara.  main scan PatrologiaGraeca Vol. 097 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
         {"slug": "opera_vol_97_provisional", "title": "PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
@@ -2072,6 +2088,11 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 101-104: one scan each (PatrologiaGraeca); anchors after the OCR
+    101: {"in_order": True, "drop": [], "cols": {}},
+    102: {"in_order": True, "drop": [], "cols": {}},
+    103: {"in_order": True, "drop": [], "cols": {}},
+    104: {"in_order": True, "drop": [], "cols": {}},
     # PG 97-100: one scan each (PatrologiaGraeca); anchors after the OCR
     97: {"in_order": True, "drop": [], "cols": {}},
     98: {"in_order": True, "drop": [], "cols": {}},
