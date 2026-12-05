@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.61"
+VERSION = "1.62"
 
 WORKS = {
     101: [
@@ -57,20 +57,66 @@ WORKS = {
         {"slug": "opera_vol_104_provisional", "title": "PG 104: Photius IV, Peter of Sicily, Peter of Argos, Bartholomew of Edessa (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
     ],
     97: [
-        # PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara.  main scan PatrologiaGraeca Vol. 097 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_97_provisional", "title": "PG 97: John Malalas, Andrew of Crete, Elias of Crete, Theodore Abucara (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 97: Joannes Malalas, Andreas Cretensis, Theodorus Abucara (from Migne's column table and the running heads; Latin prolegomena, Bentley's letter and the indices not included)
+        {"slug": "chronologica_anonymi", "title": "Chronologica anonymi (Excerpta chronologica, printed before Malalas)", "col": 0, "pages": [45, 56], "kind": "sections"},
+        {"slug": "malalas_chronographia", "title": "Joannes Malalas, Chronographia (libri II-XVIII)", "col": 0, "pages": [56, 393], "kind": "sections", "cut": True},
+        {"slug": "andreas_orationes", "title": "Andreas Cretensis, Orationes (homiliae) I-XXI", "col": 0, "pages": [439, 723], "kind": "sections"},
+        {"slug": "andreas_de_imaginibus_computus", "title": "Andreas Cretensis, De sanctis imaginibus; Computus paschalis", "col": 0, "pages": [723, 725], "kind": "sections", "cut": True},
+        {"slug": "andreas_canones_annae_mariae", "title": "Andreas Cretensis, Canones in conceptionem S. Annae et in nativitatem B. Mariae", "col": 0, "pages": [725, 739], "kind": "sections", "cut": True},
+        {"slug": "andreas_magnus_canon", "title": "Andreas Cretensis, Magnus canon", "col": 0, "pages": [739, 767], "kind": "sections", "cut": True},
+        {"slug": "andreas_canones_triodia_idiomela", "title": "Andreas Cretensis, Canon in Lazarum, Triodia majoris hebdomadae, Canon in mediam Pentecosten, Idiomela", "col": 0, "pages": [767, 793], "kind": "sections", "cut": True},
+        {"slug": "andreas_iambi_ad_agathonem", "title": "Andreas Cretensis, Iambi ad Agathonem", "col": 0, "pages": [793, 797], "kind": "sections", "cut": True},
+        {"slug": "theodorus_abucara_opuscula", "title": "Theodorus Abucara, Opuscula", "col": 0, "pages": [805, 922], "kind": "sections"},
     ],
     98: [
-        # PG 98: Germanus I of Constantinople, Cosmas of Jerusalem, Gregory of Agrigento, Tarasius and others.  main scan PatrologiaGraeca Vol. 098 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_98_provisional", "title": "PG 98: Germanus I of Constantinople, Cosmas of Jerusalem, Gregory of Agrigento, Tarasius and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 98: Germanus I CP, Cosmas Hierosolymitanus, Gregorius Agrigentinus, Tarasius and others (from Migne's column table and the running heads; Latin-only pieces (Vita Germani, Epistola ad Armenios, Vita Tarasii), notices and indices not included)
+        {"slug": "germanus_de_imagine_romana", "title": "Germanus CP (attributed), De imagine dicta Romana (ex anonymo)", "col": 0, "pages": [22, 24], "kind": "sections"},
+        {"slug": "germanus_de_synodis_et_haeresibus", "title": "Germanus CP, Narratio de synodis et haeresibus", "col": 0, "pages": [24, 49], "kind": "sections", "cut": True},
+        {"slug": "germanus_de_vitae_termino", "title": "Germanus CP, De vitae termino", "col": 0, "pages": [49, 71], "kind": "sections", "cut": True},
+        {"slug": "germanus_epistolae_dogmaticae", "title": "Germanus CP, Epistolae dogmaticae I-IV", "col": 0, "pages": [88, 125], "kind": "sections"},
+        {"slug": "germanus_orationes", "title": "Germanus CP, Orationes I-IX", "col": 0, "pages": [125, 206], "kind": "sections", "cut": True},
+        {"slug": "germanus_historia_mystica", "title": "Germanus CP, Rerum ecclesiasticarum contemplatio (Historia mystica); Hymnus in Deiparam", "col": 0, "pages": [206, 242], "kind": "sections", "cut": True},
+        {"slug": "cosmas_hymni", "title": "Cosmas Hierosolymitanus (Melodus), Hymni (canones) et odae aliae; Scholia in S. Gregorium Nazianzenum", "col": 0, "pages": [244, 277], "kind": "sections"},
+        {"slug": "gregorius_agrigentinus_vita", "title": "Leontius monachus, Vita S. Gregorii Agrigentini", "col": 0, "pages": [289, 402], "kind": "sections"},
+        {"slug": "gregorius_agrigentinus_in_ecclesiasten", "title": "Gregorius Agrigentinus, Explanatio super Ecclesiasten libri X", "col": 0, "pages": [415, 637], "kind": "sections"},
+        {"slug": "anonymus_becuccianus_dogmata", "title": "Anonymus Becuccianus, Dogmata catholica SS. Apostolorum", "col": 0, "pages": [661, 676], "kind": "sections"},
+        {"slug": "pantaleon_sermones", "title": "Pantaleon diaconus CP, Sermones I-V", "col": 0, "pages": [678, 692], "kind": "sections"},
+        {"slug": "adrianus_isagoge", "title": "Adrianus monachus, Isagoge ad sacras Scripturas", "col": 0, "pages": [692, 712], "kind": "sections", "cut": True},
+        {"slug": "epiphanius_catanensis_sermo", "title": "Epiphanius diaconus Catanensis, Sermo laudatorius (in synodo Nicaena II)", "col": 0, "pages": [713, 723], "kind": "sections"},
+        {"slug": "pachomius_monachus", "title": "Pachomius monachus, De divinarum Scripturarum utilitate; De Cartanitis haereticis; Prologus in grammaticam", "col": 0, "pages": [723, 741], "kind": "sections", "cut": True},
+        {"slug": "philotheus_ascetica", "title": "Philotheus monachus, Ascetica (fragmentum)", "col": 0, "pages": [741, 742], "kind": "sections", "cut": True},
+        {"slug": "tarasius_opera", "title": "Tarasius CP, Apologeticus ad populum, Epistolae, Homilia in Praesentationem Deiparae", "col": 0, "pages": [768, 816], "kind": "sections"},
     ],
     99: [
-        # PG 99: Theodore the Studite.  main scan PatrologiaGraeca Vol. 099 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_99_provisional", "title": "PG 99: Theodore the Studite (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 99: Theodorus Studita (from Migne's column table and the running heads; the Latin prolegomena, the Latin Parva catechesis (cols. 506-687), notices and indices not included)
+        {"slug": "vita_a_michaele", "title": "Michael monachus, Vita S. Theodori Studitae", "col": 0, "pages": [59, 119], "kind": "sections"},
+        {"slug": "vita_altera", "title": "Vita S. Theodori Studitae altera", "col": 0, "pages": [119, 166], "kind": "sections", "cut": True},
+        {"slug": "antirrhetici_iii", "title": "Theodorus Studita, Antirrhetici adversus iconomachos tres", "col": 0, "pages": [166, 220], "kind": "sections", "cut": True},
+        {"slug": "refutatio_poematum_iconomachorum", "title": "Theodorus Studita, Refutatio et subversio impiorum poematum (iconomachorum)", "col": 0, "pages": [220, 241], "kind": "sections", "cut": True},
+        {"slug": "problemata_et_capita_adversus_iconomachos", "title": "Theodorus Studita, Problemata ad iconomachos; Adversus iconomachos capita VII; Oratio adversus iconomachos; Epistolae ad Theophilum et ad Platonem", "col": 0, "pages": [241, 255], "kind": "sections", "cut": True},
+        {"slug": "orationes", "title": "Theodorus Studita, Orationes I-XIII (with the laudations of Plato and Theoctista)", "col": 0, "pages": [346, 454], "kind": "sections"},
+        {"slug": "epistolae", "title": "Theodorus Studita, Epistolae (libri I-II) and indiculus epistolarum", "col": 0, "pages": [454, 843], "kind": "sections", "cut": True},
+        {"slug": "opuscula_monastica", "title": "Theodorus Studita, Capitula IV, Scholion in Basilii Ascetica, Explicatio liturgiae praesanctificatorum, Catechesis chronica, Constitutiones Studitanae, Canones de confessione, Quaestiones, Poenae monasteriales", "col": 0, "pages": [843, 881], "kind": "sections", "cut": True},
+        {"slug": "canones_et_iambi", "title": "Theodorus Studita, Canones (in adorationem crucis, in erectionem imaginum), Iambi de variis argumentis, Sermo in dominica IV jejunii", "col": 0, "pages": [881, 909], "kind": "sections", "cut": True},
+        {"slug": "testamentum", "title": "Theodorus Studita, Testamentum", "col": 0, "pages": [909, 915], "kind": "sections", "cut": True},
+        {"slug": "naucratius_encyclica", "title": "Naucratius, Encyclica de obitu S. Theodori Studitae", "col": 0, "pages": [915, 930], "kind": "sections", "cut": True},
     ],
     100: [
-        # PG 100: Nicephorus I of Constantinople, Stephen the Deacon, Gregory Decapolites, Methodius I and others.  main scan PatrologiaGraeca Vol. 100 (no second scan); Greek and Latin in parallel columns - provisional, split after the OCR
-        {"slug": "opera_vol_100_provisional", "title": "PG 100: Nicephorus I of Constantinople, Stephen the Deacon, Gregory Decapolites, Methodius I and others (provisional, to be split after the OCR)", "col": 0, "pages": [9, 9999], "kind": "sections"},
+        # PG 100: Nicephorus I CP, Stephanus diaconus, Procopius, Gregorius Decapolita, Christophorus Alexandrinus, Methodius I, Georgius Nicomediensis (from Migne's column table and the running heads; Latin notices and prefaces, Theophanes' Oratio de exsilio Nicephori and the Latin pieces of Methodius (printed in Latin only) and the indices not included)
+        {"slug": "ignatius_vita_nicephori", "title": "Ignatius diaconus, Vita S. Nicephori", "col": 0, "pages": [25, 94], "kind": "sections"},
+        {"slug": "nicephorus_epistola_ad_leonem", "title": "Nicephorus CP, Epistola ad Leonem III papam", "col": 0, "pages": [99, 115], "kind": "sections"},
+        {"slug": "nicephorus_antirrhetici", "title": "Nicephorus CP, Antirrhetici I-III adversus Constantinum Copronymum", "col": 0, "pages": [117, 295], "kind": "sections"},
+        {"slug": "nicephorus_apologeticus", "title": "Nicephorus CP, Apologeticus pro sacris imaginibus", "col": 0, "pages": [295, 457], "kind": "sections", "cut": True},
+        {"slug": "nicephorus_apologeticus_minor_canones", "title": "Nicephorus CP, Apologeticus minor; Demonstratio altera de sanctis imaginibus; Canones aliquot (cum appendice)", "col": 0, "pages": [457, 474], "kind": "sections", "cut": True},
+        {"slug": "nicephorus_breviarium", "title": "Nicephorus CP, Breviarium historicum (Protheoria, Synopsis chronologica, Breviarium de rebus gestis post Mauricium)", "col": 0, "pages": [525, 540], "kind": "sections"},
+        {"slug": "nicephorus_chronographia", "title": "Nicephorus CP, Chronographia brevis; Epistolae ad Theodosium monachum", "col": 0, "pages": [543, 586], "kind": "sections"},
+        {"slug": "stephanus_vita_stephani_junioris", "title": "Stephanus diaconus CP, Vita S. Stephani junioris", "col": 0, "pages": [587, 646], "kind": "sections"},
+        {"slug": "procopius_encomium_marci", "title": "Procopius diaconus, Encomium in S. Marcum apostolum", "col": 0, "pages": [646, 652], "kind": "sections", "cut": True},
+        {"slug": "gregorius_decapolita_sermo", "title": "Gregorius Decapolita, Sermo historicus", "col": 0, "pages": [653, 659], "kind": "sections"},
+        {"slug": "christophorus_homilia", "title": "Christophorus Alexandrinus, Homilia (cui vita humana sit similis)", "col": 0, "pages": [660, 668], "kind": "sections"},
+        {"slug": "vita_methodii", "title": "Vita S. Methodii (auctore coaevo); Analecta", "col": 0, "pages": [674, 685], "kind": "sections"},
+        {"slug": "methodius_opera", "title": "Methodius CP, Martyrium S. Dionysii, Epistolae, De iis qui abnegarunt", "col": 0, "pages": [698, 714], "kind": "sections"},
+        {"slug": "georgius_nicomediensis_orationes", "title": "Georgius Nicomediensis, Orationes I-X; Idiomela", "col": 0, "pages": [720, 817], "kind": "sections"},
     ],
     91: [
         # S. Maximus Confessor II (from the running heads and the Greek titles)
@@ -2093,11 +2139,13 @@ SCAN_FIXES = {
     102: {"in_order": True, "drop": [], "cols": {}},
     103: {"in_order": True, "drop": [], "cols": {}},
     104: {"in_order": True, "drop": [], "cols": {}},
-    # PG 97-100: one scan each (PatrologiaGraeca); anchors after the OCR
-    97: {"in_order": True, "drop": [], "cols": {}},
-    98: {"in_order": True, "drop": [], "cols": {}},
-    99: {"in_order": True, "drop": [], "cols": {}},
-    100: {"in_order": True, "drop": [], "cols": {}},
+    # PG 97-100: one scan each (PatrologiaGraeca).  The scans repeat leaves and blocks of 10-20 leaves that the
+    # page comparison of the OCR did not catch (found by page images, the Greek text and the running heads):
+    # those second copies are dropped.  Anchors from the running heads (columns = 2 per kept page).
+    97: {"in_order": True, "drop": [13, 16, 17, 31, 68, 83, 84, 85, 106, 107, 160, 161, 194, 228, 229, 246, 247, 336, 337, 364, 365, 370, 371, 414, 415, 476, 477, 510, 511, 514, 515, 516, 517, 594, 595, 634, 635, 638, 639, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 672, 673, 680, 681, 682, 683, 694, 695, 710, 711, 736, 737, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 866, 867, 868, 869, 870, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 911, 919, 920, 921, 923, 924, 925, 926, 927, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 961], "cols": {14: 11, 151: 261, 283: 509, 412: 755, 535: 981, 655: 1209, 777: 1405, 933: 1621}},
+    98: {"in_order": True, "drop": [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 434, 435, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807], "cols": {12: 15, 156: 283, 340: 611, 476: 859, 600: 1107, 727: 1341}},
+    99: {"in_order": True, "drop": [782, 783], "cols": {8: 11, 128: 251, 248: 491, 381: 757, 503: 1001, 656: 1307, 665: 1329, 669: 1337, 776: 1551, 907: 1809}},   # about 4 columns (c. 1325-1328) missing in the scan before p665
+    100: {"in_order": True, "drop": [50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 128, 129, 160, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 426, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 461, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563], "cols": {11: 13, 139: 245, 269: 481, 420: 783, 541: 997, 661: 1217, 803: 1501}},
     # PG 91-93: 91 and 92 one scan (PatrologiaGraeca), 93 Toronto copy with PatrologiaGraeca as second scan; anchors after the OCR
     91: {"in_order": True, "drop": [], "cols": {173: 309, 557: 1049, 748: 1419}},   # anchors from the running heads
     92: {"in_order": True, "drop": [], "cols": {54: 51, 265: 349, 391: 601, 512: 833, 557: 913, 627: 1049, 697: 1149, 728: 1187, 902: 1507}},   # anchors from the running heads
@@ -3013,7 +3061,7 @@ def main():
     drop = [p for p in fixes.get("drop", []) if p in order]
     if drop:
         order = [p for p in order if p not in drop]
-        report.append(f"left out (blank or unusable page): {', '.join('p%d' % p for p in drop)}")
+        report.append(f"left out (blank, unusable or repeated page): {', '.join('p%d' % p for p in drop)}")
     for seq in fixes.get("order", []):
         seq = [p for p in seq if p in order]
         if seq:
