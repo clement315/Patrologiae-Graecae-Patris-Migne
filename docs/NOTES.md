@@ -92,3 +92,5 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Same method as PG 97-100 (DCO column tables, repeated leaves found by page images and text, anchors from the running heads). Repeated leaves dropped: 101: 15, 102: 32, 103: 59, 104: 80.
 - In these scans a repeated leaf sometimes stands where a leaf is missing, so after dropping it the columns jump. Columns missing in the scan: PG 102 cols. 147-148 and 155-156, about 2 columns before p. 335 and about 4 before p. 395; PG 103 about 2 columns before p. 161 (pp. 486-487 carry no column numbers); PG 104 cols. 123-126 and 187-190 (Bibliotheca, codd. 250-251), about 4 columns before p. 140 and 2 before p. 203. A second scan of these volumes would be needed to fill them.
 - The Amphilochia (PG 101) and the Bibliotheca (PG 103-104) are split into several files by groups of quaestiones / codices.
+- PG 103: p. 486 (Greek, cod. 223) and p. 498 both come out as cols. 879-880; the column numbers around pp. 486-498 may be off by one page.
+- PG 104: anchor 9: 9 added (pg_works.py 1.64); before it pp. 9-11 were numbered from the front matter.
