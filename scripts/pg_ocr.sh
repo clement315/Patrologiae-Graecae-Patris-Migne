@@ -216,6 +216,14 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        34) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_034/patrologiae_cursus_completus_gr_vol_034.pdf" ;;   # Macarius Aegyptius, Homiliae spirituales
+        39) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_039/patrologiae_cursus_completus_gr_vol_039.pdf" ;;   # Didymus Alexandrinus, De Trinitate and other works
+        40) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_040/patrologiae_cursus_completus_gr_vol_040.pdf" ;;   # Asterius of Amasea
+        41) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_041/patrologiae_cursus_completus_gr_vol_041.pdf" ;;   # Epiphanius I: Panarion (first part)
+        42) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_042/patrologiae_cursus_completus_gr_vol_042.pdf" ;;   # Epiphanius II: Panarion (end), Anacephalaeosis, De fide
+        43) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_043/patrologiae_cursus_completus_gr_vol_043.pdf" ;;   # Epiphanius III: Ancoratus, De mensuris et ponderibus, other works and spuria
+        65) echo "https://archive.org/download/patrologicursus49migngoog/patrologicursus49migngoog.pdf" ;;   # Apophthegmata patrum
+        66) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_066a/patrologiae_cursus_completus_gr_vol_066a.pdf" ;;   # Theodore of Mopsuestia
         1) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20001.pdf" ;;
         2) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_002_clementina/patrologiae_cursus_completus_gr_vol_002_clementina.pdf" ;;
         3) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_003_dionysius_areopagita/patrologiae_cursus_completus_gr_vol_003_dionysius_areopagita.pdf" ;;

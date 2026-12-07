@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.66"
+VERSION = "1.67"
 
 WORKS = {
     1: [
@@ -117,6 +117,38 @@ WORKS = {
         {"slug": "adversus_haereses_iv", "title": "Irenaeus, Adversus haereses, liber IV", "col": 0, "pages": [495, 569], "kind": "sections", "cut": True},
         {"slug": "adversus_haereses_v", "title": "Irenaeus, Adversus haereses, liber V", "col": 0, "pages": [569, 622], "kind": "sections", "cut": True},
         {"slug": "fragmenta", "title": "Irenaeus, Fragmenta (with the Gnostic fragments)", "col": 0, "pages": [622, 670], "kind": "sections", "cut": True},
+    ],
+    34: [
+        # Macarius Aegyptius, Homiliae spirituales; Macarius Alexandrinus; Palladius, Historia Lausiaca and others.  Main scan IA patrologiae_cursus_completus_gr_vol_034; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_34_provisional", "title": "PG 34: Macarius Aegyptius, Homiliae spirituales; Macarius Alexandrinus; Palladius, Historia Lausiaca and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 667], "kind": "sections"},
+    ],
+    39: [
+        # Didymus Alexandrinus, De Trinitate and other works; Amphilochius of Iconium; Nectarius and others.  Main scan IA patrologiae_cursus_completus_gr_vol_039; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_39_provisional", "title": "PG 39: Didymus Alexandrinus, De Trinitate and other works; Amphilochius of Iconium; Nectarius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 941], "kind": "sections"},
+    ],
+    40: [
+        # Asterius of Amasea; Nemesius, De natura hominis; Evagrius Ponticus; Pachomius and other monastic writers.  Main scan IA patrologiae_cursus_completus_gr_vol_040; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_40_provisional", "title": "PG 40: Asterius of Amasea; Nemesius, De natura hominis; Evagrius Ponticus; Pachomius and other monastic writers (provisional, to be split after the OCR)", "col": 0, "pages": [1, 657], "kind": "sections"},
+    ],
+    41: [
+        # Epiphanius I: Panarion (first part).  Main scan IA patrologiae_cursus_completus_gr_vol_041; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_41_provisional", "title": "PG 41: Epiphanius I: Panarion (first part) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 623], "kind": "sections"},
+    ],
+    42: [
+        # Epiphanius II: Panarion (end), Anacephalaeosis, De fide.  Main scan IA patrologiae_cursus_completus_gr_vol_042; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_42_provisional", "title": "PG 42: Epiphanius II: Panarion (end), Anacephalaeosis, De fide (provisional, to be split after the OCR)", "col": 0, "pages": [1, 577], "kind": "sections"},
+    ],
+    43: [
+        # Epiphanius III: Ancoratus, De mensuris et ponderibus, other works and spuria.  Main scan IA patrologiae_cursus_completus_gr_vol_043; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_43_provisional", "title": "PG 43: Epiphanius III: Ancoratus, De mensuris et ponderibus, other works and spuria (provisional, to be split after the OCR)", "col": 0, "pages": [1, 713], "kind": "sections"},
+    ],
+    65: [
+        # Apophthegmata patrum; Marcus Eremita; Proclus, Atticus, Flavian of Constantinople; Severian of Gabala; Theophilus of Alexandria and others.  Main scan IA patrologicursus49migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_65_provisional", "title": "PG 65: Apophthegmata patrum; Marcus Eremita; Proclus, Atticus, Flavian of Constantinople; Severian of Gabala; Theophilus of Alexandria and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 677], "kind": "sections"},
+    ],
+    66: [
+        # Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others.  Main scan IA patrologiae_cursus_completus_gr_vol_066a; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_66_provisional", "title": "PG 66: Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 895], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
