@@ -184,6 +184,8 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        1) printf '%s\n' "klmentospaparms00migngoog" ;;   # PG 1: main scan PatrologiaGraeca Vol. 001; second copy Google/Harvard (S. Clementis I opera omnia, 1857)
+        7) printf '%s\n' "none" ;;          # PG 7: one Google copy of the whole volume (tomus unicus); PatrologiaGraeca has it only in two parts (007-1, 007-2)
         11) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1857_11" ;;
         12) printf '%s\n' "patrologiaecurs11hopfgoog" ;;
         13) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1857_13" ;;
@@ -214,6 +216,13 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        1) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20001.pdf" ;;
+        2) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_002_clementina/patrologiae_cursus_completus_gr_vol_002_clementina.pdf" ;;
+        3) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_003_dionysius_areopagita/patrologiae_cursus_completus_gr_vol_003_dionysius_areopagita.pdf" ;;
+        4) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_004_dionysius_areopagita/patrologiae_cursus_completus_gr_vol_004_dionysius_areopagita.pdf" ;;
+        5) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_005_ignatius_et_al/patrologiae_cursus_completus_gr_vol_005_ignatius_et_al.pdf" ;;
+        6) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_006_justin_et_al_version1/patrologiae_cursus_completus_gr_vol_006_justin_et_al_version1.pdf" ;;
+        7) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_007_irenaeus_tomus_unicus/patrologiae_cursus_completus_gr_vol_007_irenaeus_tomus_unicus.pdf" ;;
         8) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_008_clemens_alexandrinus_1/patrologiae_cursus_completus_gr_vol_008_clemens_alexandrinus_1.pdf" ;;
         9) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_009_clemens_alexandrinus_2/patrologiae_cursus_completus_gr_vol_009_clemens_alexandrinus_2.pdf" ;;
         11) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_011/patrologiae_cursus_completus_gr_vol_011.pdf" ;;

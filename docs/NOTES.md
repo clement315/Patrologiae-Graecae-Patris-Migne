@@ -94,3 +94,11 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The Amphilochia (PG 101) and the Bibliotheca (PG 103-104) are split into several files by groups of quaestiones / codices.
 - PG 103: p. 486 (Greek, cod. 223) and p. 498 both come out as cols. 879-880; the column numbers around pp. 486-498 may be off by one page.
 - PG 104: anchor 9: 9 added (pg_works.py 1.64); before it pp. 9-11 were numbered from the front matter.
+
+## PG 1-7 (pg_works.py 1.66, 2026-12-07)
+- Scans: PG 1 PatrologiaGraeca (main; the Google series has no PG 1) with a Google/Harvard copy of S. Clementis I opera omnia (1857) as second scan; PG 2-6 Google copies (main) with PatrologiaGraeca as second scan, merged word by word; PG 7 Google copy of the whole volume only (PatrologiaGraeca has it only in two parts).
+- Works named and limited by the DCO column tables of PG 1-6 (`E:\PG_OCR\data\dco\`; in these pages a work's title stands before its column number). No DCO table for PG 7: the five books of Adversus haereses limited from the running heads and Massuet's prefaces. Where DCO starts a work earlier than our file (e.g. Barnabas 727 / 735, Hermas 892 / 899), DCO counts Latin monita or Latin-only parts before the Greek.
+- Repeated leaves dropped: PG 1 69 (PatrologiaGraeca scan, blocks as in PG 97-104), PG 2 22, PG 4 2, PG 7 4.
+- Columns missing: PG 2 cols. 779-782 (end of Barnabas) filled from leaves 415-416 of the second scan; PG 2 cols. 1151-1154 (end of the Testaments) missing in both scans; PG 4 cols. 539-542 (Latin notes) missing.
+- Not taken as works: Latin prefaces, dissertations and indexes; the Syriac Epistulae ad virgines and Rufinus' Latin Recognitiones (PG 1). PG 7 has little Greek (about 7,700 lines): Adversus haereses survives mainly in the old Latin version.
+- Column tables of PG 2, 4, 5 each number one column twice in the front matter (cols. 21 / 25, Latin prefaces before the first work); no work is affected.

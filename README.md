@@ -32,14 +32,21 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 82 volumes, split into 1698 works with Migne column numbers, in
+Greek text of 89 volumes, split into 1755 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 82 Bänden, gegliedert in 1698 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 89 Bänden, gegliedert in 1755 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
 |---|---|---|---|---|---|
+| [PG 1](texts/PG001) | Clement of Rome I: Epistulae I–II ad Corinthios; Constitutiones apostolicae (main scan only; repeated leaves dropped; the Syriac Epistulae ad virgines and Rufinus' Latin Recognitiones not included) | 5 | 743 | 14,792 | 0.9304 |
+| [PG 2](texts/PG002) | Clementina: Homiliae I–XX, Epitome; Liturgy and Martyrdom of Clement; Epistle of Barnabas; Hermas, Pastor (Greek); Testaments of the Twelve Patriarchs; Epistle to Diognetus; Letter of the presbyters of Achaia on the martyrdom of Andrew (two scans; two leaves taken from the second scan, cols. 1151–1154 missing in both) | 9 | 509 | 21,250 | 0.9762 |
+| [PG 3](texts/PG003) | Pseudo-Dionysius the Areopagite: De caelesti hierarchia, De ecclesiastica hierarchia, De divinis nominibus, De mystica theologia, Epistolae (two scans) | 5 | 480 | 21,453 | 0.9835 |
+| [PG 4](texts/PG004) | Maximus the Confessor, Scholia on Pseudo-Dionysius; George Pachymeres, Paraphrase of the Epistles; Vitae Dionysii (two scans) | 7 | 341 | 17,139 | 0.9775 |
+| [PG 5](texts/PG005) | Ignatius of Antioch: genuine, interpolated and spurious letters, Martyrium Ignatii; Polycarp, Ad Philippenses; Martyrium Polycarpi; Melito; second-century fragments (Papias, Hegesippus and others); Letter of the Churches of Vienne and Lyon (two scans) | 9 | 433 | 9,703 | 0.9431 |
+| [PG 6](texts/PG006) | Justin Martyr: Cohortatio, De monarchia, Apologiae I–II, Dialogus cum Tryphone; Tatian; Athenagoras; Theophilus, Ad Autolycum; Hermias; Pseudo-Justin; fragments (two scans) | 16 | 781 | 31,674 | 0.9759 |
+| [PG 7](texts/PG007) | Irenaeus, Adversus haereses I–V (the Greek parts; the work survives mostly in Latin) and Greek fragments (main scan only) | 6 | 1,023 | 7,745 | 0.9632 |
 | [PG 8](texts/PG008) | Clement of Alexandria I: Protrepticus, Paedagogus, Stromata I–IV | 3 | 667 | 23,156 | 0.9888 |
 | [PG 9](texts/PG009) | Clement of Alexandria II: Stromata V–VIII, Quis dives salvetur, Excerpta ex Theodoto, Eclogae propheticae, fragments | 5 | 379 | 14,334 | 0.9861 |
 | [PG 11](texts/PG011) | Origen I: On First Principles (Greek excerpts), On Prayer, Exhortation to Martyrdom, Against Celsus, other works | 7 | 786 | 33,597 | 0.9854 |
@@ -128,7 +135,7 @@ Greek text of 82 volumes, split into 1698 works with Migne column numbers, in
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 20, 21, 22, 78–93 and 97–104, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 20, 21, 22, 78–93 and 97–104, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -141,7 +148,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 20, 21, 22, 78–93 und 97–104 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93 und 97–104 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

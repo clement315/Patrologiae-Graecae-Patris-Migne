@@ -37,9 +37,87 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.64"
+VERSION = "1.66"
 
 WORKS = {
+    1: [
+        # PG 1: Clement of Rome, Apostolic Constitutions (from Migne's column table and the running heads; the Latin prolegomena, the Syriac Epistolae ad virgines in Latin, the Latin Decretals and Rufinus' Latin Recognitiones not included)
+        {"slug": "clemens_epistula_i_ad_corinthios", "title": "Clemens Romanus, Epistula I ad Corinthios", "col": 0, "pages": [104, 169], "kind": "sections"},
+        {"slug": "clemens_epistula_ii_ad_corinthios", "title": "Clemens Romanus (attributed), Epistula II ad Corinthios", "col": 0, "pages": [169, 179], "kind": "sections", "cut": True},
+        {"slug": "constitutiones_apostolicae_i_ii", "title": "Constitutiones apostolicae, libri I-II", "col": 0, "pages": [291, 391], "kind": "sections"},
+        {"slug": "constitutiones_apostolicae_iii_v", "title": "Constitutiones apostolicae, libri III-V", "col": 0, "pages": [391, 477], "kind": "sections", "cut": True},
+        {"slug": "constitutiones_apostolicae_vi_viii", "title": "Constitutiones apostolicae, libri VI-VIII (with the Canones apostolorum)", "col": 0, "pages": [477, 647], "kind": "sections", "cut": True},
+    ],
+    2: [
+        # PG 2: Clementina, Barnabas, Hermas, Testaments of the Twelve Patriarchs, Epistle to Diognetus (from Migne's column table and the running heads; Latin prefaces, the Latin decretals of Anacletus and the indices not included)
+        {"slug": "clementina_homiliae_i_x", "title": "Clementina: Epistolae Petri et Clementis ad Jacobum; Homiliae I-X", "col": 0, "pages": [18, 153], "kind": "sections"},
+        {"slug": "clementina_homiliae_xi_xx", "title": "Clementina: Homiliae XI-XX", "col": 0, "pages": [153, 250], "kind": "sections", "cut": True},
+        {"slug": "clementina_epitome", "title": "Clementis epitome de gestis S. Petri", "col": 0, "pages": [250, 319], "kind": "sections", "cut": True},
+        {"slug": "liturgia_et_martyrium_clementis", "title": "Liturgia S. Clementis; Martyrium S. Clementis; Ephraem Chersonensis, De miraculo S. Clementis", "col": 0, "pages": [319, 341], "kind": "sections", "cut": True},
+        {"slug": "barnabae_epistola", "title": "Epistola catholica S. Barnabae", "col": 0, "pages": [383, 411], "kind": "sections"},
+        {"slug": "hermae_pastor", "title": "Hermas, Pastor (with the Appendix)", "col": 0, "pages": [467, 534], "kind": "sections"},
+        {"slug": "testamenta_xii_patriarcharum", "title": "Testamenta duodecim patriarcharum", "col": 0, "pages": [534, 598], "kind": "sections", "cut": True},
+        {"slug": "epistola_ad_diognetum", "title": "Epistola ad Diognetum", "col": 0, "pages": [605, 615], "kind": "sections"},
+        {"slug": "epistola_de_martyrio_andreae", "title": "Presbyteri et diaconi Achaiae, Epistola de martyrio S. Andreae", "col": 0, "pages": [615, 646], "kind": "sections", "cut": True},
+    ],
+    3: [
+        # PG 3: Dionysius the Areopagite I (from Migne's column table and the running heads; Latin prolegomena, Corderius' Onomasticon and the indices not included)
+        {"slug": "de_caelesti_hierarchia", "title": "Dionysius Areopagita, De caelesti hierarchia", "col": 0, "pages": [65, 192], "kind": "sections"},
+        {"slug": "de_ecclesiastica_hierarchia", "title": "Dionysius Areopagita, De ecclesiastica hierarchia", "col": 0, "pages": [192, 300], "kind": "sections", "cut": True},
+        {"slug": "de_divinis_nominibus", "title": "Dionysius Areopagita, De divinis nominibus", "col": 0, "pages": [300, 506], "kind": "sections", "cut": True},
+        {"slug": "de_mystica_theologia", "title": "Dionysius Areopagita, De mystica theologia", "col": 0, "pages": [506, 540], "kind": "sections", "cut": True},
+        {"slug": "epistolae", "title": "Dionysius Areopagita, Epistolae X", "col": 0, "pages": [540, 570], "kind": "sections", "cut": True},
+    ],
+    4: [
+        # PG 4: Dionysius the Areopagite II: scholia of Maximus (and John of Scythopolis), paraphrase of Pachymeres, Vitae Dionysii (from Migne's column table and the running heads; Lansel's notes and the indices not included)
+        {"slug": "scholia_in_caelestem_hierarchiam", "title": "Maximus Confessor, Scholia in De caelesti hierarchia", "col": 0, "pages": [12, 63], "kind": "sections"},
+        {"slug": "scholia_in_ecclesiasticam_hierarchiam", "title": "Maximus Confessor, Scholia in De ecclesiastica hierarchia", "col": 0, "pages": [63, 98], "kind": "sections", "cut": True},
+        {"slug": "scholia_in_divina_nomina", "title": "Maximus Confessor, Scholia in De divinis nominibus", "col": 0, "pages": [98, 213], "kind": "sections", "cut": True},
+        {"slug": "scholia_in_mysticam_theologiam", "title": "Maximus Confessor, Scholia in De mystica theologia", "col": 0, "pages": [213, 222], "kind": "sections", "cut": True},
+        {"slug": "pachymeres_paraphrasis_in_epistolas", "title": "Georgius Pachymeres, Paraphrasis in Epistolas S. Dionysii", "col": 0, "pages": [222, 260], "kind": "sections", "cut": True},
+        {"slug": "scholia_in_epistolas", "title": "Maximus Confessor, Scholia in Epistolas S. Dionysii", "col": 0, "pages": [269, 294], "kind": "sections"},
+        {"slug": "vitae_dionysii", "title": "Scriptores varii, Vitae et encomia S. Dionysii Areopagitae", "col": 0, "pages": [294, 554], "kind": "sections", "cut": True},
+    ],
+    5: [
+        # PG 5: Ignatius, Polycarp, Melito and other writers of the second century (from Migne's column table and the running heads; the Latin dissertations, the Latin decretals of the popes and the indices not included)
+        {"slug": "ignatius_epistolae_genuinae", "title": "Ignatius Antiochenus, Epistolae genuinae", "col": 0, "pages": [320, 372], "kind": "sections"},
+        {"slug": "ignatius_epistolae_interpolatae", "title": "Ignatius Antiochenus, Epistolae interpolatae", "col": 0, "pages": [372, 444], "kind": "sections", "cut": True},
+        {"slug": "ignatius_epistolae_suppositiciae", "title": "Ignatius Antiochenus (attributed), Epistolae supposititiae", "col": 0, "pages": [444, 492], "kind": "sections", "cut": True},
+        {"slug": "martyrium_ignatii", "title": "Martyrium S. Ignatii", "col": 0, "pages": [497, 510], "kind": "sections"},
+        {"slug": "polycarpus_ad_philippenses", "title": "Polycarpus Smyrnaeus, Epistola ad Philippenses; Fragmenta", "col": 0, "pages": [510, 522], "kind": "sections", "cut": True},
+        {"slug": "martyrium_polycarpi", "title": "Ecclesiae Smyrnensis epistola de martyrio S. Polycarpi", "col": 0, "pages": [522, 530], "kind": "sections", "cut": True},
+        {"slug": "melito_fragmenta", "title": "Melito Sardensis, Fragmenta", "col": 0, "pages": [580, 632], "kind": "sections"},
+        {"slug": "fragmenta_saeculi_ii", "title": "Fragmenta of the second century: Papias, Quadratus, Aristo, Claudius Apollinaris, Hegesippus, Pantaenus, Rhodon, Maximus, Polycrates, Acta Timothei, Theophilus of Caesarea, Serapion, Apollonius, anonymi", "col": 0, "pages": [632, 708], "kind": "sections", "cut": True},
+        {"slug": "epistola_viennensium_et_lugdunensium", "title": "Epistola ecclesiarum Viennensis et Lugdunensis de martyrio S. Pothini et sociorum", "col": 0, "pages": [708, 734], "kind": "sections", "cut": True},
+    ],
+    6: [
+        # PG 6: Justin Martyr, Tatian, Athenagoras, Theophilus of Antioch, Hermias and works attributed to Justin (from Migne's column table and the running heads; Maran's Latin prefaces and the indices not included)
+        {"slug": "justinus_cohortatio_ad_graecos", "title": "Justinus (attributed), Cohortatio ad Graecos", "col": 0, "pages": [128, 163], "kind": "sections"},
+        {"slug": "justinus_de_monarchia", "title": "Justinus (attributed), De monarchia", "col": 0, "pages": [163, 171], "kind": "sections", "cut": True},
+        {"slug": "justinus_apologia_prima", "title": "Justinus Martyr, Apologia prima pro Christianis", "col": 0, "pages": [171, 228], "kind": "sections", "cut": True},
+        {"slug": "justinus_apologia_secunda", "title": "Justinus Martyr, Apologia secunda", "col": 0, "pages": [228, 243], "kind": "sections", "cut": True},
+        {"slug": "justinus_dialogus_cum_tryphone", "title": "Justinus Martyr, Dialogus cum Tryphone Judaeo", "col": 0, "pages": [243, 409], "kind": "sections", "cut": True},
+        {"slug": "tatianus_oratio_ad_graecos", "title": "Tatianus, Oratio adversus Graecos", "col": 0, "pages": [409, 452], "kind": "sections", "cut": True},
+        {"slug": "athenagoras_legatio", "title": "Athenagoras, Legatio pro Christianis", "col": 0, "pages": [452, 494], "kind": "sections", "cut": True},
+        {"slug": "athenagoras_de_resurrectione", "title": "Athenagoras, De resurrectione mortuorum", "col": 0, "pages": [494, 519], "kind": "sections", "cut": True},
+        {"slug": "theophilus_ad_autolycum", "title": "Theophilus Antiochenus, Ad Autolycum libri III", "col": 0, "pages": [519, 595], "kind": "sections", "cut": True},
+        {"slug": "hermias_irrisio", "title": "Hermias, Irrisio gentilium philosophorum", "col": 0, "pages": [595, 598], "kind": "sections", "cut": True},
+        {"slug": "ps_justinus_epistola_ad_zenam", "title": "Pseudo-Justinus, Epistola ad Zenam et Serenum", "col": 0, "pages": [599, 609], "kind": "sections"},
+        {"slug": "ps_justinus_expositio_rectae_confessionis", "title": "Pseudo-Justinus, Expositio rectae confessionis", "col": 0, "pages": [609, 628], "kind": "sections", "cut": True},
+        {"slug": "ps_justinus_quaestiones_ad_orthodoxos", "title": "Pseudo-Justinus, Quaestiones et responsiones ad orthodoxos", "col": 0, "pages": [628, 708], "kind": "sections", "cut": True},
+        {"slug": "ps_justinus_quaestiones_christianae_et_gentiles", "title": "Pseudo-Justinus, Quaestiones Christianae ad gentiles; Quaestiones gentiles ad Christianos; Christianae responsiones", "col": 0, "pages": [708, 752], "kind": "sections", "cut": True},
+        {"slug": "ps_justinus_confutatio_aristotelis", "title": "Pseudo-Justinus, Confutatio dogmatum quorumdam Aristotelis", "col": 0, "pages": [752, 793], "kind": "sections", "cut": True},
+        {"slug": "fragmenta", "title": "Justinus, Fragmenta (De resurrectione and others); Fragmenta Tatiani et Theophili", "col": 0, "pages": [793, 810], "kind": "sections", "cut": True},
+    ],
+    7: [
+        # PG 7: Irenaeus (works from the running heads; PG 7 has no DCO column table; Massuet's Latin dissertations, Feuardent's and others' notes and the indices not included). Adversus haereses survives mostly in the old Latin version: the Greek here is what Migne prints of the Greek fragments
+        {"slug": "adversus_haereses_i", "title": "Irenaeus, Adversus haereses, liber I", "col": 0, "pages": [224, 363], "kind": "sections"},
+        {"slug": "adversus_haereses_ii", "title": "Irenaeus, Adversus haereses, liber II", "col": 0, "pages": [363, 430], "kind": "sections", "cut": True},
+        {"slug": "adversus_haereses_iii", "title": "Irenaeus, Adversus haereses, liber III", "col": 0, "pages": [430, 495], "kind": "sections", "cut": True},
+        {"slug": "adversus_haereses_iv", "title": "Irenaeus, Adversus haereses, liber IV", "col": 0, "pages": [495, 569], "kind": "sections", "cut": True},
+        {"slug": "adversus_haereses_v", "title": "Irenaeus, Adversus haereses, liber V", "col": 0, "pages": [569, 622], "kind": "sections", "cut": True},
+        {"slug": "fragmenta", "title": "Irenaeus, Fragmenta (with the Gnostic fragments)", "col": 0, "pages": [622, 670], "kind": "sections", "cut": True},
+    ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
         {"slug": "amphilochia_q1_36", "title": "Photius, Amphilochia, quaestiones I-XXXVI", "col": 0, "pages": [45, 154], "kind": "sections"},
@@ -2155,6 +2233,14 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
+    1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
+    2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)
+    3: {"in_order": True, "drop": [], "cols": {14: 13, 135: 255, 262: 509, 410: 805, 532: 1049}},
+    4: {"in_order": True, "drop": [275, 276], "cols": {14: 17, 150: 289, 274: 537, 277: 543, 404: 797, 528: 1045}},   # cols 539-542 missing (p275-276 are second copies of p264-265)
+    5: {"in_order": True, "drop": [], "cols": {15: 15, 190: 365, 312: 609, 437: 859, 557: 1099, 710: 1405}},
+    6: {"in_order": True, "drop": [], "cols": {8: 1, 158: 301, 281: 547, 407: 799, 528: 1041, 648: 1281, 788: 1561, 909: 1803}},
+    7: {"in_order": True, "drop": [337, 338, 931, 932], "cols": {15: 15, 207: 399, 332: 649, 455: 891, 590: 1161, 714: 1409, 856: 1693, 976: 1929}},
     # PG 101-104: one scan each (PatrologiaGraeca); repeated leaves and blocks dropped as for PG 97-100.  Where a
     # repeated leaf stands in the place of a missing one the anchors jump (columns missing in the scan, see NOTES).
     101: {"in_order": True, "drop": [298, 299, 352, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573], "cols": {25: 5, 152: 259, 272: 499, 401: 749, 522: 991, 642: 1207}},
