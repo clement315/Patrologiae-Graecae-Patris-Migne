@@ -46,7 +46,9 @@ Configuration lives in three places: `pg_ocr.sh` (`default_url`, `alt_item`), `p
 Scans: Google copies `patrologiae_cursus_completus_gr_vol_0NN` exist only up to PG 99; later
 volumes: IA advancedsearch `title:(patrologiae) AND volume:N`, verify `TOMUS …` in the item's
 `_djvu.txt`. Second scan: IA item `PatrologiaGraeca` ("Patrologia Graeca Vol. 0NN"; PG 41, 43,
-44, 46–50 under two-digit names; no Vol. 107). archive.org is **not** reachable from cloud
+44, 46–50 under two-digit names; no Vol. 107, no Vol. 117). For PG 111–120 the microfilm copies
+`bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1863_111` / `_1864_112`…`_1864_120` (Greek series, 1863–64; the `_1852_` items are Series latina) are
+PG too; their IA OCR has no Greek. archive.org is **not** reachable from cloud
 shells; use a browser.
 
 ## 4. Status (2026-12-13)
@@ -56,7 +58,8 @@ shells; use a browser.
 | Uploaded to `texts/` (89 volumes, 1,755 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts) |
 | OCR done, works split pending (provisional one-file tables) | 34, 41, 42, 43, 65, 105, 106, 107, 108, 109, 110 |
 | OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
-| Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24, 111–161 |
+| Scripts ready, OCR to run (`batch_111_120.sh`, pg_works 1.69) | 111–120 |
+| Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24, 121–161 |
 
 Known problems to settle in the works split:
 - PG 41: provisional columns ~+37 too high before p. 473 (IA head p. 473 = col. 907); Google heads read badly → anchors needed.

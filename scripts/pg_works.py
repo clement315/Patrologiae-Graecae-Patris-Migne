@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.68"
+VERSION = "1.69"
 
 WORKS = {
     1: [
@@ -173,6 +173,46 @@ WORKS = {
     110: [
         # Georgius Monachus (Hamartolus), Chronicon.  Main scan IA patrologiaecurs144migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
         {"slug": "opera_vol_110_provisional", "title": "PG 110: Georgius Monachus (Hamartolus), Chronicon (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
+    ],
+    111: [
+        # Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others.  Main scan IA Patrologia Graeca Vol. 111; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_111_provisional", "title": "PG 111: Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 617], "kind": "sections"},
+    ],
+    112: [
+        # Constantine VII Porphyrogenitus I: De cerimoniis.  Main scan IA patrologiaecurs82migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_112_provisional", "title": "PG 112: Constantine VII Porphyrogenitus I: De cerimoniis (provisional, to be split after the OCR)", "col": 0, "pages": [1, 753], "kind": "sections"},
+    ],
+    113: [
+        # Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others.  Main scan IA Patrologia Graeca Vol. 113; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_113_provisional", "title": "PG 113: Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 677], "kind": "sections"},
+    ],
+    114: [
+        # Symeon Metaphrastes I.  Main scan IA patrologiaecurs125migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_114_provisional", "title": "PG 114: Symeon Metaphrastes I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 771], "kind": "sections"},
+    ],
+    115: [
+        # Symeon Metaphrastes II.  Main scan IA patrologiaecurs49migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_115_provisional", "title": "PG 115: Symeon Metaphrastes II (provisional, to be split after the OCR)", "col": 0, "pages": [1, 709], "kind": "sections"},
+    ],
+    116: [
+        # Symeon Metaphrastes III.  Main scan IA patrologicursus06migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_116_provisional", "title": "PG 116: Symeon Metaphrastes III (provisional, to be split after the OCR)", "col": 0, "pages": [1, 718], "kind": "sections"},
+    ],
+    117: [
+        # Menologium Basilii, Leo Diaconus, Nicephorus Phocas, Ignatius diaconus, Suidas (index) and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_117 (microfilm); Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_117_provisional", "title": "PG 117: Menologium Basilii, Leo Diaconus, Nicephorus Phocas, Ignatius diaconus, Suidas (index) and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 751], "kind": "sections"},
+    ],
+    118: [
+        # Oecumenius I.  Main scan IA patrologiaecurs14migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_118_provisional", "title": "PG 118: Oecumenius I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 682], "kind": "sections"},
+    ],
+    119: [
+        # Oecumenius II; synodal decrees of the patriarchs of Constantinople.  Main scan IA patrologiaecurs50hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_119_provisional", "title": "PG 119: Oecumenius II; synodal decrees of the patriarchs of Constantinople (provisional, to be split after the OCR)", "col": 0, "pages": [1, 697], "kind": "sections"},
+    ],
+    120: [
+        # Vita Nili iunioris, Symeon the New Theologian, Michael Cerularius and others.  Main scan IA patrologicursus17migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_120_provisional", "title": "PG 120: Vita Nili iunioris, Symeon the New Theologian, Michael Cerularius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 660], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)

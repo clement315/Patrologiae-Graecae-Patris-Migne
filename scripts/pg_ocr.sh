@@ -184,6 +184,9 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        111) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1863_111" ;;   # PG 111: main scan PatrologiaGraeca Vol. 111 (no Google copy found); second copy the microfilm scan
+        113) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_113" ;;   # PG 113: main scan PatrologiaGraeca Vol. 113 (no Google copy found); second copy the microfilm scan
+        117) printf '%s\n' "none" ;;          # PG 117: main scan the microfilm copy; PatrologiaGraeca has no Vol. 117 and no Google copy was found
         105) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 105 is the main scan; no Google copy with Greek OCR found
         107) printf '%s\n' "none" ;;          # PatrologiaGraeca has no Vol. 107; the other Google copy (patrologiaecurs21migngoog) has no page images (PDF only)
         1) printf '%s\n' "klmentospaparms00migngoog" ;;   # PG 1: main scan PatrologiaGraeca Vol. 001; second copy Google/Harvard (S. Clementis I opera omnia, 1857)
@@ -218,6 +221,16 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        111) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20111.pdf" ;;   # Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others
+        112) echo "https://archive.org/download/patrologiaecurs82migngoog/patrologiaecurs82migngoog.pdf" ;;   # Constantine VII Porphyrogenitus I: De cerimoniis
+        113) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20113.pdf" ;;   # Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others
+        114) echo "https://archive.org/download/patrologiaecurs125migngoog/patrologiaecurs125migngoog.pdf" ;;   # Symeon Metaphrastes I
+        115) echo "https://archive.org/download/patrologiaecurs49migngoog/patrologiaecurs49migngoog.pdf" ;;   # Symeon Metaphrastes II
+        116) echo "https://archive.org/download/patrologicursus06migngoog/patrologicursus06migngoog.pdf" ;;   # Symeon Metaphrastes III
+        117) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_117/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_117.pdf" ;;   # Menologium Basilii, Leo Diaconus, Suidas (index) and others; microfilm copy
+        118) echo "https://archive.org/download/patrologiaecurs14migngoog/patrologiaecurs14migngoog.pdf" ;;   # Oecumenius I
+        119) echo "https://archive.org/download/patrologiaecurs50hopfgoog/patrologiaecurs50hopfgoog.pdf" ;;   # Oecumenius II; synodal decrees of the patriarchs of Constantinople
+        120) echo "https://archive.org/download/patrologicursus17migngoog/patrologicursus17migngoog.pdf" ;;   # Vita Nili iunioris, Symeon the New Theologian, Michael Cerularius and others
         105) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20105.pdf" ;;   # Nicetas David Paphlago
         106) echo "https://archive.org/download/patrologicursus24migngoog/patrologicursus24migngoog.pdf" ;;   # Josephus Christianus
         107) echo "https://archive.org/download/patrologicursus16migngoog/patrologicursus16migngoog.pdf" ;;   # Leo VI the Wise

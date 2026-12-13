@@ -102,3 +102,10 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Columns missing: PG 2 cols. 779-782 (end of Barnabas) filled from leaves 415-416 of the second scan; PG 2 cols. 1151-1154 (end of the Testaments) missing in both scans; PG 4 cols. 539-542 (Latin notes) missing.
 - Not taken as works: Latin prefaces, dissertations and indexes; the Syriac Epistulae ad virgines and Rufinus' Latin Recognitiones (PG 1). PG 7 has little Greek (about 7,700 lines): Adversus haereses survives mainly in the old Latin version.
 - Column tables of PG 2, 4, 5 each number one column twice in the front matter (cols. 21 / 25, Latin prefaces before the first work); no work is affected.
+
+## PG 111-120: scans (pg_works.py 1.69, 2026-12-14)
+- Google copies checked by the TOMUS line of their `_djvu.txt` (Google `volume` metadata is unreliable; Series latina copies with the same numbers excluded).
+- Main scans: 111 PatrologiaGraeca Vol. 111; 112 patrologiaecurs82migngoog; 113 PatrologiaGraeca Vol. 113; 114 patrologiaecurs125migngoog; 115 patrologiaecurs49migngoog; 116 patrologicursus06migngoog; 117 microfilm copy `bim_..._1864_117` (PatrologiaGraeca has no Vol. 117; no Google copy found); 118 patrologiaecurs14migngoog; 119 patrologiaecurs50hopfgoog; 120 patrologicursus17migngoog.
+- Second scans: PatrologiaGraeca for 112, 114-116, 118-120; microfilm copies `bim_..._1863_111` and `bim_..._1864_113` for 111 and 113 (as for PG 11, 13, 14, 17); none for 117.
+- Spare Google copies: 112 patrologicursus61migngoog, 114 patrologicursus00migngoog, 115 patrologicursus09migngoog, 118 patrologicursus21migngoog, 119 patrologicursus33migngoog and patrologiaecurs106migngoog.
+- Works tables provisional (one file per volume) until the split from the DCO column tables (`docs/dco/`).
