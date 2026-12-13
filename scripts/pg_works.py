@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.67"
+VERSION = "1.68"
 
 WORKS = {
     1: [
@@ -149,6 +149,30 @@ WORKS = {
     66: [
         # Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others.  Main scan IA patrologiae_cursus_completus_gr_vol_066a; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
         {"slug": "opera_vol_66_provisional", "title": "PG 66: Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 895], "kind": "sections"},
+    ],
+    105: [
+        # Nicetas David Paphlago, Nicetas Byzantius and others.  Main scan IA Patrologia Graeca Vol. 105; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_105_provisional", "title": "PG 105: Nicetas David Paphlago, Nicetas Byzantius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 715], "kind": "sections"},
+    ],
+    106: [
+        # Josephus Christianus, Andreas of Caesarea, Arethas, John Geometres, Cosmas Vestitor and others.  Main scan IA patrologicursus24migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_106_provisional", "title": "PG 106: Josephus Christianus, Andreas of Caesarea, Arethas, John Geometres, Cosmas Vestitor and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 741], "kind": "sections"},
+    ],
+    107: [
+        # Leo VI the Wise.  Main scan IA patrologicursus16migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_107_provisional", "title": "PG 107: Leo VI the Wise (provisional, to be split after the OCR)", "col": 0, "pages": [1, 621], "kind": "sections"},
+    ],
+    108: [
+        # Theophanes, Leo Grammaticus, an anonymous chronicler, Anastasius Bibliothecarius.  Main scan IA patrologiaecurs79migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_108_provisional", "title": "PG 108: Theophanes, Leo Grammaticus, an anonymous chronicler, Anastasius Bibliothecarius (provisional, to be split after the OCR)", "col": 0, "pages": [1, 763], "kind": "sections"},
+    ],
+    109: [
+        # Scriptores post Theophanem (Theophanes continuatus and others).  Main scan IA patrologiaecurs118migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_109_provisional", "title": "PG 109: Scriptores post Theophanem (Theophanes continuatus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 606], "kind": "sections"},
+    ],
+    110: [
+        # Georgius Monachus (Hamartolus), Chronicon.  Main scan IA patrologiaecurs144migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_110_provisional", "title": "PG 110: Georgius Monachus (Hamartolus), Chronicon (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)

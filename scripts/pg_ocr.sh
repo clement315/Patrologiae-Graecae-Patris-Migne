@@ -184,6 +184,8 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        105) printf '%s\n' "none" ;;          # PatrologiaGraeca Vol. 105 is the main scan; no Google copy with Greek OCR found
+        107) printf '%s\n' "none" ;;          # PatrologiaGraeca has no Vol. 107; the other Google copy (patrologiaecurs21migngoog) has no page images (PDF only)
         1) printf '%s\n' "klmentospaparms00migngoog" ;;   # PG 1: main scan PatrologiaGraeca Vol. 001; second copy Google/Harvard (S. Clementis I opera omnia, 1857)
         7) printf '%s\n' "none" ;;          # PG 7: one Google copy of the whole volume (tomus unicus); PatrologiaGraeca has it only in two parts (007-1, 007-2)
         11) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1857_11" ;;
@@ -216,6 +218,12 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        105) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20105.pdf" ;;   # Nicetas David Paphlago
+        106) echo "https://archive.org/download/patrologicursus24migngoog/patrologicursus24migngoog.pdf" ;;   # Josephus Christianus
+        107) echo "https://archive.org/download/patrologicursus16migngoog/patrologicursus16migngoog.pdf" ;;   # Leo VI the Wise
+        108) echo "https://archive.org/download/patrologiaecurs79migngoog/patrologiaecurs79migngoog.pdf" ;;   # Theophanes
+        109) echo "https://archive.org/download/patrologiaecurs118migngoog/patrologiaecurs118migngoog.pdf" ;;   # Scriptores post Theophanem (Theophanes continuatus and others)
+        110) echo "https://archive.org/download/patrologiaecurs144migngoog/patrologiaecurs144migngoog.pdf" ;;   # Georgius Monachus (Hamartolus)
         34) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_034/patrologiae_cursus_completus_gr_vol_034.pdf" ;;   # Macarius Aegyptius, Homiliae spirituales
         39) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_039/patrologiae_cursus_completus_gr_vol_039.pdf" ;;   # Didymus Alexandrinus, De Trinitate and other works
         40) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_040/patrologiae_cursus_completus_gr_vol_040.pdf" ;;   # Asterius of Amasea
