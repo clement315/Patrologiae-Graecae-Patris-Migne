@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.70"
+VERSION = "1.71"
 
 WORKS = {
     1: [
@@ -458,6 +458,46 @@ WORKS = {
         {"slug": "mauropus_epigrammata", "title": "Joannes Mauropus (Euchaitensis), Epigrammata quinque", "col": 0, "pages": [608, 609], "kind": "sections"},   # cols 1199-1201
         {"slug": "xiphilinus_orationes", "title": "Joannes Xiphilinus patriarcha, Orationes VII", "col": 0, "pages": [609, 653], "kind": "sections", "cut": True},   # cols 1202-1290
         {"slug": "joannes_diaconus_de_oeconomia", "title": "Joannes diaconus Constantinopolitanus, De Dei circa hominem oeconomia", "col": 0, "pages": [655, 656], "kind": "sections"},   # cols 1294-1296
+    ],
+    121: [
+        # Georgius Cedrenus I: Compendium historiarum.  Main scan IA patrologiaecurs15migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_121_provisional", "title": "PG 121: Georgius Cedrenus I: Compendium historiarum (provisional, to be split after the OCR)", "col": 0, "pages": [1, 621], "kind": "sections"},
+    ],
+    122: [
+        # Georgius Cedrenus II, John Scylitzes, Michael Psellus.  Main scan IA patrologiaecurs55migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_122_provisional", "title": "PG 122: Georgius Cedrenus II, John Scylitzes, Michael Psellus (provisional, to be split after the OCR)", "col": 0, "pages": [1, 741], "kind": "sections"},
+    ],
+    123: [
+        # Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem.  Main scan IA patrologiaecurs13hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_123_provisional", "title": "PG 123: Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem (provisional, to be split after the OCR)", "col": 0, "pages": [1, 726], "kind": "sections"},
+    ],
+    124: [
+        # Theophylact of Ohrid II: in Joannem (end), in Acta, Epistulas Pauli.  Main scan IA patrologiaecurs49hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_124_provisional", "title": "PG 124: Theophylact of Ohrid II: in Joannem (end), in Acta, Epistulas Pauli (provisional, to be split after the OCR)", "col": 0, "pages": [1, 731], "kind": "sections"},
+    ],
+    125: [
+        # Theophylact of Ohrid III: in Acta, Epistulas Pauli and catholicas.  Main scan IA patrologiaecurs120migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_125_provisional", "title": "PG 125: Theophylact of Ohrid III: in Acta, Epistulas Pauli and catholicas (provisional, to be split after the OCR)", "col": 0, "pages": [1, 689], "kind": "sections"},
+    ],
+    126: [
+        # Theophylact of Ohrid IV: in Judam, prophetas minores, Institutio regia, Epistolae.  Main scan IA patrologiaecurs56hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_126_provisional", "title": "PG 126: Theophylact of Ohrid IV: in Judam, prophetas minores, Institutio regia, Epistolae (provisional, to be split after the OCR)", "col": 0, "pages": [1, 667], "kind": "sections"},
+    ],
+    127: [
+        # Nicephorus Bryennius, Constantine Manasses, Philippus Solitarius, Alexius I Comnenus and others.  Main scan IA patrologiaecurs146migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_127_provisional", "title": "PG 127: Nicephorus Bryennius, Constantine Manasses, Philippus Solitarius, Alexius I Comnenus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 781], "kind": "sections"},
+    ],
+    128: [
+        # Euthymius Zigabenus I: Commentarius in Psalterium.  Main scan IA patrologiaecurs261unkngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_128_provisional", "title": "PG 128: Euthymius Zigabenus I: Commentarius in Psalterium (provisional, to be split after the OCR)", "col": 0, "pages": [1, 702], "kind": "sections"},
+    ],
+    129: [
+        # Euthymius Zigabenus II: Commentarius in quatuor Evangelia.  Main scan IA patrologiaecurs31migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_129_provisional", "title": "PG 129: Euthymius Zigabenus II: Commentarius in quatuor Evangelia (provisional, to be split after the OCR)", "col": 0, "pages": [1, 761], "kind": "sections"},
+    ],
+    130: [
+        # Euthymius Zigabenus III: Panoplia dogmatica.  Main scan IA patrologicursus113migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_130_provisional", "title": "PG 130: Euthymius Zigabenus III: Panoplia dogmatica (provisional, to be split after the OCR)", "col": 0, "pages": [1, 729], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)

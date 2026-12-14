@@ -184,6 +184,7 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        127) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_127" ;;   # PG 127: PatrologiaGraeca has no Vol. 127; second copy the microfilm scan
         111) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1863_111" ;;   # PG 111: main scan PatrologiaGraeca Vol. 111 (no Google copy found); second copy the microfilm scan
         113) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_113" ;;   # PG 113: main scan PatrologiaGraeca Vol. 113 (no Google copy found); second copy the microfilm scan
         117) printf '%s\n' "none" ;;          # PG 117: main scan the microfilm copy; PatrologiaGraeca has no Vol. 117 and no Google copy was found
@@ -221,6 +222,16 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        121) echo "https://archive.org/download/patrologiaecurs15migngoog/patrologiaecurs15migngoog.pdf" ;;   # Georgius Cedrenus I: Compendium historiarum
+        122) echo "https://archive.org/download/patrologiaecurs55migngoog/patrologiaecurs55migngoog.pdf" ;;   # Georgius Cedrenus II, John Scylitzes, Michael Psellus
+        123) echo "https://archive.org/download/patrologiaecurs13hopfgoog/patrologiaecurs13hopfgoog.pdf" ;;   # Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem
+        124) echo "https://archive.org/download/patrologiaecurs49hopfgoog/patrologiaecurs49hopfgoog.pdf" ;;   # Theophylact of Ohrid II: in Joannem (end), in Acta, Epistulas Pauli
+        125) echo "https://archive.org/download/patrologiaecurs120migngoog/patrologiaecurs120migngoog.pdf" ;;   # Theophylact of Ohrid III: in Acta, Epistulas Pauli and catholicas
+        126) echo "https://archive.org/download/patrologiaecurs56hopfgoog/patrologiaecurs56hopfgoog.pdf" ;;   # Theophylact of Ohrid IV: in Judam, prophetas minores, Institutio regia, Epistolae
+        127) echo "https://archive.org/download/patrologiaecurs146migngoog/patrologiaecurs146migngoog.pdf" ;;   # Nicephorus Bryennius, Constantine Manasses, Philippus Solitarius, Alexius I Comnenus and others
+        128) echo "https://archive.org/download/patrologiaecurs261unkngoog/patrologiaecurs261unkngoog.pdf" ;;   # Euthymius Zigabenus I: Commentarius in Psalterium
+        129) echo "https://archive.org/download/patrologiaecurs31migngoog/patrologiaecurs31migngoog.pdf" ;;   # Euthymius Zigabenus II: Commentarius in quatuor Evangelia
+        130) echo "https://archive.org/download/patrologicursus113migngoog/patrologicursus113migngoog.pdf" ;;   # Euthymius Zigabenus III: Panoplia dogmatica
         111) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20111.pdf" ;;   # Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others
         112) echo "https://archive.org/download/patrologiaecurs82migngoog/patrologiaecurs82migngoog.pdf" ;;   # Constantine VII Porphyrogenitus I: De cerimoniis
         113) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20113.pdf" ;;   # Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others
