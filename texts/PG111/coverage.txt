@@ -1,0 +1,11 @@
+pg_works.py 1.70
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+0 second copies of a page dropped: -
+basilius_caesariensis_in_gregorium: no pages
+
+Gaps in the Migne column sequence (running heads):
+  none
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

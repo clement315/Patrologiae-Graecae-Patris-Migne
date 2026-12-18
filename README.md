@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 89 volumes, split into 1755 works with Migne column numbers, in
+Greek text of 99 volumes, split into 1989 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 89 Bänden, gegliedert in 1755 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 99 Bänden, gegliedert in 1989 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -132,10 +132,20 @@ Greek text of 89 volumes, split into 1755 works with Migne column numbers, in
 | [PG 102](texts/PG102) | Photius II: Contra Manichaeos, Mystagogia de Spiritu Sancto, Homiliae, Epistolae (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 5 | 509 | 18,321 | 0.9687 |
 | [PG 103](texts/PG103) | Photius III: Bibliotheca, codd. 1–249 (main scan only; repeated leaves dropped) | 6 | 809 | 38,242 | 0.9696 |
 | [PG 104](texts/PG104) | Photius IV: Bibliotheca, codd. 250–280, Syntagma canonum et Nomocanon; Peter of Sicily, Historia Manichaeorum and Sermones; Peter of Argos; Bartholomew of Edessa (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 7 | 775 | 35,329 | 0.9599 |
+| [PG 111](texts/PG111) | Nicholas Mysticus, Epistolae; Opus ad praepositum Sacri Montis; Basil of Neopatras; Gregory the Presbyter, Vita Gregorii Nazianzeni and Oratio in patres Nicaenos; Vita S. Lucae Junioris; Nicephorus, Vita S. Andreae Sali (main scan only; Eutychius' Annales and Moses Bar-Cepha are Latin only) | 8 | 618 | 18,986 | 0.9793 |
+| [PG 112](texts/PG112) | Constantine VII Porphyrogenitus I: De cerimoniis aulae Byzantinae I–II with the appendices to book I (two scans; repeated leaves dropped) | 3 | 681 | 20,141 | 0.9797 |
+| [PG 113](texts/PG113) | Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio, Narratio de imagine Edessena, Novellae; Hierocles, Synecdemus; Ecloga of Leo III and Constantine V; Excerpta de legationibus (Dexippus, Eunapius, Peter the Patrician, Priscus, Malchus, Menander, Theophylact); Theodosius the Deacon, De expugnatione Cretae (main scan only; repeated leaves dropped; work limits from few running heads) | 14 | 642 | 22,720 | 0.9753 |
+| [PG 114](texts/PG114) | Symeon Metaphrastes I: Psellus' encomium and office of Metaphrastes; Planctus Mariae, Epistolae, Epitome canonum; Vitae sanctorum, January–February (two scans; repeated leaves dropped) | 38 | 666 | 34,626 | 0.9662 |
+| [PG 115](texts/PG115) | Symeon Metaphrastes II: Vitae sanctorum, March–October (two scans; repeated leaves dropped) | 61 | 567 | 29,068 | 0.9708 |
+| [PG 116](texts/PG116) | Symeon Metaphrastes III: Vitae sanctorum, November–December and addenda; Passiones and Miracula S. Demetrii (two scans) | 37 | 649 | 33,692 | 0.9798 |
+| [PG 117](texts/PG117) | Menologium of Basil II; Novellae of Basil; Leo the Deacon, Historiae; Nicephorus II Phocas, De velitatione bellica; Hippolytus of Thebes; Georgides, Gnomologium; Ignatius the Deacon and other verse (microfilm scan only) | 12 | 749 | 24,588 | 0.9459 |
+| [PG 118](texts/PG118) | Oecumenius (attributed) I: Commentaries on Acts, Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians; Euthalius on Paul (two scans; repeated leaves dropped) | 9 | 643 | 35,777 | 0.9719 |
+| [PG 119](texts/PG119) | Oecumenius (attributed) II: Commentaries on Colossians to Hebrews and the Catholic Epistles; Synopsis on the Apocalypse; synodal decisions of the patriarchs of Constantinople; canonical answers (Balsamon, Demetrius Chomatenus, Zonaras and others) (two scans; repeated leaves dropped) | 27 | 639 | 34,346 | 0.9807 |
+| [PG 120](texts/PG120) | Vita S. Nili Junioris; Epiphanius the Monk; Symeon the New Theologian (Greek parts); Nicetas of Nicaea; Michael Cerularius; Samonas of Gaza; Leo of Ochrid; Nicetas Stethatos; John Mauropus; John Xiphilinus (two scans; repeated leaves dropped) | 25 | 482 | 23,414 | 0.9790 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 1–7, 20, 21, 22, 78–93 and 97–104, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 20, 21, 22, 78–93, 97–104 and 111–120, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -148,7 +158,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93 und 97–104 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104 und 111–120 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

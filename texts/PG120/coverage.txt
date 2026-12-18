@@ -1,0 +1,15 @@
+pg_works.py 1.70
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+5 second copies of a page dropped: p19=p17, p154=p152, p155=p153, p488=p486, p492=p490
+left out (blank, unusable or repeated page): p172, p174, p175, p177, p341, p342, p343, p344, p345, p346, p579
+leo_presbyter_prologi: no pages
+de_religione_christiana: no pages
+alexius_constitutiones_synodales: no pages
+
+Gaps in the Migne column sequence (running heads):
+  none
+  (column count re-synchronised at: p22/p23 (-5), p162/p163 (+2), p180/p181 (+4), p221/p222 (+1), p308/p309 (+2), p529/p530 (+2), p542/p543 (+1), p580/p581 (+1); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+Greek leaves of the second scan whose words are found on no page (check):
+  alt leaf 179 (matched to a page: False; 87 Greek words; best overlap 0.11)
