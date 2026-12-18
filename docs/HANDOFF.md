@@ -55,10 +55,9 @@ shells; use a browser.
 
 | State | Volumes |
 |---|---|
-| Uploaded to `texts/` (89 volumes, 1,755 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts) |
+| Uploaded to `texts/` (99 volumes, 1,989 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts), 111–120 |
 | OCR done, works split pending (provisional one-file tables) | 34, 41, 42, 43, 65, 105, 106, 107, 108, 109, 110 |
 | OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
-| OCR done; works split (`works_111_120.sh`, pg_works 1.70), then check and upload | 111–120 |
 | Scripts ready, OCR to run (`batch_121_130.sh`, pg_works 1.71) | 121–130 |
 | Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24, 131–161 |
 
