@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.69"
+VERSION = "1.70"
 
 WORKS = {
     1: [
@@ -175,44 +175,289 @@ WORKS = {
         {"slug": "opera_vol_110_provisional", "title": "PG 110: Georgius Monachus (Hamartolus), Chronicon (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
     ],
     111: [
-        # Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others.  Main scan IA Patrologia Graeca Vol. 111; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_111_provisional", "title": "PG 111: Nicolaus Mysticus, Joseph Genesius, Theodore Daphnopates, Nicephorus presbyter, Eutychius of Alexandria and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 617], "kind": "sections"},
+        # PG 111: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "nicolaus_mysticus_epistolae", "title": "Nicolaus Mysticus, Epistolae CLXIII", "col": 0, "pages": [15, 196], "kind": "sections"},   # cols 29-390
+        {"slug": "opus_ad_praepositum_sacri_montis", "title": "Opus ad praepositum Sacri Montis, ut typus in ordine vitae (with Nicolaus Mysticus)", "col": 0, "pages": [196, 203], "kind": "sections", "cut": True},   # cols 391-405
+        {"slug": "anonymus_de_papis", "title": "Anonymus, De papis (ex chronico)", "col": 0, "pages": [204, 206], "kind": "sections"},   # cols 407-410
+        {"slug": "basilius_neopatrensis_prologus_in_prophetas", "title": "Basilius Neopatrensis, Prologus interpretationis XII prophetarum", "col": 0, "pages": [206, 209], "kind": "sections", "cut": True},   # cols 411-416
+        {"slug": "basilius_caesariensis_in_gregorium", "title": "Basilius Caesariensis, Commentaria ad S. Gregorii Nazianzeni orationes (excerpta)", "col": 0, "pages": [209, 209], "kind": "sections", "cut": True},   # cols 417-417
+        {"slug": "gregorius_presbyter_vita_gregorii_nazianzeni", "title": "Gregorius presbyter, Vita S. Gregorii Nazianzeni", "col": 0, "pages": [210, 210], "kind": "sections"},   # cols 418-418
+        {"slug": "gregorius_presbyter_oratio_in_patres_nicaenos", "title": "Gregorius presbyter, Oratio in CCCXVIII patres et in Constantinum imperatorem", "col": 0, "pages": [210, 220], "kind": "sections", "cut": True},   # cols 419-438
+        {"slug": "vita_lucae_junioris", "title": "Anonymus, Vita S. Lucae Junioris (Steiriotae)", "col": 0, "pages": [221, 240], "kind": "sections"},   # cols 441-478
+        {"slug": "theodorus_daphnopates_orationes", "title": "Theodorus Daphnopates, Encomium S. Joannis Baptistae; Oratio in translationem manus S. Praecursoris", "col": 0, "pages": [306, 311], "kind": "sections"},   # cols 611-620
+        {"slug": "nicephorus_vita_andreae_sali", "title": "Nicephorus presbyter, Vita S. Andreae Sali", "col": 0, "pages": [314, 445], "kind": "sections"},   # cols 627-888
     ],
     112: [
-        # Constantine VII Porphyrogenitus I: De cerimoniis.  Main scan IA patrologiaecurs82migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_112_provisional", "title": "PG 112: Constantine VII Porphyrogenitus I: De cerimoniis (provisional, to be split after the OCR)", "col": 0, "pages": [1, 753], "kind": "sections"},
+        # PG 112: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "de_cerimoniis_i", "title": "Constantinus VII Porphyrogenitus, De cerimoniis aulae Byzantinae, liber I", "col": 0, "pages": [33, 423], "kind": "sections"},   # cols 74-825
+        {"slug": "de_cerimoniis_i_appendices", "title": "Constantinus VII Porphyrogenitus, De cerimoniis, appendices ad librum I", "col": 0, "pages": [423, 497], "kind": "sections", "cut": True},   # cols 826-973
+        {"slug": "de_cerimoniis_ii", "title": "Constantinus VII Porphyrogenitus, De cerimoniis aulae Byzantinae, liber II", "col": 0, "pages": [497, 734], "kind": "sections", "cut": True},   # cols 974-1446
     ],
     113: [
-        # Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others.  Main scan IA Patrologia Graeca Vol. 113; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_113_provisional", "title": "PG 113: Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 677], "kind": "sections"},
+        # PG 113: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "de_thematibus", "title": "Constantinus VII Porphyrogenitus, De thematibus libri II", "col": 0, "pages": [34, 73], "kind": "sections"},   # cols 63-141
+        {"slug": "hierocles_synecdemus", "title": "Hierocles grammaticus, Synecdemus", "col": 0, "pages": [73, 82], "kind": "sections", "cut": True},   # cols 142-157
+        {"slug": "de_administrando_imperio", "title": "Constantinus VII Porphyrogenitus, De administrando imperio", "col": 0, "pages": [82, 217], "kind": "sections", "cut": True},   # cols 158-421
+        {"slug": "narratio_de_imagine_edessena", "title": "Constantinus VII Porphyrogenitus (attributed), Narratio de imagine Edessena", "col": 0, "pages": [217, 233], "kind": "sections", "cut": True},   # cols 422-453
+        {"slug": "ecloga_leonis_et_constantini", "title": "Leo III et Constantinus V, Ecloga (Delectus legum compendiarius)", "col": 0, "pages": [233, 290], "kind": "sections", "cut": True},   # cols 454-549
+        {"slug": "constantinus_novellae", "title": "Constantinus VII Porphyrogenitus, Novellae constitutiones", "col": 0, "pages": [290, 319], "kind": "sections", "cut": True},   # cols 550-605
+        {"slug": "de_legationibus_prooemium_dexippus", "title": "Excerpta de legationibus: prooemium; Quomodo oportet legatos admittere; ex Dexippo", "col": 0, "pages": [333, 341], "kind": "sections"},   # cols 634-649
+        {"slug": "de_legationibus_eunapius", "title": "Excerpta de legationibus: ex Eunapio", "col": 0, "pages": [341, 347], "kind": "sections", "cut": True},   # cols 650-662
+        {"slug": "de_legationibus_petrus_patricius", "title": "Excerpta de legationibus: ex Petro Patricio", "col": 0, "pages": [348, 355], "kind": "sections"},   # cols 663-677
+        {"slug": "de_legationibus_priscus", "title": "Excerpta de legationibus: ex Prisco", "col": 0, "pages": [355, 394], "kind": "sections", "cut": True},   # cols 678-754
+        {"slug": "de_legationibus_malchus", "title": "Excerpta de legationibus: ex Malcho", "col": 0, "pages": [395, 413], "kind": "sections"},   # cols 755-790
+        {"slug": "de_legationibus_menander", "title": "Excerpta de legationibus: ex Menandro Protectore", "col": 0, "pages": [414, 492], "kind": "sections"},   # cols 791-926
+        {"slug": "de_legationibus_theophylactus", "title": "Excerpta de legationibus: ex Theophylacto Simocatta", "col": 0, "pages": [493, 517], "kind": "sections"},   # cols 927-950
+        {"slug": "de_virtutibus_argumentum", "title": "Constantinus VII Porphyrogenitus, Argumentum libri I de virtutibus et vitiis", "col": 0, "pages": [518, 519], "kind": "sections"},   # cols 951-954
+        {"slug": "vita_niconis", "title": "Vita S. Niconis Metanoeite", "col": 0, "pages": [532, 538], "kind": "sections"},   # cols 975-986
+        {"slug": "theodosius_de_expugnatione_cretae", "title": "Theodosius diaconus, De expugnatione Cretae acroases V", "col": 0, "pages": [543, 577], "kind": "sections"},   # cols 993-1057
     ],
     114: [
-        # Symeon Metaphrastes I.  Main scan IA patrologiaecurs125migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_114_provisional", "title": "PG 114: Symeon Metaphrastes I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 771], "kind": "sections"},
+        # PG 114: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "psellus_encomium_metaphrastae", "title": "Michael Psellus, Encomium in Symeonem Metaphrasten", "col": 0, "pages": [111, 118], "kind": "sections"},   # cols 183-198
+        {"slug": "psellus_officium_metaphrastae", "title": "Michael Psellus, Officium Symeonis Metaphrastae", "col": 0, "pages": [119, 124], "kind": "sections"},   # cols 199-209
+        {"slug": "metaphrastes_planctus_mariae", "title": "Symeon Metaphrastes, Planctus B. Mariae", "col": 0, "pages": [124, 128], "kind": "sections", "cut": True},   # cols 210-218
+        {"slug": "metaphrastes_precationes_iambi", "title": "Symeon Metaphrastes, Sermones de moribus (ex Basilio), precationes, iambi", "col": 0, "pages": [129, 132], "kind": "sections"},   # cols 219-226
+        {"slug": "metaphrastes_epistolae", "title": "Symeon Metaphrastes, Epistolae", "col": 0, "pages": [133, 136], "kind": "sections"},   # cols 227-234
+        {"slug": "metaphrastes_epitome_canonum", "title": "Symeon Metaphrastes, Epitome canonum", "col": 0, "pages": [137, 164], "kind": "sections"},   # cols 235-290
+        {"slug": "vita_jan_01", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 1, col. 306", "col": 0, "pages": [172, 180], "kind": "sections"},   # cols 306-321
+        {"slug": "vita_jan_03", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 3, col. 322", "col": 0, "pages": [180, 183], "kind": "sections", "cut": True},   # cols 322-328
+        {"slug": "vita_jan_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 5, col. 329", "col": 0, "pages": [184, 215], "kind": "sections"},   # cols 329-392
+        {"slug": "vita_jan_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 7, col. 393", "col": 0, "pages": [216, 228], "kind": "sections"},   # cols 393-417
+        {"slug": "vita_jan_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 9, col. 418", "col": 0, "pages": [228, 234], "kind": "sections", "cut": True},   # cols 418-429
+        {"slug": "vita_jan_10", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 10, col. 430", "col": 0, "pages": [234, 246], "kind": "sections", "cut": True},   # cols 430-454
+        {"slug": "vita_jan_11", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 11, col. 455", "col": 0, "pages": [247, 296], "kind": "sections"},   # cols 455-553
+        {"slug": "vita_jan_13", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 13, col. 554", "col": 0, "pages": [296, 302], "kind": "sections", "cut": True},   # cols 554-566
+        {"slug": "vita_jan_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 15, col. 567", "col": 0, "pages": [303, 310], "kind": "sections"},   # cols 567-582
+        {"slug": "vita_jan_20", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 20, col. 583", "col": 0, "pages": [311, 385], "kind": "sections"},   # cols 583-734
+        {"slug": "vita_jan_22_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 22 (1), col. 735", "col": 0, "pages": [386, 396], "kind": "sections"},   # cols 735-756
+        {"slug": "vita_jan_22_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 22 (2), col. 757", "col": 0, "pages": [397, 405], "kind": "sections"},   # cols 757-773
+        {"slug": "vita_jan_23_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 23 (1), col. 774", "col": 0, "pages": [405, 425], "kind": "sections", "cut": True},   # cols 774-810
+        {"slug": "vita_jan_23_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 23 (2), col. 811", "col": 0, "pages": [426, 469], "kind": "sections"},   # cols 811-893
+        {"slug": "vita_jan_23_c", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 23 (3), col. 894", "col": 0, "pages": [469, 505], "kind": "sections", "cut": True},   # cols 894-965
+        {"slug": "vita_jan_24", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 24, col. 966", "col": 0, "pages": [505, 513], "kind": "sections", "cut": True},   # cols 966-981
+        {"slug": "vita_jan_25_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 25 (1), col. 982", "col": 0, "pages": [513, 523], "kind": "sections", "cut": True},   # cols 982-1001
+        {"slug": "vita_jan_25_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 25 (2), col. 1002", "col": 0, "pages": [523, 527], "kind": "sections", "cut": True},   # cols 1002-1010
+        {"slug": "vita_jan_26", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 26, col. 1011", "col": 0, "pages": [528, 545], "kind": "sections"},   # cols 1011-1045
+        {"slug": "vita_jan_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 27, col. 1046", "col": 0, "pages": [545, 630], "kind": "sections", "cut": True},   # cols 1046-1211
+        {"slug": "vita_jan_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 28, col. 1212", "col": 0, "pages": [630, 639], "kind": "sections", "cut": True},   # cols 1212-1230
+        {"slug": "vita_jan_31", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 31, col. 1231", "col": 0, "pages": [640, 651], "kind": "sections"},   # cols 1231-1253
+        {"slug": "vita_feb_01_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (1), col. 1254", "col": 0, "pages": [651, 659], "kind": "sections", "cut": True},   # cols 1254-1269
+        {"slug": "vita_feb_01_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (2), col. 1270", "col": 0, "pages": [659, 667], "kind": "sections", "cut": True},   # cols 1270-1286
+        {"slug": "vita_feb_02_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 2 (1), col. 1287", "col": 0, "pages": [668, 679], "kind": "sections"},   # cols 1287-1310
+        {"slug": "vita_feb_02_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 2 (2), col. 1311", "col": 0, "pages": [680, 689], "kind": "sections"},   # cols 1311-1329
+        {"slug": "vita_feb_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 5, col. 1330", "col": 0, "pages": [689, 697], "kind": "sections", "cut": True},   # cols 1330-1345
+        {"slug": "vita_feb_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 7, col. 1346", "col": 0, "pages": [697, 709], "kind": "sections", "cut": True},   # cols 1346-1365
+        {"slug": "vita_feb_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 9, col. 1366", "col": 0, "pages": [709, 723], "kind": "sections", "cut": True},   # cols 1366-1374
+        {"slug": "vita_feb_14", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 14, col. 1375", "col": 0, "pages": [724, 755], "kind": "sections"},   # cols 1375-1437
+        {"slug": "vita_feb_16", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 16, col. 1438", "col": 0, "pages": [755, 760], "kind": "sections", "cut": True},   # cols 1438-1450
+        {"slug": "vita_feb_18", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 18, col. 1451", "col": 0, "pages": [760, 760], "kind": "sections", "cut": True},   # cols 1451-1462
     ],
     115: [
-        # Symeon Metaphrastes II.  Main scan IA patrologiaecurs49migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_115_provisional", "title": "PG 115: Symeon Metaphrastes II (provisional, to be split after the OCR)", "col": 0, "pages": [1, 709], "kind": "sections"},
+        # PG 115: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "vita_mar_12", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 12, col. 10", "col": 0, "pages": [8, 18], "kind": "sections"},   # cols 10-30
+        {"slug": "vita_mar_16_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (1), col. 31", "col": 0, "pages": [19, 24], "kind": "sections"},   # cols 31-42
+        {"slug": "vita_mar_16_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (2), col. 43", "col": 0, "pages": [25, 42], "kind": "sections"},   # cols 43-77
+        {"slug": "vita_apr_01", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 1, col. 78", "col": 0, "pages": [42, 44], "kind": "sections", "cut": True},   # cols 78-82
+        {"slug": "vita_apr_05_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 5 (1), col. 83", "col": 0, "pages": [45, 46], "kind": "sections"},   # cols 83-86
+        {"slug": "vita_apr_05_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 5 (2), col. 87", "col": 0, "pages": [47, 48], "kind": "sections"},   # cols 87-90
+        {"slug": "vita_apr_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 7, col. 91", "col": 0, "pages": [49, 50], "kind": "sections"},   # cols 91-94
+        {"slug": "vita_apr_10", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 10, col. 95", "col": 0, "pages": [51, 56], "kind": "sections"},   # cols 95-105
+        {"slug": "vita_apr_13", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 13, col. 106", "col": 0, "pages": [56, 66], "kind": "sections", "cut": True},   # cols 106-126
+        {"slug": "vita_apr_18", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 18, col. 127", "col": 0, "pages": [67, 74], "kind": "sections"},   # cols 127-141
+        {"slug": "vita_apr_23", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 23, col. 142", "col": 0, "pages": [74, 84], "kind": "sections", "cut": True},   # cols 142-162
+        {"slug": "vita_apr_25", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 25, col. 163", "col": 0, "pages": [85, 88], "kind": "sections"},   # cols 163-170
+        {"slug": "vita_apr_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 27, col. 171", "col": 0, "pages": [89, 94], "kind": "sections"},   # cols 171-182
+        {"slug": "vita_mai_01_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Maius, die 1 (1), col. 183", "col": 0, "pages": [95, 102], "kind": "sections"},   # cols 183-198
+        {"slug": "vita_mai_01_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Maius, die 1 (2), col. 199", "col": 0, "pages": [103, 112], "kind": "sections"},   # cols 199-217
+        {"slug": "vita_mai_08_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Maius, die 8 (1), col. 218", "col": 0, "pages": [112, 124], "kind": "sections", "cut": True},   # cols 218-241
+        {"slug": "vita_mai_08_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Maius, die 8 (2), col. 242", "col": 0, "pages": [124, 132], "kind": "sections", "cut": True},   # cols 242-257
+        {"slug": "vita_mai_14", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Maius, die 14, col. 258", "col": 0, "pages": [132, 136], "kind": "sections", "cut": True},   # cols 258-266
+        {"slug": "vita_jun_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Junius, die 27, col. 267", "col": 0, "pages": [137, 157], "kind": "sections"},   # cols 267-308
+        {"slug": "vita_jul_11", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 11, col. 309", "col": 0, "pages": [158, 164], "kind": "sections"},   # cols 309-322
+        {"slug": "vita_jul_17_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 17 (1), col. 323", "col": 0, "pages": [165, 176], "kind": "sections"},   # cols 323-346
+        {"slug": "vita_jul_17_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 17 (2), col. 347", "col": 0, "pages": [177, 180], "kind": "sections"},   # cols 347-354
+        {"slug": "vita_jul_18", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 18, col. 355", "col": 0, "pages": [181, 188], "kind": "sections"},   # cols 355-370
+        {"slug": "vita_jul_21", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 21, col. 371", "col": 0, "pages": [189, 205], "kind": "sections"},   # cols 371-403
+        {"slug": "vita_jul_22", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 22, col. 404", "col": 0, "pages": [205, 216], "kind": "sections", "cut": True},   # cols 404-426
+        {"slug": "vita_jul_27_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 27 (1), col. 427", "col": 0, "pages": [217, 226], "kind": "sections"},   # cols 427-446
+        {"slug": "vita_jul_27_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 27 (2), col. 447", "col": 0, "pages": [227, 242], "kind": "sections"},   # cols 447-477
+        {"slug": "vita_jul_29_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 29 (1), col. 478", "col": 0, "pages": [242, 246], "kind": "sections", "cut": True},   # cols 478-486
+        {"slug": "vita_jul_29_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 29 (2), col. 487", "col": 0, "pages": [247, 264], "kind": "sections"},   # cols 487-497
+        {"slug": "vita_aug_01", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 1, col. 498", "col": 0, "pages": [264, 272], "kind": "sections", "cut": True},   # cols 498-513
+        {"slug": "vita_aug_02", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 2, col. 514", "col": 0, "pages": [272, 276], "kind": "sections", "cut": True},   # cols 514-522
+        {"slug": "vita_aug_12", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 12, col. 523", "col": 0, "pages": [277, 280], "kind": "sections"},   # cols 523-529
+        {"slug": "vita_aug_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 15, col. 530", "col": 0, "pages": [280, 298], "kind": "sections", "cut": True},   # cols 530-565
+        {"slug": "vita_aug_17_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 17 (1), col. 566", "col": 0, "pages": [298, 302], "kind": "sections", "cut": True},   # cols 566-574
+        {"slug": "vita_aug_17_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 17 (2), col. 575", "col": 0, "pages": [303, 312], "kind": "sections"},   # cols 575-594
+        {"slug": "vita_aug_19", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 19, col. 595", "col": 0, "pages": [313, 324], "kind": "sections"},   # cols 595-617
+        {"slug": "vita_sep_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 5, col. 618", "col": 0, "pages": [324, 348], "kind": "sections", "cut": True},   # cols 618-633
+        {"slug": "vita_sep_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 7, col. 634", "col": 0, "pages": [348, 350], "kind": "sections", "cut": True},   # cols 634-638
+        {"slug": "vita_sep_09_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 9 (1), col. 639", "col": 0, "pages": [351, 358], "kind": "sections"},   # cols 639-653
+        {"slug": "vita_sep_09_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 9 (2), col. 654", "col": 0, "pages": [358, 364], "kind": "sections", "cut": True},   # cols 654-665
+        {"slug": "vita_sep_11", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 11, col. 666", "col": 0, "pages": [364, 378], "kind": "sections", "cut": True},   # cols 666-690
+        {"slug": "vita_sep_12", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 12, col. 691", "col": 0, "pages": [379, 384], "kind": "sections"},   # cols 691-702
+        {"slug": "vita_sep_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 15, col. 703", "col": 0, "pages": [385, 390], "kind": "sections"},   # cols 703-713
+        {"slug": "vita_sep_16", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 16, col. 714", "col": 0, "pages": [390, 400], "kind": "sections", "cut": True},   # cols 714-733
+        {"slug": "vita_sep_19", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 19, col. 734", "col": 0, "pages": [400, 408], "kind": "sections", "cut": True},   # cols 734-749
+        {"slug": "vita_sep_21", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 21, col. 750", "col": 0, "pages": [408, 446], "kind": "sections", "cut": True},   # cols 750-821
+        {"slug": "vita_sep_23", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 23, col. 822", "col": 0, "pages": [446, 458], "kind": "sections", "cut": True},   # cols 822-846
+        {"slug": "vita_sep_24", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 24, col. 847", "col": 0, "pages": [459, 476], "kind": "sections"},   # cols 847-881
+        {"slug": "vita_sep_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 27, col. 882", "col": 0, "pages": [476, 484], "kind": "sections", "cut": True},   # cols 882-898
+        {"slug": "vita_sep_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 28, col. 899", "col": 0, "pages": [485, 494], "kind": "sections"},   # cols 899-918
+        {"slug": "vita_sep_29", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 29, col. 919", "col": 0, "pages": [495, 506], "kind": "sections"},   # cols 919-942
+        {"slug": "vita_sep_30", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis September, die 30, col. 943", "col": 0, "pages": [507, 536], "kind": "sections"},   # cols 943-997
+        {"slug": "vita_oct_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 5, col. 998", "col": 0, "pages": [536, 540], "kind": "sections", "cut": True},   # cols 998-1005
+        {"slug": "vita_oct_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 7, col. 1006", "col": 0, "pages": [540, 552], "kind": "sections", "cut": True},   # cols 1006-1030
+        {"slug": "vita_oct_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 9, col. 1031", "col": 0, "pages": [553, 562], "kind": "sections"},   # cols 1031-1049
+        {"slug": "vita_oct_10", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 10, col. 1050", "col": 0, "pages": [562, 570], "kind": "sections", "cut": True},   # cols 1050-1066
+        {"slug": "vita_oct_11", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 11, col. 1067", "col": 0, "pages": [571, 592], "kind": "sections"},   # cols 1067-1109
+        {"slug": "vita_oct_20_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 20 (1), col. 1110", "col": 0, "pages": [592, 602], "kind": "sections", "cut": True},   # cols 1110-1129
+        {"slug": "vita_oct_20_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 20 (2), col. 1130", "col": 0, "pages": [602, 608], "kind": "sections", "cut": True},   # cols 1130-1141
+        {"slug": "vita_oct_20_c", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 20 (3), col. 1142", "col": 0, "pages": [608, 616], "kind": "sections", "cut": True},   # cols 1142-1158
+        {"slug": "vita_oct_20_d", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 20 (4), col. 1159", "col": 0, "pages": [617, 642], "kind": "sections"},   # cols 1159-1210
+        {"slug": "vita_oct_22", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 22, col. 1211", "col": 0, "pages": [643, 662], "kind": "sections"},   # cols 1211-1249
+        {"slug": "vita_oct_24", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 24, col. 1250", "col": 0, "pages": [662, 682], "kind": "sections", "cut": True},   # cols 1250-1289
+        {"slug": "vita_oct_25", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 25, col. 1290", "col": 0, "pages": [682, 684], "kind": "sections", "cut": True},   # cols 1290-1293
+        {"slug": "vita_oct_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 28, col. 1294", "col": 0, "pages": [684, 692], "kind": "sections", "cut": True},   # cols 1294-1309
+        {"slug": "vita_oct_30", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 30, col. 1310", "col": 0, "pages": [692, 696], "kind": "sections", "cut": True},   # cols 1310-1318
+        {"slug": "vita_oct_31", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 31, col. 1319", "col": 0, "pages": [697, 700], "kind": "sections"},   # cols 1319-1326
     ],
     116: [
-        # Symeon Metaphrastes III.  Main scan IA patrologicursus06migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_116_provisional", "title": "PG 116: Symeon Metaphrastes III (provisional, to be split after the OCR)", "col": 0, "pages": [1, 718], "kind": "sections"},
+        # PG 116: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "vita_nov_02", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 2, col. 9", "col": 0, "pages": [11, 23], "kind": "sections"},   # cols 9-34
+        {"slug": "vita_nov_04", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 4, col. 35", "col": 0, "pages": [24, 52], "kind": "sections"},   # cols 35-92
+        {"slug": "vita_nov_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 5, col. 93", "col": 0, "pages": [53, 60], "kind": "sections"},   # cols 93-108
+        {"slug": "vita_nov_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 7, col. 109", "col": 0, "pages": [61, 65], "kind": "sections"},   # cols 109-118
+        {"slug": "vita_nov_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 9, col. 119", "col": 0, "pages": [66, 69], "kind": "sections"},   # cols 119-126
+        {"slug": "vita_nov_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 15, col. 127", "col": 0, "pages": [70, 87], "kind": "sections"},   # cols 127-162
+        {"slug": "vita_nov_22", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 22, col. 163", "col": 0, "pages": [88, 95], "kind": "sections"},   # cols 163-178
+        {"slug": "vita_nov_23_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 23 (1), col. 179", "col": 0, "pages": [96, 100], "kind": "sections"},   # cols 179-188
+        {"slug": "vita_nov_23_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 23 (2), col. 189", "col": 0, "pages": [101, 140], "kind": "sections"},   # cols 189-268
+        {"slug": "vita_nov_25_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 25 (1), col. 269", "col": 0, "pages": [141, 143], "kind": "sections"},   # cols 269-274
+        {"slug": "vita_nov_25_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis November, die 25 (2), col. 275", "col": 0, "pages": [144, 156], "kind": "sections"},   # cols 275-300
+        {"slug": "vita_dec_04", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 4, col. 301", "col": 0, "pages": [157, 164], "kind": "sections"},   # cols 301-316
+        {"slug": "vita_dec_06", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 6, col. 317", "col": 0, "pages": [165, 182], "kind": "sections"},   # cols 317-356
+        {"slug": "vita_dec_08", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 8, col. 357", "col": 0, "pages": [183, 187], "kind": "sections"},   # cols 357-366
+        {"slug": "vita_dec_10", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 10, col. 367", "col": 0, "pages": [188, 212], "kind": "sections"},   # cols 367-416
+        {"slug": "vita_dec_12", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 12, col. 417", "col": 0, "pages": [213, 237], "kind": "sections"},   # cols 417-466
+        {"slug": "vita_dec_13", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 13, col. 467", "col": 0, "pages": [238, 255], "kind": "sections"},   # cols 467-506
+        {"slug": "vita_dec_14", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 14, col. 507", "col": 0, "pages": [256, 283], "kind": "sections"},   # cols 507-558
+        {"slug": "vita_dec_21", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 21, col. 559", "col": 0, "pages": [284, 286], "kind": "sections"},   # cols 559-564
+        {"slug": "vita_dec_23", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 23, col. 565", "col": 0, "pages": [287, 290], "kind": "sections"},   # cols 565-572
+        {"slug": "vita_dec_25_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 25 (1), col. 573", "col": 0, "pages": [291, 308], "kind": "sections"},   # cols 573-608
+        {"slug": "vita_dec_25_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 25 (2), col. 609", "col": 0, "pages": [309, 330], "kind": "sections"},   # cols 609-652
+        {"slug": "vita_dec_26_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 26 (1), col. 653", "col": 0, "pages": [331, 345], "kind": "sections"},   # cols 653-682
+        {"slug": "vita_dec_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 27, col. 683", "col": 0, "pages": [346, 356], "kind": "sections"},   # cols 683-704
+        {"slug": "vita_dec_29", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 29, col. 705", "col": 0, "pages": [357, 377], "kind": "sections"},   # cols 705-746
+        {"slug": "vita_dec_30", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 30, col. 747", "col": 0, "pages": [378, 380], "kind": "sections"},   # cols 747-752
+        {"slug": "vita_dec_31", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis December, die 31, col. 753", "col": 0, "pages": [381, 400], "kind": "sections"},   # cols 753-792
+        {"slug": "vita_jan_20", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis Januarius, die 20, col. 793", "col": 0, "pages": [401, 412], "kind": "sections"},   # cols 793-816
+        {"slug": "vita_feb_03", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis Februarius, die 3, col. 817", "col": 0, "pages": [413, 419], "kind": "sections"},   # cols 817-830
+        {"slug": "vita_apr_22", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis Aprilis, die 22, col. 831", "col": 0, "pages": [420, 434], "kind": "sections"},   # cols 831-860
+        {"slug": "vita_addenda_col861", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): die 4 (month not given in the DCO table), col. 861", "col": 0, "pages": [435, 445], "kind": "sections"},   # cols 861-882
+        {"slug": "vita_jun_07", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis Junius, die 7, col. 883", "col": 0, "pages": [446, 451], "kind": "sections"},   # cols 883-894
+        {"slug": "vita_jun_19", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis Junius, die 19, col. 895", "col": 0, "pages": [452, 457], "kind": "sections"},   # cols 895-906
+        {"slug": "vita_oct_08", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis October, die 8, col. 907", "col": 0, "pages": [458, 463], "kind": "sections"},   # cols 907-918
+        {"slug": "vita_nov_08", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis November, die 8, col. 919", "col": 0, "pages": [464, 481], "kind": "sections"},   # cols 919-954
+        {"slug": "vita_nov_25_c", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis November, die 25 (3), col. 955", "col": 0, "pages": [482, 488], "kind": "sections"},   # cols 955-968
+        {"slug": "vita_dec_11", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis December, die 11, col. 969", "col": 0, "pages": [489, 522], "kind": "sections"},   # cols 969-1036
+        {"slug": "vita_dec_26_b", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis December, die 26 (2), col. 1037", "col": 0, "pages": [523, 544], "kind": "sections"},   # cols 1037-1080
+        {"slug": "passiones_demetrii", "title": "Passiones S. Demetrii I-III", "col": 0, "pages": [587, 602], "kind": "sections"},   # cols 1167-1202
+        {"slug": "miracula_demetrii", "title": "Miracula S. Demetrii, libri I-III", "col": 0, "pages": [603, 697], "kind": "sections"},   # cols 1203-1398
+        {"slug": "analecta_demetrii", "title": "Analecta de S. Demetrio", "col": 0, "pages": [698, 710], "kind": "sections"},   # cols 1399-1424
     ],
     117: [
-        # Menologium Basilii, Leo Diaconus, Nicephorus Phocas, Ignatius diaconus, Suidas (index) and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_117 (microfilm); Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_117_provisional", "title": "PG 117: Menologium Basilii, Leo Diaconus, Nicephorus Phocas, Ignatius diaconus, Suidas (index) and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 751], "kind": "sections"},
+        # PG 117: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "menologium_basilii_i", "title": "Menologium Graecorum Basilii imperatoris, pars I", "col": 0, "pages": [10, 93], "kind": "sections"},   # cols 19-185
+        {"slug": "menologium_basilii_ii", "title": "Menologium Graecorum Basilii imperatoris, pars II", "col": 0, "pages": [94, 165], "kind": "sections"},   # cols 186-330
+        {"slug": "menologium_basilii_iii", "title": "Menologium Graecorum Basilii imperatoris, pars III", "col": 0, "pages": [166, 309], "kind": "sections"},   # cols 331-613
+        {"slug": "basilius_novellae", "title": "Basilius imperator, Novellae constitutiones", "col": 0, "pages": [309, 319], "kind": "sections", "cut": True},   # cols 614-634
+        {"slug": "leo_diaconus_historiae", "title": "Leo Diaconus, Historiae libri X", "col": 0, "pages": [330, 463], "kind": "sections"},   # cols 655-925
+        {"slug": "nicephorus_phocas_de_velitatione", "title": "Nicephorus II Phocas, De velitatione bellica", "col": 0, "pages": [463, 503], "kind": "sections", "cut": True},   # cols 926-1006
+        {"slug": "excerpta_ex_historiis_arabum", "title": "Excerpta ex historiis Arabum", "col": 0, "pages": [504, 513], "kind": "sections"},   # cols 1007-1025
+        {"slug": "hippolytus_thebanus_fragmenta", "title": "Hippolytus Thebanus, Fragmenta ex Syntagmate chronologico", "col": 0, "pages": [514, 527], "kind": "sections"},   # cols 1027-1054
+        {"slug": "georgides_gnomologium", "title": "Georgides monachus, Gnomologium", "col": 0, "pages": [529, 581], "kind": "sections"},   # cols 1058-1162
+        {"slug": "ignatius_diaconus_versus", "title": "Ignatius diaconus, Drama de primi parentis lapsu; Carmen in Paulum discipulum; Iambi alphabetici", "col": 0, "pages": [582, 589], "kind": "sections"},   # cols 1163-1177
+        {"slug": "nilus_versus_alphabetici", "title": "Nilus, Versus alphabetici", "col": 0, "pages": [589, 589], "kind": "sections", "cut": True},   # cols 1178-1178
+        {"slug": "christophorus_exhortatio_ad_judaeos", "title": "Christophorus protoasecretis, Exhortatio ad Judaeos", "col": 0, "pages": [590, 591], "kind": "sections"},   # cols 1179-1181
+        {"slug": "michael_hamartolus_epistola", "title": "Michael Hamartolus, Epistola ad Tyri episcopum", "col": 0, "pages": [591, 595], "kind": "sections", "cut": True},   # cols 1182-1189
+        {"slug": "anonymus_versus_animae_dolentis", "title": "Anonymus, Versus ex parte animae dolentis", "col": 0, "pages": [595, 597], "kind": "sections", "cut": True},   # cols 1190-1193
     ],
     118: [
-        # Oecumenius I.  Main scan IA patrologiaecurs14migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_118_provisional", "title": "PG 118: Oecumenius I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 682], "kind": "sections"},
+        # PG 118: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "prolegomena_in_acta_et_epistolas", "title": "Prolegomena: epigramma; argumenta in Acta apostolorum; hypothesis epistolarum (iambi)", "col": 0, "pages": [17, 26], "kind": "sections"},   # cols 23-42
+        {"slug": "oecumenius_in_acta", "title": "Oecumenius (attributed), Commentaria in Acta apostolorum", "col": 0, "pages": [27, 158], "kind": "sections"},   # cols 43-306
+        {"slug": "euthalius_de_paulo", "title": "Euthalius diaconus, Prologus; Peregrinatio et martyrium Pauli apostoli", "col": 0, "pages": [159, 164], "kind": "sections"},   # cols 307-317
+        {"slug": "oecumenius_in_romanos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Romanos", "col": 0, "pages": [164, 327], "kind": "sections", "cut": True},   # cols 318-634
+        {"slug": "oecumenius_in_i_corinthios", "title": "Oecumenius (attributed), Commentarius in Epistolam I ad Corinthios", "col": 0, "pages": [328, 466], "kind": "sections"},   # cols 635-908
+        {"slug": "oecumenius_in_ii_corinthios", "title": "Oecumenius (attributed), Commentarius in Epistolam II ad Corinthios", "col": 0, "pages": [467, 561], "kind": "sections"},   # cols 909-1089
+        {"slug": "oecumenius_in_galatas", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Galatas", "col": 0, "pages": [561, 601], "kind": "sections", "cut": True},   # cols 1090-1165
+        {"slug": "oecumenius_in_ephesios", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Ephesios", "col": 0, "pages": [601, 643], "kind": "sections", "cut": True},   # cols 1166-1254
+        {"slug": "oecumenius_in_philippenses", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Philippenses", "col": 0, "pages": [644, 679], "kind": "sections"},   # cols 1255-1326
     ],
     119: [
-        # Oecumenius II; synodal decrees of the patriarchs of Constantinople.  Main scan IA patrologiaecurs50hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_119_provisional", "title": "PG 119: Oecumenius II; synodal decrees of the patriarchs of Constantinople (provisional, to be split after the OCR)", "col": 0, "pages": [1, 697], "kind": "sections"},
+        # PG 119: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "oecumenius_in_colossenses", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Colossenses", "col": 0, "pages": [12, 36], "kind": "sections"},   # cols 9-57
+        {"slug": "oecumenius_in_i_thessalonicenses", "title": "Oecumenius (attributed), Commentarius in Epistolam I ad Thessalonicenses", "col": 0, "pages": [36, 60], "kind": "sections", "cut": True},   # cols 58-105
+        {"slug": "oecumenius_in_ii_thessalonicenses", "title": "Oecumenius (attributed), Commentarius in Epistolam II ad Thessalonicenses", "col": 0, "pages": [60, 74], "kind": "sections", "cut": True},   # cols 106-133
+        {"slug": "oecumenius_in_i_timotheum", "title": "Oecumenius (attributed), Commentarius in Epistolam I ad Timotheum", "col": 0, "pages": [74, 106], "kind": "sections", "cut": True},   # cols 134-194
+        {"slug": "oecumenius_in_ii_timotheum", "title": "Oecumenius (attributed), Commentarius in Epistolam II ad Timotheum", "col": 0, "pages": [107, 130], "kind": "sections"},   # cols 195-241
+        {"slug": "oecumenius_in_titum", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Titum", "col": 0, "pages": [130, 140], "kind": "sections", "cut": True},   # cols 242-261
+        {"slug": "oecumenius_in_philemonem", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Philemonem", "col": 0, "pages": [140, 146], "kind": "sections", "cut": True},   # cols 262-278
+        {"slug": "oecumenius_in_hebraeos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Hebraeos", "col": 0, "pages": [147, 232], "kind": "sections"},   # cols 279-450
+        {"slug": "oecumenius_in_jacobi", "title": "Oecumenius (attributed), Commentarius in Epistolam Jacobi", "col": 0, "pages": [233, 260], "kind": "sections"},   # cols 451-509
+        {"slug": "oecumenius_in_i_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam I Petri", "col": 0, "pages": [260, 296], "kind": "sections", "cut": True},   # cols 510-577
+        {"slug": "oecumenius_in_ii_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam II Petri", "col": 0, "pages": [296, 316], "kind": "sections", "cut": True},   # cols 578-617
+        {"slug": "oecumenius_in_i_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam I Joannis", "col": 0, "pages": [316, 348], "kind": "sections", "cut": True},   # cols 618-682
+        {"slug": "oecumenius_in_ii_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam II Joannis", "col": 0, "pages": [349, 356], "kind": "sections"},   # cols 683-697
+        {"slug": "oecumenius_in_iii_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam III Joannis", "col": 0, "pages": [356, 358], "kind": "sections", "cut": True},   # cols 698-702
+        {"slug": "oecumenius_in_judae", "title": "Oecumenius (attributed), Commentarius in Epistolam Judae", "col": 0, "pages": [359, 368], "kind": "sections"},   # cols 703-721
+        {"slug": "synopsis_in_apocalypsin", "title": "Anonymus, Synopsis ex Oecumenio in Apocalypsin", "col": 0, "pages": [368, 370], "kind": "sections", "cut": True},   # cols 722-725
+        {"slug": "sententiae_synodales_i", "title": "Sententiae synodales et sanctiones patriarchales, liber I (Joannes Chrysostomus to incerti patriarchae)", "col": 0, "pages": [370, 418], "kind": "sections", "cut": True},   # cols 726-821
+        {"slug": "sententiae_synodales_ii", "title": "Sententiae synodales et sanctiones patriarchales, liber II (Nectarius to incerti patriarchae)", "col": 0, "pages": [418, 462], "kind": "sections", "cut": True},   # cols 822-909
+        {"slug": "officia_ecclesiae_et_series_episcoporum", "title": "Officium et definitio patriarchae; Series episcoporum Byzantii; Officia majoris ecclesiae", "col": 0, "pages": [462, 470], "kind": "sections", "cut": True},   # cols 910-925
+        {"slug": "responsa_episcoporum", "title": "Responsa et sententiae episcoporum (Basilius Achridenus, Nicetas Heracleensis, Demetrius Chomatenus, Joannes Citri, Elias Cretensis, Nicephorus chartophylax, Nicetas Thessalonicensis, Joannes Zonaras)", "col": 0, "pages": [470, 530], "kind": "sections", "cut": True},   # cols 926-1030
+        {"slug": "balsamon_responsa", "title": "Theodorus Balsamon, Responsa", "col": 0, "pages": [531, 572], "kind": "sections"},   # cols 1031-1097
+        {"slug": "demetrius_syncellus", "title": "Demetrius Syncellus, De nuptiis", "col": 0, "pages": [572, 582], "kind": "sections", "cut": True},   # cols 1098-1118
+        {"slug": "basilius_thessalonicensis", "title": "Basilius Thessalonicensis, Responsa", "col": 0, "pages": [583, 586], "kind": "sections"},   # cols 1119-1130
+        {"slug": "mandata_metropolitanis", "title": "Mandata quae dantur metropolitanis, archiepiscopis et aliis, cum ordinantur", "col": 0, "pages": [587, 612], "kind": "sections"},   # cols 1131-1161
+        {"slug": "balsamon_meditata", "title": "Theodorus Balsamon, Meditata sive responsa", "col": 0, "pages": [612, 644], "kind": "sections", "cut": True},   # cols 1162-1225
+        {"slug": "matthaeus_monachus_de_matrimonio", "title": "Matthaeus monachus, Quaestiones et causae matrimoniales", "col": 0, "pages": [644, 679], "kind": "sections", "cut": True},   # cols 1226-1295
+        {"slug": "michael_chumnus", "title": "Michael Chumnus nomophylax, De gradibus matrimonii", "col": 0, "pages": [679, 681], "kind": "sections", "cut": True},   # cols 1296-1300
     ],
     120: [
-        # Vita Nili iunioris, Symeon the New Theologian, Michael Cerularius and others.  Main scan IA patrologicursus17migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_120_provisional", "title": "PG 120: Vita Nili iunioris, Symeon the New Theologian, Michael Cerularius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 660], "kind": "sections"},
+        # PG 120: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "vita_nili_junioris", "title": "Anonymus (Bartholomaeus Cryptoferratensis), Vita S. Nili Junioris", "col": 0, "pages": [14, 89], "kind": "sections"},   # cols 16-165
+        {"slug": "theodorus_iconiensis_vita_cyrici_julittae", "title": "Theodorus Iconiensis, Vita SS. Cyrici et Julittae", "col": 0, "pages": [89, 93], "kind": "sections", "cut": True},   # cols 166-173
+        {"slug": "leo_presbyter_prologi", "title": "Leo presbyter, Prologus ad passionem SS. Rufi et Respicii; Prologus ad vitam S. Joannis Chrysostomi", "col": 0, "pages": [93, 94], "kind": "sections", "cut": True},   # cols 174-176
+        {"slug": "epiphanius_vita_deiparae", "title": "Epiphanius monachus, Sermo de vita B. Virginis Deiparae", "col": 0, "pages": [99, 113], "kind": "sections"},   # cols 186-214
+        {"slug": "epiphanius_vita_andreae", "title": "Epiphanius monachus, Sermo de vita S. Andreae", "col": 0, "pages": [114, 135], "kind": "sections"},   # cols 215-258
+        {"slug": "epiphanius_enarratio_syriae", "title": "Epiphanius monachus, Enarratio Syriae", "col": 0, "pages": [136, 143], "kind": "sections"},   # cols 259-273
+        {"slug": "de_religione_christiana", "title": "De religione Christiana libellus", "col": 0, "pages": [143, 149], "kind": "sections", "cut": True},   # cols 274-285
+        {"slug": "alexius_constitutiones_synodales", "title": "Alexius patriarcha, Constitutiones synodales", "col": 0, "pages": [149, 149], "kind": "sections", "cut": True},   # cols 286-286
+        {"slug": "symeon_novus_theologus_orationes", "title": "Symeon Novus Theologus, Orationes XXXIII", "col": 0, "pages": [167, 258], "kind": "sections"},   # cols 321-506
+        {"slug": "symeon_novus_theologus_divini_amores", "title": "Symeon Novus Theologus, Liber divinorum amorum", "col": 0, "pages": [259, 306], "kind": "sections"},   # cols 507-602
+        {"slug": "symeon_novus_theologus_capita", "title": "Symeon Novus Theologus, Capita practica et theologica", "col": 0, "pages": [307, 349], "kind": "sections"},   # cols 603-680
+        {"slug": "symeon_de_alterationibus", "title": "Symeon Novus Theologus, De alterationibus animae et corporis", "col": 0, "pages": [350, 355], "kind": "sections"},   # cols 681-692
+        {"slug": "symeon_de_fide", "title": "Symeon Novus Theologus, De fide", "col": 0, "pages": [356, 360], "kind": "sections"},   # cols 693-701
+        {"slug": "symeon_de_tribus_modis_orationis", "title": "Symeon Novus Theologus, De tribus modis orationis", "col": 0, "pages": [360, 364], "kind": "sections", "cut": True},   # cols 702-709
+        {"slug": "symeon_dialogus_de_deo", "title": "Dialogus de Deo (appendix ad Symeonem)", "col": 0, "pages": [364, 366], "kind": "sections", "cut": True},   # cols 710-713
+        {"slug": "nicetas_nicaenus_de_schismate", "title": "Nicetas chartophylax Nicaenus, De schismate Graecorum", "col": 0, "pages": [366, 368], "kind": "sections", "cut": True},   # cols 714-718
+        {"slug": "cerularius_homilia_de_imaginibus", "title": "Michael Cerularius, Homilia in festo restitutionis imaginum", "col": 0, "pages": [371, 376], "kind": "sections"},   # cols 723-734
+        {"slug": "cerularius_edicta", "title": "Michael Cerularius, Edictum synodale; alia edicta; Decretum de sacerdotis uxore", "col": 0, "pages": [377, 384], "kind": "sections"},   # cols 735-750
+        {"slug": "cerularius_epistolae", "title": "Michael Cerularius, Epistolae V", "col": 0, "pages": [385, 418], "kind": "sections"},   # cols 751-818
+        {"slug": "samonas_de_sacramento_altaris", "title": "Samonas Gazensis, De sacramento altaris", "col": 0, "pages": [420, 425], "kind": "sections"},   # cols 822-832
+        {"slug": "leo_achridanus_epistola", "title": "Leo Achridanus, Epistola ad Joannem Tranensem", "col": 0, "pages": [426, 430], "kind": "sections"},   # cols 833-842
+        {"slug": "nicetas_pectoratus_centuriae", "title": "Nicetas Pectoratus (Stethatos), Centuriae III (practica, physica, gnostica)", "col": 0, "pages": [435, 516], "kind": "sections"},   # cols 851-1009
+        {"slug": "nicetas_de_salutatione_manuali", "title": "Nicetas Pectoratus, De salutatione manuali", "col": 0, "pages": [516, 517], "kind": "sections", "cut": True},   # cols 1010-1011
+        {"slug": "nicetas_contra_latinos", "title": "Nicetas Pectoratus, Libellus contra Latinos", "col": 0, "pages": [517, 521], "kind": "sections", "cut": True},   # cols 1012-1020
+        {"slug": "mauropus_vita_dorothei", "title": "Joannes Mauropus (Euchaitensis), Vita S. Dorothei Junioris", "col": 0, "pages": [535, 545], "kind": "sections"},   # cols 1051-1074
+        {"slug": "mauropus_in_dormitionem", "title": "Joannes Mauropus (Euchaitensis), Sermo in SS. Deiparae dormitionem", "col": 0, "pages": [546, 565], "kind": "sections"},   # cols 1075-1113
+        {"slug": "mauropus_versus_in_festa", "title": "Joannes Mauropus (Euchaitensis), Versus iambici in festorum tabulas", "col": 0, "pages": [568, 607], "kind": "sections"},   # cols 1119-1198
+        {"slug": "mauropus_epigrammata", "title": "Joannes Mauropus (Euchaitensis), Epigrammata quinque", "col": 0, "pages": [608, 609], "kind": "sections"},   # cols 1199-1201
+        {"slug": "xiphilinus_orationes", "title": "Joannes Xiphilinus patriarcha, Orationes VII", "col": 0, "pages": [609, 653], "kind": "sections", "cut": True},   # cols 1202-1290
+        {"slug": "joannes_diaconus_de_oeconomia", "title": "Joannes diaconus Constantinopolitanus, De Dei circa hominem oeconomia", "col": 0, "pages": [655, 656], "kind": "sections"},   # cols 1294-1296
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
@@ -2329,6 +2574,16 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 112-120 (pg_works 1.70): repeated leaves found by comparing the OCR text of the pages (the later copy dropped);
+    # anchors = first page of each stretch where the IA running heads agree (IA page_numbers / searchtext), see NOTES
+    112: {"in_order": True, "drop": [136, 137, 138, 139, 140, 141, 142, 144, 145, 374, 375], "cols": {36: 79, 146: 279, 210: 403, 256: 491, 265: 511, 328: 639, 416: 811, 543: 1067, 578: 1129, 645: 1267}},
+    113: {"in_order": True, "drop": [248, 249, 250, 251, 252, 253, 254, 255, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505], "cols": {52: 99, 435: 813, 486: 915, 554: 1011}},
+    114: {"in_order": True, "drop": [73, 704, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721], "cols": {43: 59, 75: 119, 91: 143, 319: 601, 413: 785, 438: 831, 610: 1171, 705: 1357}},
+    115: {"in_order": True, "drop": [249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 261, 329, 330, 331, 332, 369, 370], "cols": {27: 47, 260: 489, 334: 605, 374: 681, 440: 809, 528: 981}},
+    116: {"in_order": True, "drop": [], "cols": {13: 13, 181: 353, 243: 481, 282: 555, 554: 1101, 589: 1175, 605: 1213}},
+    118: {"in_order": True, "drop": [316], "cols": {30: 49, 199: 383, 256: 493, 413: 801, 483: 933, 578: 1119, 631: 1229}},
+    119: {"in_order": True, "drop": [515, 516, 517, 518, 519, 520, 521, 522, 543, 544, 545, 546, 547, 548, 549, 550, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604], "cols": {15: 15, 95: 171, 140: 265, 253: 495, 265: 515, 436: 857, 586: 1129}},
+    120: {"in_order": True, "drop": [172, 174, 175, 177, 341, 342, 343, 344, 345, 346, 579], "cols": {23: 33, 181: 349, 222: 433, 279: 547, 309: 611, 497: 971, 532: 1045, 543: 1069, 581: 1145}},
     # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
     1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
     2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)
