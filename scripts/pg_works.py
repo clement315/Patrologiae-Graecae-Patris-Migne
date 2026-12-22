@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.71"
+VERSION = "1.72"
 
 WORKS = {
     1: [
@@ -498,6 +498,46 @@ WORKS = {
     130: [
         # Euthymius Zigabenus III: Panoplia dogmatica.  Main scan IA patrologicursus113migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
         {"slug": "opera_vol_130_provisional", "title": "PG 130: Euthymius Zigabenus III: Panoplia dogmatica (provisional, to be split after the OCR)", "col": 0, "pages": [1, 729], "kind": "sections"},
+    ],
+    131: [
+        # Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias.  Main scan IA Patrologia Graeca Vol. 131; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_131_provisional", "title": "PG 131: Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+    ],
+    132: [
+        # Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others.  Main scan IA patrologiaecurs97migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_132_provisional", "title": "PG 132: Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 699], "kind": "sections"},
+    ],
+    133: [
+        # Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others.  Main scan IA patrologiaecurs22hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_133_provisional", "title": "PG 133: Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
+    ],
+    134: [
+        # John Zonaras I: Annales.  Main scan IA patrologiaecurs100migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_134_provisional", "title": "PG 134: John Zonaras I: Annales (provisional, to be split after the OCR)", "col": 0, "pages": [1, 751], "kind": "sections"},
+    ],
+    135: [
+        # John Zonaras II: Annales (end), Epitome canonum, Commentarii in canones and other writings.  Main scan IA patrologiaecurs26migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_135_provisional", "title": "PG 135: John Zonaras II: Annales (end), Epitome canonum, Commentarii in canones and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 595], "kind": "sections"},
+    ],
+    136: [
+        # Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings.  Main scan IA patrologicursus76migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_136_provisional", "title": "PG 136: Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 713], "kind": "sections"},
+    ],
+    137: [
+        # Theodore Balsamon I: Commentaria in canones.  Main scan IA patrologiaecurs01hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_137_provisional", "title": "PG 137: Theodore Balsamon I: Commentaria in canones (provisional, to be split after the OCR)", "col": 0, "pages": [1, 815], "kind": "sections"},
+    ],
+    138: [
+        # Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings.  Main scan IA patrologiaecurs114migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_138_provisional", "title": "PG 138: Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 761], "kind": "sections"},
+    ],
+    139: [
+        # Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I.  Main scan IA patrologiaecurs63migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_139_provisional", "title": "PG 139: Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 788], "kind": "sections"},
+    ],
+    140: [
+        # Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings.  Main scan IA patrologiaecurs90migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_140_provisional", "title": "PG 140: Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 913], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)

@@ -184,6 +184,9 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        131) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_131" ;;   # PG 131: main scan PatrologiaGraeca Vol. 131 (no Google copy of the Greek series found); second copy the microfilm scan
+        132) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_132" ;;   # PG 132: PatrologiaGraeca has no Vol. 132; second copy the microfilm scan
+        136) printf '%s\n' "patrologiaecurs26hopfgoog" ;;   # PG 136: PatrologiaGraeca has no Vol. 136; second copy another Google copy (with page images)
         127) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_127" ;;   # PG 127: PatrologiaGraeca has no Vol. 127; second copy the microfilm scan
         111) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1863_111" ;;   # PG 111: main scan PatrologiaGraeca Vol. 111 (no Google copy found); second copy the microfilm scan
         113) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_113" ;;   # PG 113: main scan PatrologiaGraeca Vol. 113 (no Google copy found); second copy the microfilm scan
@@ -222,6 +225,16 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        131) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20131.pdf" ;;   # Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias
+        132) echo "https://archive.org/download/patrologiaecurs97migngoog/patrologiaecurs97migngoog.pdf" ;;   # Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others
+        133) echo "https://archive.org/download/patrologiaecurs22hopfgoog/patrologiaecurs22hopfgoog.pdf" ;;   # Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others
+        134) echo "https://archive.org/download/patrologiaecurs100migngoog/patrologiaecurs100migngoog.pdf" ;;   # John Zonaras I: Annales
+        135) echo "https://archive.org/download/patrologiaecurs26migngoog/patrologiaecurs26migngoog.pdf" ;;   # John Zonaras II: Annales (end), Epitome canonum, Commentarii in canones and other writings
+        136) echo "https://archive.org/download/patrologicursus76migngoog/patrologicursus76migngoog.pdf" ;;   # Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings
+        137) echo "https://archive.org/download/patrologiaecurs01hopfgoog/patrologiaecurs01hopfgoog.pdf" ;;   # Theodore Balsamon I: Commentaria in canones
+        138) echo "https://archive.org/download/patrologiaecurs114migngoog/patrologiaecurs114migngoog.pdf" ;;   # Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings
+        139) echo "https://archive.org/download/patrologiaecurs63migngoog/patrologiaecurs63migngoog.pdf" ;;   # Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I
+        140) echo "https://archive.org/download/patrologiaecurs90migngoog/patrologiaecurs90migngoog.pdf" ;;   # Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings
         121) echo "https://archive.org/download/patrologiaecurs15migngoog/patrologiaecurs15migngoog.pdf" ;;   # Georgius Cedrenus I: Compendium historiarum
         122) echo "https://archive.org/download/patrologiaecurs55migngoog/patrologiaecurs55migngoog.pdf" ;;   # Georgius Cedrenus II, John Scylitzes, Michael Psellus
         123) echo "https://archive.org/download/patrologiaecurs13hopfgoog/patrologiaecurs13hopfgoog.pdf" ;;   # Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem

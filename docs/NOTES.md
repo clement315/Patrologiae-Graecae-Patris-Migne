@@ -127,3 +127,9 @@ Chronological notes on decisions, test runs and errors found while building the 
 - works_111_120.sh run on 2026-12-18, checked by Haowen. Work columns now agree with the DCO tables to within a column or two (PG 113 Theodosius, De expugnatione Cretae, starts at col. 1009 against 993 in the DCO table: few running heads there).
 - Works with fewer than 20 Greek lines are left out of `works/` and `works.tsv` (their text stays in `PGxxx_text.txt`): PG 111 Theodorus Daphnopates, PG 113 Vita S. Niconis, PG 115 vita_apr_01 and vita_aug_17_b, PG 116 vita_dec_21, PG 117 Excerpta ex historiis Arabum, PG 120 Nicetas, Contra Latinos and John the Deacon, De oeconomia (Latin only or Greek lost in the scan).
 - READMEs: 99 volumes, 1989 works.
+
+## PG 131-140: scans (pg_works.py 1.72, 2026-12-22)
+- Candidates from IA advancedsearch `title:(patrologiae) AND volume:N`, checked by the TOMUS line and author on the first pages of the `_djvu.txt` (the `...mign` items and several Google copies with the same numbers are Series latina).
+- Main scans: 131 PatrologiaGraeca Vol. 131 (no Google copy of the Greek series found); 132 patrologiaecurs97migngoog (Theophanes Cerameus); 133 patrologiaecurs22hopfgoog; 134 patrologiaecurs100migngoog; 135 patrologiaecurs26migngoog; 136 patrologicursus76migngoog; 137 patrologiaecurs01hopfgoog; 138 patrologiaecurs114migngoog; 139 patrologiaecurs63migngoog; 140 patrologiaecurs90migngoog.
+- Second scans: PatrologiaGraeca Vol. 133-135, 137-140; PatrologiaGraeca lacks 132 and 136: 132 the microfilm copy `bim_..._1864_132`, 136 the Google copy patrologiaecurs26hopfgoog; 131 the microfilm copy `bim_..._1864_131`. The microfilm copies are expected not to match (no Greek in their IA OCR), as for PG 111, 113, 127.
+- Works tables provisional (one file per volume).
