@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.72"
+VERSION = "1.73"
 
 WORKS = {
     1: [
@@ -460,44 +460,129 @@ WORKS = {
         {"slug": "joannes_diaconus_de_oeconomia", "title": "Joannes diaconus Constantinopolitanus, De Dei circa hominem oeconomia", "col": 0, "pages": [655, 656], "kind": "sections"},   # cols 1294-1296
     ],
     121: [
-        # Georgius Cedrenus I: Compendium historiarum.  Main scan IA patrologiaecurs15migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_121_provisional", "title": "PG 121: Georgius Cedrenus I: Compendium historiarum (provisional, to be split after the OCR)", "col": 0, "pages": [1, 621], "kind": "sections"},
+        # PG 121: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "cedrenus_compendium_historiarum_i", "title": "Georgius Cedrenus, Compendium historiarum (pars I)", "col": 0, "pages": [17, 602], "kind": "sections"},   # cols 23-1166
     ],
     122: [
-        # Georgius Cedrenus II, John Scylitzes, Michael Psellus.  Main scan IA patrologiaecurs55migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_122_provisional", "title": "PG 122: Georgius Cedrenus II, John Scylitzes, Michael Psellus (provisional, to be split after the OCR)", "col": 0, "pages": [1, 741], "kind": "sections"},
+        # PG 122: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "cedrenus_compendium_historiarum_ii", "title": "Georgius Cedrenus, Compendium historiarum (continuatio)", "col": 0, "pages": [10, 191], "kind": "sections"},   # cols 9-366
+        {"slug": "scylitzes_excerpta", "title": "Joannes Scylitzes, Excerpta ex Breviario historico", "col": 0, "pages": [192, 247], "kind": "sections"},   # cols 367-477
+        {"slug": "psellus_opera_theologica", "title": "Michael Psellus, Opera theologica", "col": 0, "pages": [274, 347], "kind": "sections"},   # cols 538-686
+        {"slug": "psellus_de_omnifaria_doctrina", "title": "Michael Psellus, De omnifaria doctrina", "col": 0, "pages": [348, 396], "kind": "sections"},   # cols 687-782
+        {"slug": "psellus_solutiones_quaestionum_naturalium", "title": "Michael Psellus, Quaestionum naturalium solutiones", "col": 0, "pages": [397, 410], "kind": "sections"},   # cols 783-810
+        {"slug": "psellus_versus_de_dogmate", "title": "Michael Psellus, Versus de dogmate", "col": 0, "pages": [411, 414], "kind": "sections"},   # cols 811-817
+        {"slug": "psellus_de_operatione_daemonum", "title": "Michael Psellus, Dialogus de operatione daemonum", "col": 0, "pages": [414, 442], "kind": "sections", "cut": True},   # cols 818-874
+        {"slug": "psellus_graecorum_opiniones_de_daemonibus", "title": "Michael Psellus, Graecorum opiniones de daemonibus", "col": 0, "pages": [443, 448], "kind": "sections"},   # cols 875-886
+        {"slug": "psellus_de_lapidum_virtutibus", "title": "Michael Psellus, De lapidum virtutibus", "col": 0, "pages": [449, 454], "kind": "sections"},   # cols 887-898
+        {"slug": "psellus_epigramma_characteres_hierarchae", "title": "Michael Psellus, Epigramma in Gregorium Nazianzenum; Characteres Gregorii, Basilii, Chrysostomi, Gregorii Nysseni; In tres hierarchas", "col": 0, "pages": [457, 462], "kind": "sections"},   # cols 899-909
+        {"slug": "psellus_encomium_metaphrastae_collapsio_mors", "title": "Michael Psellus, Encomium et officium Symeonis Metaphrastae; In collapsionem templi S. Sophiae; De mortis determinatione", "col": 0, "pages": [462, 466], "kind": "sections", "cut": True},   # cols 910-918
+        {"slug": "psellus_oblatio_nomocanonis", "title": "Michael Psellus, Oblatio nomocanonis ad Michaelem Ducam", "col": 0, "pages": [467, 469], "kind": "sections"},   # cols 919-923
+        {"slug": "psellus_synopsis_legum", "title": "Michael Psellus, Synopsis legum versibus iambicis", "col": 0, "pages": [469, 492], "kind": "sections", "cut": True},   # cols 924-973
+        {"slug": "psellus_de_nominibus_actionum_et_legum", "title": "Michael Psellus, De nominibus actionum; De nominibus legum", "col": 0, "pages": [509, 520], "kind": "sections"},   # cols 1007-1029
+        {"slug": "psellus_de_anima_opiniones", "title": "Michael Psellus, De anima celebres opiniones", "col": 0, "pages": [520, 542], "kind": "sections", "cut": True},   # cols 1030-1074
+        {"slug": "psellus_quod_animae_motus", "title": "Michael Psellus, Quod animae motus caelestibus motibus similes sint", "col": 0, "pages": [543, 544], "kind": "sections"},   # cols 1075-1077
+        {"slug": "psellus_in_psychogoniam_platonicam", "title": "Michael Psellus, Commentarius in Psychogoniam Platonicam", "col": 0, "pages": [544, 562], "kind": "sections", "cut": True},   # cols 1078-1114
+        {"slug": "psellus_in_oracula_chaldaica", "title": "Michael Psellus, Expositio in oracula Chaldaica; Expositio brevis dogmatum Chaldaicorum", "col": 0, "pages": [563, 582], "kind": "sections"},   # cols 1115-1153
+        {"slug": "psellus_in_pimandrum", "title": "Michael Psellus, In Mercurii Trismegisti Pimandrum", "col": 0, "pages": [582, 582], "kind": "sections", "cut": True},   # cols 1154-1154
+        {"slug": "psellus_de_locis_atticis_in_equum", "title": "Michael Psellus, De locis et nominibus Atticis; In equum aereum in Hippodromo", "col": 0, "pages": [583, 586], "kind": "sections"},   # cols 1155-1161
+        {"slug": "psellus_epistolae_fragmenta", "title": "Michael Psellus, Epistolae XII; Fragmenta", "col": 0, "pages": [586, 598], "kind": "sections", "cut": True},   # cols 1162-1186
+        {"slug": "anonymus_de_antiquitatibus_cp", "title": "Anonymus, De antiquitatibus Constantinopolitanis libri IV", "col": 0, "pages": [599, 659], "kind": "sections"},   # cols 1187-1312
+        {"slug": "testamentum_salomonis", "title": "Testamentum Salomonis", "col": 0, "pages": [660, 682], "kind": "sections"},   # cols 1313-1357
     ],
     123: [
-        # Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem.  Main scan IA patrologiaecurs13hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_123_provisional", "title": "PG 123: Theophylact of Ohrid I: Enarrationes in Matthaeum, Marcum, Lucam, Joannem (provisional, to be split after the OCR)", "col": 0, "pages": [1, 726], "kind": "sections"},
+        # PG 123: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "sophronius_de_matthaeo", "title": "Sophronius, De Matthaeo evangelista", "col": 0, "pages": [79, 81], "kind": "sections"},   # cols 139-144
+        {"slug": "theophylactus_in_matthaeum", "title": "Theophylactus Bulgariae, Enarratio in Evangelium Matthaei", "col": 0, "pages": [82, 262], "kind": "sections"},   # cols 145-486
+        {"slug": "theophylactus_in_marcum", "title": "Theophylactus Bulgariae, Enarratio in Evangelium Marci (with Vitae Marci)", "col": 0, "pages": [263, 362], "kind": "sections"},   # cols 487-682
+        {"slug": "theophylactus_in_lucam", "title": "Theophylactus Bulgariae, Enarratio in Evangelium Lucae (with Vitae Lucae)", "col": 0, "pages": [363, 606], "kind": "sections"},   # cols 683-1126
+        {"slug": "theophylactus_in_joannem_i", "title": "Theophylactus Bulgariae, Enarratio in Evangelium Joannis, capp. I-VII (with Vitae Joannis)", "col": 0, "pages": [607, 719], "kind": "sections"},   # cols 1127-1348
     ],
     124: [
-        # Theophylact of Ohrid II: in Joannem (end), in Acta, Epistulas Pauli.  Main scan IA patrologiaecurs49hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_124_provisional", "title": "PG 124: Theophylact of Ohrid II: in Joannem (end), in Acta, Epistulas Pauli (provisional, to be split after the OCR)", "col": 0, "pages": [1, 731], "kind": "sections"},
+        # PG 124: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theophylactus_in_joannem_ii", "title": "Theophylactus Bulgariae, Enarratio in Evangelium Joannis, capp. VIII-XXI", "col": 0, "pages": [10, 190], "kind": "sections"},   # cols 9-318
+        {"slug": "theophylactus_in_romanos", "title": "Theophylactus Bulgariae, Commentarius in Epistolam ad Romanos", "col": 0, "pages": [199, 324], "kind": "sections"},   # cols 335-562
+        {"slug": "theophylactus_in_i_corinthios", "title": "Theophylactus Bulgariae, Commentarius in Epistolam I ad Corinthios", "col": 0, "pages": [325, 442], "kind": "sections"},   # cols 563-794
+        {"slug": "theophylactus_in_ii_corinthios", "title": "Theophylactus Bulgariae, Commentarius in Epistolam II ad Corinthios", "col": 0, "pages": [443, 522], "kind": "sections"},   # cols 795-953
+        {"slug": "theophylactus_in_galatas", "title": "Theophylactus Bulgariae, Commentarius in Epistolam ad Galatas", "col": 0, "pages": [522, 560], "kind": "sections", "cut": True},   # cols 954-1030
+        {"slug": "theophylactus_in_ephesios", "title": "Theophylactus Bulgariae, Commentarius in Epistolam ad Ephesios", "col": 0, "pages": [561, 614], "kind": "sections"},   # cols 1031-1138
+        {"slug": "theophylactus_in_philippenses", "title": "Theophylactus Bulgariae, Commentarius in Epistolam ad Philippenses", "col": 0, "pages": [615, 648], "kind": "sections"},   # cols 1139-1205
+        {"slug": "theophylactus_in_colossenses", "title": "Theophylactus Bulgariae, Commentarius in Epistolam ad Colossenses", "col": 0, "pages": [648, 684], "kind": "sections", "cut": True},   # cols 1206-1278
+        {"slug": "theophylactus_in_i_thessalonicenses", "title": "Theophylactus Bulgariae, Commentarius in Epistolam I ad Thessalonicenses", "col": 0, "pages": [685, 708], "kind": "sections"},   # cols 1279-1326
+        {"slug": "theophylactus_in_ii_thessalonicenses", "title": "Theophylactus Bulgariae, Commentarius in Epistolam II ad Thessalonicenses", "col": 0, "pages": [709, 724], "kind": "sections"},   # cols 1327-1358
     ],
     125: [
-        # Theophylact of Ohrid III: in Acta, Epistulas Pauli and catholicas.  Main scan IA patrologiaecurs120migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_125_provisional", "title": "PG 125: Theophylact of Ohrid III: in Acta, Epistulas Pauli and catholicas (provisional, to be split after the OCR)", "col": 0, "pages": [1, 689], "kind": "sections"},
+        # PG 125: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theophylactus_in_i_timotheum", "title": "Theophylactus Bulgariae, Expositio in Epistolam I ad Timotheum", "col": 0, "pages": [9, 61], "kind": "sections"},   # cols 9-89
+        {"slug": "theophylactus_in_ii_timotheum", "title": "Theophylactus Bulgariae, Expositio in Epistolam II ad Timotheum", "col": 0, "pages": [61, 87], "kind": "sections", "cut": True},   # cols 90-141
+        {"slug": "theophylactus_in_titum", "title": "Theophylactus Bulgariae, Expositio in Epistolam ad Titum", "col": 0, "pages": [87, 101], "kind": "sections", "cut": True},   # cols 142-170
+        {"slug": "theophylactus_in_philemonem", "title": "Theophylactus Bulgariae, Expositio in Epistolam ad Philemonem", "col": 0, "pages": [102, 109], "kind": "sections"},   # cols 171-185
+        {"slug": "theophylactus_in_hebraeos", "title": "Theophylactus Bulgariae, Expositio in Epistolam ad Hebraeos", "col": 0, "pages": [109, 221], "kind": "sections", "cut": True},   # cols 186-405
+        {"slug": "theophylactus_in_acta", "title": "Theophylactus Bulgariae, Expositio in Acta apostolorum (with argumentum)", "col": 0, "pages": [260, 446], "kind": "sections"},   # cols 483-848
+        {"slug": "theophylactus_in_acta_textus_vaticanus", "title": "Theophylactus Bulgariae, Expositio in Acta, textus alter ex codice Vaticano", "col": 0, "pages": [447, 557], "kind": "sections"},   # cols 849-1061
+        {"slug": "theophylactus_in_acta_textus_florentinus", "title": "Theophylactus Bulgariae, Expositio in Acta, textus tertius ex codice Florentino", "col": 0, "pages": [557, 591], "kind": "sections", "cut": True},   # cols 1062-1130
+        {"slug": "theophylactus_in_jacobi", "title": "Theophylactus Bulgariae, Expositio in Epistolam Jacobi (with argumentum)", "col": 0, "pages": [592, 625], "kind": "sections"},   # cols 1131-1189
+        {"slug": "theophylactus_in_i_petri", "title": "Theophylactus Bulgariae, Expositio in Epistolam I Petri (with argumentum)", "col": 0, "pages": [625, 669], "kind": "sections", "cut": True},   # cols 1190-1253
+        {"slug": "theophylactus_in_ii_petri", "title": "Theophylactus Bulgariae, Expositio in Epistolam II Petri (with argumentum)", "col": 0, "pages": [669, 685], "kind": "sections", "cut": True},   # cols 1254-1286
     ],
     126: [
-        # Theophylact of Ohrid IV: in Judam, prophetas minores, Institutio regia, Epistolae.  Main scan IA patrologiaecurs56hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_126_provisional", "title": "PG 126: Theophylact of Ohrid IV: in Judam, prophetas minores, Institutio regia, Epistolae (provisional, to be split after the OCR)", "col": 0, "pages": [1, 667], "kind": "sections"},
+        # PG 126: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theophylactus_in_i_joannis", "title": "Theophylactus Bulgariae, Expositio in Epistolam I Joannis", "col": 0, "pages": [12, 40], "kind": "sections"},   # cols 9-66
+        {"slug": "theophylactus_in_ii_joannis", "title": "Theophylactus Bulgariae, Expositio in Epistolam II Joannis", "col": 0, "pages": [41, 46], "kind": "sections"},   # cols 67-78
+        {"slug": "theophylactus_in_iii_joannis", "title": "Theophylactus Bulgariae, Expositio in Epistolam III Joannis", "col": 0, "pages": [47, 49], "kind": "sections"},   # cols 79-84
+        {"slug": "theophylactus_in_judae", "title": "Theophylactus Bulgariae, Expositio in Epistolam Judae", "col": 0, "pages": [50, 60], "kind": "sections"},   # cols 85-105
+        {"slug": "theophylactus_oratio_in_crucem", "title": "Theophylactus Bulgariae, Oratio in adorationem venerandae Crucis", "col": 0, "pages": [60, 72], "kind": "sections", "cut": True},   # cols 106-129
+        {"slug": "theophylactus_in_praesentationem", "title": "Theophylactus Bulgariae, Oratio in Praesentationem B. Mariae", "col": 0, "pages": [72, 82], "kind": "sections", "cut": True},   # cols 130-150
+        {"slug": "theophylactus_martyrium_xv_martyrum", "title": "Theophylactus Bulgariae, Historia martyrii XV martyrum", "col": 0, "pages": [83, 118], "kind": "sections"},   # cols 151-221
+        {"slug": "theophylactus_de_latinis", "title": "Theophylactus Bulgariae, Liber de iis quorum Latini incusantur", "col": 0, "pages": [118, 134], "kind": "sections", "cut": True},   # cols 222-253
+        {"slug": "theophylactus_institutio_regia", "title": "Theophylactus Bulgariae, Institutio regia", "col": 0, "pages": [134, 150], "kind": "sections", "cut": True},   # cols 254-286
+        {"slug": "theophylactus_oratio_in_alexium", "title": "Theophylactus Bulgariae, Oratio in Alexium Comnenum (with testimonium Annae Comnenae)", "col": 0, "pages": [151, 160], "kind": "sections"},   # cols 287-306
+        {"slug": "theophylactus_epistolae_vaticanae", "title": "Theophylactus Bulgariae, Epistolae XX ex codice Vaticano", "col": 0, "pages": [161, 186], "kind": "sections"},   # cols 307-357
+        {"slug": "theophylactus_epistolae_meursii", "title": "Theophylactus Bulgariae, Epistolae LXXV ex Joanne Meursio", "col": 0, "pages": [186, 256], "kind": "sections", "cut": True},   # cols 358-501
+        {"slug": "theophylactus_epistolae_lamii", "title": "Theophylactus Bulgariae, Epistolae XXXV a J. Lamio editae", "col": 0, "pages": [256, 284], "kind": "sections", "cut": True},   # cols 502-558
+        {"slug": "theophylactus_prooemium_in_prophetas", "title": "Theophylactus Bulgariae, Prooemium expositionis sanctorum prophetarum", "col": 0, "pages": [288, 292], "kind": "sections"},   # cols 566-574
+        {"slug": "theophylactus_in_oseam", "title": "Theophylactus Bulgariae, Expositio in Oseam", "col": 0, "pages": [293, 414], "kind": "sections"},   # cols 575-818
+        {"slug": "theophylactus_in_habacuc", "title": "Theophylactus Bulgariae, Expositio in Habacuc", "col": 0, "pages": [415, 458], "kind": "sections"},   # cols 819-905
+        {"slug": "theophylactus_in_jonam", "title": "Theophylactus Bulgariae, Expositio in Jonam", "col": 0, "pages": [458, 490], "kind": "sections", "cut": True},   # cols 906-969
+        {"slug": "theophylactus_in_nahum", "title": "Theophylactus Bulgariae, Expositio in Nahum", "col": 0, "pages": [490, 530], "kind": "sections", "cut": True},   # cols 970-1049
+        {"slug": "theophylactus_in_michaeam", "title": "Theophylactus Bulgariae, Expositio in Michaeam", "col": 0, "pages": [530, 598], "kind": "sections", "cut": True},   # cols 1050-1190
+        {"slug": "theophylactus_vita_clementis", "title": "Theophylactus Bulgariae, Vita S. Clementis Bulgariae archiepiscopi", "col": 0, "pages": [600, 634], "kind": "sections"},   # cols 1194-1238
     ],
     127: [
-        # Nicephorus Bryennius, Constantine Manasses, Philippus Solitarius, Alexius I Comnenus and others.  Main scan IA patrologiaecurs146migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_127_provisional", "title": "PG 127: Nicephorus Bryennius, Constantine Manasses, Philippus Solitarius, Alexius I Comnenus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 781], "kind": "sections"},
+        # PG 127: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "bryennius_historiae", "title": "Nicephorus Bryennius, Historiarum libri IV", "col": 0, "pages": [14, 111], "kind": "sections"},   # cols 19-214
+        {"slug": "manasses_compendium_chronicum", "title": "Constantinus Manasses, Compendium chronicum", "col": 0, "pages": [114, 241], "kind": "sections"},   # cols 219-470
+        {"slug": "nicolaus_iii_decreta_synodalia", "title": "Nicolaus III patriarcha CP, Decreta synodalia; De praestatione canonum", "col": 0, "pages": [243, 243], "kind": "sections"},   # cols 473-473
+        {"slug": "lucas_vita_bartholomaei", "title": "Lucas abbas Cryptoferratensis, Vita S. Bartholomaei Junioris", "col": 0, "pages": [244, 258], "kind": "sections"},   # cols 475-504
+        {"slug": "lucas_laudatio_bartholomaei", "title": "Lucas abbas Cryptoferratensis, Laudatio S. Bartholomaei", "col": 0, "pages": [259, 261], "kind": "sections"},   # cols 505-510
+        {"slug": "nicon_raithensis", "title": "Nicon Raithensis, Prologus; De jejunio Deiparae", "col": 0, "pages": [263, 265], "kind": "sections"},   # cols 514-517
+        {"slug": "anastasius_caesariensis", "title": "Anastasius Caesariensis, Adversus Armenorum religionem; De jejunio Deiparae", "col": 0, "pages": [265, 271], "kind": "sections", "cut": True},   # cols 518-530
+        {"slug": "jacobus_coccinobaphus_orationes", "title": "Jacobus monachus Coccinobaphi, Orationes in SS. Deiparam", "col": 0, "pages": [278, 357], "kind": "sections"},   # cols 543-701
+        {"slug": "philippus_solitarius_dioptra", "title": "Philippus Solitarius, Dioptra", "col": 0, "pages": [358, 457], "kind": "sections"},   # cols 703-902
+        {"slug": "job_monachus", "title": "Job monachus", "col": 0, "pages": [458, 460], "kind": "sections"},   # cols 903-908
+        {"slug": "petrus_chrysolanus_de_spiritu_sancto", "title": "Petrus Chrysolanus, Oratio de Spiritu Sancto", "col": 0, "pages": [462, 466], "kind": "sections"},   # cols 912-920
+        {"slug": "alexius_novellae", "title": "Alexius I Comnenus, Novellae constitutiones de rebus ecclesiasticis", "col": 0, "pages": [467, 499], "kind": "sections"},   # cols 921-985
+        {"slug": "irene_typicum", "title": "Irene Augusta, Typicum (regula monasterii Kecharitomenes)", "col": 0, "pages": [499, 583], "kind": "sections", "cut": True},   # cols 986-1126
+        {"slug": "elias_ecdicus_anthologium", "title": "Elias Ecdicus, Anthologium gnomicum; Sententiae gnosticae", "col": 0, "pages": [585, 608], "kind": "sections"},   # cols 1130-1176
+        {"slug": "nicetas_in_gregorium_nazianzenum", "title": "Nicetas Serronius, Expositio in orationes S. Gregorii Nazianzeni (XXXVIII-XLIV)", "col": 0, "pages": [609, 762], "kind": "sections"},   # cols 1177-1480
+        {"slug": "botaniates_aurea_bulla", "title": "Nicephorus Botaniates, Aurea bulla", "col": 0, "pages": [763, 763], "kind": "sections"},   # cols 1481-1482
+        {"slug": "nicetas_seidus_de_paschate", "title": "Nicetas Seidus, De Paschate", "col": 0, "pages": [765, 765], "kind": "sections"},   # cols 1486-1486
     ],
     128: [
-        # Euthymius Zigabenus I: Commentarius in Psalterium.  Main scan IA patrologiaecurs261unkngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_128_provisional", "title": "PG 128: Euthymius Zigabenus I: Commentarius in Psalterium (provisional, to be split after the OCR)", "col": 0, "pages": [1, 702], "kind": "sections"},
+        # PG 128: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "euthymius_in_psalterium", "title": "Euthymius Zigabenus, Commentarius in Psalterium", "col": 0, "pages": [25, 699], "kind": "sections"},   # cols 42-1326
     ],
     129: [
-        # Euthymius Zigabenus II: Commentarius in quatuor Evangelia.  Main scan IA patrologiaecurs31migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_129_provisional", "title": "PG 129: Euthymius Zigabenus II: Commentarius in quatuor Evangelia (provisional, to be split after the OCR)", "col": 0, "pages": [1, 761], "kind": "sections"},
+        # PG 129: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "euthymius_in_matthaeum", "title": "Euthymius Zigabenus, Expositio in Matthaeum", "col": 0, "pages": [71, 412], "kind": "sections"},   # cols 107-764
+        {"slug": "euthymius_in_marcum", "title": "Euthymius Zigabenus, Expositio in Marcum", "col": 0, "pages": [413, 457], "kind": "sections"},   # cols 765-852
+        {"slug": "euthymius_in_lucam", "title": "Euthymius Zigabenus, Expositio in Lucam", "col": 0, "pages": [458, 573], "kind": "sections"},   # cols 853-1101
+        {"slug": "anonymus_in_duas_odas_lucae", "title": "Anonymus, Interpretatio duarum odarum Evangelii Lucae", "col": 0, "pages": [573, 574], "kind": "sections", "cut": True},   # cols 1102-1104
+        {"slug": "euthymius_in_joannem", "title": "Euthymius Zigabenus, Expositio in Joannem", "col": 0, "pages": [575, 757], "kind": "sections"},   # cols 1105-1502
     ],
     130: [
-        # Euthymius Zigabenus III: Panoplia dogmatica.  Main scan IA patrologicursus113migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_130_provisional", "title": "PG 130: Euthymius Zigabenus III: Panoplia dogmatica (provisional, to be split after the OCR)", "col": 0, "pages": [1, 729], "kind": "sections"},
+        # PG 130: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "euthymius_panoplia_dogmatica", "title": "Euthymius Zigabenus, Panoplia dogmatica (with prologus ad Alexium Comnenum)", "col": 0, "pages": [17, 718], "kind": "sections"},   # cols 19-1358
+        {"slug": "euthymius_panoplia_appendix", "title": "Euthymius Zigabenus, Panoplia dogmatica, appendix", "col": 0, "pages": [719, 720], "kind": "sections"},   # cols 1359-1362
     ],
     131: [
         # Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias.  Main scan IA Patrologia Graeca Vol. 131; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
@@ -2664,6 +2749,16 @@ SCAN_FIXES = {
     118: {"in_order": True, "drop": [316], "cols": {30: 49, 199: 383, 256: 493, 413: 801, 483: 933, 578: 1119, 631: 1229}},
     119: {"in_order": True, "drop": [515, 516, 517, 518, 519, 520, 521, 522, 543, 544, 545, 546, 547, 548, 549, 550, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604], "cols": {15: 15, 95: 171, 140: 265, 253: 495, 265: 515, 436: 857, 586: 1129}},
     120: {"in_order": True, "drop": [172, 174, 175, 177, 341, 342, 343, 344, 345, 346, 579], "cols": {23: 33, 181: 349, 222: 433, 279: 547, 309: 611, 497: 971, 532: 1045, 543: 1069, 581: 1145}},
+    121: {"in_order": True, "drop": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 221, 222, 305, 306, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615], "cols": {20: 29, 395: 751, 420: 801}},
+    122: {"in_order": True, "drop": [49, 50, 283, 284, 376, 377, 455, 456], "cols": {12: 13, 61: 103, 83: 149, 266: 519, 268: 523, 275: 539, 302: 589, 306: 599, 308: 603, 311: 611, 324: 639, 407: 803, 473: 935, 655: 1303}},
+    123: {"in_order": True, "drop": [135, 136, 139, 140, 181, 182, 215, 216, 345, 346, 423, 424, 425, 426, 431, 432, 473, 474, 572, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 678], "cols": {53: 87, 128: 233, 679: 1267}},
+    124: {"in_order": True, "drop": [16, 17, 18, 19, 20, 21, 25, 26, 27, 28, 29, 30, 31, 32, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 133, 134, 235, 236, 237, 238, 239, 240, 241, 242, 257, 258, 259, 260, 399, 400], "cols": {14: 17}},
+    125: {"in_order": True, "drop": [30, 31, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 150, 151, 306, 307, 380, 381, 464, 465, 466, 467, 602, 603, 620, 621, 634, 635, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649], "cols": {69: 105}},
+    126: {"in_order": True, "drop": [602, 604, 608, 612, 615, 616, 619, 620], "cols": {56: 97, 223: 435, 580: 1153, 617: 1203, 630: 1229}},
+    127: {"in_order": True, "drop": [512, 513, 552, 553, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567], "cols": {52: 95, 247: 481, 700: 1355}},
+    128: {"in_order": True, "drop": [56, 57, 164, 165, 395, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 462, 463, 608, 609, 623, 628, 629, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 674, 675], "cols": {55: 101, 427: 817, 650: 1231}},
+    129: {"in_order": True, "drop": [385, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 433, 434, 476, 520, 521], "cols": {63: 91, 413: 765, 458: 853, 530: 1013, 566: 1087, 592: 1141, 675: 1333, 724: 1433, 729: 1445}},
+    130: {"in_order": True, "drop": [37, 38, 121, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 315, 316, 351, 352, 401, 402, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 595, 596, 669, 670], "cols": {35: 55, 124: 229}},
     # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
     1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
     2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)

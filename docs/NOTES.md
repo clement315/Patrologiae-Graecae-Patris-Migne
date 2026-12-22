@@ -123,6 +123,14 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Series latina copies with the same numbers (e.g. patrologiaecurs04unkngoog, 193unkngoog, 188unkngoog, 29goog, 06migngoog, 162unkngoog, 03unkngoog) are not used.
 - Works tables provisional (one file per volume).
 
+## PG 121-130: works split (pg_works.py 1.73, 2026-12-22)
+- OCR checked 2026-12-22: mean line confidence 0.944 (PG 129) to 0.981. PG 127 rests on the main scan alone (microfilm second scan unmatched).
+- Repeated leaves: besides the second copies the page check drops itself, the page-text comparison found PG 121 pp. 40, 42, 613-615, PG 124 pp. 21, 25-26, PG 126 pp. 612-620, PG 127 pp. 558-567, PG 128 pp. 404-413, 634-643, PG 130 pp. 129-138, 417-426; PG 129 pp. 401-410 repeat pp. 391-400 and pp. 433-434 repeat pp. 431-432 (checked on the text). All go to SCAN_FIXES "drop".
+- Column anchors from the IA running heads and `_page_numbers.json` (leafNum = PDF page - 1 for PG 124, 126, 127, 130; = PDF page for the others; PG 128 has no `_page_numbers.json`). In a stretch between two agreeing runs of heads, single heads that fit between the two offsets are used too (PG 122 pp. 266-311). PG 129: two anchors set from the text (p. 413 = col. 765, start of the Mark commentary; p. 458 = col. 853, start of Luke).
+- Pages missing in the Google copies (column offset jumps): PG 122 about 11 leaves between pp. 255 and 728 (Allatius' diatriba and Psellus); PG 129 about 15 leaves (one near p. 560, about 14 between pp. 589 and 675, in the John commentary). The PatrologiaGraeca second scan did not fill these.
+- Works from the DCO column tables (95 works). Cedrenus (PG 121-122) and the long commentaries (Theophylact, Euthymius' Psalter and Panoplia) are one work per book of Scripture or per treatise; Psellus (PG 122) one work per DCO entry, small neighbouring pieces joined. Left out: Latin prefaces and notices (de Rubeis, Montanus, Finetti, Bongiovanni, Allatius' diatriba, the notes of Bosquet and Sieben, Fabrot's glossary), indices.
+- Work starts were checked on the first lines of the start pages; most are right to the page, some start one page late or early where a work begins low on a page (these carry "cut").
+
 ## PG 111-120: upload (2026-12-18)
 - works_111_120.sh run on 2026-12-18, checked by Haowen. Work columns now agree with the DCO tables to within a column or two (PG 113 Theodosius, De expugnatione Cretae, starts at col. 1009 against 993 in the DCO table: few running heads there).
 - Works with fewer than 20 Greek lines are left out of `works/` and `works.tsv` (their text stays in `PGxxx_text.txt`): PG 111 Theodorus Daphnopates, PG 113 Vita S. Niconis, PG 115 vita_apr_01 and vita_aug_17_b, PG 116 vita_dec_21, PG 117 Excerpta ex historiis Arabum, PG 120 Nicetas, Contra Latinos and John the Deacon, De oeconomia (Latin only or Greek lost in the scan).
