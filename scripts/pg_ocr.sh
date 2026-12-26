@@ -184,6 +184,13 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        141) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_141" ;;   # PG 141: PatrologiaGraeca has no Vol. 141; second copy the microfilm scan
+        142) printf '%s\n' "none" ;;          # PG 142: main scan the microfilm copy (1865); PatrologiaGraeca has no Vol. 142, no Google copy of the Greek series found
+        144) printf '%s\n' "none" ;;          # PG 144: main scan the microfilm copy (1865); PatrologiaGraeca has no Vol. 144, no Google copy of the Greek series found
+        145) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_145" ;;   # PG 145: main scan PatrologiaGraeca Vol. 145 (no Google copy of the Greek series found); second copy the microfilm scan
+        148) printf '%s\n' "patrologicursus35migngoog" ;;   # PG 148: PatrologiaGraeca has no Vol. 148; second copy another Google copy (with page images)
+        149) printf '%s\n' "patrologiaecurs35hopfgoog" ;;   # PG 149: PatrologiaGraeca has no Vol. 149; second copy another Google copy (with page images)
+        150) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_150" ;;   # PG 150: main scan PatrologiaGraeca Vol. 150 (no Google copy of the Greek series found); second copy the microfilm scan
         131) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_131" ;;   # PG 131: main scan PatrologiaGraeca Vol. 131 (no Google copy of the Greek series found); second copy the microfilm scan
         132) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1864_132" ;;   # PG 132: PatrologiaGraeca has no Vol. 132; second copy the microfilm scan
         136) printf '%s\n' "patrologiaecurs26hopfgoog" ;;   # PG 136: PatrologiaGraeca has no Vol. 136; second copy another Google copy (with page images)
@@ -233,6 +240,16 @@ default_url() {
         136) echo "https://archive.org/download/patrologicursus76migngoog/patrologicursus76migngoog.pdf" ;;   # Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings
         137) echo "https://archive.org/download/patrologiaecurs01hopfgoog/patrologiaecurs01hopfgoog.pdf" ;;   # Theodore Balsamon I: Commentaria in canones
         138) echo "https://archive.org/download/patrologiaecurs114migngoog/patrologiaecurs114migngoog.pdf" ;;   # Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings
+        141) echo "https://archive.org/download/patrologiaecurs45hopfgoog/patrologiaecurs45hopfgoog.pdf" ;;   # John Beccus (Veccus), Constantine Meliteniota, George Metochites and others
+        142) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142.pdf" ;;   # Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others
+        143) echo "https://archive.org/download/patrologiaecurs59migngoog/patrologiaecurs59migngoog.pdf" ;;   # George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia
+        144) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_144/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_144.pdf" ;;   # George Pachymeres II: Historia (Andronicus Palaeologus) and other writings; Matthew Blastares
+        145) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20145.pdf" ;;   # Nicephorus Callistus Xanthopulus I: Historia ecclesiastica, libri I-VI
+        146) echo "https://archive.org/download/patrologiaecurs40hopfgoog/patrologiaecurs40hopfgoog.pdf" ;;   # Nicephorus Callistus Xanthopulus II: Historia ecclesiastica, libri VII-XVI
+        147) echo "https://archive.org/download/patrologiaecurs04hopfgoog/patrologiaecurs04hopfgoog.pdf" ;;   # Nicephorus Callistus Xanthopulus III: Historia ecclesiastica (end) and other writings; Maximus Planudes
+        148) echo "https://archive.org/download/patrologiaecurs16hopfgoog/patrologiaecurs16hopfgoog.pdf" ;;   # Nicephorus Gregoras I: Historia Byzantina, libri I-XXIV
+        149) echo "https://archive.org/download/patrologiaecurs77migngoog/patrologiaecurs77migngoog.pdf" ;;   # Nicephorus Gregoras II (Historia, end; other writings); George Lapithes; Theodore Meliteniota; Nilus Cabasilas
+        150) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20150.pdf" ;;   # Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others
         139) echo "https://archive.org/download/patrologiaecurs63migngoog/patrologiaecurs63migngoog.pdf" ;;   # Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I
         140) echo "https://archive.org/download/patrologiaecurs90migngoog/patrologiaecurs90migngoog.pdf" ;;   # Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings
         121) echo "https://archive.org/download/patrologiaecurs15migngoog/patrologiaecurs15migngoog.pdf" ;;   # Georgius Cedrenus I: Compendium historiarum

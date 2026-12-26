@@ -141,3 +141,10 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Main scans: 131 PatrologiaGraeca Vol. 131 (no Google copy of the Greek series found); 132 patrologiaecurs97migngoog (Theophanes Cerameus); 133 patrologiaecurs22hopfgoog; 134 patrologiaecurs100migngoog; 135 patrologiaecurs26migngoog; 136 patrologicursus76migngoog; 137 patrologiaecurs01hopfgoog; 138 patrologiaecurs114migngoog; 139 patrologiaecurs63migngoog; 140 patrologiaecurs90migngoog.
 - Second scans: PatrologiaGraeca Vol. 133-135, 137-140; PatrologiaGraeca lacks 132 and 136: 132 the microfilm copy `bim_..._1864_132`, 136 the Google copy patrologiaecurs26hopfgoog; 131 the microfilm copy `bim_..._1864_131`. The microfilm copies are expected not to match (no Greek in their IA OCR), as for PG 111, 113, 127.
 - Works tables provisional (one file per volume).
+
+## PG 141-150: scans (pg_works.py 1.74, 2026-12-26)
+- Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt`. The Greek series title page reads "... AD CONCILII FLORENTINI TEMPORA"; the `...mign` items, patrologiaecurs03goog, 214unkngoog, 232unkngoog, 123unkngoog and the 1853/1854 microfilm copies are Series latina.
+- Main scans: 141 patrologiaecurs45hopfgoog; 142 microfilm _1865_142; 143 patrologiaecurs59migngoog; 144 microfilm _1865_144; 145 PatrologiaGraeca Vol. 145; 146 patrologiaecurs40hopfgoog; 147 patrologiaecurs04hopfgoog; 148 patrologiaecurs16hopfgoog; 149 patrologiaecurs77migngoog; 150 PatrologiaGraeca Vol. 150.
+- Second scans: PatrologiaGraeca Vol. 143, 146, 147; 148 patrologicursus35migngoog; 149 patrologiaecurs35hopfgoog; 141, 145, 150 the 1865 microfilm copies (expected not to match); 142 and 144 none.
+- PG 142 and 144 are the first volumes read from microfilm images alone besides PG 117.
+- Works tables provisional (one file per volume).

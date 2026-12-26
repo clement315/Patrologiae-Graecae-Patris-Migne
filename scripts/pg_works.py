@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.73"
+VERSION = "1.74"
 
 WORKS = {
     1: [
@@ -623,6 +623,46 @@ WORKS = {
     140: [
         # Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings.  Main scan IA patrologiaecurs90migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
         {"slug": "opera_vol_140_provisional", "title": "PG 140: Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 913], "kind": "sections"},
+    ],
+    141: [
+        # John Beccus (Veccus), Constantine Meliteniota, George Metochites and others.  Main scan IA patrologiaecurs45hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_141_provisional", "title": "PG 141: John Beccus (Veccus), Constantine Meliteniota, George Metochites and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 753], "kind": "sections"},
+    ],
+    142: [
+        # Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_142_provisional", "title": "PG 142: Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 825], "kind": "sections"},
+    ],
+    143: [
+        # George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia.  Main scan IA patrologiaecurs59migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_143_provisional", "title": "PG 143: George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia (provisional, to be split after the OCR)", "col": 0, "pages": [1, 712], "kind": "sections"},
+    ],
+    144: [
+        # George Pachymeres II: Historia (Andronicus Palaeologus) and other writings; Matthew Blastares.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_144; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_144_provisional", "title": "PG 144: George Pachymeres II: Historia (Andronicus Palaeologus) and other writings; Matthew Blastares (provisional, to be split after the OCR)", "col": 0, "pages": [1, 723], "kind": "sections"},
+    ],
+    145: [
+        # Nicephorus Callistus Xanthopulus I: Historia ecclesiastica, libri I-VI.  Main scan IA PatrologiaGraeca Vol. 145; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_145_provisional", "title": "PG 145: Nicephorus Callistus Xanthopulus I: Historia ecclesiastica, libri I-VI (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+    ],
+    146: [
+        # Nicephorus Callistus Xanthopulus II: Historia ecclesiastica, libri VII-XVI.  Main scan IA patrologiaecurs40hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_146_provisional", "title": "PG 146: Nicephorus Callistus Xanthopulus II: Historia ecclesiastica, libri VII-XVI (provisional, to be split after the OCR)", "col": 0, "pages": [1, 683], "kind": "sections"},
+    ],
+    147: [
+        # Nicephorus Callistus Xanthopulus III: Historia ecclesiastica (end) and other writings; Maximus Planudes.  Main scan IA patrologiaecurs04hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_147_provisional", "title": "PG 147: Nicephorus Callistus Xanthopulus III: Historia ecclesiastica (end) and other writings; Maximus Planudes (provisional, to be split after the OCR)", "col": 0, "pages": [1, 646], "kind": "sections"},
+    ],
+    148: [
+        # Nicephorus Gregoras I: Historia Byzantina, libri I-XXIV.  Main scan IA patrologiaecurs16hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_148_provisional", "title": "PG 148: Nicephorus Gregoras I: Historia Byzantina, libri I-XXIV (provisional, to be split after the OCR)", "col": 0, "pages": [1, 801], "kind": "sections"},
+    ],
+    149: [
+        # Nicephorus Gregoras II (Historia, end; other writings); George Lapithes; Theodore Meliteniota; Nilus Cabasilas.  Main scan IA patrologiaecurs77migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_149_provisional", "title": "PG 149: Nicephorus Gregoras II (Historia, end; other writings); George Lapithes; Theodore Meliteniota; Nilus Cabasilas (provisional, to be split after the OCR)", "col": 0, "pages": [1, 569], "kind": "sections"},
+    ],
+    150: [
+        # Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others.  Main scan IA PatrologiaGraeca Vol. 150; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_150_provisional", "title": "PG 150: Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
