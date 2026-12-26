@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =====================================================================
-#  PG OCR - PG 121-130: split into works (works tables of pg_works.py 1.75) and
+#  PG OCR - PG 121-130: split into works (works tables of pg_works.py 1.76) and
 #  rebuild the column concordance                              (works_121_130.sh)
 #
 #  Usage (inside Ubuntu / WSL):

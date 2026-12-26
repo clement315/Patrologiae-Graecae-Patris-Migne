@@ -130,6 +130,7 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Pages missing in the Google copies (column offset jumps): PG 122 about 11 leaves between pp. 255 and 728 (Allatius' diatriba and Psellus); PG 129 about 15 leaves (one near p. 560, about 14 between pp. 589 and 675, in the John commentary). The PatrologiaGraeca second scan did not fill these.
 - Works from the DCO column tables (95 works). Cedrenus (PG 121-122) and the long commentaries (Theophylact, Euthymius' Psalter and Panoplia) are one work per book of Scripture or per treatise; Psellus (PG 122) one work per DCO entry, small neighbouring pieces joined. Left out: Latin prefaces and notices (de Rubeis, Montanus, Finetti, Bongiovanni, Allatius' diatriba, the notes of Bosquet and Sieben, Fabrot's glossary), indices.
 - 1.75: anchors added at the first page of the first work (before the first running-head anchor the column count started from 0) and in PG 122 pp. 441-446 (garbled heads); works_121_130.sh run again for these volumes.
+- 1.76: seven text pages had been dropped together with their repeat (123 p572; 124 p17-18; 128 p395, 403, 623; 130 p121: the page and its later copy were both in the drop list); now only the later copy is dropped. Every work's first page is also an anchor now. All ten volumes run again.
 - Work starts were checked on the first lines of the start pages; most are right to the page, some start one page late or early where a work begins low on a page (these carry "cut").
 
 ## PG 111-120: upload (2026-12-18)
