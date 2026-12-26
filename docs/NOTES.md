@@ -144,6 +144,14 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Second scans: PatrologiaGraeca Vol. 133-135, 137-140; PatrologiaGraeca lacks 132 and 136: 132 the microfilm copy `bim_..._1864_132`, 136 the Google copy patrologiaecurs26hopfgoog; 131 the microfilm copy `bim_..._1864_131`. The microfilm copies are expected not to match (no Greek in their IA OCR), as for PG 111, 113, 127.
 - Works tables provisional (one file per volume).
 
+## PG 131-140: works split (pg_works.py 1.77, 2026-12-26)
+- OCR checked 2026-12-26: mean line confidence 0.953 (PG 133) to 0.980; PG 140 0.953.
+- Repeated leaves by page-text comparison (as for 121-130), now also a "lag fill": a page next to a dropped page with the same distance is dropped too when it still overlaps its partner (weak OCR on one copy; PG 132 pp. 315, 318-320 repeat pp. 305-310). Every dropped page was checked to have a kept partner (overlap 0.22-0.9 against about 0.01 for unrelated pages). Large repeats: PG 137 pp. 571-600, PG 139 pp. 184-193, 218-227, 252-270 (two further copies of pp. 242-251), PG 140 pp. 590-619 and 660-679 (the Acropolita Annales are bound twice in parts).
+- Column anchors from the IA running heads and `_page_numbers.json` (leafNum = PDF page - 1 for PG 133 and 137; PG 131 has only the heads of its own IA text, PG 135 no `_page_numbers.json`). An anchor at every work's first page. PG 136 p. 407 = col. 765 set from the text (title of Antonius Melissa, Sermo I).
+- Pages missing in the scans (offset jumps): a few leaves in PG 132, 135, 137; PG 139 about 15 leaves in Nicetas Choniates, PG 140 several (Acropolita, Addenda).
+- Works from the DCO column tables (93 works). Long histories are one work each (Alexias, Cinnamus, Zonaras I-XV and XVI-XVIII, Nicetas Choniates, Acropolita); Balsamon (137) one work per council; Eustathius (135-136) one per DCO entry. Left out: Latin prefaces and notices, Du Cange's and Possinus' notes and glossaries, Andronicus Comnenus' Dialogus contra Judaeos and Pantaleo (Latin only in PG), the Latin part of Nicetas' Thesaurus (PG 139), indices.
+- Work starts checked on the first lines of the start pages (PG 135 Laudatio funebris Manuelis moved to p. 505, PG 136 Melissa to p. 407). Where a work begins low on a page the page goes to the new work.
+
 ## PG 141-150: scans (pg_works.py 1.74, 2026-12-26)
 - Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt`. The Greek series title page reads "... AD CONCILII FLORENTINI TEMPORA"; the `...mign` items, patrologiaecurs03goog, 214unkngoog, 232unkngoog, 123unkngoog and the 1853/1854 microfilm copies are Series latina.
 - Main scans: 141 patrologiaecurs45hopfgoog; 142 microfilm _1865_142; 143 patrologiaecurs59migngoog; 144 microfilm _1865_144; 145 PatrologiaGraeca Vol. 145; 146 patrologiaecurs40hopfgoog; 147 patrologiaecurs04hopfgoog; 148 patrologiaecurs16hopfgoog; 149 patrologiaecurs77migngoog; 150 PatrologiaGraeca Vol. 150.

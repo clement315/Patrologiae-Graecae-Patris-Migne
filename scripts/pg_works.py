@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.76"
+VERSION = "1.77"
 
 WORKS = {
     1: [
@@ -585,44 +585,127 @@ WORKS = {
         {"slug": "euthymius_panoplia_appendix", "title": "Euthymius Zigabenus, Panoplia dogmatica, appendix", "col": 0, "pages": [719, 720], "kind": "sections"},   # cols 1359-1362
     ],
     131: [
-        # Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias.  Main scan IA Patrologia Graeca Vol. 131; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_131_provisional", "title": "PG 131: Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+        # PG 131: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "euthymius_expositio_symboli", "title": "Euthymius Zigabenus, Expositio symboli", "col": 0, "pages": [11, 15], "kind": "sections"},   # cols 9-18
+        {"slug": "euthymius_disputatio_de_fide", "title": "Euthymius Zigabenus, Disputatio de fide cum philosopho Saraceno; Dialogus de fide Christianorum", "col": 0, "pages": [16, 25], "kind": "sections"},   # cols 19-38
+        {"slug": "euthymius_confutatio_massalianorum", "title": "Euthymius Zigabenus, Confutatio Massalianorum (Bogomilorum)", "col": 0, "pages": [26, 31], "kind": "sections"},   # cols 39-49
+        {"slug": "euthymius_adversus_phundagiatas", "title": "Euthymius Zigabenus, Adversus Phundagiatas sive Bogomilos", "col": 0, "pages": [31, 35], "kind": "sections", "cut": True},   # cols 50-58
+        {"slug": "anna_comnena_alexias", "title": "Anna Comnena, Alexias libri XV", "col": 0, "pages": [46, 623], "kind": "sections"},   # cols 79-1210
     ],
     132: [
-        # Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others.  Main scan IA patrologiaecurs97migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_132_provisional", "title": "PG 132: Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 699], "kind": "sections"},
+        # PG 132: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theophanes_cerameus_homiliae", "title": "Theophanes Cerameus, Homiliae in Evangelia dominicalia et festa totius anni", "col": 0, "pages": [95, 588], "kind": "sections"},   # cols 135-1078
+        {"slug": "nilus_doxapatrius_de_thronis", "title": "Nilus Doxapatrius, De thronis patriarchalibus", "col": 0, "pages": [591, 606], "kind": "sections"},   # cols 1083-1114
+        {"slug": "joannes_antiochenus_de_monasteriis", "title": "Joannes Antiochenus, De monasteriis laicis non tradendis", "col": 0, "pages": [608, 624], "kind": "sections"},   # cols 1118-1149
+        {"slug": "joannes_comnenus_novellae", "title": "Joannes Comnenus imperator, Novellae constitutiones", "col": 0, "pages": [624, 626], "kind": "sections", "cut": True},   # cols 1150-1153
+        {"slug": "isaac_armenius_orationes", "title": "Isaac Magnae Armeniae catholicus, Orationes II adversus Armenios", "col": 0, "pages": [627, 678], "kind": "sections"},   # cols 1155-1257
+        {"slug": "isaac_armenius_de_rebus_armeniae", "title": "Narratio de rebus Armeniae", "col": 0, "pages": [678, 682], "kind": "sections", "cut": True},   # cols 1258-1266
     ],
     133: [
-        # Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others.  Main scan IA patrologiaecurs22hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_133_provisional", "title": "PG 133: Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
+        # PG 133: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "arsenius_epitome_canonum", "title": "Arsenius monachus, Epitome canonum", "col": 0, "pages": [10, 35], "kind": "sections"},   # cols 9-60
+        {"slug": "aristenus_synopsis_canonum", "title": "Lucas Chrysoberges, Decreta synodalia; Alexius Aristenus, Synopsis canonum", "col": 0, "pages": [36, 61], "kind": "sections"},   # cols 61-112
+        {"slug": "theorianus_disputationes", "title": "Theorianus, Disputationes II cum Armeniorum catholico; Epistola de jejunio Sabbati", "col": 0, "pages": [67, 156], "kind": "sections"},   # cols 119-298
+        {"slug": "cinnamus_historiae", "title": "Joannes Cinnamus, Historiarum libri VII", "col": 0, "pages": [162, 350], "kind": "sections"},   # cols 309-678
+        {"slug": "manuel_comnenus_novellae", "title": "Manuel Comnenus imperator, Novellae constitutiones; Alexius Comnenus, Novella constitutio", "col": 0, "pages": [367, 412], "kind": "sections"},   # cols 707-790
+        {"slug": "scriptores_de_locis_sanctis", "title": "Scriptores quinque de locis sanctis (ed. L. Allatius)", "col": 0, "pages": [483, 520], "kind": "sections"},   # cols 927-1002
+        {"slug": "theodorus_prodromus_opera", "title": "Theodorus Prodromus, Opera (carmina et scripta varia)", "col": 0, "pages": [521, 631], "kind": "sections"},   # cols 1003-1220
+        {"slug": "theodorus_prodromus_scripta_miscellanea", "title": "Theodorus Prodromus, Scripta miscellanea", "col": 0, "pages": [632, 733], "kind": "sections"},   # cols 1221-1424
     ],
     134: [
-        # John Zonaras I: Annales.  Main scan IA patrologiaecurs100migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_134_provisional", "title": "PG 134: John Zonaras I: Annales (provisional, to be split after the OCR)", "col": 0, "pages": [1, 751], "kind": "sections"},
+        # PG 134: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "zonaras_annales_i_xv", "title": "Joannes Zonaras, Annales, libri I-XV (with praefatio)", "col": 0, "pages": [25, 746], "kind": "sections"},   # cols 39-1414
     ],
     135: [
-        # John Zonaras II: Annales (end), Epitome canonum, Commentarii in canones and other writings.  Main scan IA patrologiaecurs26migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_135_provisional", "title": "PG 135: John Zonaras II: Annales (end), Epitome canonum, Commentarii in canones and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 595], "kind": "sections"},
+        # PG 135: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "zonaras_annales_xvi_xviii", "title": "Joannes Zonaras, Annales, libri XVI-XVIII", "col": 0, "pages": [10, 178], "kind": "sections"},   # cols 9-326
+        {"slug": "zonaras_epitome_annorum", "title": "Joannes Zonaras, Epitome annorum ab Adam usque ad initium regni Alexii Comneni", "col": 0, "pages": [179, 181], "kind": "sections"},   # cols 327-332
+        {"slug": "zonaras_argumenta", "title": "Joannes Zonaras, Argumenta rerum in Annalibus", "col": 0, "pages": [182, 208], "kind": "sections"},   # cols 333-386
+        {"slug": "zonaras_canon_et_expositio", "title": "Joannes Zonaras, Canon in SS. Deiparam; Expositio canonum anastasimorum Joannis Damasceni", "col": 0, "pages": [222, 231], "kind": "sections"},   # cols 413-428
+        {"slug": "zonaras_de_matrimonio_sobrinorum", "title": "Joannes Zonaras, De matrimonio sobrinorum; Oratio ad eos qui naturalem seminis fluxum immunditiem existimant; Epistolae; Georgius Xiphilinus, Decretum", "col": 0, "pages": [232, 236], "kind": "sections"},   # cols 429-438
+        {"slug": "isaac_angelus_novellae", "title": "Isaac Angelus imperator, Novellae constitutiones", "col": 0, "pages": [237, 264], "kind": "sections"},   # cols 439-494
+        {"slug": "neophytus_de_calamitatibus_cypri", "title": "Neophytus presbyter, De calamitatibus Cypri", "col": 0, "pages": [265, 267], "kind": "sections"},   # cols 495-500
+        {"slug": "joannes_chilas_de_processione", "title": "Joannes Chilas, Fragmenta dogmatica; De processione Spiritus Sancti", "col": 0, "pages": [268, 270], "kind": "sections"},   # cols 501-506
+        {"slug": "nicolaus_methonensis_de_corpore", "title": "Nicolaus Methonensis, De corpore et sanguine Christi", "col": 0, "pages": [271, 276], "kind": "sections"},   # cols 507-518
+        {"slug": "eustathius_in_psalmum_xlviii", "title": "Eustathius Thessalonicensis, Oratio in psalmum XLVIII", "col": 0, "pages": [277, 286], "kind": "sections"},   # cols 519-538
+        {"slug": "eustathius_oratio_anno_auspicando", "title": "Eustathius Thessalonicensis, Oratio anno auspicando habita", "col": 0, "pages": [287, 297], "kind": "sections"},   # cols 539-560
+        {"slug": "eustathius_orationes_in_quadragesimam", "title": "Eustathius Thessalonicensis, Orationes I-IV in S. Quadragesimam", "col": 0, "pages": [298, 381], "kind": "sections"},   # cols 561-728
+        {"slug": "eustathius_de_emendanda_vita_monachica", "title": "Eustathius Thessalonicensis, De emendanda vita monachica", "col": 0, "pages": [382, 471], "kind": "sections"},   # cols 729-908
+        {"slug": "eustathius_theophilus_et_hierocles", "title": "Eustathius Thessalonicensis, Dialogus Theophilus et Hierocles", "col": 0, "pages": [472, 479], "kind": "sections"},   # cols 909-924
+        {"slug": "eustathius_supplicatio_et_allocutio", "title": "Eustathius Thessalonicensis, Supplicatio Manueli Comneno; Allocutio ad imperatorem Manuelem Comnenum", "col": 0, "pages": [480, 503], "kind": "sections"},   # cols 925-972
+        {"slug": "eustathius_laudatio_funebris_manuelis", "title": "Eustathius Thessalonicensis, Laudatio funebris Manuelis Comneni", "col": 0, "pages": [505, 534], "kind": "sections"},   # cols 973-1030
+        {"slug": "eustathius_epistola_ad_thessalonicenses", "title": "Eustathius Thessalonicensis, Epistola ad Thessalonicenses", "col": 0, "pages": [535, 549], "kind": "sections"},   # cols 1031-1060
     ],
     136: [
-        # Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings.  Main scan IA patrologicursus76migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_136_provisional", "title": "PG 136: Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 713], "kind": "sections"},
+        # PG 136: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "eustathius_de_thessalonica_capta", "title": "Eustathius Thessalonicensis, De Thessalonica urbe a Latinis capta", "col": 0, "pages": [10, 77], "kind": "sections"},   # cols 9-140
+        {"slug": "eustathius_laudatio_philothei", "title": "Eustathius Thessalonicensis, Laudatio S. Philothei Opsiciani", "col": 0, "pages": [78, 91], "kind": "sections"},   # cols 141-160
+        {"slug": "eustathius_in_demetrium", "title": "Eustathius Thessalonicensis, S. Demetrii martyris invocationes; Panegyricus sermo de eodem", "col": 0, "pages": [92, 121], "kind": "sections"},   # cols 161-216
+        {"slug": "eustathius_ad_stylitam", "title": "Eustathius Thessalonicensis, Ad Stylitam quemdam Thessalonicensem", "col": 0, "pages": [122, 144], "kind": "sections"},   # cols 217-262
+        {"slug": "eustathius_de_alpheo", "title": "Eustathius Thessalonicensis, De SS. Alpheo et sociis martyribus", "col": 0, "pages": [147, 159], "kind": "sections"},   # cols 263-288
+        {"slug": "eustathius_de_tribus_pueris", "title": "Eustathius Thessalonicensis, De SS. martyribus Anania, Azaria et Misaele", "col": 0, "pages": [160, 165], "kind": "sections"},   # cols 289-300
+        {"slug": "eustathius_de_obedientia", "title": "Eustathius Thessalonicensis, De obedientia magistratui Christiano debita", "col": 0, "pages": [166, 196], "kind": "sections"},   # cols 301-358
+        {"slug": "eustathius_prologus_pindaricus", "title": "Eustathius Thessalonicensis, Prologus ad Pindarica", "col": 0, "pages": [197, 203], "kind": "sections"},   # cols 359-372
+        {"slug": "eustathius_de_simulatione", "title": "Eustathius Thessalonicensis, De simulatione", "col": 0, "pages": [204, 220], "kind": "sections"},   # cols 373-406
+        {"slug": "eustathius_contra_injuriarum_memoriam", "title": "Eustathius Thessalonicensis, Contra injuriarum memoriam (and following orations)", "col": 0, "pages": [221, 267], "kind": "sections"},   # cols 407-500
+        {"slug": "eustathius_expositio_hymni_pentecostalis", "title": "Eustathius Thessalonicensis, Expositio hymni pentecostalis Joannis Damasceni", "col": 0, "pages": [268, 406], "kind": "sections"},   # cols 501-764
+        {"slug": "antonius_melissa_loci_communes", "title": "Antonius Melissa, Loci communes (Melissa)", "col": 0, "pages": [407, 657], "kind": "sections"},   # cols 765-1244
+        {"slug": "eustathius_epistolae", "title": "Eustathius Thessalonicensis, Epistolae", "col": 0, "pages": [658, 699], "kind": "sections"},   # cols 1245-1332
     ],
     137: [
-        # Theodore Balsamon I: Commentaria in canones.  Main scan IA patrologiaecurs01hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_137_provisional", "title": "PG 137: Theodore Balsamon I: Commentaria in canones (provisional, to be split after the OCR)", "col": 0, "pages": [1, 815], "kind": "sections"},
+        # PG 137: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "balsamon_in_canones_apostolorum", "title": "Theodorus Balsamon, Commentaria in canones SS. Apostolorum (with Zonaras and Aristenus)", "col": 0, "pages": [27, 117], "kind": "sections"},   # cols 35-216
+        {"slug": "balsamon_in_canones_nicaeni", "title": "Theodorus Balsamon, Commentaria in canones Concilii Nicaeni (with Zonaras and Aristenus)", "col": 0, "pages": [118, 163], "kind": "sections"},   # cols 217-308
+        {"slug": "balsamon_in_canones_cpolitani_i", "title": "Theodorus Balsamon, Commentaria in canones Concilii Constantinopolitani I (with Zonaras and Aristenus)", "col": 0, "pages": [164, 182], "kind": "sections"},   # cols 309-346
+        {"slug": "balsamon_in_canones_ephesini", "title": "Theodorus Balsamon, Commentaria in canones Concilii Ephesini (with Zonaras and Aristenus)", "col": 0, "pages": [183, 199], "kind": "sections"},   # cols 347-380
+        {"slug": "balsamon_in_canones_chalcedonensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Chalcedonensis (with Zonaras and Aristenus)", "col": 0, "pages": [200, 259], "kind": "sections"},   # cols 381-500
+        {"slug": "balsamon_in_canones_trullani", "title": "Theodorus Balsamon, Commentaria in canones Concilii in Trullo (with Zonaras and Aristenus)", "col": 0, "pages": [260, 454], "kind": "sections"},   # cols 501-874
+        {"slug": "balsamon_in_canones_nicaeni_ii", "title": "Theodorus Balsamon, Commentaria in canones Concilii Nicaeni II (with Zonaras and Aristenus)", "col": 0, "pages": [455, 518], "kind": "sections"},   # cols 875-1002
+        {"slug": "balsamon_in_canones_cpolitani_primi_et_secundi", "title": "Theodorus Balsamon, Commentaria in canones Concilii Constantinopolitani primi et secundi (861, 879) (with Zonaras and Aristenus)", "col": 0, "pages": [519, 564], "kind": "sections"},   # cols 1003-1094
+        {"slug": "balsamon_in_canones_carthaginensis_prooemium", "title": "Theodorus Balsamon, Commentaria in canones Concilii Carthaginensis (prooemium) (with Zonaras and Aristenus)", "col": 0, "pages": [565, 605], "kind": "sections"},   # cols 1095-1120
+        {"slug": "balsamon_in_canones_ancyrani", "title": "Theodorus Balsamon, Commentaria in canones Concilii Ancyrani (with Zonaras and Aristenus)", "col": 0, "pages": [606, 642], "kind": "sections"},   # cols 1121-1194
+        {"slug": "balsamon_in_canones_neocaesariensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Neocaesariensis (with Zonaras and Aristenus)", "col": 0, "pages": [643, 661], "kind": "sections"},   # cols 1195-1232
+        {"slug": "balsamon_in_canones_gangrensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Gangrensis (with Zonaras and Aristenus)", "col": 0, "pages": [662, 681], "kind": "sections"},   # cols 1233-1272
+        {"slug": "balsamon_in_canones_antiocheni", "title": "Theodorus Balsamon, Commentaria in canones Concilii Antiocheni (with Zonaras and Aristenus)", "col": 0, "pages": [682, 713], "kind": "sections"},   # cols 1273-1340
+        {"slug": "balsamon_in_canones_laodiceni", "title": "Theodorus Balsamon, Commentaria in canones Concilii Laodiceni (with Zonaras and Aristenus)", "col": 0, "pages": [714, 759], "kind": "sections"},   # cols 1341-1420
+        {"slug": "balsamon_in_canones_sardicensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Sardicensis (with Zonaras and Aristenus)", "col": 0, "pages": [760, 806], "kind": "sections"},   # cols 1421-1498
     ],
     138: [
-        # Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings.  Main scan IA patrologiaecurs114migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_138_provisional", "title": "PG 138: Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 761], "kind": "sections"},
+        # PG 138: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "balsamon_in_canones_carthaginenses", "title": "Theodorus Balsamon, Commentaria in canones Concilii Carthaginensis", "col": 0, "pages": [10, 246], "kind": "sections"},   # cols 9-454
+        {"slug": "balsamon_in_epistolas_canonicas", "title": "Theodorus Balsamon, Commentaria in epistolas canonicas SS. Patrum (Dionysius Alexandrinus to Tarasius)", "col": 0, "pages": [247, 504], "kind": "sections"},   # cols 455-950
+        {"slug": "balsamon_responsa_ad_marcum", "title": "Theodorus Balsamon, Responsa ad interrogationes canonicas Marci patriarchae Alexandrini", "col": 0, "pages": [505, 551], "kind": "sections"},   # cols 951-1012
+        {"slug": "balsamon_meditata", "title": "Theodorus Balsamon, Meditata sive responsa", "col": 0, "pages": [552, 583], "kind": "sections"},   # cols 1013-1076
+        {"slug": "balsamon_collectio_constitutionum", "title": "Theodorus Balsamon, Ecclesiasticarum constitutionum collectio", "col": 0, "pages": [584, 712], "kind": "sections"},   # cols 1077-1334
+        {"slug": "balsamon_epistolae", "title": "Theodorus Balsamon, Epistola de jejuniis; Epistola de rasophoris", "col": 0, "pages": [713, 735], "kind": "sections"},   # cols 1335-1380
     ],
     139: [
-        # Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I.  Main scan IA patrologiaecurs63migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_139_provisional", "title": "PG 139: Isidore of Thessalonica, Sermones; Nicetas of Maronea, Dialogi de processione Spiritus Sancti; Nicetas Choniates I (provisional, to be split after the OCR)", "col": 0, "pages": [1, 788], "kind": "sections"},
+        # PG 139: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "isidorus_thessalonicensis_orationes", "title": "Isidorus Thessalonicensis, Orationes", "col": 0, "pages": [3, 81], "kind": "sections"},   # cols 9-165
+        {"slug": "nicetas_maroneus_dialogi", "title": "Nicetas Maroneus, Dialogi VI de processione Spiritus Sancti", "col": 0, "pages": [83, 109], "kind": "sections"},   # cols 170-221
+        {"slug": "joannes_citri_et_marcus_responsa", "title": "Joannes Citri, Responsa canonica; Marcus Alexandrinus, Quaestiones et responsa", "col": 0, "pages": [109, 109], "kind": "sections", "cut": True},   # cols 222-222
+        {"slug": "joel_chronographia", "title": "Joel, Chronographia compendiaria", "col": 0, "pages": [110, 141], "kind": "sections"},   # cols 223-286
+        {"slug": "nicetas_choniates_historia", "title": "Nicetas Choniates, Historia", "col": 0, "pages": [160, 573], "kind": "sections"},   # cols 319-1057
     ],
     140: [
-        # Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings.  Main scan IA patrologiaecurs90migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_140_provisional", "title": "PG 140: Nicetas Choniates II: Thesaurus orthodoxae fidei (excerpts) and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 913], "kind": "sections"},
+        # PG 140: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "nicetas_choniates_thesaurus_excerpta", "title": "Nicetas Choniates, Thesaurus orthodoxae fidei (excerpta, books VI-XXV)", "col": 0, "pages": [11, 156], "kind": "sections"},   # cols 9-282
+        {"slug": "anonymi_graeci", "title": "Anonymi Graeci", "col": 0, "pages": [162, 164], "kind": "sections"},   # cols 293-298
+        {"slug": "michael_acominatus_scripta", "title": "Michael Acominatus, Scripta (orationes, epistolae, laudationes funebres)", "col": 0, "pages": [177, 205], "kind": "sections"},   # cols 323-384
+        {"slug": "theodorus_alaniae_scripta", "title": "Theodorus Alaniae episcopus, Scripta", "col": 0, "pages": [206, 218], "kind": "sections"},   # cols 385-412
+        {"slug": "theodorus_andidensis_de_liturgia", "title": "Theodorus Andidensis, De divinae liturgiae symbolis ac mysteriis", "col": 0, "pages": [221, 246], "kind": "sections"},   # cols 417-468
+        {"slug": "manuel_magnus_rhetor_apologia", "title": "Manuel magnus rhetor, Apologia", "col": 0, "pages": [247, 253], "kind": "sections"},   # cols 469-482
+        {"slug": "germanus_ii_scripta", "title": "Germanus II patriarcha, Epistolae ad Cyprios; Homiliae", "col": 0, "pages": [316, 392], "kind": "sections"},   # cols 593-756
+        {"slug": "germanus_ii_decreta_et_chumnus", "title": "Germanus II, Decreta synodalia; Michael Chumnus, De gradibus cognationum", "col": 0, "pages": [393, 394], "kind": "sections"},   # cols 757-760
+        {"slug": "theodorus_lascaris_scripta", "title": "Theodorus II Ducas Lascaris, Scripta; Canon exhortatorius ad Deiparam", "col": 0, "pages": [395, 403], "kind": "sections"},   # cols 761-778
+        {"slug": "methodius_de_schismate", "title": "Methodius monachus, Libellus de schismate vitando", "col": 0, "pages": [407, 418], "kind": "sections"},   # cols 781-804
+        {"slug": "nicephorus_ii_de_unctione", "title": "Nicephorus II patriarcha, Contra eos qui dicunt mortuos sacro oleo ungendos esse", "col": 0, "pages": [419, 419], "kind": "sections"},   # cols 805-806
+        {"slug": "constantinus_acropolita_scripta", "title": "Constantinus Acropolita, Scripta", "col": 0, "pages": [423, 482], "kind": "sections"},   # cols 814-933
+        {"slug": "arsenius_autorianus_scripta", "title": "Arsenius Autorianus, Carmen; Privilegium; Testamentum", "col": 0, "pages": [483, 491], "kind": "sections"},   # cols 935-956
+        {"slug": "georgius_acropolita_annales", "title": "Georgius Acropolita, Annales", "col": 0, "pages": [498, 650], "kind": "sections"},   # cols 969-1220
+        {"slug": "addenda_scripta_varia", "title": "Addenda (scripta varia Graeca)", "col": 0, "pages": [651, 784], "kind": "sections"},   # cols 1221-1396
+        {"slug": "nicephorus_chumnus_scripta", "title": "Nicephorus Chumnus, Scripta", "col": 0, "pages": [786, 851], "kind": "sections"},   # cols 1399-1526
+        {"slug": "constitutio_cypria", "title": "Alexander IV, Constitutio Cypria; Sixtus IV, Confirmatio", "col": 0, "pages": [853, 880], "kind": "sections"},   # cols 1529-1566
     ],
     141: [
         # John Beccus (Veccus), Constantine Meliteniota, George Metochites and others.  Main scan IA patrologiaecurs45hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
@@ -2799,6 +2882,16 @@ SCAN_FIXES = {
     128: {"in_order": True, "drop": [56, 57, 164, 165, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 462, 463, 608, 609, 628, 629, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 674, 675], "cols": {25: 41, 55: 101, 383: 749, 427: 817}},
     129: {"in_order": True, "drop": [385, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 433, 434, 476, 520, 521], "cols": {63: 91, 71: 107, 413: 765, 458: 853, 530: 1013, 566: 1087, 573: 1101, 575: 1105, 592: 1141, 675: 1333, 724: 1433, 729: 1445}},
     130: {"in_order": True, "drop": [37, 38, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 315, 316, 351, 352, 401, 402, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 595, 596, 669, 670], "cols": {17: 19, 35: 55, 719: 1359}},
+    131: {"in_order": True, "drop": [56, 57, 58, 59, 296, 297, 346, 347, 406, 407, 610, 611], "cols": {11: 9, 16: 19, 26: 39, 31: 49, 46: 79, 70: 119}},
+    132: {"in_order": True, "drop": [54, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 375, 376, 519, 520], "cols": {95: 135, 96: 137, 493: 891, 591: 1083, 608: 1117, 624: 1149, 627: 1155, 678: 1257}},
+    133: {"in_order": True, "drop": [63, 64, 77, 78, 205, 206, 223, 224, 373, 374, 387, 388], "cols": {10: 9, 36: 61, 67: 119, 70: 125, 109: 203, 162: 309, 362: 697, 363: 699, 367: 707, 371: 715, 376: 721, 420: 805, 425: 815, 432: 825, 483: 927, 521: 1003, 522: 1001, 632: 1221}},
+    134: {"in_order": True, "drop": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 145, 146, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 279, 280, 389, 390, 513, 514, 711, 712], "cols": {25: 39, 53: 95}},
+    135: {"in_order": True, "drop": [147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 227, 228, 305, 306, 326, 327, 521, 522], "cols": {10: 9, 27: 43, 179: 327, 182: 333, 222: 413, 232: 429, 237: 439, 265: 495, 268: 501, 271: 507, 277: 519, 287: 539, 298: 561, 300: 569, 328: 619, 353: 671, 382: 729, 472: 909, 480: 925, 505: 975, 535: 1031}},
+    136: {"in_order": True, "drop": [51, 52, 85, 86, 87, 119, 120, 145, 146, 183, 184, 298, 299, 325, 375, 397, 421, 460, 461, 567, 568, 569, 570, 571, 572, 574, 575, 576], "cols": {10: 9, 16: 21, 78: 141, 88: 153, 92: 161, 122: 217, 147: 263, 160: 289, 166: 301, 197: 359, 204: 373, 221: 407, 268: 501, 379: 713, 407: 765, 429: 805, 477: 901, 658: 1245, 688: 1309}},
+    137: {"in_order": True, "drop": [409, 410, 411, 412, 413, 414, 419, 420, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 733, 734, 737, 738, 739, 740, 741, 742, 789, 790, 791, 792, 793, 794, 795, 796], "cols": {27: 35, 61: 103, 118: 217, 164: 309, 183: 347, 200: 381, 260: 501, 455: 875, 519: 1003, 565: 1095, 606: 1121, 643: 1195, 662: 1233, 682: 1273, 699: 1311, 714: 1341, 717: 1351, 760: 1421}},
+    138: {"in_order": True, "drop": [65, 66, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 293, 337, 338, 347, 348, 393, 394, 462, 509, 510, 514, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534], "cols": {10: 9, 13: 15, 247: 455, 296: 549, 408: 761, 435: 815, 476: 893, 505: 951, 546: 1001, 552: 1013, 584: 1077, 713: 1335}},
+    139: {"in_order": True, "drop": [184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 317, 319, 320, 321, 322, 323, 324, 325, 345, 346, 367, 368, 391, 392, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 581, 582, 586, 587, 588, 589, 590], "cols": {3: 9, 28: 59, 83: 169, 109: 221, 110: 223, 153: 305, 160: 319, 274: 409, 288: 503, 291: 509, 295: 519, 331: 579, 358: 633, 407: 723, 451: 811, 556: 1003, 571: 1053, 572: 1055, 596: 1085, 629: 1129, 640: 1151, 649: 1145, 662: 1173, 665: 1159, 672: 1173, 676: 1183, 693: 1225, 698: 1237, 722: 1297, 740: 1341, 743: 1349, 756: 1385}},
+    140: {"in_order": True, "drop": [19, 20, 21, 22, 23, 24, 29, 30, 31, 352, 404, 405, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 615, 617, 618, 619, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 677, 678, 679, 699, 700, 701, 757, 758, 769, 774, 775, 776, 777, 838, 839, 872, 873, 874, 875, 876, 877], "cols": {11: 9, 33: 35, 162: 293, 177: 323, 204: 381, 206: 385, 212: 399, 221: 417, 247: 469, 268: 497, 316: 593, 339: 641, 341: 645, 393: 757, 395: 761, 407: 781, 414: 795, 419: 805, 423: 813, 474: 917, 483: 935, 492: 957, 498: 969, 524: 1023, 525: 1025, 527: 1031, 588: 1155, 589: 1157, 625: 1169, 651: 1221, 709: 1285, 747: 1363, 751: 1351, 754: 1357, 760: 1369, 783: 1393, 786: 1399, 853: 1529, 888: 1581}},
     # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
     1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
     2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)
