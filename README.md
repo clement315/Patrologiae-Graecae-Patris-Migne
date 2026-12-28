@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 119 volumes, split into 2176 works with Migne column numbers, in
+Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 119 Bänden, gegliedert in 2176 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 128 Bänden, gegliedert in 2290 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -162,10 +162,19 @@ Greek text of 119 volumes, split into 2176 works with Migne column numbers, in
 | [PG 138](texts/PG138) | Theodore Balsamon II: Commentaries on the canons of Carthage and the canonical letters; Responsa ad Marcum, Meditata, Collectio constitutionum, Epistolae (two scans; repeated leaves dropped) | 6 | 690 | 35,086 | 0.9692 |
 | [PG 139](texts/PG139) | Isidore of Thessalonica, Orationes; Nicetas of Maroneia, Dialogi; Joel, Chronographia; Nicetas Choniates I: Historia (two scans; repeated leaves dropped, about 15 leaves missing in the scan) | 5 | 518 | 26,926 | 0.9766 |
 | [PG 140](texts/PG140) | Nicetas Choniates II: Thesaurus (Greek excerpts); Michael Acominatus; Theodore of Alania; Theodore of Andida; Germanus II; Theodore II Lascaris; Constantine Acropolita; Arsenius Autorianus; George Acropolita, Annales; Nicephorus Chumnus; Constitutio Cypria (two scans; repeated leaves dropped, several leaves missing in the scan) | 17 | 703 | 32,978 | 0.9532 |
+| [PG 141](texts/PG141) | John XI Veccus; Constantine Meliteniotes; George Metochites (main scan only; repeated leaves dropped, about 3 leaves missing in the scan) | 21 | 697 | 37,747 | 0.9732 |
+| [PG 142](texts/PG142) | Gregory (George) of Cyprus; Athanasius I of Constantinople, Epistolae; Nicephorus Blemmydes (microfilm scan only; repeated leaves dropped) | 19 | 681 | 37,614 | 0.9383 |
+| [PG 143](texts/PG143) | Ephraemius, Caesares; Theoleptus of Philadelphia; George Pachymeres I: Michael Palaeologus (two scans; repeated leaves dropped) | 4 | 485 | 19,932 | 0.9598 |
+| [PG 144](texts/PG144) | George Pachymeres II: Andronicus Palaeologus and minor works; Theodore Metochites (parts); Matthew Blastares, Syntagma Α–Λ (microfilm scan only; repeated leaves dropped) | 6 | 447 | 18,053 | 0.9376 |
+| [PG 145](texts/PG145) | Matthew Blastares, Syntagma Μ–Ω; Theodulus (Thomas) Magister; Nicephorus Callistus Xanthopulus I: Historia ecclesiastica I–VII (main scan only, about 2 leaves missing in the scan) | 12 | 652 | 34,074 | 0.9621 |
+| [PG 146](texts/PG146) | Nicephorus Callistus Xanthopulus II: Historia ecclesiastica VIII–XIV (two scans; repeated leaves dropped) | 1 | 631 | 33,321 | 0.9852 |
+| [PG 147](texts/PG147) | Nicephorus Callistus Xanthopulus III: Historia ecclesiastica XV–XVIII and minor works; Callistus and Ignatius Xanthopuli; Callistus Cataphygiotes; Nicephorus the Monk; Maximus Planudes (two scans; repeated leaves dropped) | 19 | 546 | 30,275 | 0.9808 |
+| [PG 148](texts/PG148) | Nicephorus Gregoras I: Historia Byzantina I–XXIV (two scans; repeated leaves dropped) | 1 | 693 | 33,792 | 0.9788 |
+| [PG 150](texts/PG150) | Constantine Harmenopulus; Macarius Chrysocephalus; Manuel Calecas (parts); Theophanes of Nicaea; Nicholas Cabasilas; Gregory Acindynus; Gregory Palamas; Gregory of Sinai (main scan only; repeated leaves dropped) | 31 | 635 | 33,921 | 0.9770 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 1–7, 20, 21, 22, 78–93, 97–104 and 111–140, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 20, 21, 22, 78–93, 97–104, 111–148 and 150, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -178,7 +187,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104 und 111–140 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104, 111–148 und 150 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

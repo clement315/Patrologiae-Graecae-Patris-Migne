@@ -158,6 +158,11 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
 - READMEs: 119 volumes, 2176 works.
 
+## PG 141-148 and 150: upload (2026-12-28)
+- works_141_150.sh run on 2026-12-28. The columns of the work starts agree with the planned tables. 114 works; PG 147 Planudes, Syllogismi has only 14 Greek lines and is not in `works/`.
+- PG 149 not uploaded yet: its two gaps (pp. 172/173 and 258/259) are filled from patrologiaecurs35hopfgoog, which has no `_jp2` archive, only `_tif.zip` and the PDF; the run stopped there, so the columns are still those of the provisional run. The script now reads these four leaves from the PDF (SOURCE=pdf2).
+- READMEs: 128 volumes, 2290 works.
+
 ## PG 141-150: scans (pg_works.py 1.74, 2026-12-26)
 - Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt`. The Greek series title page reads "... AD CONCILII FLORENTINI TEMPORA"; the `...mign` items, patrologiaecurs03goog, 214unkngoog, 232unkngoog, 123unkngoog and the 1853/1854 microfilm copies are Series latina.
 - Main scans: 141 patrologiaecurs45hopfgoog; 142 microfilm _1865_142; 143 patrologiaecurs59migngoog; 144 microfilm _1865_144; 145 PatrologiaGraeca Vol. 145; 146 patrologiaecurs40hopfgoog; 147 patrologiaecurs04hopfgoog; 148 patrologiaecurs16hopfgoog; 149 patrologiaecurs77migngoog; 150 PatrologiaGraeca Vol. 150.

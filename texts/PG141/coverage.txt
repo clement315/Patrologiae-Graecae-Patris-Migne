@@ -1,0 +1,12 @@
+pg_works.py 1.79
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+4 second copies of a page dropped: p457=p455, p458=p456, p513=p511, p514=p512
+left out (blank, unusable or repeated page): p339, p340, p341, p342, p343, p344, p371, p372, p373, p374, p463, p464, p465, p466, p467, p468, p607, p608, p609, p610, p611, p612, p697, p698, p699, p700, p703, p704, p705, p706
+
+Gaps in the Migne column sequence (running heads):
+  none
+  (column count re-synchronised at: p14/p15 (-7), p70/p71 (+2), p87/p88 (+2), p660/p661 (+2); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

@@ -28,7 +28,14 @@ for v in $VOLS; do
     leaves=$(grep -oE "leaf:[0-9][0-9,]*" "$ROOT/output/$tag/works/coverage.txt" 2>/dev/null | head -1)
     if [ -n "$leaves" ]; then
         echo "$tag: adding second-scan $leaves"
-        SOURCE=alt RUN=v5 NOTIFY=0 bash "$S/pg_ocr.sh" "$v" "$leaves" \
+        src=(SOURCE=alt)
+        if [ "$v" = 149 ]; then      # the second copy has no jp2 images, so its PDF is used
+            alt="$ROOT/data/pdf/PG149_35hopfgoog.pdf"
+            [ -s "$alt" ] || { curl -L --fail --retry 3 -o "$alt.part" \
+                "https://archive.org/download/patrologiaecurs35hopfgoog/patrologiaecurs35hopfgoog.pdf" && mv "$alt.part" "$alt"; }
+            src=(SOURCE=pdf2 ALT_PDF="$alt")
+        fi
+        env "${src[@]}" RUN=v5 NOTIFY=0 bash "$S/pg_ocr.sh" "$v" "$leaves" \
           && bash "$S/pg_ocr.sh" "$v" merge v4,v5 \
           && bash "$S/pg_ocr.sh" "$v" works \
           || { failed+=("$v"); echo "ERROR in $tag (gap leaves)"; continue; }
