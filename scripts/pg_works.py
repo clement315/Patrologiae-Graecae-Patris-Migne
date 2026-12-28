@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.80"
+VERSION = "1.81"
 
 WORKS = {
     1: [
@@ -280,8 +280,7 @@ WORKS = {
         {"slug": "nicetas_oratio_16", "title": "Nicetas David Paphlago, Oratio XVI: In S. Theclam", "col": 0, "pages": [151, 167], "kind": "sections"},   # cols 301-334
         {"slug": "nicetas_oratio_17", "title": "Nicetas David Paphlago, Oratio XVII", "col": 0, "pages": [168, 187], "kind": "sections"},   # cols 335-374
         {"slug": "nicetas_oratio_18", "title": "Nicetas David Paphlago, Oratio XVIII: In S. Eustathium", "col": 0, "pages": [188, 208], "kind": "sections"},   # cols 375-416
-        {"slug": "nicetas_oratio_19", "title": "Nicetas David Paphlago, Oratio XIX: In laudem S. Hyacinthi Amastreni", "col": 0, "pages": [209, 219], "kind": "sections"},   # cols 417-438
-        {"slug": "nicetas_oratio_20", "title": "Nicetas David Paphlago, Oratio XX", "col": 0, "pages": [220, 243], "kind": "sections"},   # cols 439-486
+        {"slug": "nicetas_oratio_19", "title": "Nicetas David Paphlago, Oratio XIX: In laudem S. Hyacinthi Amastreni", "col": 0, "pages": [209, 220], "kind": "sections"},   # cols 417-440; Oratio XX (cols 441-486) is Latin only
         {"slug": "nicetas_vita_ignatii", "title": "Nicetas David Paphlago, Vita S. Ignatii archiepiscopi Constantinopolitani", "col": 0, "pages": [244, 287], "kind": "sections"},   # cols 487-574
         {"slug": "nicetas_in_lucam", "title": "Nicetas David Paphlago, Fragmenta expositionis in Lucae Evangelium", "col": 0, "pages": [288, 288], "kind": "sections"},   # cols 575-576
         {"slug": "nicetas_exegesis_carminum", "title": "Nicetas David Paphlago, Exegesis carminum arcanorum Gregorii Theologi", "col": 0, "pages": [289, 291], "kind": "sections"},   # cols 577-582

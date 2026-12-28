@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
+Greek text of 143 volumes, split into 2508 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 128 Bänden, gegliedert in 2290 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 143 Bänden, gegliedert in 2508 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -66,10 +66,16 @@ Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
 | [PG 31](texts/PG031) | Basil III | 47 | 761 | 35,014 | 0.9848 |
 | [PG 32](texts/PG032) | Basil IV (De Spiritu sancto, Epistolae) | 3 | 657 | 29,106 | 0.9896 |
 | [PG 33](texts/PG033) | Cyril of Jerusalem; Peter II and Timothy of Alexandria; Apollinaris; Diodorus of Tarsus | 12 | 600 | 23,526 | 0.9825 |
+| [PG 34](texts/PG034) | Macarius of Egypt: Epistola, Preces, Homiliae spirituales, Opuscula ascetica; Palladius, Historia Lausiaca (two scans) | 11 | 418 | 25,519 | 0.9807 |
 | [PG 35](texts/PG035) | Gregory of Nazianzus I (Vita; Orationes I-XXVI) | 27 | 451 | 17,844 | 0.9913 |
 | [PG 36](texts/PG036) | Gregory of Nazianzus II (Orationes XXVII-XLV; commentators) | 27 | 588 | 29,029 | 0.9714 |
 | [PG 37](texts/PG037) | Gregory of Nazianzus III (Epistolae, Testamentum, Carmina I-II) | 6 | 790 | 23,434 | 0.9789 |
 | [PG 38](texts/PG038) | Gregory of Nazianzus IV (Epitaphia, Epigrammata, Christus patiens); Cosmas, Nicetas David; Caesarius | 5 | 585 | 29,309 | 0.9754 |
+| [PG 39](texts/PG039) | Amphilochius of Iconium: Orationes, Sententiae; Didymus of Alexandria: De Trinitate, Contra Manichaeos, Expositio in Psalmos and other exegetical fragments; Nectarius (two scans) | 17 | 820 | 36,239 | 0.9804 |
+| [PG 40](texts/PG040) | Philo of Carpasia; Asterius of Amasea; Nemesius of Emesa; Hieronymus; Serapion of Thmuis; Pachomius; Isaias; Evagrius Ponticus (two scans; the Greek parts) | 14 | 476 | 19,387 | 0.9845 |
+| [PG 41](texts/PG041) | Epiphanius I: Vita S. Epiphanii; Panarion I – II tom. 1 (two scans) | 3 | 574 | 27,764 | 0.9835 |
+| [PG 42](texts/PG042) | Epiphanius II: Panarion II tom. 2 – III; Expositio fidei; Anacephalaeosis (two scans; repeated leaves dropped) | 3 | 473 | 21,818 | 0.9836 |
+| [PG 43](texts/PG043) | Epiphanius III: Ancoratus, De mensuris et ponderibus, De XII gemmis, De vitis prophetarum, Homiliae, Physiologus; Nonnus, Paraphrasis in Joannem; Liturgia praesanctificatorum (two scans; repeated leaves dropped) | 11 | 473 | 22,499 | 0.9536 |
 | [PG 44](texts/PG044) | Gregory of Nyssa I (Hexaemeron, De hominis opificio, De vita Moysis, exegetical homilies) | 12 | 642 | 35,176 | 0.9854 |
 | [PG 45](texts/PG045) | Gregory of Nyssa II (Oratio catechetica, Contra Eunomium I-XIIb, anti-Apollinarian works) | 26 | 660 | 35,352 | 0.9878 |
 | [PG 46](texts/PG046) | Gregory of Nyssa III (De anima et resurrectione, De virginitate, homilies, Lives, Epistolae) | 35 | 576 | 28,534 | 0.9887 |
@@ -91,6 +97,8 @@ Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
 | [PG 62](texts/PG062) | John Chrysostom XI (Homiliae in Eph., Phil., Col., I-II Thess., I-II Tim., Tit., Philem.; spuria) | 92 | 386 | 45,455 | 0.9773 |
 | [PG 63](texts/PG063) | John Chrysostom XII (Homiliae in Hebraeos, Homiliae XI, Eclogae, Liturgia) | 33 | 353 | 41,982 | 0.9798 |
 | [PG 64](texts/PG064) | John Chrysostom XIII (supplementary and appendix homilies, Testimonia, fragments on the OT, Meletius De natura hominis) | 20 | 477 | 27,971 | 0.9776 |
+| [PG 65](texts/PG065) | Severianus; Theophilus of Alexandria; Apophthegmata patrum; Philostorgius; Proclus of Constantinople; Flavianus; Marcus Eremita; Diadochus of Photice (two scans; repeated leaves dropped) | 25 | 548 | 25,303 | 0.9844 |
+| [PG 66](texts/PG066) | Theodore of Mopsuestia: In XII prophetas minores and fragments; Synesius of Cyrene; Arsenius (two scans) | 34 | 774 | 37,575 | 0.9786 |
 | [PG 67](texts/PG067) | Socrates Scholasticus and Sozomenus, Historiae ecclesiasticae (books I-VII, I-IX) | 17 | 767 | 30,029 | 0.9841 |
 | [PG 68](texts/PG068) | Cyril of Alexandria I: De adoratione et cultu in spiritu et veritate (books I-XVII) | 17 | 501 | 27,099 | 0.9733 |
 | [PG 69](texts/PG069) | Cyril of Alexandria II: Glaphyra in Pentateuchum, In Regum libros, Explanatio in Psalmos | 15 | 636 | 34,112 | 0.9801 |
@@ -132,12 +140,18 @@ Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
 | [PG 102](texts/PG102) | Photius II: Contra Manichaeos, Mystagogia de Spiritu Sancto, Homiliae, Epistolae (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 5 | 509 | 18,321 | 0.9687 |
 | [PG 103](texts/PG103) | Photius III: Bibliotheca, codd. 1–249 (main scan only; repeated leaves dropped) | 6 | 809 | 38,242 | 0.9696 |
 | [PG 104](texts/PG104) | Photius IV: Bibliotheca, codd. 250–280, Syntagma canonum et Nomocanon; Peter of Sicily, Historia Manichaeorum and Sermones; Peter of Argos; Bartholomew of Edessa (main scan only; repeated leaves dropped, a few leaves missing in the scan) | 7 | 775 | 35,329 | 0.9599 |
+| [PG 105](texts/PG105) | Nicetas David Paphlago; Nicetas Byzantinus; Theognostus; Vita Nicolai Studitae; Vita Josephi Hymnographi; Joseph the Hymnographer, Mariale (main scan only; Nicetas' Oratio XX is Latin only) | 32 | 662 | 30,332 | 0.9750 |
+| [PG 106](texts/PG106) | Josephus, Libellus memorialis; Andreas and Arethas of Caesarea, In Apocalypsin; John Geometres; Cosmas Vestitor; anonymous scholia on the Gospels, liturgical and ascetic texts (two scans; many repeated leaves dropped, 85 leaves taken from the second scan) | 28 | 649 | 33,958 | 0.9582 |
+| [PG 107](texts/PG107) | Basil I, Exhortationes; Leo VI: Homiliae, Novellae, Tactica, Oracula and minor works; Notitiae episcopatuum (main scan only; repeated leaves dropped, about 10 leaves missing in the scan) | 11 | 563 | 27,806 | 0.9525 |
+| [PG 108](texts/PG108) | Theophanes Confessor, Chronographia, with Vita and Officium; Scriptor incertus, Vita Leonis Armeni; Leo Grammaticus (two scans; repeated leaves dropped) | 5 | 578 | 24,027 | 0.9749 |
+| [PG 109](texts/PG109) | Theophanes Continuatus; Symeon Magister; Genesius; John Cameniata, De excidio Thessalonicae; Demetrius Cydones, Monodia; and others (two scans; repeated leaves dropped) | 10 | 574 | 30,496 | 0.9691 |
+| [PG 110](texts/PG110) | George the Monk (Hamartolus), Chronicon (two scans; repeated leaves dropped) | 1 | 653 | 31,979 | 0.9663 |
 | [PG 111](texts/PG111) | Nicholas Mysticus, Epistolae; Opus ad praepositum Sacri Montis; Basil of Neopatras; Gregory the Presbyter, Vita Gregorii Nazianzeni and Oratio in patres Nicaenos; Vita S. Lucae Junioris; Nicephorus, Vita S. Andreae Sali (main scan only; Eutychius' Annales and Moses Bar-Cepha are Latin only) | 8 | 618 | 18,986 | 0.9793 |
 | [PG 112](texts/PG112) | Constantine VII Porphyrogenitus I: De cerimoniis aulae Byzantinae I–II with the appendices to book I (two scans; repeated leaves dropped) | 3 | 681 | 20,141 | 0.9797 |
 | [PG 113](texts/PG113) | Constantine VII Porphyrogenitus II: De thematibus, De administrando imperio, Narratio de imagine Edessena, Novellae; Hierocles, Synecdemus; Ecloga of Leo III and Constantine V; Excerpta de legationibus (Dexippus, Eunapius, Peter the Patrician, Priscus, Malchus, Menander, Theophylact); Theodosius the Deacon, De expugnatione Cretae (main scan only; repeated leaves dropped; work limits from few running heads) | 14 | 642 | 22,720 | 0.9753 |
 | [PG 114](texts/PG114) | Symeon Metaphrastes I: Psellus' encomium and office of Metaphrastes; Planctus Mariae, Epistolae, Epitome canonum; Vitae sanctorum, January–February (two scans; repeated leaves dropped) | 38 | 666 | 34,626 | 0.9662 |
 | [PG 115](texts/PG115) | Symeon Metaphrastes II: Vitae sanctorum, March–October (two scans; repeated leaves dropped) | 61 | 567 | 29,068 | 0.9708 |
-| [PG 116](texts/PG116) | Symeon Metaphrastes III: Vitae sanctorum, November–December and addenda; Passiones and Miracula S. Demetrii (two scans) | 37 | 649 | 33,692 | 0.9798 |
+| [PG 116](texts/PG116) | Symeon Metaphrastes III: Vitae sanctorum, November–December and addenda; Passiones and Miracula S. Demetrii (two scans) | 37 | 651 | 33,777 | 0.9798 |
 | [PG 117](texts/PG117) | Menologium of Basil II; Novellae of Basil; Leo the Deacon, Historiae; Nicephorus II Phocas, De velitatione bellica; Hippolytus of Thebes; Georgides, Gnomologium; Ignatius the Deacon and other verse (microfilm scan only) | 12 | 749 | 24,588 | 0.9459 |
 | [PG 118](texts/PG118) | Oecumenius (attributed) I: Commentaries on Acts, Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians; Euthalius on Paul (two scans; repeated leaves dropped) | 9 | 643 | 35,777 | 0.9719 |
 | [PG 119](texts/PG119) | Oecumenius (attributed) II: Commentaries on Colossians to Hebrews and the Catholic Epistles; Synopsis on the Apocalypse; synodal decisions of the patriarchs of Constantinople; canonical answers (Balsamon, Demetrius Chomatenus, Zonaras and others) (two scans; repeated leaves dropped) | 27 | 639 | 34,346 | 0.9807 |
@@ -170,11 +184,12 @@ Greek text of 128 volumes, split into 2290 works with Migne column numbers, in
 | [PG 146](texts/PG146) | Nicephorus Callistus Xanthopulus II: Historia ecclesiastica VIII–XIV (two scans; repeated leaves dropped) | 1 | 631 | 33,321 | 0.9852 |
 | [PG 147](texts/PG147) | Nicephorus Callistus Xanthopulus III: Historia ecclesiastica XV–XVIII and minor works; Callistus and Ignatius Xanthopuli; Callistus Cataphygiotes; Nicephorus the Monk; Maximus Planudes (two scans; repeated leaves dropped) | 19 | 546 | 30,275 | 0.9808 |
 | [PG 148](texts/PG148) | Nicephorus Gregoras I: Historia Byzantina I–XXIV (two scans; repeated leaves dropped) | 1 | 693 | 33,792 | 0.9788 |
+| [PG 149](texts/PG149) | Nicephorus Gregoras II: Historia Byzantina XXV–XXXVII and minor works; Nilus Cabasilas; Matthew Caryophylles; Theodore Meliteniotes; George Lapithes (two scans; repeated leaves dropped) | 13 | 512 | 28,676 | 0.9710 |
 | [PG 150](texts/PG150) | Constantine Harmenopulus; Macarius Chrysocephalus; Manuel Calecas (parts); Theophanes of Nicaea; Nicholas Cabasilas; Gregory Acindynus; Gregory Palamas; Gregory of Sinai (main scan only; repeated leaves dropped) | 31 | 635 | 33,921 | 0.9770 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 1–7, 20, 21, 22, 78–93, 97–104, 111–148 and 150, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 20, 21, 22, 34, 39–43, 65, 66, 78–93 and 97–150, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -187,7 +202,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104, 111–148 und 150 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 20, 21, 22, 34, 39–43, 65, 66, 78–93 und 97–150 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

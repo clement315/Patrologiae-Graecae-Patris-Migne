@@ -158,6 +158,11 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
 - READMEs: 119 volumes, 2176 works.
 
+## PG 34, 39-43, 65, 66, 105-110 and 149: upload (2026-12-28)
+- works_34_110.sh run on 2026-12-28; the columns of every page agree with the planned ones and the text runs on across the added leaves that were read. 218 new works; READMEs: 143 volumes, 2508 works.
+- Uploaded again with the leaves of the second scan in their works: PG 2, 116, 122, 129, 137, 140, 146, 147 (numbers of works unchanged; PG 116 has two leaves more). PG 116 vita_dec_21 and PG 147 Planudes, Syllogismi have fewer than 20 Greek lines and are not in `works/`.
+- PG 105: Nicetas' Oratio XX, In laudem S. Gregorii Theologi (cols. 441-486), is printed in Latin only; what the run put there (p. 220, cols. 439-440) is the end of Oratio XIX. Corrected in the texts and in pg_works.py 1.81; 32 works.
+
 ## PG 34, 39-43, 65, 66, 105-110: works split (pg_works.py 1.80, 2026-12-28)
 - Columns read from the running heads of the main scan and, separately, of the second scan (105 and 107 have none); where both exist they agree over nearly the whole volume. Pages were dropped as repeats on the evidence of the heads, not of the text alone: 34 p. 164 and 42 pp. 445-446, 449-451 looked like copies and are not.
 - Repeated leaves: 42 (4), 43 (38), 65 (about 30), 107 (11), 108 (30), 109 (6), 110 (70); 34, 39, 40, 41, 66, 105 none. PG 106 is the worst scan so far: many pages photographed twice and out of order, about 85 leaves missing.

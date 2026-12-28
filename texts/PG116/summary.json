@@ -5,10 +5,10 @@
     "v5"
   ],
   "word_level": true,
-  "pages": 649,
+  "pages": 651,
   "pages_excluded": 0,
   "base_run_per_page": {
-    "v5": 540,
+    "v5": 542,
     "v4": 109
   },
   "pages_added_from_other_copy": [],
@@ -27,8 +27,8 @@
     "p282 = p280",
     "p283 = p281"
   ],
-  "lines": 33692,
+  "lines": 33777,
   "mean_line_conf": 0.9798,
   "lines_below_0.80": 398,
-  "lines_below_0.90": 580
+  "lines_below_0.90": 583
 }

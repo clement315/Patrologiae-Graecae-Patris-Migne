@@ -1,0 +1,110 @@
+pg_works.py 1.80
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+49 second copies of a page dropped: p48=p46, p59=p57, p67=p65, p72=p70, p190=p188, p194=p192, p200=p198, p206=p204, p207=p205, p211=p209, p260=p258, p274=p272, p275=p273, p283=p281, p289=p287, p297=p295, p303=p301, p304=p302, p309=p307, p322=p320, p329=p327, p334=p332, p335=p333, p343=p341, p344=p342, p353=p351, p359=p357, p364=p362, p367=p365, p376=p374, p380=p378, p381=p379, p386=p384, p389=p387, p481=p479, p484=p480, p494=p490, p557=p555, p568=p566, p607=p605, p621=p619, p622=p620, p642=p640, p648=p646, p657=p655, p668=p666, p706=p704, p713=p709, p715=p711
+left out (blank, unusable or repeated page): p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p16, p99, p100, p101, p102, p103, p104, p105, p106, p107, p108, p111, p114, p115, p122, p128, p137, p139, p142, p143, p160, p165, p166, p167, p172, p174, p183, p227, p228, p229, p230, p231, p233, p234, p235, p236, p237, p238, p239, p240, p241, p242, p243, p244, p292, p318, p324, p327, p328, p331, p333, p354, p400, p401, p402, p403, p404, p405, p406, p407, p408, p409, p410, p417, p421, p424, p426, p428, p430, p435, p439, p443, p444, p446, p448, p449, p450, p452, p454, p455, p457, p458, p459, p460, p461, p464, p493, p500, p511, p613, p633, p679, p684, p696, p697, p698, p702, p708, p712, p741
+page order fixed from the running heads: p13, p10013
+page order fixed from the running heads: p15, p14
+page order fixed from the running heads: p43, p10043
+page order fixed from the running heads: p45, p44
+page order fixed from the running heads: p47, p46
+page order fixed from the running heads: p56, p10056
+page order fixed from the running heads: p58, p57
+page order fixed from the running heads: p64, p10064
+page order fixed from the running heads: p66, p65
+page order fixed from the running heads: p69, p10069
+page order fixed from the running heads: p71, p70
+page order fixed from the running heads: p81, p10081, p10082
+page order fixed from the running heads: p98, p10111, p10112, p10113, p10116, p10117, p10118
+page order fixed from the running heads: p116, p109, p110, p119, p112, p113, p10125, p10126, p124, p117, p118, p10130, p120, p121, p130, p123, p132, p125, p126, p127, p136, p129, p138, p131, p140, p133, p134, p135
+page order fixed from the running heads: p144, p145, p10159, p147, p148, p141, p150, p151, p146, p10166, p10167, p10168, p10169, p149, p10171, p10172
+page order fixed from the running heads: p168, p161, p162, p163, p164
+page order fixed from the running heads: p173, p10187, p10188, p176, p169, p170, p171, p180, p181, p182, p175, p10199, p177, p178, p179
+page order fixed from the running heads: p189, p10209
+page order fixed from the running heads: p196, p195, p10215
+page order fixed from the running heads: p199, p10219
+page order fixed from the running heads: p205, p10225, p10226
+page order fixed from the running heads: p213, p212
+page order fixed from the running heads: p215, p214, p10236
+page order fixed from the running heads: p226, p10248
+page order fixed from the running heads: p257, p10281, p10282
+page order fixed from the running heads: p259, p10285
+page order fixed from the running heads: p278, p10304
+page order fixed from the running heads: p280, p279
+page order fixed from the running heads: p282, p281
+page order fixed from the running heads: p286, p10322
+page order fixed from the running heads: p288, p287, p10325, p10326
+page order fixed from the running heads: p294, p293
+page order fixed from the running heads: p296, p295
+page order fixed from the running heads: p300, p10336, p10337
+page order fixed from the running heads: p306, p10342
+page order fixed from the running heads: p308, p307, p10345
+page order fixed from the running heads: p311, p310
+page order fixed from the running heads: p313, p312
+page order fixed from the running heads: p315, p314, p10352
+page order fixed from the running heads: p326, p319, p320, p321, p330, p323, p332, p325, p10363, p10364
+page order fixed from the running heads: p347, p10375, p10376
+page order fixed from the running heads: p355, p10383, p10384
+page order fixed from the running heads: p358, p10388
+page order fixed from the running heads: p366, p365
+page order fixed from the running heads: p369, p10397
+page order fixed from the running heads: p371, p370
+page order fixed from the running heads: p373, p372, p10402
+page order fixed from the running heads: p375, p10405
+page order fixed from the running heads: p379, p10409, p10410
+page order fixed from the running heads: p388, p387
+page order fixed from the running heads: p429, p418, p419, p420, p433, p422, p423, p10451, p425, p10453, p427, p10455, p441, p442, p431, p432, p445, p434, p447, p436, p437, p438, p451, p440
+page order fixed from the running heads: p462, p463, p456
+page order fixed from the running heads: p482, p483, p480, p10490
+page order fixed from the running heads: p486, p10492, p10493, p485, p10495
+page order fixed from the running heads: p497, p498, p495, p496
+page order fixed from the running heads: p501, p502, p499
+page order fixed from the running heads: p504, p505, p10511, p503
+page order fixed from the running heads: p508, p10514, p506, p507
+page order fixed from the running heads: p510, p509
+page order fixed from the running heads: p513, p10521, p10522
+page order fixed from the running heads: p551, p550, p10561
+page order fixed from the running heads: p559, p558
+page order fixed from the running heads: p561, p560
+page order fixed from the running heads: p563, p562
+page order fixed from the running heads: p565, p564
+page order fixed from the running heads: p567, p566
+page order fixed from the running heads: p604, p10613, p10614
+page order fixed from the running heads: p609, p608
+page order fixed from the running heads: p611, p610, p10621
+page order fixed from the running heads: p615, p614, p10625
+page order fixed from the running heads: p623, p10632
+page order fixed from the running heads: p625, p624
+page order fixed from the running heads: p627, p626
+page order fixed from the running heads: p629, p628
+page order fixed from the running heads: p631, p630, p10641
+page order fixed from the running heads: p635, p634
+page order fixed from the running heads: p637, p636
+page order fixed from the running heads: p639, p638
+page order fixed from the running heads: p641, p640
+page order fixed from the running heads: p643, p10652
+page order fixed from the running heads: p645, p644
+page order fixed from the running heads: p647, p646
+page order fixed from the running heads: p651, p10660
+page order fixed from the running heads: p653, p652, p10663
+page order fixed from the running heads: p659, p658
+page order fixed from the running heads: p661, p660
+page order fixed from the running heads: p663, p662
+page order fixed from the running heads: p665, p664
+page order fixed from the running heads: p667, p666
+page order fixed from the running heads: p672, p10681, p10682
+page order fixed from the running heads: p675, p676, p677, p10686, p673, p674, p10689, p10690
+page order fixed from the running heads: p683, p678, p685, p10694, p687, p680, p681, p682, p691, p10700, p693, p686, p695, p688, p689, p690, p699, p692, p701, p694, p703, p10712, p705, p10714, p707, p700, p10717, p710, p10719, p704, p709
+page order fixed from the running heads: p714, p711
+
+Gaps in the Migne column sequence (running heads):
+  between p98 and p10111: 11 page(s) missing in the main scan; second-scan leaves to add: 103,104,107,110
+  between p232 and p245: 12 page(s) missing in the main scan; second-scan leaves to add: 257,258
+  (column count re-synchronised at: p10248/p232 (+4), p399/p411 (+11); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+To add them, then merge and run this step again:
+  SOURCE=alt RUN=v5 bash pg_ocr.sh 106 leaf:103,104,107,110,257,258
+  bash pg_ocr.sh 106 merge v4,v5
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

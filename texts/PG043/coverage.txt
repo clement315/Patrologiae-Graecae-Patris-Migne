@@ -1,0 +1,13 @@
+pg_works.py 1.80
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+22 second copies of a page dropped: p33=p31, p34=p32, p35=p31, p36=p32, p41=p39, p42=p40, p43=p39, p44=p40, p75=p73, p76=p74, p77=p73, p78=p74, p79=p75, p80=p76, p81=p77, p82=p78, p89=p87, p90=p88, p131=p129, p132=p130, p449=p447, p450=p448
+left out (blank, unusable or repeated page): p113, p114, p115, p116, p117, p118, p119, p120, p195, p196, p397, p398, p607, p608, p695, p696
+
+Gaps in the Migne column sequence (running heads):
+  none
+  (column count re-synchronised at: p5/p6 (-5); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+Greek leaves of the second scan whose words are found on no page (check):
+  alt leaf 499 (matched to a page: False; 86 Greek words; best overlap 0.12)
+  alt leaf 502 (matched to a page: False; 83 Greek words; best overlap 0.12)

@@ -1,0 +1,30 @@
+pg_works.py 1.80
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+2 second copies of a page dropped: p311=p309, p504=p502
+left out (blank, unusable or repeated page): p71, p79, p80, p82, p83, p84, p85, p86, p87, p88, p253, p256, p257, p258, p259, p260, p262, p264, p303, p306, p307, p308, p309, p312, p315, p316, p320, p323
+page order fixed from the running heads: p81, p72, p73, p74, p75, p76, p77, p78
+page order fixed from the running heads: p248, p10242
+page order fixed from the running heads: p261, p254, p263, p255
+page order fixed from the running heads: p314, p304, p305, p317, p318, p319, p310, p321, p322, p313
+page order fixed from the running heads: p423, p10407
+page order fixed from the running heads: p494, p10481
+page order fixed from the running heads: p503, p502
+page order fixed from the running heads: p510, p10497
+page order fixed from the running heads: p513, p10501
+page order fixed from the running heads: p540, p10529
+page order fixed from the running heads: p541, p10531
+page order fixed from the running heads: p544, p10535
+page order fixed from the running heads: p555, p10547
+page order fixed from the running heads: p564, p10557
+page order fixed from the running heads: p575, p10569
+page order fixed from the running heads: p576, p10571
+page order fixed from the running heads: p581, p10577
+page order fixed from the running heads: p584, p10581
+
+Gaps in the Migne column sequence (running heads):
+  none
+  (column count re-synchronised at: p4/p5 (-4), p604/p605 (+3), p615/p616 (+2), p626/p627 (+1), p643/p644 (+2), p663/p664 (+1); + = pages missing in the scan, or a page without running head; - = an extra page, e.g. a plate or table)
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none
