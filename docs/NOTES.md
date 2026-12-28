@@ -158,3 +158,9 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Second scans: PatrologiaGraeca Vol. 143, 146, 147; 148 patrologicursus35migngoog; 149 patrologiaecurs35hopfgoog; 141, 145, 150 the 1865 microfilm copies (expected not to match); 142 and 144 none.
 - PG 142 and 144 are the first volumes read from microfilm images alone besides PG 117.
 - Works tables provisional (one file per volume).
+
+## PG 151-161: scans (pg_works.py 1.78, 2026-12-28)
+- Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt` ("AD CONCILII FLORENTINI TEMPORA"; from PG 105 on the title page reads "Series graeca posterior"). patrologiaecurs251unkngoog, 175unkngoog, 137migngoog, 237unkngoog, the `...mign` items and the 1853-1855 microfilm copies are Series latina.
+- Main scans: 151 PatrologiaGraeca Vol. 151; 152 microfilm _1866_152; 153 patrologiaecurs36hopfgoog; 154 microfilm _1866_154; 155 PatrologiaGraeca Vol. 155; 156 patrologiaecurs95migngoog; 157 patrologicursus98migngoog; 158 microfilm _1866_158; 159 patrologiaecurs86migngoog; 160 patrologiaecurs121migngoog; 161 microfilm _1866_161.
+- Second scans: PatrologiaGraeca Vol. 156, 157, 160; 153 patrologiaecurs269unkngoog (Cantacuzenus; its TOMUS line is unreadable); 159 patrologicursus44migngoog; 151 _1865_151 and 155 _1866_155 microfilm (expected not to match); 152, 154, 158, 161 none.
+- Works tables provisional (one file per volume).

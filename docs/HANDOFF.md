@@ -60,8 +60,9 @@ shells; use a browser.
 | OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
 | Works split ready (works_121_130.sh, pg_works.py 1.76), run + upload pending | 121–130 |
 | Works split ready (works_131_140.sh, pg_works.py 1.77), run + upload pending | 131–140 |
-| Scripts ready, OCR to run (`batch_141_150.sh`, pg_works 1.74) | 141–150 |
-| Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24, 151–161 |
+| OCR done (2026-12-28), works split pending | 141–150 |
+| Scripts ready, OCR to run (`batch_151_161.sh`, pg_works 1.78) | 151–161 |
+| Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24 |
 
 Known problems to settle in the works split:
 - PG 41: provisional columns ~+37 too high before p. 473 (IA head p. 473 = col. 907); Google heads read badly → anchors needed.

@@ -184,6 +184,14 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        151) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_151" ;;   # PG 151: main scan PatrologiaGraeca Vol. 151 (no Google copy of the Greek series found); second copy the microfilm scan
+        152) printf '%s\n' "none" ;;   # PG 152: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 152, no Google copy of the Greek series found
+        153) printf '%s\n' "patrologiaecurs269unkngoog" ;;   # PG 153: PatrologiaGraeca has no Vol. 153; second copy another Google copy (Cantacuzenus, with page images)
+        154) printf '%s\n' "none" ;;   # PG 154: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 154, no Google copy of the Greek series found
+        155) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_155" ;;   # PG 155: main scan PatrologiaGraeca Vol. 155 (no Google copy of the Greek series found); second copy the microfilm scan
+        158) printf '%s\n' "none" ;;   # PG 158: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 158, no Google copy of the Greek series found
+        159) printf '%s\n' "patrologicursus44migngoog" ;;   # PG 159: PatrologiaGraeca has no Vol. 159; second copy another Google copy (with page images)
+        161) printf '%s\n' "none" ;;   # PG 161: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 161, no Google copy of the Greek series found
         141) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_141" ;;   # PG 141: PatrologiaGraeca has no Vol. 141; second copy the microfilm scan
         142) printf '%s\n' "none" ;;          # PG 142: main scan the microfilm copy (1865); PatrologiaGraeca has no Vol. 142, no Google copy of the Greek series found
         144) printf '%s\n' "none" ;;          # PG 144: main scan the microfilm copy (1865); PatrologiaGraeca has no Vol. 144, no Google copy of the Greek series found
@@ -240,6 +248,17 @@ default_url() {
         136) echo "https://archive.org/download/patrologicursus76migngoog/patrologicursus76migngoog.pdf" ;;   # Eustathius of Thessalonica: De Thessalonica capta, orations, Prologus ad Pindarica, De simulatione and other writings
         137) echo "https://archive.org/download/patrologiaecurs01hopfgoog/patrologiaecurs01hopfgoog.pdf" ;;   # Theodore Balsamon I: Commentaria in canones
         138) echo "https://archive.org/download/patrologiaecurs114migngoog/patrologiaecurs114migngoog.pdf" ;;   # Theodore Balsamon II: Commentaria in canones (end), Nomocanon and other writings
+        151) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20151.pdf" ;;   # Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents
+        152) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_152/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_152.pdf" ;;   # Manuel Calecas, Contra Graecorum errores; John Cyparissiotes
+        153) echo "https://archive.org/download/patrologiaecurs36hopfgoog/patrologiaecurs36hopfgoog.pdf" ;;   # John VI Cantacuzenus I: Historiae, libri I-III
+        154) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_154/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_154.pdf" ;;   # John VI Cantacuzenus II: Historiae (end); Apologiae and Orationes contra Mahometem
+        155) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20155.pdf" ;;   # Symeon of Thessalonica: Dialogus contra haereses, De sacramentis, De sacra liturgia and other writings
+        156) echo "https://archive.org/download/patrologiaecurs95migngoog/patrologiaecurs95migngoog.pdf" ;;   # Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes and others
+        157) echo "https://archive.org/download/patrologicursus98migngoog/patrologicursus98migngoog.pdf" ;;   # George Codinus: De officiis, Excerpta de antiquitatibus Constantinopolitanis; Ducas, Historia Byzantina
+        158) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_158/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_158.pdf" ;;   # Michael Glycas: Annales, Epistolae; John Argyropulos and others
+        159) echo "https://archive.org/download/patrologiaecurs86migngoog/patrologiaecurs86migngoog.pdf" ;;   # Laonicus Chalcocondyles: Historiae; Leunclavius, Annales sultanorum; Leonard of Chios and others
+        160) echo "https://archive.org/download/patrologiaecurs121migngoog/patrologiaecurs121migngoog.pdf" ;;   # Gregory Mammas; Gennadius Scholarius; George Gemistus Plethon and others
+        161) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_161/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_161.pdf" ;;   # Bessarion: Refutatio capitum Marci Ephesii, Apologia inscriptionum Vecci and other writings
         141) echo "https://archive.org/download/patrologiaecurs45hopfgoog/patrologiaecurs45hopfgoog.pdf" ;;   # John Beccus (Veccus), Constantine Meliteniota, George Metochites and others
         142) echo "https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142.pdf" ;;   # Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others
         143) echo "https://archive.org/download/patrologiaecurs59migngoog/patrologiaecurs59migngoog.pdf" ;;   # George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia

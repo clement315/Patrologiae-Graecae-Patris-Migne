@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.77"
+VERSION = "1.78"
 
 WORKS = {
     1: [
@@ -746,6 +746,50 @@ WORKS = {
     150: [
         # Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others.  Main scan IA PatrologiaGraeca Vol. 150; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
         {"slug": "opera_vol_150_provisional", "title": "PG 150: Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+    ],
+    151: [
+        # Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents.  Main scan IA PatrologiaGraeca Vol. 151; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_151_provisional", "title": "PG 151: Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+    ],
+    152: [
+        # Manuel Calecas, Contra Graecorum errores; John Cyparissiotes.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_152; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_152_provisional", "title": "PG 152: Manuel Calecas, Contra Graecorum errores; John Cyparissiotes (provisional, to be split after the OCR)", "col": 0, "pages": [1, 737], "kind": "sections"},
+    ],
+    153: [
+        # John VI Cantacuzenus I: Historiae, libri I-III.  Main scan IA patrologiaecurs36hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_153_provisional", "title": "PG 153: John VI Cantacuzenus I: Historiae, libri I-III (provisional, to be split after the OCR)", "col": 0, "pages": [1, 685], "kind": "sections"},
+    ],
+    154: [
+        # John VI Cantacuzenus II: Historiae (end); Apologiae and Orationes contra Mahometem.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_154; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_154_provisional", "title": "PG 154: John VI Cantacuzenus II: Historiae (end); Apologiae and Orationes contra Mahometem (provisional, to be split after the OCR)", "col": 0, "pages": [1, 653], "kind": "sections"},
+    ],
+    155: [
+        # Symeon of Thessalonica: Dialogus contra haereses, De sacramentis, De sacra liturgia and other writings.  Main scan IA PatrologiaGraeca Vol. 155; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_155_provisional", "title": "PG 155: Symeon of Thessalonica: Dialogus contra haereses, De sacramentis, De sacra liturgia and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+    ],
+    156: [
+        # Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes and others.  Main scan IA patrologiaecurs95migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_156_provisional", "title": "PG 156: Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 557], "kind": "sections"},
+    ],
+    157: [
+        # George Codinus: De officiis, Excerpta de antiquitatibus Constantinopolitanis; Ducas, Historia Byzantina.  Main scan IA patrologicursus98migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_157_provisional", "title": "PG 157: George Codinus: De officiis, Excerpta de antiquitatibus Constantinopolitanis; Ducas, Historia Byzantina (provisional, to be split after the OCR)", "col": 0, "pages": [1, 618], "kind": "sections"},
+    ],
+    158: [
+        # Michael Glycas: Annales, Epistolae; John Argyropulos and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_158; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_158_provisional", "title": "PG 158: Michael Glycas: Annales, Epistolae; John Argyropulos and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 587], "kind": "sections"},
+    ],
+    159: [
+        # Laonicus Chalcocondyles: Historiae; Leunclavius, Annales sultanorum; Leonard of Chios and others.  Main scan IA patrologiaecurs86migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_159_provisional", "title": "PG 159: Laonicus Chalcocondyles: Historiae; Leunclavius, Annales sultanorum; Leonard of Chios and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 727], "kind": "sections"},
+    ],
+    160: [
+        # Gregory Mammas; Gennadius Scholarius; George Gemistus Plethon and others.  Main scan IA patrologiaecurs121migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_160_provisional", "title": "PG 160: Gregory Mammas; Gennadius Scholarius; George Gemistus Plethon and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 661], "kind": "sections"},
+    ],
+    161: [
+        # Bessarion: Refutatio capitum Marci Ephesii, Apologia inscriptionum Vecci and other writings.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_161; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_161_provisional", "title": "PG 161: Bessarion: Refutatio capitum Marci Ephesii, Apologia inscriptionum Vecci and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 653], "kind": "sections"},
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
