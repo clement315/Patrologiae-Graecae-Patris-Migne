@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PG 15 Hebrew review</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1b18;--mut:#6b665e;--line:#e2ddd3;--card:#fff;--acc:#8a3b12;--ok:#2f6b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#191816;--fg:#ece8e1;--mut:#a29b90;--line:#38352f;--card:#22211e;--acc:#e09a6b;--ok:#7fc28b}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;z-index:2}
+h1{font-size:18px;margin:0 0 6px}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px}
+select,input,button,textarea{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--fg)}
+button{cursor:pointer} main{padding:12px 16px;max-width:1150px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin:0 0 10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:760px){.it{grid-template-columns:1fr}}
+.it img{max-width:100%;border:1px solid var(--line);background:#fff}
+.meta{font-size:12px;color:var(--mut)} .he{direction:rtl;text-align:right;font-family:"SBL Hebrew","Ezra SIL","Noto Serif Hebrew","Times New Roman",serif;font-size:21px;line-height:1.6}
+.he.small{font-size:16px;color:var(--mut)} textarea.he{width:100%;box-sizing:border-box;min-height:2.4em}
+.act{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;font-size:13px}.act .on{outline:2px solid var(--acc)}
+.done{opacity:.55} details{font-size:13px}
+</style></head><body>
+<header><h1>PG 15 – Hebrew column of Montfaucon's Hexapla: transcription check</h1>
+<div class="bar"><label>kind <select id="kind"><option value="">all</option><option>proposal</option><option>full verse: trim</option><option>no reference</option><option>no image</option></select></label>
+<label>page from <input id="pf" type="number" style="width:5em"></label><label>to <input id="pt" type="number" style="width:5em"></label>
+<label><input id="hide" type="checkbox"> hide done</label><button id="exp">export (TSV)</button><span id="cnt"></span></div>
+<details><summary>Instructions</summary><p>Each item is one verse row of the Hebrew column (left: the scan; right: a proposed transcription).
+Transcribe exactly what Montfaucon prints – consonants only, his spelling and word division, a printed hyphen as <span class="he">־</span>, without the verse number.
+The proposal is taken from the Westminster Leningrad Codex (consonants), not read from the scan: correct it wherever the print differs. Items marked “full verse: trim” show the whole verse; delete the words Montfaucon does not print.
+Mark illegible letters with [?]. If the row is not Hebrew text (a note, a stray line), choose “not Hebrew”. Your decisions are kept in this browser; use “export” to send them back.</p></details></header>
+<main id="list"></main>
+<script>
+const ITEMS=__DATA__, KEY="pg15-hebrew-review";
+let st={};try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+const PAGE=150;let shown=PAGE;
+function render(){const k=document.getElementById("kind").value,pf=+document.getElementById("pf").value||0,pt=+document.getElementById("pt").value||1e9,h=document.getElementById("hide").checked;
+const L=ITEMS.filter(i=>(!k||i.k==k)&&i.p>=pf&&i.p<=pt&&!(h&&st[i.id]&&st[i.id].s));
+document.getElementById("cnt").textContent=L.length+" shown · "+Object.values(st).filter(x=>x.s).length+" of "+ITEMS.length+" done";
+const m=document.getElementById("list");m.innerHTML="";
+for(const i of L.slice(0,shown)){const s=st[i.id]||{};const d=document.createElement("div");d.className="it"+(s.s?" done":"");
+d.innerHTML=`<div>${i.img?`<img loading="lazy" src="${esc(i.img)}" alt="scan p. ${i.p}">`:`<span class="meta">(no image – see PDF page ${i.p})</span>`}
+<div class="meta">#${i.id} · PDF p. ${i.p} · PG 15, col. ${esc(i.col)} ${esc(i.q)} · printed verse ${esc(i.pv)}</div></div>
+<div><div class="meta">${esc(i.ref||"reference not found")} · ${esc(i.k)}</div>
+<textarea class="he" dir="rtl" spellcheck="false">${esc(s.t!==undefined?s.t:(i.prop||""))}</textarea>
+<details><summary>OCR and full verse (WLC)</summary><div class="he small">${esc(i.ocr)}</div><div class="he small">${esc(i.mt)}</div></details>
+<div class="act"><button data-s="ok">scan = text above</button><button data-s="unclear">partly illegible</button><button data-s="nothebrew">not Hebrew</button><input placeholder="note" value="${esc(s.n||"")}" style="flex:1;min-width:8em"></div></div>`;
+const ta=d.querySelector("textarea"),note=d.querySelector("input");
+for(const b of d.querySelectorAll("button[data-s]")){if(s.s==b.dataset.s)b.classList.add("on");b.onclick=()=>{st[i.id]={s:b.dataset.s,t:ta.value,n:note.value};save();render()}}
+ta.onchange=()=>{st[i.id]=Object.assign(st[i.id]||{},{t:ta.value});save()};note.onchange=()=>{st[i.id]=Object.assign(st[i.id]||{},{n:note.value});save()};
+m.appendChild(d)}
+if(L.length>shown){const b=document.createElement("button");b.textContent="show more";b.onclick=()=>{shown+=PAGE;render()};m.appendChild(b)}}
+for(const id of ["kind","pf","pt","hide"])document.getElementById(id).onchange=()=>{shown=PAGE;render()};
+document.getElementById("exp").onclick=()=>{const rows=[["id","pdf_page","migne_col","ref","status","transcription","note"]];
+for(const i of ITEMS){const s=st[i.id];if(s&&(s.s||s.t!==undefined))rows.push([i.id,i.p,i.col,i.ref,s.s||"",(s.t||"").replace(/\s+/g," "),(s.n||"").replace(/\s+/g," ")])}
+const b=new Blob(["﻿"+rows.map(r=>r.join("\t")).join("\n")+"\n"],{type:"text/tab-separated-values"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="PG015_hebrew_review_decisions.tsv";a.click()};
+render();
+</script></body></html>

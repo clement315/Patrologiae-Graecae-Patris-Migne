@@ -187,6 +187,21 @@ Greek text of 143 volumes, split into 2508 works with Migne column numbers, in
 | [PG 149](texts/PG149) | Nicephorus Gregoras II: Historia Byzantina XXV–XXXVII and minor works; Nilus Cabasilas; Matthew Caryophylles; Theodore Meliteniotes; George Lapithes (two scans; repeated leaves dropped) | 13 | 512 | 28,676 | 0.9710 |
 | [PG 150](texts/PG150) | Constantine Harmenopulus; Macarius Chrysocephalus; Manuel Calecas (parts); Theophanes of Nicaea; Nicholas Cabasilas; Gregory Acindynus; Gregory Palamas; Gregory of Sinai (main scan only; repeated leaves dropped) | 31 | 635 | 33,921 | 0.9770 |
 
+### Hexapla (PG 15–16)
+
+Origen's Hexapla in Montfaucon's edition: the Greek tables cell by cell, partly corrected OCR, every linked cell
+with its reference to Field's edition. The state of the review is described in each folder.
+
+*Deutsch:* Origenes' Hexapla in Montfaucons Ausgabe: die griechischen Tabellen Zelle für Zelle, teilweise
+korrigierte OCR, mit Verweis auf Fields Ausgabe. Der Stand der Prüfung steht in jedem Ordner.
+
+| Volume / Band | Contents / Inhalt | Cells / Zellen | Changed in the review / bei der Prüfung geändert | Hebrew / Hebräisch |
+|---|---|---|---|---|
+| [PG 15](texts/PG015) | Prolegomena, Genesis – I Samuel | 8,203 | 4,560 | checked / geprüft |
+| [PG 16.1](texts/PG016_1) | II Samuel – II Chronicles, Job, Psalms | 7,703 | 2,519 | unchecked / ungeprüft |
+| [PG 16.2](texts/PG016_2) | Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations | 7,779 | 2,633 | unchecked / ungeprüft |
+| [PG 16.3](texts/PG016_3) | Ezekiel, Daniel, the Twelve Prophets | 2,640 | 752 | unchecked / ungeprüft |
+
 ### Column concordance · Spaltenkonkordanz
 
 For PG 1–7, 20, 21, 22, 34, 39–43, 65, 66, 78–93 and 97–150, `texts/PGxxx/columns/` also holds the Greek text column by
@@ -270,6 +285,7 @@ bash scripts/pg_ocr.sh 95 merge v4,v6+patch             # '+patch': pages taken 
 | `scripts/pg_merge.py` | Combine two runs word by word (confidence and in-volume frequency) | Zwei Durchläufe wortweise kombinieren (Konfidenz und Häufigkeit im Band) |
 | `scripts/pg_works.py` | Split the volume into its works, restore the page order, find pages missing from the main scan, structure each work (books / chapters / sections / orations / dialogue) | Band in Werke teilen, Seitenfolge wiederherstellen, im Hauptscan fehlende Seiten finden, jedes Werk gliedern (Bücher / Kapitel / Abschnitte / Reden / Dialog) |
 | `scripts/pg_structure.py` | Chapter detection and numbering, Migne columns (used by `pg_works.py`) | Kapitelerkennung und -zählung, Migne-Spalten (von `pg_works.py` verwendet) |
+| `scripts/pg_hexapla_publish.py` | Reviewed Hexapla tables as folders for `texts/` | Geprüfte Hexapla-Tabellen als Ordner für `texts/` |
 | `scripts/pg_hexapla.py` | Origen's Hexapla (PG 15–16): table layout, versions, link to Field's edition | Origenes' Hexapla (PG 15–16): Tabellenlayout, Versionen, Verknüpfung mit Fields Ausgabe |
 | `scripts/pg_concord_tlg.py` | Concordance of Migne columns with critical editions (citations only) | Konkordanz der Migne-Spalten mit kritischen Ausgaben (nur Stellenangaben) |
 

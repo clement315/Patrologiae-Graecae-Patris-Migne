@@ -158,6 +158,11 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
 - READMEs: 119 volumes, 2176 works.
 
+## PG 15-16: Hexapla tables uploaded (2026-12-28)
+- texts/PG015, PG016_1-PG016_3 made by pg_hexapla_publish.py from output/PG015, PG161-PG163 (hexapla/reviewed/, six_columns/): 26,325 cells, 10,464 changed in the review of 2-4 December, 461 left out of the tables.
+- Column numbers were misread on 202 pages (2400 as 2100 or 9400, 301 as 1); they are set right by a path of page offsets, checked on 12 pages of the scan. The local files under output/ keep the misread numbers.
+- Still open: 2,503 held items, the Hebrew column and the six-column arrangement of PG 16.
+
 ## PG 10, 18, 19, 23, 24 and 16.3: scans (pg_works.py 1.82, 2026-12-28)
 - Main scans patrologiae_cursus_completus_gr_vol_010_1, _018, _019, _023, _024 (title pages seen: right volume, Greek series); second scans PatrologiaGraeca Vol. 010, 018, 019, 023, 024. PG 10 has a further copy, ..._010_2. The DCO title list has no PG 18: its works table must come from the Elenchus and the running heads.
 - PG 16.3 (internal number 163): only the pages without Hexapla tables are read (Philosophumena, pp. 335-523, prefaces, index); second scan pt3patrologiaecur16mign (Toronto).

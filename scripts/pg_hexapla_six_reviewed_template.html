@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PG 15 Hexapla</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1b18;--mut:#6b665e;--line:#e2ddd3;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#191816;--fg:#ece8e1;--mut:#a29b90;--line:#38352f;--card:#22211e}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 "Gentium Plus","GFS Didot","Noto Serif",Georgia,serif}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px;z-index:2;font-family:system-ui,sans-serif;font-size:13px}
+h1{font-size:17px;margin:0 0 6px} select{font:inherit;padding:3px 6px}
+.wrap{overflow-x:auto;padding:0 16px 30px}
+table{border-collapse:collapse;min-width:1100px;width:100%;margin-top:10px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left}
+th{font:600 12px system-ui,sans-serif;color:var(--mut);position:sticky;top:0;background:var(--bg)}
+td.v{font:12px system-ui,sans-serif;color:var(--mut);white-space:nowrap}
+td.he{direction:rtl;text-align:right;font-family:"SBL Hebrew","Ezra SIL","Noto Serif Hebrew",serif;width:14%}
+td.c{font:11px system-ui,sans-serif;color:var(--mut)}
+.note{color:var(--mut);margin:4px 0 0}
+</style></head><body>
+<header><h1>Origen, Hexapla (ed. Montfaucon, PG 15) — six columns</h1>
+<label>book <select id="b"></select></label> <label>chapter <select id="c"></select></label>
+<div class="note">OCR, checked and corrected (3 December 2026). Greek: the words listed for review, the rest uncorrected OCR; Hebrew: transcribed from the scan, consonants. ⟦?⟧ = uncertain cell, verse number guessed, or partly illegible Hebrew; ⟦u⟧ = Hebrew not yet checked; ⟦~⟧ = Hebrew line without a printed verse number, placed by the checker's verse or by position; ⟦÷⟧ = cut at a verse boundary found by alignment (check). Chapters and verses are Montfaucon's.</div></header>
+<div class="wrap"><table><thead><tr><th>v.</th><th>Hebrew</th><th>Translit.</th><th>Aquila</th><th>Symmachus</th><th>LXX</th><th>Theodotion</th><th>PG col.</th></tr></thead><tbody id="t"></tbody></table></div>
+<script>
+const D=__DATA__;const bs=[...new Set(D.map(r=>r[0]))];const B=document.getElementById("b"),C=document.getElementById("c"),T=document.getElementById("t");
+function esc(s){return String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+for(const b of bs){const o=document.createElement("option");o.textContent=b;B.appendChild(o)}
+function chs(){C.innerHTML="";for(const c of [...new Set(D.filter(r=>r[0]==B.value).map(r=>r[1]))]){const o=document.createElement("option");o.textContent=c;C.appendChild(o)}show()}
+function show(){T.innerHTML=D.filter(r=>r[0]==B.value&&r[1]==C.value).map(r=>`<tr><td class="v">${esc(r[2])}</td><td class="he">${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td><td>${esc(r[7])}</td><td>${esc(r[8])}</td><td>${esc(r[9])}</td><td class="c">${esc(r[3])}</td></tr>`).join("")}
+B.onchange=chs;C.onchange=show;chs();
+</script></body></html>

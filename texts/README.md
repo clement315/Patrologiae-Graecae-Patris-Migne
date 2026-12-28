@@ -5,6 +5,8 @@ One folder per volume (`PG025`, …); volumes bound in parts have one folder per
 continuously through the parts). The Greek text only; the Latin translation, prefaces and notes
 are not included. All volumes are uncorrected OCR except PG 9 (transcription reviewed against the facsimile,
 edition 1.1.0) and PG 8 (specimen edition 0.9.0 with facsimile, OCR not yet proofread).
+PG 15 and PG 16 (`PG015`, `PG016_1` … `PG016_3`) hold Origen's Hexapla as tables and have files of their own, see the
+README in each folder.
 
 *Deutsch:* Ein Ordner je Band (`PG025`, …); in Teilen gebundene Bände haben einen Ordner je Teil
 (`PG086_1`, `PG086_2`, `PG087_1` … `PG087_3` für PG 86, pars I-II und PG 87, pars I-III; Migne zählt die
@@ -12,6 +14,7 @@ Spalten über die Teile hinweg durch). Nur der griechische Text; lateinische Üb
 Vorreden und Anmerkungen sind nicht enthalten. Alle Bände sind unkorrigierte OCR, außer PG 9
 (Transkription am Faksimile geprüft, Ausgabe 1.1.0) und PG 8 (Probeband 0.9.0 mit Faksimile, OCR noch
 nicht korrigiert).
+PG 15 und PG 16 (`PG015`, `PG016_1` … `PG016_3`) enthalten Origenes' Hexapla als Tabellen, siehe README im jeweiligen Ordner.
 
 | File / Datei | Contents | Inhalt |
 |---|---|---|
