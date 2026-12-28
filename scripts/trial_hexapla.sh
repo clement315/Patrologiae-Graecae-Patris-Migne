@@ -43,6 +43,7 @@ failed=()
 for v in $VOLS; do
     tag=$(printf 'PG%03d' "$v")
     pdf="$ROOT/data/pdf/$tag.pdf"
+    [ "$v" = 161 ] && pdf="$ROOT/data/pdf/PG016_1.pdf"   # PG161.pdf is the real PG 161
     printf '\n\033[1;36m===== %s  (%s) =====\033[0m\n' "$tag" "$(date '+%H:%M')"
     if [ ! -s "$pdf" ]; then
         echo "downloading $(url_of "$v")"

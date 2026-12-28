@@ -37,9 +37,33 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.81"
+VERSION = "1.82"
 
 WORKS = {
+    10: [
+        # Pre-Nicene writers: Julius Africanus, Hippolytus, Gregory Thaumaturgus, Dionysius of Alexandria, Archelaus, Pamphilus and others.  Main scan IA patrologiae_cursus_completus_gr_vol_010_1; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_10_provisional", "title": "PG 10: Pre-Nicene writers: Julius Africanus, Hippolytus, Gregory Thaumaturgus, Dionysius of Alexandria, Archelaus, Pamphilus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 839], "kind": "sections"},
+    ],
+    18: [
+        # Methodius, Alexander of Lycopolis, Peter and Alexander of Alexandria, Didymus and others.  Main scan IA patrologiae_cursus_completus_gr_vol_018; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_18_provisional", "title": "PG 18: Methodius, Alexander of Lycopolis, Peter and Alexander of Alexandria, Didymus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 703], "kind": "sections"},
+    ],
+    19: [
+        # Eusebius of Caesarea I: Chronicon; Geminus, Hipparchus, Theodore Gaza, Isaac Argyrus and other chronological writings (Petavius).  Main scan IA patrologiae_cursus_completus_gr_vol_019; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_19_provisional", "title": "PG 19: Eusebius of Caesarea I: Chronicon; Geminus, Hipparchus, Theodore Gaza, Isaac Argyrus and other chronological writings (Petavius) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 749], "kind": "sections"},
+    ],
+    23: [
+        # Eusebius of Caesarea V: Commentaria in Psalmos.  Main scan IA patrologiae_cursus_completus_gr_vol_023; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_23_provisional", "title": "PG 23: Eusebius of Caesarea V: Commentaria in Psalmos (provisional, to be split after the OCR)", "col": 0, "pages": [1, 733], "kind": "sections"},
+    ],
+    24: [
+        # Eusebius of Caesarea VI: Commentaria in Isaiam, in Lucam, Contra Marcellum, De ecclesiastica theologia and others.  Main scan IA patrologiae_cursus_completus_gr_vol_024; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "opera_vol_24_provisional", "title": "PG 24: Eusebius of Caesarea VI: Commentaria in Isaiam, in Lucam, Contra Marcellum, De ecclesiastica theologia and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 627], "kind": "sections"},
+    ],
+    163: [
+        # Philosophumena (Hippolytus, Refutatio omnium haeresium).  Main scan IA patrologiae_cursus_completus_gr_vol_016c; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
+        {"slug": "philosophumena_provisional", "title": "PG 16.3: Philosophumena (Hippolytus, Refutatio omnium haeresium) (provisional, to be split after the OCR)", "col": 0, "pages": [335, 523], "kind": "sections"},
+    ],
     1: [
         # PG 1: Clement of Rome, Apostolic Constitutions (from Migne's column table and the running heads; the Latin prolegomena, the Syriac Epistolae ad virgines in Latin, the Latin Decretals and Rufinus' Latin Recognitiones not included)
         {"slug": "clemens_epistula_i_ad_corinthios", "title": "Clemens Romanus, Epistula I ad Corinthios", "col": 0, "pages": [104, 169], "kind": "sections"},

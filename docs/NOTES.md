@@ -158,6 +158,12 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
 - READMEs: 119 volumes, 2176 works.
 
+## PG 10, 18, 19, 23, 24 and 16.3: scans (pg_works.py 1.82, 2026-12-28)
+- Main scans patrologiae_cursus_completus_gr_vol_010_1, _018, _019, _023, _024 (title pages seen: right volume, Greek series); second scans PatrologiaGraeca Vol. 010, 018, 019, 023, 024. PG 10 has a further copy, ..._010_2. The DCO title list has no PG 18: its works table must come from the Elenchus and the running heads.
+- PG 16.3 (internal number 163): only the pages without Hexapla tables are read (Philosophumena, pp. 335-523, prefaces, index); second scan pt3patrologiaecur16mign (Toronto).
+- Internal number 161 (PG 16.1) is also the real PG 161: data/pdf/PG161.pdf was the scan of PG 16.1 and batch_151_161.sh would have read it again as PG 161. It is now data/pdf/PG016_1.pdf, and pg_ocr.sh and trial_hexapla.sh use that name. In output/PG161 the folders hexapla/, hexapla_v12/ and trial/ belong to PG 16.1, everything else to PG 161.
+- Works tables provisional (one file per volume).
+
 ## PG 34, 39-43, 65, 66, 105-110 and 149: upload (2026-12-28)
 - works_34_110.sh run on 2026-12-28; the columns of every page agree with the planned ones and the text runs on across the added leaves that were read. 218 new works; READMEs: 143 volumes, 2508 works.
 - Uploaded again with the leaves of the second scan in their works: PG 2, 116, 122, 129, 137, 140, 146, 147 (numbers of works unchanged; PG 116 has two leaves more). PG 116 vita_dec_21 and PG 147 Planudes, Syllogismi have fewer than 20 Greek lines and are not in `works/`.

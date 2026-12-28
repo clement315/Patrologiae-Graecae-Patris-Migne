@@ -86,13 +86,17 @@ main() {
             echo "tesseract (Latin and Hebrew) is needed for the Hexapla layout (asks for your Ubuntu password once):"
             sudo apt-get install -y tesseract-ocr tesseract-ocr-lat tesseract-ocr-heb
         fi
+        if [ "$VOL" = 161 ] && [ -z "${PDF_FILE:-}" ]; then   # PG 16.1, not PG 161 (Bessarion), whose scan is PG161.pdf
+            PDF="$ROOT/data/pdf/PG016_1.pdf"
+            PDF_URL="${PDF_URL:-https://archive.org/download/patrologiae_cursus_completus_gr_vol_016a/patrologiae_cursus_completus_gr_vol_016a.pdf}"
+        fi
         if [ ! -s "$PDF" ]; then
             local url="${PDF_URL:-$(default_url "$VOL")}"
             [ -n "$url" ] || die "no download address known for PG $VOL"
             curl -L --fail --retry 3 -o "$PDF.part" "$url" && mv "$PDF.part" "$PDF"
         fi
         MODEL="${MODEL:-$(ls -1t "$ROOT"/models/rec/run_*/best_*.safetensors 2>/dev/null | grep -v '_failed' | head -n1 || true)}"
-        PYTHONUNBUFFERED=1 python "$ROOT/scripts/pg_hexapla.py" --vol "$VOL" --root "$ROOT" --model "$MODEL" \
+        PYTHONUNBUFFERED=1 python "$ROOT/scripts/pg_hexapla.py" --vol "$VOL" --root "$ROOT" --pdf "$PDF" --model "$MODEL" \
             --pages "${3:-all}" ${STAGES:+--stages "$STAGES"} ${JOBS:+--jobs "$JOBS"} ${PREVIEWS:+--previews} \
             ${NO_IMAGES:+--no-images}
         echo "Hexapla:        $ROOT/output/$TAG/hexapla/${TAG}_hexapla.md   (+ .tsv, .jsonl, _field_diff.tsv, img/)"
@@ -184,6 +188,7 @@ main() {
 # (another Google Books copy or the microfilm copy), read leaf by leaf like PatrologiaGraeca
 alt_item() {
     case "$1" in
+        163) printf '%s\n' "pt3patrologiaecur16mign" ;;   # PG 16.3 (prose pages: Philosophumena): second copy the Toronto scan
         151) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_151" ;;   # PG 151: main scan PatrologiaGraeca Vol. 151 (no Google copy of the Greek series found); second copy the microfilm scan
         152) printf '%s\n' "none" ;;   # PG 152: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 152, no Google copy of the Greek series found
         153) printf '%s\n' "patrologiaecurs269unkngoog" ;;   # PG 153: PatrologiaGraeca has no Vol. 153; second copy another Google copy (Cantacuzenus, with page images)
@@ -240,6 +245,11 @@ alt_item() {
 # archive.org scans (Google/Harvard digitisations, public domain); add more as needed
 default_url() {
     case "$1" in
+        10) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_010_1/patrologiae_cursus_completus_gr_vol_010_1.pdf" ;;   # Pre-Nicene writers: Julius Africanus, Hippolytus, Gregory Thaumaturgus, Dionysius of Alexandria, Archelaus, Pamphilus and others
+        18) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_018/patrologiae_cursus_completus_gr_vol_018.pdf" ;;   # Methodius, Alexander of Lycopolis, Peter and Alexander of Alexandria, Didymus and others
+        19) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_019/patrologiae_cursus_completus_gr_vol_019.pdf" ;;   # Eusebius of Caesarea I: Chronicon; Geminus, Hipparchus, Theodore Gaza, Isaac Argyrus and other chronological writings (Petavius)
+        23) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_023/patrologiae_cursus_completus_gr_vol_023.pdf" ;;   # Eusebius of Caesarea V: Commentaria in Psalmos
+        24) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_024/patrologiae_cursus_completus_gr_vol_024.pdf" ;;   # Eusebius of Caesarea VI: Commentaria in Isaiam, in Lucam, Contra Marcellum, De ecclesiastica theologia and others
         131) echo "https://archive.org/download/PatrologiaGraeca/Patrologia%20Graeca%20Vol.%20131.pdf" ;;   # Euthymius Zigabenus IV (Expositio symboli, Disputatio de fide, Confutatio Massalianorum, Adversus Phundagiatas); Anna Comnena, Alexias
         132) echo "https://archive.org/download/patrologiaecurs97migngoog/patrologiaecurs97migngoog.pdf" ;;   # Theophanes Cerameus, Homiliae; Nilus Doxapatrius; John of Antioch; John II Comnenus, Novellae; Isaac of Armenia and others
         133) echo "https://archive.org/download/patrologiaecurs22hopfgoog/patrologiaecurs22hopfgoog.pdf" ;;   # Arsenius, Epitome canonum; Lucas Chrysoberges; Alexius Aristenus; Theorianus; Nerses of Lambron; John Cinnamus and others
@@ -320,7 +330,6 @@ default_url() {
         14) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_014/patrologiae_cursus_completus_gr_vol_014.pdf" ;;
         17) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_017/patrologiae_cursus_completus_gr_vol_017.pdf" ;;
         15) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_015/patrologiae_cursus_completus_gr_vol_015.pdf" ;;
-        161) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016a/patrologiae_cursus_completus_gr_vol_016a.pdf" ;;
         162) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016b/patrologiae_cursus_completus_gr_vol_016b.pdf" ;;
         163) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_016c/patrologiae_cursus_completus_gr_vol_016c.pdf" ;;
         20) echo "https://archive.org/download/patrologiae_cursus_completus_gr_vol_020/patrologiae_cursus_completus_gr_vol_020.pdf" ;;
