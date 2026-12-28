@@ -51,15 +51,13 @@ volumes: IA advancedsearch `title:(patrologiae) AND volume:N`, verify `TOMUS …
 PG too; their IA OCR has no Greek. archive.org is **not** reachable from cloud
 shells; use a browser.
 
-## 4. Status (2026-12-18)
+## 4. Status (2026-12-28)
 
 | State | Volumes |
 |---|---|
-| Uploaded to `texts/` (99 volumes, 1,989 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts), 111–120 |
+| Uploaded to `texts/` (119 volumes, 2,176 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts), 111–140 |
 | OCR done, works split pending (provisional one-file tables) | 34, 41, 42, 43, 65, 105, 106, 107, 108, 109, 110 |
 | OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
-| Works split ready (works_121_130.sh, pg_works.py 1.76), run + upload pending | 121–130 |
-| Works split ready (works_131_140.sh, pg_works.py 1.77), run + upload pending | 131–140 |
 | Works split ready (works_141_150.sh, pg_works.py 1.79), run + upload pending | 141–150 |
 | Scripts ready, OCR to run (`batch_151_161.sh`, pg_works 1.78) | 151–161 |
 | Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24 |

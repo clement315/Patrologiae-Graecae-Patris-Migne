@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 99 volumes, split into 1989 works with Migne column numbers, in
+Greek text of 119 volumes, split into 2176 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 99 Bänden, gegliedert in 1989 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 119 Bänden, gegliedert in 2176 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -142,10 +142,30 @@ Greek text of 99 volumes, split into 1989 works with Migne column numbers, in
 | [PG 118](texts/PG118) | Oecumenius (attributed) I: Commentaries on Acts, Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians; Euthalius on Paul (two scans; repeated leaves dropped) | 9 | 643 | 35,777 | 0.9719 |
 | [PG 119](texts/PG119) | Oecumenius (attributed) II: Commentaries on Colossians to Hebrews and the Catholic Epistles; Synopsis on the Apocalypse; synodal decisions of the patriarchs of Constantinople; canonical answers (Balsamon, Demetrius Chomatenus, Zonaras and others) (two scans; repeated leaves dropped) | 27 | 639 | 34,346 | 0.9807 |
 | [PG 120](texts/PG120) | Vita S. Nili Junioris; Epiphanius the Monk; Symeon the New Theologian (Greek parts); Nicetas of Nicaea; Michael Cerularius; Samonas of Gaza; Leo of Ochrid; Nicetas Stethatos; John Mauropus; John Xiphilinus (two scans; repeated leaves dropped) | 25 | 482 | 23,414 | 0.9790 |
+| [PG 121](texts/PG121) | George Cedrenus, Compendium historiarum I (two scans; repeated leaves dropped) | 1 | 572 | 30,242 | 0.9811 |
+| [PG 122](texts/PG122) | George Cedrenus, Compendium historiarum II; John Scylitzes, Excerpta; Michael Psellus: theological, philosophical, legal and poetic works, In oracula chaldaica, De operatione daemonum, Epistolae; Anonymus, De antiquitatibus Constantinopolitanis; Testamentum Salomonis (two scans; repeated leaves dropped, about 11 leaves missing in the scan) | 23 | 659 | 33,903 | 0.9752 |
+| [PG 123](texts/PG123) | Theophylact of Ochrid I: Commentaries on Matthew, Mark, Luke and John 1ff. (two scans; repeated leaves dropped) | 5 | 614 | 34,237 | 0.9746 |
+| [PG 124](texts/PG124) | Theophylact of Ochrid II: Commentary on John (end); Commentaries on Romans, 1–2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1–2 Thessalonians (two scans; repeated leaves dropped) | 10 | 668 | 35,366 | 0.9799 |
+| [PG 125](texts/PG125) | Theophylact of Ochrid III: Commentaries on 1–2 Timothy, Titus, Philemon and Hebrews; on Acts (three texts); on James and 1–2 Peter (two scans; repeated leaves dropped) | 11 | 610 | 32,808 | 0.9793 |
+| [PG 126](texts/PG126) | Theophylact of Ochrid IV: Commentaries on 1–3 John and Jude; Orationes; Institutio regia; Epistolae; Commentaries on Hosea, Habakkuk, Jonah, Nahum and Micah; Vita S. Clementis (two scans; repeated leaves dropped) | 20 | 619 | 30,996 | 0.9768 |
+| [PG 127](texts/PG127) | Nicephorus Bryennius, Historiae; Constantine Manasses, Compendium chronicum; James of Coccinobaphus, Orationes; Philippus Solitarius, Dioptra; Typicon of Irene; Elias Ecdicus; Alexius I, Novellae; and others (main scan only; repeated leaves dropped) | 16 | 462 | 21,715 | 0.9773 |
+| [PG 128](texts/PG128) | Euthymius Zigabenus I: Commentary on the Psalter (two scans; repeated leaves dropped) | 1 | 647 | 31,352 | 0.9770 |
+| [PG 129](texts/PG129) | Euthymius Zigabenus II: Commentaries on the four Gospels (two scans; repeated leaves dropped, about 15 leaves missing in the scan) | 5 | 694 | 34,028 | 0.9440 |
+| [PG 130](texts/PG130) | Euthymius Zigabenus III: Panoplia dogmatica (two scans; repeated leaves dropped) | 2 | 677 | 37,148 | 0.9777 |
+| [PG 131](texts/PG131) | Euthymius Zigabenus IV: Expositio symboli, Disputatio de fide, Confutatio Massalianorum; Anna Comnena, Alexias (main scan only; repeated leaves dropped) | 5 | 598 | 22,691 | 0.9791 |
+| [PG 132](texts/PG132) | Theophanes Cerameus, Homiliae; Nilus Doxapatrius, De thronis patriarchalibus; John of Antioch, De monasteriis; John II Comnenus, Novellae; Isaac of Armenia, Orationes adversus Armenios (main scan only; repeated leaves dropped) | 6 | 588 | 23,436 | 0.9785 |
+| [PG 133](texts/PG133) | Arsenius, Epitome canonum; Alexius Aristenus, Synopsis canonum; Theorianus, Disputationes; John Cinnamus, Historiae; Manuel I Comnenus, Novellae; Descriptions of the holy places; Theodore Prodromus (two scans; repeated leaves dropped) | 8 | 595 | 30,501 | 0.9529 |
+| [PG 134](texts/PG134) | John Zonaras I: Annales I–XV (two scans; repeated leaves dropped) | 1 | 691 | 37,435 | 0.9796 |
+| [PG 135](texts/PG135) | John Zonaras II: Annales XVI–XVIII, Expositio canonum; Isaac II Angelus, Novellae; Neophytus; John Chilas; Nicholas of Methone; Eustathius of Thessalonica I: Orationes, De emendanda vita monachica (two scans; repeated leaves dropped) | 17 | 497 | 28,060 | 0.9767 |
+| [PG 136](texts/PG136) | Eustathius of Thessalonica II: De Thessalonica capta, Laudationes, Prologus Pindaricus, Expositio hymni pentecostalis, Epistolae; Antonius Melissa, Loci communes (two scans; repeated leaves dropped) | 13 | 664 | 39,557 | 0.9720 |
+| [PG 137](texts/PG137) | Theodore Balsamon I: Commentaries on the canons of the Apostles and the Councils (two scans; repeated leaves dropped) | 15 | 736 | 35,529 | 0.9796 |
+| [PG 138](texts/PG138) | Theodore Balsamon II: Commentaries on the canons of Carthage and the canonical letters; Responsa ad Marcum, Meditata, Collectio constitutionum, Epistolae (two scans; repeated leaves dropped) | 6 | 690 | 35,086 | 0.9692 |
+| [PG 139](texts/PG139) | Isidore of Thessalonica, Orationes; Nicetas of Maroneia, Dialogi; Joel, Chronographia; Nicetas Choniates I: Historia (two scans; repeated leaves dropped, about 15 leaves missing in the scan) | 5 | 518 | 26,926 | 0.9766 |
+| [PG 140](texts/PG140) | Nicetas Choniates II: Thesaurus (Greek excerpts); Michael Acominatus; Theodore of Alania; Theodore of Andida; Germanus II; Theodore II Lascaris; Constantine Acropolita; Arsenius Autorianus; George Acropolita, Annales; Nicephorus Chumnus; Constitutio Cypria (two scans; repeated leaves dropped, several leaves missing in the scan) | 17 | 703 | 32,978 | 0.9532 |
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 1–7, 20, 21, 22, 78–93, 97–104 and 111–120, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 20, 21, 22, 78–93, 97–104 and 111–140, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -158,7 +178,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 The column images themselves are not in the repository.
 
-*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104 und 111–120 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 20, 21, 22, 78–93, 97–104 und 111–140 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

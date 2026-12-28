@@ -1,0 +1,31 @@
+{
+  "version": "2.6 (word-level combination; pages of another copy added; excluded pages left out; keep_pages.txt: pages that are not copies)",
+  "runs": [
+    "v4",
+    "v5"
+  ],
+  "word_level": true,
+  "pages": 706,
+  "pages_excluded": 0,
+  "base_run_per_page": {
+    "v4": 455,
+    "v5": 251
+  },
+  "pages_added_from_other_copy": [],
+  "words_taken_from_other_run": 40599,
+  "lines_added_from_other_run": 258,
+  "pages_read_differently_by_the_runs": [
+    275,
+    375
+  ],
+  "duplicate_pages_skipped": [
+    "p385 = p383",
+    "p476 = p474",
+    "p520 = p518",
+    "p521 = p519"
+  ],
+  "lines": 34624,
+  "mean_line_conf": 0.944,
+  "lines_below_0.80": 877,
+  "lines_below_0.90": 4109
+}

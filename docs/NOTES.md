@@ -152,6 +152,12 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Works from the DCO column tables (93 works). Long histories are one work each (Alexias, Cinnamus, Zonaras I-XV and XVI-XVIII, Nicetas Choniates, Acropolita); Balsamon (137) one work per council; Eustathius (135-136) one per DCO entry. Left out: Latin prefaces and notices, Du Cange's and Possinus' notes and glossaries, Andronicus Comnenus' Dialogus contra Judaeos and Pantaleo (Latin only in PG), the Latin part of Nicetas' Thesaurus (PG 139), indices.
 - Work starts checked on the first lines of the start pages (PG 135 Laudatio funebris Manuelis moved to p. 505, PG 136 Melissa to p. 407). Where a work begins low on a page the page goes to the new work.
 
+## PG 121-140: upload (2026-12-28)
+- works_121_130.sh and works_131_140.sh run on 2026-12-28 (all volumes done). The columns of the work starts agree with the DCO tables except where NOTES gives another reading.
+- 94 + 93 works. PG 127 Nicolaus III, Decreta synodalia, has no Greek lines and is not in `works/`. PG 127 Nicetas in Gregorium Nazianzenum is almost only Latin (97 Greek lines).
+- The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
+- READMEs: 119 volumes, 2176 works.
+
 ## PG 141-150: scans (pg_works.py 1.74, 2026-12-26)
 - Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt`. The Greek series title page reads "... AD CONCILII FLORENTINI TEMPORA"; the `...mign` items, patrologiaecurs03goog, 214unkngoog, 232unkngoog, 123unkngoog and the 1853/1854 microfilm copies are Series latina.
 - Main scans: 141 patrologiaecurs45hopfgoog; 142 microfilm _1865_142; 143 patrologiaecurs59migngoog; 144 microfilm _1865_144; 145 PatrologiaGraeca Vol. 145; 146 patrologiaecurs40hopfgoog; 147 patrologiaecurs04hopfgoog; 148 patrologiaecurs16hopfgoog; 149 patrologiaecurs77migngoog; 150 PatrologiaGraeca Vol. 150.
