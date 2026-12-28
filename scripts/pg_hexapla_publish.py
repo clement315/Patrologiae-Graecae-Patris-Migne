@@ -11,7 +11,8 @@ and writes texts/PG015, PG016_1, PG016_2, PG016_3 (internal numbers 15, 161, 162
   <tag>_review_applied.tsv    every decision of the review
   <tag>_review_held.tsv       (PG 16) items that have to be checked again
   <tag>_hebrew_checked.tsv    (PG 15) / <tag>_hebrew_unchecked.tsv (PG 16) the Hebrew column
-  six_columns/                (PG 15) the six-column arrangement, one file per book
+  six_columns/                (PG 15) the six-column arrangement, one file per book; the rows listed in
+                              <tag>_placement_corrections.tsv are then moved (pg_hexapla_place_fix.py)
 Migne's column numbers, misread in runs, are set right from the page sequence.  The wording of Field's readings and the local image names are left out of the jsonl file.
 """
 import argparse
@@ -21,6 +22,8 @@ import io
 import json
 import re
 from pathlib import Path
+
+import pg_hexapla_place_fix
 
 VOLS = {15: ("PG015", "PG 15"), 161: ("PG016_1", "PG 16.1"), 162: ("PG016_2", "PG 16.2"), 163: ("PG016_3", "PG 16.3")}
 KEEP = ["page", "migne_col", "quarter", "region", "kind", "chapter_migne", "row", "verse", "verse_from", "version",
@@ -221,10 +224,12 @@ def main():
                     if x.startswith("| ") and not x.startswith("| v. |"):
                         verse, ref = lst[i]
                         assert x.startswith(f"| {verse} |"), (book, i, x[:20], verse)
-                        lines[k] = x[:x.rstrip(" |").rindex(" | ")] + f" | {ref} |"
+                        lines[k] = x[:x[:-2].rindex(" | ")] + f" | {ref} |"
                         i += 1
                 assert i == len(lst), (book, i, len(lst))
                 (out / "six_columns" / name).write_text("\n".join(lines), encoding="utf-8")
+            if (out / f"{tag}_placement_corrections.tsv").exists():     # rows under a wrong verse, kept in the repository
+                pg_hexapla_place_fix.fix(out)
         else:
             copy_tsv(rv / f"{t}_review_held.tsv", out / f"{tag}_review_held.tsv", left)
             copy_tsv(hx / f"{t}_hebrew.tsv", out / f"{tag}_hebrew_unchecked.tsv", left)

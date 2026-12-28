@@ -1,0 +1,638 @@
+column	hebrew_id	pdf_page	from	to	text	evidence
+hebrew	16	79	Genesis 1:5	Genesis 1:15	והיו למאורת ברקיע השמים	words = Genesis 1:15 (Hebrew Bible); reference in the note of the check
+transliteration		79	Genesis 1:5	Genesis 1:15	Θυαιου λαμαωρωθ βαρακιε ασαμαιν λπειρ αλ ααρες οιει χεν. ⟦?⟧	agrees with the Hebrew; beside the Hebrew row
+hebrew	30	81	Genesis 1:32	Genesis 1:26	ובעוף השמים ובבהמה ובכל הארץ	words = Genesis 1:26 (Hebrew Bible); reference in the note of the check
+transliteration		81	Genesis 1:32	Genesis 1:26	μαιμ οὔβαβαεμα οὐβανολ ααρας ουβαχολ ἄρεμες αρομες αἱ ααρας. ⟦?⟧	agrees with the Hebrew; beside the Hebrew row
+hebrew	34	83	Genesis 1:5	Genesis 1:29	כל הארץ ואת־כל־העץ אשר־בו	words = Genesis 1:29 (Hebrew Bible); reference in the note of the check
+hebrew	37	83	Genesis 1:34	Genesis 1:31	וירא אלהים את־כל־אשר עשה והנה־טוב מאד ויהי־ערב ויהי־בקר יום הששי	words = Genesis 1:31 (Hebrew Bible); reference in the note of the check
+transliteration		83	Genesis 1:5	Genesis 1:29	ρ βω φερι ες ζορεα ζαρα λαχεμ πάσ λαοχλα. σπές	agrees with the Hebrew; beside the Hebrew row
+transliteration		83	Genesis 1:34	Genesis 1:31	ἕ. Θυιαρ ελῶειμ εὓ χολ ασερ Ε. ομεννε τοῦ μασῦ οῦει εραᾷ οικαε ἐπος ερ τ ἄσισι. ⟦?⟧	agrees with the Hebrew; beside the Hebrew row
+aquila		83	Genesis 1:5	Genesis 1:29	ς τῆς γῆς· καὶ σὖν πᾶν ξύλον, ὁ καρπὸς ξύλου ἐσπαρμένον [?]μα ὑμῖν εἶναι εἰς βρῶσιν	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	45	85	Genesis 2:15	Genesis 2:13	גיחון כוש	words = Genesis 2:13 (Hebrew Bible); ref_checked
+transliteration		85	Genesis 2:15	Genesis 2:13	Ἔπιενς. Χους.	agrees with the Hebrew; beside the Hebrew row
+hebrew	50	87	Genesis 2:17	Genesis 2:18	אעשה־לו עזר כנגדו	words = Genesis 2:18 (Hebrew Bible); reference in the note of the check
+hebrew	54	87	Genesis 2:21	Genesis 2:22	ויבן יהוה אלהים את־הצלע אשר־לקח מן־האדם לאשה	words = Genesis 2:22 (Hebrew Bible); reference in the note of the check
+hebrew	55	87	Genesis 2:25	Genesis 2:23	זאת הפעם עצם מעצמי ובשר מבשרי לזאת יקרא אשה כי מאיש לקחה־זאת	words = Genesis 2:23 (Hebrew Bible); reference in the note of the check
+hebrew	75	97	-	Genesis 5:26	ויחי מתושלח אחרי הולידו את־למך שתים ושמונים שנה ושבע מאות שנה	words = Genesis 5:26 (Hebrew Bible); ref_checked
+hebrew	79	97	Genesis 6:2	Genesis 6:3	לא ידון רוחי באדם לעלם	words = Genesis 6:3 (Hebrew Bible); reference in the note of the check
+hebrew	82	99	Genesis 6:3	Genesis 6:7	כי נחמתי	words = Genesis 6:7 (Hebrew Bible); reference in the note of the check
+hebrew	97	101	Genesis 8:15	Genesis 8:13	את־מכסה התבה	words = Genesis 8:13 (Hebrew Bible); ref_checked
+symmachus		102	Genesis 8:15	Genesis 8:13	Τὸ κάλυμμα τῆς κιβωτοῦ.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	110	107	Genesis 12:13	Genesis 12:12	יחיו	words = Genesis 12:12 (Hebrew Bible); reference in the note of the check
+hebrew	120	109	Genesis 14:1	Genesis 14:3	חברו אל־עמק השדים	words = Genesis 14:3 (Hebrew Bible); ref_checked
+hebrew	125	109	Genesis 14:15	Genesis 14:13	הפליט העברי	words = Genesis 14:13 (Hebrew Bible); reference in the note of the check
+aquila		109	Genesis 14:15	Genesis 14:13	Τῷ περαΐτῃ	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	127	113	Genesis 15:9	Genesis 15:11	על־הפגרים וישב אתם	words = Genesis 15:11 (Hebrew Bible); reference in the note of the check
+hebrew	130	115	Genesis 17:44	Genesis 17:14	זכר אשר לא־ימול את־בשר	words = Genesis 17:14 (Hebrew Bible); reference in the note of the check
+hebrew	131	115	Genesis 17:8	Genesis 17:14	ערלתו ונכרתה	words = Genesis 17:14 (Hebrew Bible); reference in the note of the check
+hebrew	134	115	Genesis 18:10	Genesis 18:12	ותצחק שרה בקרבה לאמר אחרי בלתי היתה־לי עדנה	words = Genesis 18:12 (Hebrew Bible); ref_checked
+hebrew	137	115	Genesis 18:18	Genesis 18:21	עשו כלה	words = Genesis 18:21 (Hebrew Bible); reference in the note of the check
+aquila		115	Genesis 18:10	Genesis 18:12	Ἐγέλασε κατ´ αὐτῆς λέγουσα). Μετὰ τὸ κατατριβῆναί με ἐγένετό μοι τρυφερία.	Field Genesis 18:12; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	139	117	Genesis 18:5	Genesis 18:25	השפט כל־הארץ לא יעשה משפט	words = Genesis 18:25 (Hebrew Bible); reference in the note of the check
+hebrew	147	117	Genesis 19:25	Genesis 19:23	צערה	words = Genesis 19:23 (Hebrew Bible); ref_checked
+lxx		118	Genesis 19:25	Genesis 19:23	Σηγώρ.	Field Genesis 19:23; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	150	119	Genesis 20:4	Genesis 20:2	אחתי	words = Genesis 20:2 (Hebrew Bible); reference in the note of the check
+aquila		119	Genesis 20:4	Genesis 20:2	ραν τὴν γυναῖκα αὐτοῦ, Ἀδελφή μου.) ⟦?⟧	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	157	121	Genesis 21:35	Genesis 21:33	אשל	words = Genesis 21:33 (Hebrew Bible); ref_checked
+hebrew	159	121	Genesis 22:9	Genesis 22:2	את־יחידך אל־ארץ המריה את־יחידך	reference in the note of the check
+hebrew	160	121	Genesis 22:15	Genesis 22:13	בסבך בקרניו	words = Genesis 22:13 (Hebrew Bible); ref_checked
+aquila		121	Genesis 22:9	Genesis 22:2	Τὸν μονογενῆ. Εἰς τὴν γῆν τὴν καταφανῆ,	Field Genesis 22:2; beside the Hebrew row
+aquila		121	Genesis 22:15	Genesis 22:13	Ἐν συχνῷ, αἱ. συχνεῶνα.	Field Genesis 22:13; beside the Hebrew row
+hebrew	163	125	Genesis 24:60	Genesis 24:61	ונערתיה	words = Genesis 24:61 (Hebrew Bible); reference in the note of the check
+hebrew	164	125	Genesis 24:65	Genesis 24:63	לשוח בשדה ויבאה יצחק האהלה שרה אמו	reference in the note of the check
+hebrew	169	125	Genesis 25:2	Genesis 25:31	מכרה	words = Genesis 25:31 (Hebrew Bible); reference in the note of the check
+hebrew	170	125	Genesis 25:31	Genesis 25:34	ויבז עשו את־הבכרה	words = Genesis 25:34 (Hebrew Bible); reference in the note of the check
+hebrew	173	127	Genesis 26:5	Genesis 26:35	מרת	words = Genesis 26:35 (Hebrew Bible); reference in the note of the check
+hebrew	174	129	Genesis 27:4	Genesis 27:1	ותכהין תליך	reference in the note of the check
+hebrew	176	129	Genesis 27:13	Genesis 27:12	כמתעתע	words = Genesis 27:12 (Hebrew Bible); ref_checked
+hebrew	179	129	Genesis 27:21	Genesis 27:27	שדה	words = Genesis 27:27 (Hebrew Bible); reference in the note of the check
+aquila		129	Genesis 27:21	Genesis 27:27	Χώρας.	Field Genesis 27:27; beside the Hebrew row
+lxx		130	Genesis 27:21	Genesis 27:27	Ἀγροῦ πλήρους. ⟦?⟧	Field Genesis 27:27; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	188	131	Genesis 30:14	Genesis 30:11	בגד	words = Genesis 30:11 (Hebrew Bible); reference in the note of the check
+hebrew	201	137	Genesis 32:3	Genesis 32:7	ויצר לו קטנתי מכל החסדים ומכל־	reference in the note of the check
+hebrew	207	137	Genesis 32:30	Genesis 32:31	צלע	words = Genesis 32:32 (Hebrew Bible); reference in the note of the check
+lxx		138	Genesis 32:30	Genesis 32:31	Νi. Ἐπέσκαζεν.	Field Genesis 32:32; beside the Hebrew row
+lxx		138	Genesis 32:30	Genesis 32:31	Ἄλλος· ἐνεκυλί-	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	210	139	Genesis 33:14	Genesis 33:12	נסעה ונלכה ואלכה לנגדך	words = Genesis 33:12 (Hebrew Bible); reference in the note of the check
+hebrew	211	139	Genesis 33:15	Genesis 33:13	עלות	words = Genesis 33:13 (Hebrew Bible); reference in the note of the check
+hebrew	212	139	Genesis 33:15	Genesis 33:17	סכת	words = Genesis 33:17 (Hebrew Bible); reference in the note of the check
+hebrew	213	139	Genesis 34:9	Genesis 34:2	שכם	words = Genesis 34:2 (Hebrew Bible); reference in the note of the check
+aquila		139	Genesis 34:9	Genesis 34:2	Συχέμ. Εὐαῖος.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	219	141	Genesis 34:21	Genesis 34:22	יאתו	words = Genesis 34:22 (Hebrew Bible); reference in the note of the check
+hebrew	220	141	Genesis 34:95	Genesis 34:25	בטח	words = Genesis 34:25 (Hebrew Bible); reference in the note of the check
+hebrew	221	141	Genesis 34:25	Genesis 34:30	מספר	words = Genesis 34:30 (Hebrew Bible); reference in the note of the check
+hebrew	230	143	Genesis 37:1	Genesis 37:2	ויבא יוסף את־דבתם רעה אל־אביהם	words = Genesis 37:2 (Hebrew Bible); reference in the note of the check
+aquila		143	Genesis 37:1	Genesis 37:2	Καὶ ἤνεγκε [al. κατήνεγκε δὲ]	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	243	145	Genesis 38:44	Genesis 38:14	בצעיף	words = Genesis 38:14 (Hebrew Bible); reference in the note of the check
+hebrew	244	147	Genesis 38:5	Genesis 38:17	מן־הצאן	words = Genesis 38:17 (Hebrew Bible); reference in the note of the check
+hebrew	253	149	Genesis 39:1	Genesis 39:7	ותשא	words = Genesis 39:7 (Hebrew Bible); reference in the note of the check
+hebrew	256	149	Genesis 39:23	Genesis 39:22	שר בית־הסהר את־כל־האסירים	83 % of the words = Genesis 39:22 (Hebrew Bible); reference in the note of the check
+hebrew	258	149	Genesis 41:8	Genesis 40:8	ופתר פתרנים	words = Genesis 40:8 (Hebrew Bible); ref_checked
+aquila		149	Genesis 39:1	Genesis 39:7	Ἦρεν.	Field Genesis 39:7; beside the Hebrew row
+aquila		149	Genesis 39:23	Genesis 39:22	Πάντας τοὺς ἐγκεκλεισμένους.	Field Genesis 39:22; beside the Hebrew row
+hebrew	267	151	Genesis 41:19	Genesis 41:22	בקנה	words = Genesis 41:22 (Hebrew Bible); reference in the note of the check
+hebrew	268	153	Genesis 41:19	Genesis 41:36	ולא תכרת	words = Genesis 41:36 (Hebrew Bible); reference in the note of the check
+hebrew	282	157	Genesis 5:1	Genesis 44:1	כאשר יוכלון שאת	words = Genesis 44:1 (Hebrew Bible); ref_checked
+hebrew	283	157	Genesis 5:3	Genesis 44:2	ואת־גביעי	words = Genesis 44:2 (Hebrew Bible); reference in the note of the check
+hebrew	284	157	Genesis 5:11	Genesis 44:11	ויפתחו	words = Genesis 44:11 (Hebrew Bible); ref_checked
+hebrew	285	157	Genesis 5:12	Genesis 44:12	כלה	words = Genesis 44:12 (Hebrew Bible); ref_checked
+hebrew	286	157	Genesis 44:13	Genesis 44:15	הלוא ידעתם כי־נחש ינחש	words = Genesis 44:15 (Hebrew Bible)
+hebrew	301	161	Genesis 47:29	Genesis 47:6	ארץ מצרים לפניך הוא במיטב	words = Genesis 47:6 (Hebrew Bible); reference in the note of the check
+hebrew	306	161	Genesis 47:94	Genesis 47:24	ולאכל לטפכם	words = Genesis 47:24 (Hebrew Bible); reference in the note of the check
+hebrew	307	161	Genesis 47:32	Genesis 47:27	ויאחזו בה ויפרו וישתחו ישראל על־ראש המטה	reference in the note of the check
+aquila		161	Genesis 47:32	Genesis 47:27	Ξi. Κατεσχέθησαν καὶ ηὐξήθησαν σαν.	Field Genesis 47:27; beside the Hebrew row
+hebrew	317	165	Genesis 49:11	Genesis 49:10	עמים	words = Genesis 49:10 (Hebrew Bible); reference in the note of the check
+hebrew	329	167	Genesis 25:22	Genesis 49:33	ויאסף	words = Genesis 49:33 (Hebrew Bible); reference in the note of the check
+hebrew	330	169	Genesis 50:4	Genesis 50:1	על־פני החנטים	reference in the note of the check
+hebrew	334	169	Genesis 50:20	Genesis 50:19	אל־תיראו כי התחת אלהים אני	words = Genesis 50:19 (Hebrew Bible); ref_checked
+aquila		169	Genesis 50:20	Genesis 50:19	Ὅτι μὴ ἀντὶ Θεοῦ ἐγώ;	Field Genesis 50:19; agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		170	Genesis 50:4	Genesis 50:1	Ἐπὶ πρόσωπον.	Field Genesis 50:1; beside the Hebrew row
+lxx		170	Genesis 50:4	Genesis 50:1	Ἄλλος· ἐπὶ τὸν τράχηλον.	Field Genesis 50:1; beside the Hebrew row
+hebrew	342	171	Exodus 1:13	Exodus 1:12	ויקצו מפני בני ישראל	words = Exodus 1:12 (Hebrew Bible); reference in the note of the check
+aquila		171	Exodus 1:13	Exodus 1:12	Ἐσικχαίνοντο.	Field Exodus 1:12; beside the Hebrew row
+hebrew	361	175	Exodus 22:19	Exodus 2:19	מיד הרעים וגם דלה דלה	words = Exodus 2:19 (Hebrew Bible); ref_checked
+hebrew	362	175	Exodus 22:21	Exodus 2:21	ויואל משה לשבת את־צפרה	words = Exodus 2:21 (Hebrew Bible); ref_checked
+hebrew	363	175	Exodus 22:23	Exodus 2:22	גרשם בארץ נכריה	words = Exodus 2:22 (Hebrew Bible); reference in the note of the check
+aquila		175	Exodus 22:23	Exodus 2:23	Προσήλυτον. ν γῇ ἐ	the page belongs to Exodus 2
+hebrew	370	177	Exodus 3:8	Exodus 3:7	את־מכאביו	words = Exodus 3:7 (Hebrew Bible); reference in the note of the check
+hebrew	378	177	Exodus 3:20	Exodus 3:21	בעיני לא תלכו	words = Exodus 3:21 (Hebrew Bible); reference in the note of the check
+lxx		178	Exodus 3:8	Exodus 3:7	Τὴν ὀδύνην.	Field Exodus 3:7; agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		178	Exodus 3:8	Exodus 3:7	Ἄλλος· τὰς καταπονῆσεες.	Field Exodus 3:7; beside the Hebrew row
+hebrew	387	181	Exodus 4:21	Exodus 4:27	וישק לו	words = Exodus 4:27 (Hebrew Bible); reference in the note of the check
+hebrew	388	181	Exodus 4:23	Exodus 4:28	האתת	words = Exodus 4:28 (Hebrew Bible); reference in the note of the check
+hebrew	389	181	Exodus 5:5	Exodus 5:3	נקרא עלינו בדבר או בחרב	words = Exodus 5:3 (Hebrew Bible); ref_checked
+hebrew	390	181	Exodus 5:3	Exodus 5:4	תפריעו	words = Exodus 5:4 (Hebrew Bible); reference in the note of the check
+hebrew	403	187	Exodus 8:5	Exodus 8:3	במשארותיך	reference in the note of the check
+hebrew	405	187	Exodus 36:14	Exodus 8:14	ויצברו חמרים חמרים	reference in the note of the check
+hebrew	411	189	Exodus 8:23	Exodus 8:22	לבלתי היות	words = Exodus 8:18 (Hebrew Bible)
+hebrew	423	191	Exodus 9:22	Exodus 9:23	קלת	words = Exodus 9:23 (Hebrew Bible); ref_checked
+hebrew	428	191	Exodus 9:55	Exodus 9:35	את־בני ישראל	words = Exodus 9:35 (Hebrew Bible); reference in the note of the check
+hebrew	435	193	Exodus 10:10	Exodus 10:11	לכו נא הגברים ועבדו את־יהוה	words = Exodus 10:11 (Hebrew Bible); reference in the note of the check
+hebrew	437	193	Exodus 37:14	Exodus 10:14	וינח	words = Exodus 10:14 (Hebrew Bible); reference in the note of the check
+hebrew	446	197	Exodus 12:10	Exodus 12:11	בחפזון פסח הוא	words = Exodus 12:11 (Hebrew Bible); ref_checked
+hebrew	451	197	Exodus 12:22	Exodus 12:20	בכל מושבתיכם	words = Exodus 12:20 (Hebrew Bible); ref_checked
+hebrew	452	197	Exodus 12:20	Exodus 12:27	הוא ליהוה	words = Exodus 12:27 (Hebrew Bible); reference in the note of the check
+hebrew	453	197	Exodus 12:25	Exodus 12:28	כאשר צוה	words = Exodus 12:28 (Hebrew Bible); reference in the note of the check
+hebrew	455	197	Exodus 12:30	Exodus 12:36	וינצלו	words = Exodus 12:36 (Hebrew Bible); reference in the note of the check
+hebrew	456	197	Exodus 12:31	Exodus 12:37	מרעמסס סכתה	words = Exodus 12:37 (Hebrew Bible); reference in the note of the check
+hebrew	457	197	Exodus 12:30	Exodus 12:37	לבד מטף	words = Exodus 12:37 (Hebrew Bible); reference in the note of the check
+hebrew	459	197	Exodus 12:44	Exodus 12:41	יצאו כל־צבאות יהוה מארץ מצרים	words = Exodus 12:41 (Hebrew Bible); reference in the note of the check
+symmachus		198	Exodus 12:31	Exodus 12:37	((Χωρίς)) τοῦ ὄχλου.	Field Exodus 12:37; beside the Hebrew row
+lxx		198	Exodus 12:30	Exodus 12:36	ΞΕ Ἐσκύλευσαν.	agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		198	Exodus 12:31	Exodus 12:37	Ἐκ Ῥαμεσσὴ εἰς Σοκχώθ.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	460	199	Exodus 12:18	Exodus 12:42	ליל שמרים הוא ליהוה	words = Exodus 12:42 (Hebrew Bible); reference in the note of the check
+hebrew	467	199	Exodus 14:16	Exodus 13:16	ולטוטפת	words = Exodus 13:16 (Hebrew Bible); ref_checked
+aquila		199	Exodus 12:18	Exodus 12:42	παρατηρήσεοιν.	Field Exodus 12:42; beside the Hebrew row
+hebrew	472	201	Exodus 14:5	Exodus 14:3	ואמר פרעה לבני ישראל	words = Exodus 14:3 (Hebrew Bible); ref_checked
+hebrew	475	201	Exodus 14:9	Exodus 14:11	למות	words = Exodus 14:11 (Hebrew Bible); reference in the note of the check
+hebrew	482	203	Exodus 14:21	Exodus 14:27	לאיתנו וינער	words = Exodus 14:27 (Hebrew Bible); reference in the note of the check
+hebrew	490	205	Exodus 15:94	Exodus 15:21	ותען להם לשתת מים ממרה	reference in the note of the check
+hebrew	491	205	Exodus 15:95	Exodus 15:25	ויורהו	words = Exodus 15:25 (Hebrew Bible); reference in the note of the check
+hebrew	498	207	Exodus 35:23	Exodus 16:22	ויגידו	words = Exodus 16:22 (Hebrew Bible); reference in the note of the check
+hebrew	500	207	Exodus 16:29	Exodus 16:31	כזרע גד כצפיחת בדבש	words = Exodus 16:31 (Hebrew Bible); reference in the note of the check
+hebrew	501	207	Exodus 16:55	Exodus 16:35	אל־קצה ארץ כנען	words = Exodus 16:35 (Hebrew Bible); reference in the note of the check
+hebrew	502	207	Exodus 16:56	Exodus 16:36	עשרית האפה	reference in the note of the check
+hebrew	503	207	-	Exodus 17:1	ואין מים לשתת העם	words = Exodus 17:1 (Hebrew Bible); ref_checked
+symmachus		208	Exodus 16:29	Exodus 16:31	τε. Ὡς ἄμυλος ἓν μέλιτι.	Field Exodus 16:31; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	509	209	Exodus 18:3	Exodus 18:5	ויבא יתרו חתן משה	words = Exodus 18:5 (Hebrew Bible); ref_checked
+hebrew	510	209	Exodus 18:5	Exodus 18:7	חתנו	words = Exodus 18:7 (Hebrew Bible); reference in the note of the check
+hebrew	512	209	Exodus 18:11	Exodus 18:14	מה־הדבר הזה עד־ערב	words = Exodus 18:14 (Hebrew Bible); reference in the note of the check
+hebrew	513	209	Exodus 18:14	Exodus 18:20	והזהרתה	words = Exodus 18:20 (Hebrew Bible); reference in the note of the check
+hebrew	514	209	Exodus 18:14	Exodus 18:21	יראי אלהים	words = Exodus 18:21 (Hebrew Bible); reference in the note of the check
+hebrew	524	211	Exodus 18:26	Exodus 18:27	את־חתנו	words = Exodus 18:27 (Hebrew Bible); reference in the note of the check
+hebrew	537	215	Exodus 21:5	Exodus 21:3	ויצאה אשתו עמו	words = Exodus 21:3 (Hebrew Bible); ref_checked
+hebrew	539	215	Exodus 21:6	Exodus 21:7	וכי־ימכר איש את־בתו לאמה	words = Exodus 21:7 (Hebrew Bible); reference in the note of the check
+hebrew	542	215	Exodus 36:12	Exodus 21:12	מות יומת	words = Exodus 21:12 (Hebrew Bible); ref_checked
+hebrew	543	215	Exodus 36:15	Exodus 21:13	ואשר לא צדה אנה	words = Exodus 21:13 (Hebrew Bible); reference in the note of the check
+hebrew	544	215	Exodus 36:17	Exodus 21:17	מות יומת	words = Exodus 21:17 (Hebrew Bible); ref_checked
+hebrew	546	215	Exodus 21:23	Exodus 21:22	הרה	words = Exodus 21:22 (Hebrew Bible); ref_checked
+lxx		216	Exodus 21:5	Exodus 21:3	Ἀλλος, καὶ ἡ γυνη συνεξελεύσεται μετ´ αὐτοῦ. ⟦÷⟧	Field Exodus 21:3; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	556	219	Exodus 23:8	Exodus 23:7	מדבר	words = Exodus 23:7 (Hebrew Bible); reference in the note of the check
+hebrew	559	219	Exodus 23:13	Exodus 23:15	ריקם	words = Exodus 23:15 (Hebrew Bible); reference in the note of the check
+hebrew	568	221	-	Exodus 23:28	וגרשה	words = Exodus 23:28 (Hebrew Bible); reference in the note of the check
+hebrew	575	223	Exodus 36:5	Exodus 25:5	וערת אילם מאדמים וערת תחשים	words = Exodus 25:5 (Hebrew Bible); reference in the note of the check
+aquila		223	Exodus 36:5	Exodus 25:5	Δέρματα κριῶν πεπυρωμένα Δέρματα ἰάνθινα.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	576	225	Exodus 25:4	Exodus 25:34	ופרחיה	words = Exodus 25:34 (Hebrew Bible); reference in the note of the check
+hebrew	578	225	Exodus 25:36	Exodus 25:38	ומלקחיה ומחתתיה	words = Exodus 25:38 (Hebrew Bible); reference in the note of the check
+hebrew	587	227	Exodus 27:5	Exodus 27:7	את־בדיו	words = Exodus 27:7 (Hebrew Bible); reference in the note of the check
+hebrew	588	227	Exodus 27:5	Exodus 27:7	בשאת אתו	words = Exodus 27:7 (Hebrew Bible); reference in the note of the check
+hebrew	591	229	Exodus 27:4	Exodus 27:11	[?] קלעים	words = Exodus 27:11 (Hebrew Bible); reference in the note of the check
+hebrew	592	229	Exodus 27:15	Exodus 27:13	מזרחה	words = Exodus 27:13 (Hebrew Bible); reference in the note of the check
+hebrew	593	229	Exodus 27:13	Exodus 27:14	לכתף	words = Exodus 27:14 (Hebrew Bible); reference in the note of the check
+hebrew	597	229	Exodus 29:2	Exodus 28:4	ואפד תשבץ	reference in the note of the check
+hebrew	598	229	Exodus 29:5	Exodus 28:5	ואת־תולעת השני ועשו את־האפד זהב תכלת וארגמן תולעת שני ושש משזר	reference in the note of the check
+aquila		229	Exodus 29:2	Exodus 28:2	Ἐπένδυμα. Σύσφιγκτον.	the page belongs to Exodus 28
+hebrew	607	231	Exodus 28:30	Exodus 28:20	תרשיש	words = Exodus 28:20 (Hebrew Bible); reference in the note of the check
+hebrew	608	231	Exodus 28:33	Exodus 28:22	שרשת מעשה עבת ועשית על־החשן שתי טבעות	reference in the note of the check
+hebrew	609	231	Exodus 28:33	Exodus 28:23	זהב ונתת את־שתי הטבעות על־שני קצות החשן	words = Exodus 28:23 (Hebrew Bible); reference in the note of the check
+aquila		231	Exodus 28:30	Exodus 28:20	Χρυσόλιθος	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	610	233	Exodus 20:33	Exodus 28:24	ונתתה את־שתי עבתת הזהב על־שתי הטבעת אל־קצות החשן ואת שתי קצות שתי העבתת תתן על־שתי המשבצות ונתתה על־כתפות האפד אל־מול פניו	reference in the note of the check
+lxx		234	Exodus 20:5	Exodus 28:5	κρωσσοὺς συμπεπλεγμέν ἀλυσιδωτὸν ἐκ χρυσίου Καὶ λήψεται Ἀαρὼν τ τῶν υἱῶν Ἰσραὴλ ἐπὶ τί τῆς κρίσεως, ἐπὶ τοῦ στή ἰόντι εἶς το ἅγιον, εἰ ἐναντίον τοῦ Θεοῦ. ἃ ἢ ποιήσεις ἐτὶ τὸ λογεῖον ὃ λίους χρυσοῦς· καὶ ἐπιθή- δδο δακτυλίους τοὺς χρ ἀμφωτέρας τὰς ἀρχὰς γείου. ⟦?⟧	the page belongs to Exodus 28
+lxx		234	Exodus 20:24	Exodus 28:24	※ Καὶ δώσεις τὰ δύο [?] ※ τὰ τὰ χρυσᾶ ἐπὶ τοῖς δυ[?] ※ λίοις, ἐπὶ τὸ ἄκρον τοῦ [?] Καὶ θήσεις ἐπὶ τὸ [?] τῆς κρίσεως τοὺς κρω[σσοὺς] ἀλυσιδωτὰ ἐπ᾽ ἀμφωτέρων [?] τῶν τοῦ λογείου ἐπιθήσεις. [?] καὶ ἐπιθήσεις τοὺς κρωσ[σοὺς] τὰ ἀλυσιδωτὰ χρυσίου [?] δύο δακτυλίους, ἐπ᾽ ἀμφωτ[έρων] κλιτῶν τοῦ λογείου.	the page belongs to Exodus 28; agrees with the Septuagint of the verse
+lxx		234	Exodus 20:25	Exodus 28:25	χ Καὶ τὰ δίο 25. ※ Καὶ τὰ δύο ἄκρ[α] ※ ἀλύσεων δώσεις ἐπὶ τ[?] ※ σφιγκτῶν, καὶ δώσεις [?] ※ ὤμους τῆς ἐπωμίδος [?] ※ μέτωπον τοῦ προσώπ[ου] Καὶ τὰς δύο ἀσπιδίσ[κας] θήσεις ἐπ᾽ ἀμφωτέρους το[ὺς] τῆς ἐπωμίδος κατὰ π[ρόσωπον]. Ἄλλος, καὶ δύο κλίτη [?] κρωσσῶν ἐπιθήσεις ἐπὶ [?] ἐμπλόκια· καὶ ἐπιθήσεις [?] ὤμους τῆς ἐπωμίδος ἐξ [?] κατὰ πρόσωπον. ἀλύ σαρον ἕλσεις ἐπὶ εἰ σφεγατῶνν, καὶ δσαις ἄιμτυς τῆς ἐπωμείβος τ μέτωπον τοῦ προσώπ τὶ τὰς ξύο ἀσπιτίς θήσαις ἐπ´ ἀμφωτέρους τί της ἐπωμίδος κατὰ ἢ λος, καὶ δόο κλίτη κρωσσῶν ἐπιθήσεις· ἐπ. ἐμπλόκια· καὶ ἐπιθήσει. ὤμους τῆς ἐπωμίδος ἐξ κατὰ πρόσωπον. ⟦?⟧	the page belongs to Exodus 28; agrees with the Septuagint of the verse
+lxx		234	Exodus 20:26	Exodus 28:26	Τ καὶ ποιήσεις δύο, καὶ θήσεις τ σεις) αὐτοὺς ἐπὶ τα ⟦?⟧	the page belongs to Exodus 28
+theodotion		234	Exodus 20:2	Exodus 28:2	ους ἔργον καθαροῦ. ὀνόματα νυ λογείου σος, εἶανημόσυνον ἕοη, εαὶ σεις τού ὕεοις ἐτ τοῦ ἀα- ⟦?⟧	the page belongs to Exodus 28
+theodotion		234	Exodus 20:6	Exodus 28:6	κτωλίοως	the page belongs to Exodus 28
+theodotion		234	Exodus 20:6	Exodus 28:6	Ε. εόσύο ἄκρα ⟦?⟧	the page belongs to Exodus 28
+hebrew	611	235	Exodus 29:9	Exodus 28:27	ועשית שתי טבעות זהב ונתתה אתם על־שתי כתפות האפד מלמטה ממול פניו לעמת מחברתו ממעל לחשב האפד לעמת מחברתו לחשב	76 % of the words = Exodus 28:27 (Hebrew Bible); reference in the note of the check
+hebrew	612	235	Exodus 28:23	Exodus 28:28	וירכסו את־החשן מטבעתו אל־טבעת האפד בפתיל תכלת להיות על־חשב האפד ולא־יזח החשן מעל	94 % of the words = Exodus 28:28 (Hebrew Bible); reference in the note of the check
+hebrew	619	241	Exodus 32:20	Exodus 29:21	ולקחת מן־הדם אשר	words = Exodus 29:21 (Hebrew Bible); ref_checked
+hebrew	620	241	Exodus 32:21	Exodus 29:21	המזבח	words = Exodus 29:21 (Hebrew Bible); ref_checked
+hebrew	621	241	Exodus 32:22	Exodus 29:22	החלב והאליה שוק	words = Exodus 29:22 (Hebrew Bible); ref_checked
+hebrew	622	241	Exodus 32:24	Exodus 29:24	אתם	words = Exodus 29:24 (Hebrew Bible); ref_checked
+hebrew	623	241	Exodus 32:36	Exodus 29:36	על־הכפרים וחטאת	words = Exodus 29:36 (Hebrew Bible); ref_checked
+hebrew	624	241	Exodus 32:37	Exodus 29:37	תכפר קדש קדשים	words = Exodus 29:37 (Hebrew Bible); ref_checked
+hebrew	625	241	Exodus 32:40	Exodus 29:40	ההין	words = Exodus 29:40 (Hebrew Bible); ref_checked
+aquila		241	Exodus 32:20	Exodus 29:20	Τὸν ἀντιδάκτυλον.	the page belongs to Exodus 29
+aquila		241	Exodus 32:36	Exodus 29:36	Ἐξιλασμοῦ περὶ ἁμαρτίασ.	the page belongs to Exodus 29
+hebrew	628	245	Exodus 31:15	Exodus 31:13	דבר	words = Exodus 31:13 (Hebrew Bible); ref_checked
+hebrew	633	247	Exodus 32:15	Exodus 32:13	אתן לזרעכם	words = Exodus 32:13 (Hebrew Bible); ref_checked
+hebrew	634	247	Exodus 32:13	Exodus 32:18	אין קול ענות גבורה ואין	words = Exodus 32:18 (Hebrew Bible); reference in the note of the check
+hebrew	635	247	Exodus 32:90	Exodus 32:18	קול ענות חלושה קול ענות אנכי שמע	words = Exodus 32:18 (Hebrew Bible); reference in the note of the check
+hebrew	639	249	Exodus 33:5	Exodus 33:13	[?]יתיך הודעני נא את־דרכך	words = Exodus 33:13 (Hebrew Bible); reference in the note of the check
+hebrew	641	249	Exodus 33:49	Exodus 33:19	[?]י אעביר כל־טובי על־פניך	words = Exodus 33:19 (Hebrew Bible); reference in the note of the check
+hebrew	642	249	Exodus 35:1	Exodus 34:5	ויקרא בשם יהוה	words = Exodus 34:5 (Hebrew Bible); reference in the note of the check
+hebrew	643	249	Exodus 34:5	Exodus 34:6	יהוה יהוה	words = Exodus 34:6 (Hebrew Bible); reference in the note of the check
+hebrew	644	249	Exodus 34:20	Exodus 34:7	נצר חסד	words = Exodus 34:7 (Hebrew Bible); reference in the note of the check
+hebrew	645	249	Exodus 34:13	Exodus 34:12	למוקש	words = Exodus 34:12 (Hebrew Bible); ref_checked
+hebrew	647	251	Exodus 34:23	Exodus 34:22	בכורי קציר חטים	words = Exodus 34:22 (Hebrew Bible); reference in the note of the check
+hebrew	656	253	Exodus 35:24	Exodus 35:34	ולהורת	words = Exodus 35:34 (Hebrew Bible); reference in the note of the check
+hebrew	661	255	Exodus 36:8	Exodus 36:35	את־הפרכת	words = Exodus 36:35 (Hebrew Bible); reference in the note of the check
+hebrew	683	269	Leviticus 9:2	Leviticus 2:2	מלא קמצו	words = Leviticus 2:2 (Hebrew Bible); reference in the note of the check
+hebrew	684	269	Leviticus 9:3	Leviticus 2:3	מאשי יהוה	words = Leviticus 2:3 (Hebrew Bible); reference in the note of the check
+hebrew	685	269	Leviticus 9:4	Leviticus 2:4	תנור חלות מצת בלולת ורקיקי	words = Leviticus 2:4 (Hebrew Bible); reference in the note of the check
+hebrew	686	269	Leviticus 9:6	Leviticus 2:6	פתים	words = Leviticus 2:6 (Hebrew Bible); reference in the note of the check
+aquila		269	Leviticus 9:3	Leviticus 2:3	Ἀπὸ τῶν πυρῶν Κυρίαν,	the page belongs to Leviticus 2; agrees with the Septuagint of the verse
+aquila		269	Leviticus 9:4	Leviticus 2:4	Κολλύρας ἀναπαφυρμένας.	the page belongs to Leviticus 2
+aquila		269	Leviticus 9:6	Leviticus 2:6	Ψωμούς.	the page belongs to Leviticus 2
+aquila		269	Leviticus 9:9	Leviticus 2:9	Πύῤῥον.	the page belongs to Leviticus 2
+symmachus		270	Leviticus 9:4	Leviticus 2:4	Κολλύρας ἀναπεφυρμένας.	the page belongs to Leviticus 2
+symmachus		270	Leviticus 9:6	Leviticus 2:6	ἃ. Ψωμούς.	the page belongs to Leviticus 2
+theodotion		270	Leviticus 9:4	Leviticus 2:4	Κολλύρας ἀναπεφυρμένας.	the page belongs to Leviticus 2
+theodotion		270	Leviticus 9:6	Leviticus 2:6	Ψωμούς	the page belongs to Leviticus 2
+theodotion		270	Leviticus 9:9	Leviticus 2:9	Πύῤῥον.	the page belongs to Leviticus 2
+theodotion		270	Leviticus 9:14	Leviticus 2:14	Πίον.	the page belongs to Leviticus 2
+hebrew	720	277	Leviticus 5:8	Leviticus 4:8	החטאת ירים על הקרב על הקרב	words = Leviticus 4:8 (Hebrew Bible); reference in the note of the check
+hebrew	721	277	Leviticus 5:9	Leviticus 4:9	הכסלים	words = Leviticus 4:9 (Hebrew Bible); reference in the note of the check
+hebrew	722	277	Leviticus 5:10	Leviticus 4:10	השלמים	words = Leviticus 4:10 (Hebrew Bible); reference in the note of the check
+hebrew	723	277	Leviticus 5:11	Leviticus 4:11	ועל־כרעיו	words = Leviticus 4:11 (Hebrew Bible); reference in the note of the check
+hebrew	724	277	Leviticus 5:13	Leviticus 4:13	ונעלם דבר	words = Leviticus 4:13 (Hebrew Bible); ref_checked
+hebrew	725	277	Leviticus 5:14	Leviticus 4:14	הקהל לחטאת והביאו	words = Leviticus 4:14 (Hebrew Bible); reference in the note of the check
+hebrew	726	277	Leviticus 5:17	Leviticus 4:17	את פני	words = Leviticus 4:17 (Hebrew Bible); ref_checked
+hebrew	727	277	Leviticus 5:18	Leviticus 4:18	אל־יסוד	words = Leviticus 4:18 (Hebrew Bible); reference in the note of the check
+hebrew	728	277	Leviticus 5:20	Leviticus 4:20	לפר	words = Leviticus 4:20 (Hebrew Bible); ref_checked
+hebrew	729	277	Leviticus 5:1	Leviticus 4:21	הקהל	words = Leviticus 4:21 (Hebrew Bible); reference in the note of the check
+hebrew	730	277	Leviticus 5:15	Leviticus 4:22	בשגגה	words = Leviticus 4:22 (Hebrew Bible); reference in the note of the check
+transliteration		277	Leviticus 5:7	Leviticus 4:7	ννεποῖετρ ⟦?⟧	the page belongs to Leviticus 4
+aquila		277	Leviticus 5:15	Leviticus 4:15	Ἐν ἀγνοίᾳ.	the page belongs to Leviticus 4
+hebrew	731	279	Leviticus 4:25	Leviticus 4:23	זכר תמים	words = Leviticus 4:23 (Hebrew Bible); reference in the note of the check
+hebrew	733	279	Leviticus 4:54	Leviticus 4:34	ולקח	words = Leviticus 4:34 (Hebrew Bible); reference in the note of the check
+hebrew	734	279	Leviticus 4:33	Leviticus 4:34	העלה	words = Leviticus 4:34 (Hebrew Bible); reference in the note of the check
+hebrew	735	279	Leviticus 4:55	Leviticus 4:35	הכשב	words = Leviticus 4:35 (Hebrew Bible); reference in the note of the check
+hebrew	744	283	Leviticus 5:19	Leviticus 6:2	בתשומת יד בגזל עשק את־עמיתו	words = Leviticus 5:21 (Hebrew Bible); reference in the note of the check
+hebrew	745	283	Leviticus 5:4	Leviticus 6:4	את־העשק אשר עשק	words = Leviticus 5:23 (Hebrew Bible); reference in the note of the check
+hebrew	746	283	Leviticus 5:5	Leviticus 6:5	אשמתו	words = Leviticus 5:24 (Hebrew Bible); reference in the note of the check
+hebrew	747	283	Leviticus 5:10	Leviticus 6:10	מדו בד	words = Leviticus 6:3 (Hebrew Bible); reference in the note of the check
+aquila		283	Leviticus 5:12	Leviticus 6:2	Ἐσυκοφάντησε τὸν πλησίον αὐτοῦ.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+symmachus		284	Leviticus 5:2	Leviticus 6:2	Ἐσυκοφάντησε τὸν πλησίον αὐτοῦ.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+symmachus		284	Leviticus 5:2	Leviticus 6:2	ἓ. Συκοφαντίαν ἣν ἐσυκοφάντη	the page belongs to Leviticus 6; Field Leviticus 5:21
+lxx		284	Leviticus 5:2	Leviticus 6:2	Παριδὼν παρίδῃ τὰς ἐντολὰς Κυρίου.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+lxx		284	Leviticus 5:2	Leviticus 6:2	Ἀλλος, ἀδικήσῃ ἀδίκημα αἰς τὸν Κύριον. Ψεύσηται	the page belongs to Leviticus 6; Field Leviticus 5:21
+lxx		284	Leviticus 5:2	Leviticus 6:2	Ἄλλος, ἀρνήσηται. Περὶ κοινωνίας.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+lxx		284	Leviticus 5:2	Leviticus 6:2	Ἄλλος, ἐν θέματι χειρός.	the page belongs to Leviticus 6; Field Leviticus 5:21
+lxx		284	Leviticus 5:2	Leviticus 6:2	Ἀλλος, ἐν πιστώσει χειρός. Περὶ ἁρπαγῆς. Ἄλλ., ἐν ἀναγκασμῷ. Ἠδίκησε τὸν πλησίον.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+lxx		284	Leviticus 5:2	Leviticus 6:2	Ἀδίκημα ὃ ἠδίκησε.	the page belongs to Leviticus 6; Field Leviticus 5:21; agrees with the Septuagint of the verse
+lxx		284	Leviticus 5:2	Leviticus 6:7	Εἰς ὃ ἐπλημμέλησε.	the page belongs to Leviticus 6; Field Leviticus 5:26; agrees with the Septuagint of the verse
+lxx		284	Leviticus 5:2	Leviticus 6:7	Ἄλλος, εἰς λύτρωσιν.	the page belongs to Leviticus 6; Field Leviticus 5:26
+theodotion		284	Leviticus 5:2	Leviticus 6:2	Ἐσυκοφάντησε τὴν πλησῖον αὐτοῦ.	the page belongs to Leviticus 6; Field Leviticus 5:21
+theodotion		284	Leviticus 5:2	Leviticus 6:2	Συκοφαντίαν ἣν ἐσυκοφάντησεν.	the page belongs to Leviticus 6; Field Leviticus 5:21
+hebrew	754	285	Leviticus 6:24	Leviticus 6:23	וכל־מנחת כליל תהיה	words = Leviticus 6:16 (Hebrew Bible); reference in the note of the check
+aquila		285	Leviticus 6:24	Leviticus 6:23	Ὁλόκληρον ἔσται;	Field Leviticus 6:16; beside the Hebrew row
+hebrew	765	289	Leviticus 7:12	Leviticus 7:14	תרומה	words = Leviticus 7:14 (Hebrew Bible); reference in the note of the check
+hebrew	768	289	Leviticus 7:25	Leviticus 7:30	את אשי להניף אתו תנופה	words = Leviticus 7:30 (Hebrew Bible); reference in the note of the check
+hebrew	770	289	Leviticus 1:12	Leviticus 7:32	ואת שוק	words = Leviticus 7:32 (Hebrew Bible); reference in the note of the check
+hebrew	771	289	Leviticus 7:22	Leviticus 7:35	מאשי יהוה	words = Leviticus 7:35 (Hebrew Bible); reference in the note of the check
+hebrew	773	289	Leviticus 7:51	Leviticus 7:37	השלמים	words = Leviticus 7:37 (Hebrew Bible); reference in the note of the check
+hebrew	774	291	Leviticus 8:8	Leviticus 8:3	הקהל	words = Leviticus 8:3 (Hebrew Bible); reference in the note of the check
+hebrew	788	293	Leviticus 8:26	Leviticus 8:27	תנופה עד יום מלאת ימי מלאיכם	reference in the note of the check
+hebrew	789	295	Leviticus 3:2	Leviticus 9:2	לחטאת ואיל	words = Leviticus 9:2 (Hebrew Bible); reference in the note of the check
+hebrew	790	295	Leviticus 3:3	Leviticus 9:3	תמימים	reference in the note of the check
+hebrew	791	295	Leviticus 3:4	Leviticus 9:4	בלולה בשמן	words = Leviticus 9:4 (Hebrew Bible); reference in the note of the check
+hebrew	792	295	Leviticus 3:10	Leviticus 9:10	ואת־היתרת־הכבד	words = Leviticus 9:10 (Hebrew Bible); reference in the note of the check
+hebrew	793	295	Leviticus 3:15	Leviticus 9:15	ויחטאהו	words = Leviticus 9:15 (Hebrew Bible); reference in the note of the check
+hebrew	794	295	Leviticus 3:8	Leviticus 9:17	הבקר	words = Leviticus 9:17 (Hebrew Bible); reference in the note of the check
+hebrew	795	295	Leviticus 3:18	Leviticus 9:18	זבח השלמים	words = Leviticus 9:18 (Hebrew Bible); reference in the note of the check
+hebrew	796	295	Leviticus 3:19	Leviticus 9:19	ויתרת הכבד	words = Leviticus 9:19 (Hebrew Bible); reference in the note of the check
+hebrew	797	295	Leviticus 3:1	Leviticus 9:21	ואת שוק הימין	words = Leviticus 9:21 (Hebrew Bible); reference in the note of the check
+hebrew	798	295	Leviticus 3:4	Leviticus 9:24	וירנו	words = Leviticus 9:24 (Hebrew Bible); reference in the note of the check
+transliteration		295	Leviticus 3:8	Leviticus 9:8	Ἑλάποτααι. ⟦?⟧	the page belongs to Leviticus 9
+aquila		295	Leviticus 3:18	Leviticus 9:18	Τῆς θυσίας τῶν εἰρηνικῶν	the page belongs to Leviticus 9; agrees with the Septuagint of the verse
+symmachus		296	Leviticus 3:18	Leviticus 9:18	τῆς θυσίας τῶν εἰρηνικῶν.	the page belongs to Leviticus 9; agrees with the Septuagint of the verse
+lxx		296	Leviticus 3:18	Leviticus 9:18	Τῆς θυσίας τοῦ σωτηρίου.	the page belongs to Leviticus 9; agrees with the Septuagint of the verse
+hebrew	814	299	Leviticus 11:26	Leviticus 11:31	במתם	words = Leviticus 11:31 (Hebrew Bible); reference in the note of the check
+hebrew	815	299	Leviticus 11:35	Leviticus 11:34	כלי	words = Leviticus 11:34 (Hebrew Bible); ref_checked
+hebrew	816	299	Leviticus 11:41	Leviticus 11:47	הטהור החיה	reference in the note of the check
+hebrew	819	301	Leviticus 12:9	Leviticus 12:5	כנדתה תשב על־דמי טהרה	words = Leviticus 12:5 (Hebrew Bible); reference in the note of the check
+hebrew	821	303	Leviticus 13:1	Leviticus 13:4	בהרת לבנה והפגיר	reference in the note of the check
+hebrew	826	303	Leviticus 13:8	Leviticus 13:11	לא יסגרנו	words = Leviticus 13:11 (Hebrew Bible); reference in the note of the check
+hebrew	836	303	Leviticus 13:38	Leviticus 13:39	בהק	words = Leviticus 13:39 (Hebrew Bible); reference in the note of the check
+hebrew	859	307	Leviticus 14:9	Leviticus 14:6	החיה	words = Leviticus 14:6 (Hebrew Bible); reference in the note of the check
+hebrew	860	307	Leviticus 14:6	Leviticus 14:7	על־פני השדה	words = Leviticus 14:7 (Hebrew Bible); reference in the note of the check
+hebrew	863	307	Leviticus 14:15	Leviticus 14:13	הוא	words = Leviticus 14:13 (Hebrew Bible); ref_checked
+hebrew	864	307	Leviticus 14:21	Leviticus 14:24	והניף	words = Leviticus 14:24 (Hebrew Bible); reference in the note of the check
+hebrew	865	307	Leviticus 14:35	Leviticus 14:33	ואל־אהרן	words = Leviticus 14:33 (Hebrew Bible); ref_checked
+hebrew	866	307	Leviticus 14:51	Leviticus 14:34	לאחזה	words = Leviticus 14:34 (Hebrew Bible); reference in the note of the check
+hebrew	869	309	Leviticus 16:38	Leviticus 14:38	מן־הבית	words = Leviticus 14:38 (Hebrew Bible); reference in the note of the check
+hebrew	885	317	Leviticus 17:1	Leviticus 16:31	שבת שבתון ועניתם	words = Leviticus 16:31 (Hebrew Bible); reference in the note of the check
+hebrew	886	317	Leviticus 16:33	Leviticus 16:32	תחת אביו הבד	words = Leviticus 16:32 (Hebrew Bible); reference in the note of the check
+hebrew	887	317	Leviticus 16:55	Leviticus 16:33	את־מקדש הקדש	words = Leviticus 16:33 (Hebrew Bible); reference in the note of the check
+hebrew	930	327	Leviticus 19:35	Leviticus 19:33	לא תונו אבני־צדק	reference in the note of the check
+hebrew	941	331	Leviticus 20:12	Leviticus 20:14	זמה עונו ישא	reference in the note of the check
+hebrew	947	331	Leviticus 20:23	Leviticus 20:25	אשר תרמש האדמה	words = Leviticus 20:25 (Hebrew Bible); reference in the note of the check
+hebrew	949	333	Leviticus 21:9	Leviticus 21:7	זנה	words = Leviticus 21:7 (Hebrew Bible); reference in the note of the check
+hebrew	956	335	Leviticus 21:25	Leviticus 21:23	לא יגש	words = Leviticus 21:23 (Hebrew Bible); reference in the note of the check
+hebrew	962	337	Leviticus 23:44	Leviticus 23:14	וקלי וכרמל	words = Leviticus 23:14 (Hebrew Bible); reference in the note of the check
+hebrew	973	339	Leviticus 23:28	Leviticus 23:36	אשה עצרת עבדה	words = Leviticus 23:36 (Hebrew Bible); reference in the note of the check
+hebrew	977	341	Leviticus 23:40	Leviticus 23:41	חקת עלם לדרתיכם	reference in the note of the check
+hebrew	979	343	Leviticus 24:6	Leviticus 24:7	על־המערכת זכה והיתה ללחם לאזכרה יערכנו ברית במקום קדש כי קדש קדשים הוא לו מאשי יהוה חק־עולם ויצא	reference in the note of the check
+hebrew	980	343	Leviticus 24:10	Leviticus 24:11	ויקלל	words = Leviticus 24:11 (Hebrew Bible); reference in the note of the check
+hebrew	981	343	Leviticus 24:13	Leviticus 24:12	לפרש להם על־פי יהוה	words = Leviticus 24:12 (Hebrew Bible); ref_checked
+hebrew	984	345	Leviticus 27:20	Leviticus 24:20	ינתן	words = Leviticus 24:20 (Hebrew Bible); ref_checked
+hebrew	986	345	Leviticus 24:25	Leviticus 24:23	אבן כאשר צוה	words = Leviticus 24:23 (Hebrew Bible); reference in the note of the check
+lxx		346	Leviticus 27:20	Leviticus 24:20	Δοθήσεται. Ἄλλος δώσετε.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1005	349	Leviticus 25:20	Leviticus 25:33	ואשר יגאל מן־הלוים	words = Leviticus 25:33 (Hebrew Bible); reference in the note of the check
+hebrew	1010	349	Leviticus 25:45	Leviticus 25:46	לא־תרדה בו בפרך	words = Leviticus 25:46 (Hebrew Bible); reference in the note of the check
+hebrew	1012	349	Leviticus 25:55	Leviticus 25:53	לא־תרדנו בפרך	reference in the note of the check
+hebrew	1016	351	Leviticus 26:6	Leviticus 26:7	לחרב	words = Leviticus 26:7 (Hebrew Bible); reference in the note of the check
+hebrew	1020	351	Leviticus 26:30	Leviticus 26:16	השחפת ואת־הקדחת מכלות עינים	words = Leviticus 26:16 (Hebrew Bible); reference in the note of the check
+hebrew	1023	353	Leviticus 26:25	Leviticus 26:26	בשברי לכם מטה־לחם	words = Leviticus 26:26 (Hebrew Bible); ref_checked
+hebrew	1024	353	Leviticus 26:26	Leviticus 26:28	בחמת־קרי	words = Leviticus 26:28 (Hebrew Bible); reference in the note of the check
+hebrew	1026	353	Leviticus 26:56	Leviticus 26:36	מרך נדף ונסו	words = Leviticus 26:36 (Hebrew Bible); reference in the note of the check
+hebrew	1027	353	Leviticus 26:1	Leviticus 26:37	וכשלו והנשארים בכם ימקו בעונם בארצת איביכם ואף בעונת אבתם אתם ימקו	reference in the note of the check
+hebrew	1028	353	Leviticus 26:110	Leviticus 26:41	לבבם הערל	words = Leviticus 26:41 (Hebrew Bible); reference in the note of the check
+hebrew	1054	359	Numbers 2:53	Numbers 2:33	לא התפקדו	words = Numbers 2:33 (Hebrew Bible); reference in the note of the check
+hebrew	1055	359	Numbers 3:32	Numbers 2:33	בתוך בני ישראל כאשר צוה	words = Numbers 2:33 (Hebrew Bible); reference in the note of the check
+hebrew	1056	359	Numbers 2:54	Numbers 2:34	נסעו למשפחתיו על־בית אבתיו	words = Numbers 2:34 (Hebrew Bible); reference in the note of the check
+hebrew	1061	361	Numbers 3:29	Numbers 3:22	פקדיהם	words = Numbers 3:22 (Hebrew Bible); reference in the note of the check
+hebrew	1062	361	Numbers 2:23	Numbers 3:23	משפחת הגרשני אחרי	words = Numbers 3:23 (Hebrew Bible); reference in the note of the check
+hebrew	1063	361	Numbers 3:23	Numbers 3:38	והזר הקרב יומת	words = Numbers 3:38 (Hebrew Bible); reference in the note of the check
+hebrew	1064	361	Numbers 3:30	Numbers 3:39	כל־פקודי	words = Numbers 3:39 (Hebrew Bible); reference in the note of the check
+hebrew	1066	363	-	Numbers 3:51	את־כסף	words = Numbers 3:51 (Hebrew Bible); reference in the note of the check
+hebrew	1072	363	Numbers 4:31	Numbers 4:37	אלה פקודי	words = Numbers 4:37 (Hebrew Bible); reference in the note of the check
+hebrew	1073	365	Numbers 2:44	Numbers 4:44	למשפחתם	words = Numbers 4:44 (Hebrew Bible); ref_checked
+hebrew	1075	365	Numbers 5:1	Numbers 5:7	עשו	words = Numbers 5:7 (Hebrew Bible); reference in the note of the check
+hebrew	1077	365	Numbers 5:25	Numbers 5:23	המרים	words = Numbers 5:23 (Hebrew Bible); reference in the note of the check
+hebrew	1078	365	Numbers 5:98	Numbers 5:28	ונזרעה	words = Numbers 5:28 (Hebrew Bible); reference in the note of the check
+hebrew	1079	365	Numbers 5:99	Numbers 5:29	הקנאת	words = Numbers 5:29 (Hebrew Bible); reference in the note of the check
+hebrew	1084	367	Numbers 7:1	Numbers 7:2	על־הפקדים	words = Numbers 7:2 (Hebrew Bible); ref_checked
+hebrew	1085	367	Numbers 7:5	Numbers 7:3	שש־עגלת צב	words = Numbers 7:3 (Hebrew Bible); reference in the note of the check
+hebrew	1088	369	Numbers 8:21	Numbers 8:24	יבאו לצבא צבא בעבדת אהל מועד	83 % of the words = Numbers 8:24 (Hebrew Bible); reference in the note of the check
+hebrew	1094	369	Numbers 9:23	Numbers 9:22	ובהעלתו יסעו	words = Numbers 9:22 (Hebrew Bible); reference in the note of the check
+hebrew	1099	373	-	Numbers 12:7	לא־כן עבדי	words = Numbers 12:7 (Hebrew Bible); reference in the note of the check
+hebrew	1100	373	-	Numbers 12:12	בשרו	words = Numbers 12:12 (Hebrew Bible); reference in the note of the check
+hebrew	1101	373	Numbers 12:1	Numbers 13:1	וידבר יהוה	words = Numbers 13:1 (Hebrew Bible); reference in the note of the check
+hebrew	1102	373	Numbers 12:3	Numbers 13:21	לבא חמת	words = Numbers 13:21 (Hebrew Bible); reference in the note of the check
+hebrew	1103	373	Numbers 12:3	Numbers 13:32	דבת הארץ	words = Numbers 13:32 (Hebrew Bible); reference in the note of the check
+hebrew	1104	373	Numbers 12:3	Numbers 13:32	עברנו בה לתור אתה	words = Numbers 13:32 (Hebrew Bible); reference in the note of the check
+hebrew	1105	373	Numbers 11:34	Numbers 13:33	את־הנפילים בני ענק מן־הנפלים ונהי בעיניהם	words = Numbers 13:33 (Hebrew Bible); reference in the note of the check
+hebrew	1114	377	Numbers 15:43	Numbers 15:3	ריח ניחח	words = Numbers 15:3 (Hebrew Bible); reference in the note of the check
+hebrew	1119	377	Numbers 20:5	Numbers 16:3	ויאמרו רב־לכם	words = Numbers 16:3 (Hebrew Bible); reference in the note of the check
+hebrew	1127	379	Numbers 17:39	Numbers 16:39	השרפים	words = Numbers 17:4 (Hebrew Bible); reference in the note of the check
+hebrew	1128	379	Numbers 17:46	Numbers 16:46	אל־העדה	words = Numbers 17:11 (Hebrew Bible); reference in the note of the check
+hebrew	1129	379	Numbers 18:46	Numbers 18:2	וישרתוך	words = Numbers 18:2 (Hebrew Bible); reference in the note of the check
+hebrew	1130	381	Numbers 12:5	Numbers 18:5	על־בני ישראל	words = Numbers 18:5 (Hebrew Bible); reference in the note of the check
+hebrew	1135	381	-	Numbers 20:3	ולו גוענו	words = Numbers 20:3 (Hebrew Bible); reference in the note of the check
+hebrew	1136	381	-	Numbers 20:4	ובעירנו	words = Numbers 20:4 (Hebrew Bible); reference in the note of the check
+hebrew	1137	381	-	Numbers 20:6	ויבא	words = Numbers 20:6 (Hebrew Bible); reference in the note of the check
+hebrew	1148	385	Numbers 31:1	Numbers 22:1	בערבות מואב	words = Numbers 22:1 (Hebrew Bible); reference in the note of the check
+hebrew	1149	385	Numbers 31:3	Numbers 22:3	מואב מפני	words = Numbers 22:3 (Hebrew Bible); reference in the note of the check
+hebrew	1150	385	Numbers 31:6	Numbers 22:6	עצום הוא ממני הגרשתם	75 % of the words = Numbers 22:6 (Hebrew Bible); reference in the note of the check
+hebrew	1152	385	Numbers 23:24	Numbers 22:24	ויעמד יהוה	words = Numbers 22:24 (Hebrew Bible); reference in the note of the check
+hebrew	1153	385	Numbers 14:31	Numbers 22:34	אם־רע בעיניך	words = Numbers 22:34 (Hebrew Bible); reference in the note of the check
+transliteration		385	Numbers 31:6	Numbers 22:6	ἢΕ. ⟦?⟧	the page belongs to Numbers 22
+aquila		385	Numbers 31:1	Numbers 22:1	Πρὸς ὁμαλὰ Μωάβ.	the page belongs to Numbers 22
+aquila		385	Numbers 31:22	Numbers 22:22	Ξ Σατάν	the page belongs to Numbers 22
+aquila		385	Numbers 23:24	Numbers 22:24	Καὶ ἔστη.	agrees with the Septuagint of the verse; beside the Hebrew row
+symmachus		386	Numbers 31:4	Numbers 22:4	Ἐπὶ τὴν πεδιάδα τῆς Μωάβ.	the page belongs to Numbers 22; agrees with the Septuagint of the verse
+hebrew	1156	387	Numbers 24:1	Numbers 24:7	יזל־מים מדליו וזרעו וירם מאגג מלכו	words = Numbers 24:7 (Hebrew Bible); reference in the note of the check
+hebrew	1157	387	Numbers 24:7	Numbers 24:17	אראנו ולא עתה אשורנו ולא קרוב וקם שבט	words = Numbers 24:17 (Hebrew Bible); reference in the note of the check
+aquila		387	Numbers 24:1	Numbers 24:7	Ὑπὲρ Γὧγ.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1165	389	Numbers 31:2	Numbers 26:3	הכהן אתם בערבת מואב	words = Numbers 26:3 (Hebrew Bible); reference in the note of the check
+hebrew	1166	389	Numbers 31:4	Numbers 26:4	היצאים	words = Numbers 26:4 (Hebrew Bible); reference in the note of the check
+hebrew	1167	389	Numbers 31:22	Numbers 26:22	לפקדיהם	words = Numbers 26:22 (Hebrew Bible); reference in the note of the check
+hebrew	1168	389	Numbers 31:57	Numbers 26:57	ואלה פקודי הלוי	words = Numbers 26:57 (Hebrew Bible); reference in the note of the check
+hebrew	1169	389	Numbers 32:2	Numbers 26:62	בתוך בני	words = Numbers 26:62 (Hebrew Bible); reference in the note of the check
+aquila		389	Numbers 31:2	Numbers 26:2	Πρὸς ὁμαλὰ Μωάβ.	the page belongs to Numbers 26
+symmachus		390	Numbers 31:3	Numbers 26:3	Ἐπὶ τὴν πεδιάδα τῆς Μωάβ.	the page belongs to Numbers 26; agrees with the Septuagint of the verse
+hebrew	1171	391	Numbers 20:14	Numbers 27:14	במריבת	words = Numbers 27:14 (Hebrew Bible); reference in the note of the check
+hebrew	1187	393	Numbers 29:4	Numbers 29:1	יום תרועה	words = Numbers 29:1 (Hebrew Bible); reference in the note of the check
+hebrew	1189	393	Numbers 29:55	Numbers 29:35	עצרת	words = Numbers 29:35 (Hebrew Bible); reference in the note of the check
+hebrew	1195	395	Numbers 31:16	Numbers 31:17	זכר	words = Numbers 31:17 (Hebrew Bible); reference in the note of the check
+hebrew	1199	395	Numbers 31:41	Numbers 31:47	משכן יהוה	words = Numbers 31:47 (Hebrew Bible); reference in the note of the check
+hebrew	1203	397	Numbers 31:25	Numbers 33:23	בהר־שפר	words = Numbers 33:23 (Hebrew Bible); reference in the note of the check
+hebrew	1204	397	Numbers 31:31	Numbers 33:31	בבני יעקן	words = Numbers 33:31 (Hebrew Bible); reference in the note of the check
+hebrew	1205	397	Numbers 31:40	Numbers 33:40	בנגב	words = Numbers 33:40 (Hebrew Bible); reference in the note of the check
+hebrew	1206	397	Numbers 31:44	Numbers 33:44	בעיי	words = Numbers 33:44 (Hebrew Bible); reference in the note of the check
+hebrew	1207	397	Numbers 31:45	Numbers 33:45	מעיים	words = Numbers 33:45 (Hebrew Bible); reference in the note of the check
+hebrew	1208	397	Numbers 31:48	Numbers 33:48	בערבת מואב	words = Numbers 33:48 (Hebrew Bible); reference in the note of the check
+hebrew	1209	397	Numbers 31:49	Numbers 33:49	מבית הישמת אבל השטים	words = Numbers 33:49 (Hebrew Bible); reference in the note of the check
+hebrew	1210	397	Numbers 31:50	Numbers 33:50	בערבת מואב	words = Numbers 33:50 (Hebrew Bible); reference in the note of the check
+aquila		397	Numbers 31:48	Numbers 33:48	Πρὸς ὁμαλὰ Μωάβ.	the page belongs to Numbers 33
+aquila		397	Numbers 31:50	Numbers 33:50	Πρὸς ὁμαλὰ Μωάβ	the page belongs to Numbers 33; agrees with the Septuagint of the verse
+symmachus		398	Numbers 31:44	Numbers 33:44	Ἐν βουνοῖς.	the page belongs to Numbers 33
+symmachus		398	Numbers 31:45	Numbers 33:45	Ἐα βουνοῖς.	the page belongs to Numbers 33
+symmachus		398	Numbers 31:48	Numbers 33:48	Ἐπὶ τὴν πεδιάδα τῆς Μωάβ.	the page belongs to Numbers 33; agrees with the Septuagint of the verse
+symmachus		398	Numbers 31:50	Numbers 33:50	Ἐπὶ τὴν πεδιάδα τῆς Μωάβ.	the page belongs to Numbers 33; agrees with the Septuagint of the verse
+hebrew	1211	401	Deuteronomy 1:4	Deuteronomy 1:1	בערבה מול סוף ודי זהב	words = Deuteronomy 1:1 (Hebrew Bible); reference in the note of the check
+hebrew	1212	401	Deuteronomy 1:5	Deuteronomy 1:3	אל־בני ישראל	words = Deuteronomy 1:3 (Hebrew Bible); reference in the note of the check
+hebrew	1213	401	Deuteronomy 1:5	Deuteronomy 1:7	הר שכניו בערבה	words = Deuteronomy 1:7 (Hebrew Bible); reference in the note of the check
+hebrew	1224	401	Deuteronomy 1:93	Deuteronomy 1:33	לתור	words = Deuteronomy 1:33 (Hebrew Bible); reference in the note of the check
+hebrew	1236	405	Deuteronomy 2:25	Deuteronomy 2:34	והחרם שריד	reference in the note of the check
+hebrew	1237	405	Deuteronomy 3:2	Deuteronomy 3:3	ונכהו	words = Deuteronomy 3:3 (Hebrew Bible); reference in the note of the check
+hebrew	1240	405	Deuteronomy 2:6	Deuteronomy 3:6	והחרם	reference in the note of the check
+aquila		405	Deuteronomy 2:25	Deuteronomy 2:34	Καὶ ἀνεθεματίσαμεν., Λεῖμμα.	Field Deuteronomy 2:34; beside the Hebrew row
+aquila		405	Deuteronomy 3:2	Deuteronomy 3:3	ὗ. Ἀνεθεματίσαμεν αὐτόν Λεῖμμα.	Field Deuteronomy 3:3; beside the Hebrew row
+hebrew	1248	407	Deuteronomy 3:26	Deuteronomy 3:27	הפסגה ותימנה	words = Deuteronomy 3:27 (Hebrew Bible); reference in the note of the check
+hebrew	1249	407	Deuteronomy 3:27	Deuteronomy 3:28	וחזקהו	words = Deuteronomy 3:28 (Hebrew Bible); reference in the note of the check
+hebrew	1258	411	Deuteronomy 5:25	Deuteronomy 5:23	ראשי וזקניכם	words = Deuteronomy 5:23 (Hebrew Bible); ref_checked
+hebrew	1260	411	Deuteronomy 5:35	Deuteronomy 5:33	והארכתם	words = Deuteronomy 5:33 (Hebrew Bible); reference in the note of the check
+hebrew	1265	413	Deuteronomy 6:15	Deuteronomy 6:12	השמר	words = Deuteronomy 6:12 (Hebrew Bible); reference in the note of the check
+hebrew	1267	413	Deuteronomy 6:21	Deuteronomy 6:24	את־כל־החקים	words = Deuteronomy 6:24 (Hebrew Bible); reference in the note of the check
+lxx		414	Deuteronomy 6:15	Deuteronomy 6:12	Πρόσεχε. ὴ ἐπιλάθῃ.	Field Deuteronomy 6:12; agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		414	Deuteronomy 6:15	Deuteronomy 6:12	Ἄλλος, μὴ πὲ τυνθῇ ἡ καρδία σου, καὶ ἐπιλάθῃ	Field Deuteronomy 6:12; beside the Hebrew row
+hebrew	1286	423	Deuteronomy 1:50	Deuteronomy 11:30	מבוא בערבה אלוני מורה	75 % of the words = Deuteronomy 11:30 (Hebrew Bible); reference in the note of the check
+hebrew	1295	431	Deuteronomy 16:5	Deuteronomy 16:3	חמץ עני	words = Deuteronomy 16:3 (Hebrew Bible); reference in the note of the check
+hebrew	1296	431	Deuteronomy 16:12	Deuteronomy 16:10	מסת נדבת	words = Deuteronomy 16:10 (Hebrew Bible); reference in the note of the check
+hebrew	1307	433	Deuteronomy 17:15	Deuteronomy 17:13	יזידון	words = Deuteronomy 17:13 (Hebrew Bible); reference in the note of the check
+hebrew	1309	433	Deuteronomy 18:5	Deuteronomy 18:3	הזבח ממכריו על־האבות	reference in the note of the check
+lxx		434	Deuteronomy 17:15	Deuteronomy 17:13	Ἀσεβήσαι.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1314	437	Deuteronomy 20:13	Deuteronomy 20:12	וצרת	words = Deuteronomy 20:12 (Hebrew Bible); ref_checked
+hebrew	1321	439	Deuteronomy 21:11	Deuteronomy 21:14	עניתה	words = Deuteronomy 21:14 (Hebrew Bible); reference in the note of the check
+hebrew	1325	439	Deuteronomy 21:5	Deuteronomy 21:22	וכי־יהיה באיש חטא משפט־מות והומת ותלית אתו על־עץ לא־תלין נבלתו על־העץ כי־קבור תקברנו ביום ההוא כי־קללת אלהים תלוי ולא תטמא את־אדמתך אשר יהוה אלהיך נתן לך נחלה	reference in the note of the check
+hebrew	1328	441	Deuteronomy 21:1	Deuteronomy 23:1	פצוע־דכא	words = Deuteronomy 23:2 (Hebrew Bible); reference in the note of the check
+hebrew	1337	445	Deuteronomy 25:4	Deuteronomy 25:2	והפילו	words = Deuteronomy 25:2 (Hebrew Bible); reference in the note of the check
+hebrew	1392	459	Deuteronomy 32:5	Deuteronomy 32:6	ויכננך	words = Deuteronomy 32:6 (Hebrew Bible); reference in the note of the check
+hebrew	1401	461	Deuteronomy 32:28	Deuteronomy 32:29	[?]כילו זאת יבינו לאחריתם	words = Deuteronomy 32:29 (Hebrew Bible); reference in the note of the check
+hebrew	1402	461	Deuteronomy 32:30	Deuteronomy 32:31	[?]ים [?] לא כצורנו צורם	words = Deuteronomy 32:31 (Hebrew Bible); reference in the note of the check
+hebrew	1416	463	Deuteronomy 33:21	Deuteronomy 33:7	רב	words = Deuteronomy 33:7 (Hebrew Bible); reference in the note of the check
+hebrew	1425	465	Deuteronomy 33:95	Deuteronomy 33:23	שבע רצון	words = Deuteronomy 33:23 (Hebrew Bible); reference in the note of the check
+hebrew	1426	467	Deuteronomy 3:1	Deuteronomy 34:1	מערבת מואב הפסגה על־פני	words = Deuteronomy 34:1 (Hebrew Bible); reference in the note of the check
+hebrew	1428	467	Deuteronomy 3:8	Deuteronomy 34:8	בערבת מואב	words = Deuteronomy 34:8 (Hebrew Bible); ref_checked
+hebrew	1429	467	Deuteronomy 34:13	Deuteronomy 34:12	לעיני	words = Deuteronomy 34:12 (Hebrew Bible); reference in the note of the check
+hebrew	1430	467	-	Joshua 1:1	ויהי אחרי מות משה עבד יהוה ויאמר יהוה משרת	words = Joshua 1:1 (Hebrew Bible); reference in the note of the check
+hebrew	1431	467	-	Joshua 1:2	את־הירדן הזה	words = Joshua 1:2 (Hebrew Bible); reference in the note of the check
+hebrew	1432	467	-	Joshua 1:4	כל ארץ החתים	words = Joshua 1:4 (Hebrew Bible); reference in the note of the check
+symmachus		468	Deuteronomy 3:1	Deuteronomy 34:1	Ἐκ πεδιάδος Μωάβ.]	the page belongs to Deuteronomy 34
+symmachus		468	Deuteronomy 3:8	Deuteronomy 34:8	Ἐπὶ τὴν πεδιάδα τῆς Μωάβ.	the page belongs to Deuteronomy 34; agrees with the Septuagint of the verse
+hebrew	1448	471	Joshua 2:6	Joshua 2:7	והשער סגרו אחרי כאשר יצאו הרדפים אחריהם	words = Joshua 2:7 (Hebrew Bible); reference in the note of the check
+hebrew	1455	473	Joshua 2:15	Joshua 2:17	אשר השבעתנו	words = Joshua 2:17 (Hebrew Bible); reference in the note of the check
+hebrew	1456	473	Joshua 2:15	Joshua 2:21	ותקשר את־תקות השני בחלון	words = Joshua 2:21 (Hebrew Bible); reference in the note of the check
+hebrew	1463	479	Joshua 5:1	Joshua 5:4	כל אנשי המלחמה מתו במדבר בדרך בצאתם ממצרים כי־מלים היו כל־העם היצאים וכל־העם הילדים במדבר בדרך בצאתם ממצרים לא־מלו	reference in the note of the check
+hebrew	1471	481	-	Joshua 6:1	מפני בני ישראל	words = Joshua 6:1 (Hebrew Bible); reference in the note of the check
+hebrew	1472	481	-	Joshua 6:3	וסבתם את־העיר כל אנשי המלחמה הקיף את־העיר פעם אחת כה תעשה ששת ימים ושבעה כהנים ישאו שבעה שופרות היובלים לפני הארון וביום השביעי תסבו את־העיר שבע פעמים	reference in the note of the check
+hebrew	1473	483	Joshua 6:5	Joshua 6:4	שופרות היובלים	words = Joshua 6:4 (Hebrew Bible); reference in the note of the check
+aquila		483	Joshua 6:5	Joshua 6:4	Σάλπιγγας ἀφέσεως.	Field Joshua 6:4; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1480	485	-	Joshua 6:20	ויתקעו	words = Joshua 6:20 (Hebrew Bible); ref_checked
+hebrew	1481	485	-	Joshua 6:22	האשה הזונה כאשר נשבעתם לה	words = Joshua 6:22 (Hebrew Bible); ref_checked
+hebrew	1482	485	-	Joshua 6:26	וישבע יקום	words = Joshua 6:26 (Hebrew Bible); ref_checked
+hebrew	1492	487	Joshua 20:8	Joshua 7:18	ויקרב את־ביתו לגברים	words = Joshua 7:18 (Hebrew Bible); ref_checked
+hebrew	1493	487	Joshua 20:1	Joshua 7:21	אדרת שנער שקלים	words = Joshua 7:21 (Hebrew Bible); ref_checked
+hebrew	1494	487	Joshua 20:21	Joshua 7:24	ואת־הכסף ואת־האדרת ואת־לשון הזהב עמק עכור	words = Joshua 7:24 (Hebrew Bible); reference in the note of the check
+hebrew	1495	487	Joshua 20:5	Joshua 7:25	עכרתנו וישרפו אתם באש ויסקלו אתם באבנים	words = Joshua 7:25 (Hebrew Bible); reference in the note of the check
+hebrew	1496	487	Joshua 20:6	Joshua 7:26	עד היום הזה	words = Joshua 7:26 (Hebrew Bible); ref_checked
+aquila		487	Joshua 20:5	Joshua 7:5	Συνταράσσεις.	the page belongs to Joshua 7
+symmachus		488	Joshua 20:5	Joshua 7:5	Συνταράσσεις.	the page belongs to Joshua 7
+theodotion		488	Joshua 20:5	Joshua 7:5	Συνταράσσεις,	the page belongs to Joshua 7
+hebrew	1497	489	Joshua 20:1	Joshua 8:1	ואת־עמו ואת־עירו	words = Joshua 8:1 (Hebrew Bible); reference in the note of the check
+hebrew	1498	489	Joshua 20:2	Joshua 8:2	ולמלכה	words = Joshua 8:2 (Hebrew Bible); reference in the note of the check
+lxx		490	Joshua 20:2	Joshua 8:2	x Vacat.	the page belongs to Joshua 8
+lxx		490	Joshua 20:4	Joshua 8:4	Κʹ. Καὶ τὴν γῆν αὐτοῦ καὶ τὸν ʹ. λαὸν αὐτοῦ. Ἄλλος, καὶ τὸν λαὸν αὐτοῦ καὶ τὴν πόλιν αὐτοῦ.	the page belongs to Joshua 8
+hebrew	1510	491	Joshua 8:18	Joshua 8:20	והעם הנס המדבר נהפך אל־	words = Joshua 8:20 (Hebrew Bible); reference in the note of the check
+hebrew	1512	491	Joshua 8:23	Joshua 8:22	לקראתם השאיר־להם	reference in the note of the check
+hebrew	1513	491	Joshua 19:24	Joshua 8:24	ויהי ככלות ויפלו כלם לפי־חרב	words = Joshua 8:24 (Hebrew Bible); reference in the note of the check
+hebrew	1514	491	Joshua 20:4	Joshua 8:24	לפי־חרב	words = Joshua 8:24 (Hebrew Bible); reference in the note of the check
+lxx		492	Joshua 19:24	Joshua 8:24	Ἄλλος, καὶ ἐγένετο ὡς ἐπαύσαντο. Vacat.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1517	493	Joshua 8:54	Joshua 8:34	בספר התורה	words = Joshua 8:34 (Hebrew Bible); reference in the note of the check
+hebrew	1518	493	Joshua 8:55	Joshua 8:35	משה	words = Joshua 8:35 (Hebrew Bible); reference in the note of the check
+hebrew	1539	497	Joshua 10:26	Joshua 10:28	חרב ואת־מלכה	words = Joshua 10:28 (Hebrew Bible); reference in the note of the check
+hebrew	1540	499	Joshua 10:27	Joshua 10:33	אז עלה הרם מלך גזר לעזר את־לכיש	words = Joshua 10:33 (Hebrew Bible); reference in the note of the check
+hebrew	1541	499	Joshua 10:5	Joshua 10:33	את־לכיש	words = Joshua 10:33 (Hebrew Bible); reference in the note of the check
+hebrew	1542	499	Joshua 10:24	Joshua 10:34	עגלונה	reference in the note of the check
+aquila		499	Joshua 10:5	Joshua 10:33	Τότε ἀνέβη Ὁράμ, βασιλεὺς Γαζὲρ βοηθήσων τῇ Λαχείς.	Field Joshua 10:33; agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1548	501	Joshua 11:15	Joshua 11:13	העמדות על־תלם	words = Joshua 11:13 (Hebrew Bible); reference in the note of the check
+hebrew	1552	501	Joshua 13:5	Joshua 12:5	הגשורי	words = Joshua 12:5 (Hebrew Bible); ref_checked
+hebrew	1554	501	Joshua 12:18	Joshua 12:19	מלך חצור אחד מלך שמרון מראון אחד מלך אכשף אחד מלך	reference in the note of the check
+hebrew	1558	503	Joshua 13:9	Joshua 13:11	הגשורי	words = Joshua 13:11 (Hebrew Bible); reference in the note of the check
+hebrew	1565	505	Joshua 13:22	Joshua 13:23	וחצריהן	words = Joshua 13:23 (Hebrew Bible); ref_checked
+hebrew	1574	505	Joshua 14:15	Joshua 14:13	יהושע	words = Joshua 14:13 (Hebrew Bible); ref_checked
+hebrew	1595	513	Joshua 16:12	Joshua 18:13	הגבול עטרות אדר	words = Joshua 18:13 (Hebrew Bible); reference in the note of the check
+hebrew	1597	513	Joshua 17:16	Joshua 18:17	עין־שמש	words = Joshua 18:17 (Hebrew Bible); reference in the note of the check
+lxx		514	Joshua 17:16	Joshua 18:17	Πηγὴν Ῥωγήλ.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1599	515	Joshua 11:3	Joshua 19:8	רמת	reference in the note of the check
+hebrew	1605	515	Joshua 19:25	Joshua 19:23	וחצריהן	words = Joshua 19:23 (Hebrew Bible); reference in the note of the check
+hebrew	1606	515	Joshua 19:23	Joshua 19:25	חלקת בית העמק	reference in the note of the check
+hebrew	1611	519	Joshua 22:20	Joshua 22:4	עבד יהוה	words = Joshua 22:4 (Hebrew Bible); reference in the note of the check
+hebrew	1635	525	Joshua 6:1	Judges 1:1	ביהוה בם יעלה ונלחמה בכנעני	reference in the note of the check
+hebrew	1636	525	Joshua 20:4	Judges 1:4	בידם	words = Judges 1:4 (Hebrew Bible); reference in the note of the check
+hebrew	1637	525	Joshua 20:5	Judges 1:5	וימצאו וילחמו בו	words = Judges 1:5 (Hebrew Bible); reference in the note of the check
+hebrew	1638	525	Joshua 20:7	Judges 1:7	ויביאהו	words = Judges 1:7 (Hebrew Bible); reference in the note of the check
+hebrew	1639	525	Joshua 20:8	Judges 1:8	בירושלם	words = Judges 1:8 (Hebrew Bible); reference in the note of the check
+lxx		526	Joshua 20:4	Judges 1:4	Ἐν χειρὶ αὐτῶν.	the page belongs to Judges 1; agrees with the Septuagint of the verse
+lxx		526	Joshua 20:4	Judges 1:4	Ἄλλως, εἰς τὰς χεῖρας αὐτῶν. Ἔπάταξαν αὐτούς. ἔκοψαν ἕκοψαν αὐτούς.	the page belongs to Judges 1; agrees with the Septuagint of the verse
+lxx		526	Joshua 20:5	Judges 1:5	Καὶ κατελέβοσαν. Ἀλλοις, καὶ εὗρον. Παρετάξαντο πρὸς αὐτόν. Ἄλλως, ἐπολέμησαν ἐν αὐτῷ. Ἔκοψαν.	the page belongs to Judges 1; Field Judges 1:5
+lxx		526	Joshua 20:5	Judges 1:5	Ἀλλως, ἐπάταξαν.	the page belongs to Judges 1; Field Judges 1:5
+lxx		526	Joshua 20:7	Judges 1:7	Καὶ ἄγουσιν αὐτόν. Ἄλλος. καὶ ἤγαγον αὐτόν.	the page belongs to Judges 1; agrees with the Septuagint of the verse
+lxx		526	Joshua 20:8	Judges 1:8	Τὴν Ἱερουσαλήμ. Ἄλλως, ἓν Ἱερουσαλήμ.	the page belongs to Judges 1; Field Judges 1:8; agrees with the Septuagint of the verse
+theodotion		526	Joshua 20:4	Judges 1:4	Ἐν χειρὶ αὐτῶν. Ἐπάταξαν αὐτούς. x Καὶ εὗρον. Ἐπολέμησαν ἐν αὐτῷ. Ἐπάταξαν.	the page belongs to Judges 1
+theodotion		526	Joshua 20:8	Judges 1:8	Ἐν Ἱερουσαλήμ.	the page belongs to Judges 1; agrees with the Septuagint of the verse
+hebrew	1641	527	Judges 3:10	Judges 1:11	וילך	words = Judges 1:11 (Hebrew Bible); reference in the note of the check
+hebrew	1645	527	Judges 1:14	Judges 1:15	את גלת עלית ואת גלת תחתית	words = Judges 1:15 (Hebrew Bible); reference in the note of the check
+hebrew	1651	529	Judges 1:22	Judges 1:23	ויתירו בית־יוסף בבית־אל	words = Judges 1:23 (Hebrew Bible); reference in the note of the check
+hebrew	1654	529	Judges 1:38	Judges 1:28	וישם	words = Judges 1:28 (Hebrew Bible); reference in the note of the check
+hebrew	1655	529	Judges 7:0	Judges 1:30	נהלל	words = Judges 1:30 (Hebrew Bible); reference in the note of the check
+hebrew	1656	529	Judges 1:54	Judges 1:31	עכו	words = Judges 1:31 (Hebrew Bible); reference in the note of the check
+lxx		530	Judges 1:22	Judges 1:23	Ἄλλος. καὶ περιεσώθησαν οἶκος Ἰωσὴφ Βαιθήλ. Ὦ Ἄλλος καὶ κατεσκέψαντο οἱ υἱοὶ Ἰωσὴφ τὴν Βαιθήλ.	Field Judges 1:23; beside the Hebrew row
+lxx		530	Judges 1:22	Judges 1:23	Ἄλλος, καὶ κατεσκόπησαν οἱ υἱοὶ Ἰωσὴφ τὴν Βαιθήλ. Ξϛ. Καὶ παρανέβαλον καὶ κατεσκέψαντο Βαιθήλ.	Field Judges 1:23; agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		530	Judges 1:22	Judges 1:23	Ἄλλος, καὶ παρενέβαλον οἶκος Ἰωσὴφ κατὰ Βαιθήλ.	Field Judges 1:23; agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		530	Judges 1:22	Judges 1:23	Ἄλλος, κατέκοψαν οἱ υἱοὶ Ἰωσὴφ τὴν Βαιθήλ.	Field Judges 1:23; beside the Hebrew row
+hebrew	1657	531	Judges 1:55	Judges 1:35	חרס	words = Judges 1:35 (Hebrew Bible); reference in the note of the check
+hebrew	1660	533	Judges 2:4	Judges 1:1	אחרי יהושע	words = Judges 1:1 (Hebrew Bible)
+hebrew	1671	535	Judges 3:1	Judges 3:2	רק אשר־לפנים לא ידעום	words = Judges 3:2 (Hebrew Bible); reference in the note of the check
+hebrew	1672	535	Judges 3:5	Judges 3:3	פלשתים לבא חמת	reference in the note of the check
+aquila		535	Judges 3:5	Judges 3:3	Εἴσοδος Ἐμάθ.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1690	537	Judges 3:30	Judges 3:31	ענת במלמד הבקר	words = Judges 3:31 (Hebrew Bible); reference in the note of the check
+hebrew	1703	539	Judges 4:11	Judges 4:14	ביום הלא יהוה יצא לפניך	80 % of the words = Judges 4:14 (Hebrew Bible); reference in the note of the check
+hebrew	1707	541	Judges 3:18	Judges 4:18	סורה ותכסהו בשמיכה	words = Judges 4:18 (Hebrew Bible); reference in the note of the check
+hebrew	1712	541	Judges 4:25	Judges 4:23	ויכנע לפני	words = Judges 4:23 (Hebrew Bible); reference in the note of the check
+lxx		542	Judges 3:18	Judges 4:18	Νʹ. Εἶπεν αὐτῷ.	agrees with the Septuagint of the verse; beside the Hebrew row
+lxx		542	Judges 4:25	Judges 4:23	Ἄλλως, ἔμπροσθεν.	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1722	545	Judges 5:15	Judges 5:13	אז ירד שריד לאדירים ירד־לי בגבורים	words = Judges 5:13 (Hebrew Bible); reference in the note of the check
+hebrew	1723	545	Judges 5:44	Judges 5:14	מני אפרים שרשם בעמלק אחריך בנימין בעממיך מחקקים משכים בשבט ספר	words = Judges 5:14 (Hebrew Bible); reference in the note of the check
+hebrew	1724	545	Judges 5:45	Judges 5:15	ושרי שלח ברגליו בפלגות ראובן גדלים חקקי־לב	words = Judges 5:15 (Hebrew Bible); reference in the note of the check
+hebrew	1729	549	Judges 5:19	Judges 5:23	ארו ארור ישביה	words = Judges 5:23 (Hebrew Bible); reference in the note of the check
+hebrew	1734	551	-	Judges 5:30	רחם רחמתים	words = Judges 5:30 (Hebrew Bible); reference in the note of the check
+hebrew	1735	551	-	Judges 5:31	כצאת השמש	words = Judges 5:31 (Hebrew Bible); reference in the note of the check
+hebrew	1747	553	Judges 6:12	Judges 6:13	נפלאתיו ויתננו	words = Judges 6:13 (Hebrew Bible); reference in the note of the check
+hebrew	1761	559	Judges 1:3	Judges 6:33	ויעברו	words = Judges 6:33 (Hebrew Bible); reference in the note of the check
+hebrew	1769	563	Judges 7:15	Judges 7:13	לרעהו חלום ויאמר הנה חלום חלמתי צליל מתהפך	88 % of the words = Judges 7:13 (Hebrew Bible); reference in the note of the check
+hebrew	1777	565	Judges 7:23	Judges 7:25	בצור ביקב־זאב מעבר	words = Judges 7:25 (Hebrew Bible); reference in the note of the check
+hebrew	1782	567	Judges 8:3	Judges 8:7	נתן ליהוה ודשתי את־הברקנים	reference in the note of the check
+aquila		567	Judges 8:3	Judges 8:7	Ἐν ταῖς τραγακάνθαις	Field Judges 8:7; beside the Hebrew row
+hebrew	1796	579	Judges 9:51	Judges 9:52	וילחם בו רכב ותרץ מהרה	reference in the note of the check
+hebrew	1812	585	Judges 10:7	Judges 10:17	ויאספו במצפה	words = Judges 10:17 (Hebrew Bible); reference in the note of the check
+aquila		585	Judges 10:7	Judges 10:17	Ἐν τῇ Μασσηφά.	Field Judges 10:17; beside the Hebrew row
+hebrew	1817	587	Judges 11:7	Judges 11:8	לראש לכל ישבי גלעד	words = Judges 11:8 (Hebrew Bible); reference in the note of the check
+hebrew	1823	589	Judges 11:16	Judges 11:17	בארצך ולא אבה	words = Judges 11:17 (Hebrew Bible); reference in the note of the check
+hebrew	1824	589	Judges 11:17	Judges 11:18	וילך	words = Judges 11:18 (Hebrew Bible); reference in the note of the check
+hebrew	1829	589	Judges 11:23	Judges 11:24	הלא את־אשר יורישך	words = Judges 11:24 (Hebrew Bible); reference in the note of the check
+hebrew	1832	591	Judges 11:25	Judges 11:26	ומדוע לא־הצלתם	words = Judges 11:26 (Hebrew Bible); reference in the note of the check
+hebrew	1833	591	Judges 11:21	Judges 11:27	להלחם	words = Judges 11:27 (Hebrew Bible); reference in the note of the check
+hebrew	1840	591	Judges 11:36	Judges 11:37	יעשה לי הדבר הזה מקץ	80 % of the words = Judges 11:37 (Hebrew Bible); reference in the note of the check
+hebrew	1846	593	Judges 11:4	Judges 12:4	וילחם	words = Judges 12:4 (Hebrew Bible); ref_checked
+hebrew	1847	593	Judges 11:5	Judges 12:5	והיה כי יאמרו פליטי אפרים אעברה ויאמרו לו אנשי־גלעד האפרתי אתה ויאמר לא	words = Judges 12:5 (Hebrew Bible); reference in the note of the check
+lxx		594	Judges 11:2	Judges 12:2	Ἄλλος, ἀντιδικῶν. ἐλᾶ., ἐπολέμουν.	the page belongs to Judges 12
+lxx		594	Judges 11:4	Judges 12:4	Καὶ παρατάξατο.	the page belongs to Judges 12; agrees with the Septuagint of the verse
+lxx		594	Judges 11:4	Judges 12:4	Ἄ λλος, ἐπολέμει.	the page belongs to Judges 12
+lxx		594	Judges 11:7	Judges 12:5	Καὶ εἶπαν αὐτοῖς οἱ διασωζόμενοι Ἐφραΐμ, διαβῶμεν. ⟦÷⟧	the page belongs to Judges 12; agrees with the Septuagint of the verse
+lxx		594	Judges 11:8	Judges 12:8	Καὶ εἶπαν αὐτοῖς οἱ ἄνδρες Γαλαάδ, Μὴ Ἐφραθίτης εἶ; ⟦÷⟧	the page belongs to Judges 12
+hebrew	1850	595	Judges 12:7	Judges 12:6	ויאמר סבלת ולא יכין לדבר כן ויאחזו אותו שבלת וישחטוהו	90 % of the words = Judges 12:6 (Hebrew Bible); reference in the note of the check
+hebrew	1852	595	Judges 9:14	Judges 12:14	ויהי־לו	words = Judges 12:14 (Hebrew Bible); ref_checked
+lxx		596	Judges 9:14	Judges 12:14	Ἀλλως, καὶ ἦσαν αὐτῷ. ⟦?⟧	agrees with the Septuagint of the verse; beside the Hebrew row
+hebrew	1861	597	Judges 13:14	Judges 13:15	[?]עצרה־נא	reference in the note of the check
+hebrew	1866	599	Judges 13:20	Judges 13:22	ראינו לו חפץ	reference in the note of the check
+hebrew	1868	599	Judges 13:25	Judges 13:24	ויגדל	words = Judges 13:24 (Hebrew Bible); reference in the note of the check
+hebrew	1880	607	Judges 15:8	Judges 15:9	ביהודה	words = Judges 15:9 (Hebrew Bible); reference in the note of the check
+hebrew	1881	607	Judges 15:9	Judges 15:10	למה	words = Judges 15:10 (Hebrew Bible); reference in the note of the check
+hebrew	1886	609	Judges 15:7	Judges 15:17	ככלתו ויקרא	words = Judges 15:17 (Hebrew Bible); reference in the note of the check
+hebrew	1900	613	Judges 16:13	Judges 16:14	וייקץ משנתו ויסע את היתד הארג ואת־המסכת תאמר	89 % of the words = Judges 16:14 (Hebrew Bible); reference in the note of the check
+hebrew	1904	615	Judges 16:10	Judges 16:18	סרני	words = Judges 16:18 (Hebrew Bible); reference in the note of the check
+hebrew	1913	615	Judges 16:24	Judges 16:25	ויצחק לפניהם העמודים	words = Judges 16:25 (Hebrew Bible); reference in the note of the check
+hebrew	1935	621	Judges 17:15	Judges 17:13	ייטיב יהוה לי	words = Judges 17:13 (Hebrew Bible); reference in the note of the check
+hebrew	1936	621	-	Judges 18:2	ממשפחתם מקצותם חקרו ויבאו הר עד־בית מיכה וילינו שם	words = Judges 18:2 (Hebrew Bible); reference in the note of the check
+hebrew	1937	621	-	Judges 18:3	הנער	words = Judges 18:3 (Hebrew Bible); reference in the note of the check
+hebrew	1942	625	Judges 18:1	Judges 18:11	ממשפחת	words = Judges 18:11 (Hebrew Bible); reference in the note of the check
+hebrew	1949	625	Judges 18:20	Judges 18:19	ולך הטוב ולמשפחה בישראל	words = Judges 18:19 (Hebrew Bible); reference in the note of the check
+hebrew	1951	625	Judges 18:32	Judges 18:22	המה הרחיקו מבית מיכה	words = Judges 18:22 (Hebrew Bible); reference in the note of the check
+hebrew	1952	627	Judges 18:32	Judges 18:22	וידביקו את־בני־דן	words = Judges 18:22 (Hebrew Bible); reference in the note of the check
+hebrew	1956	627	Judges 18:25	Judges 18:28	ואין מציל רחוב	words = Judges 18:28 (Hebrew Bible); reference in the note of the check
+transliteration		627	Judges 18:25	Judges 18:28	μεθξ ἐριβί- ⟦?⟧	agrees with the Hebrew; beside the Hebrew row
+hebrew	1964	631	Judges 19:1	Judges 19:7	ללכת והתמהמהו עד־נטות היום	reference in the note of the check
+hebrew	1974	639	Judges 1:5	Ruth 1:10	ותאמרנה לה כי־אתך	words = Ruth 1:10 (Hebrew Bible); reference in the note of the check
+hebrew	1975	639	Judges 1:20	Ruth 1:20	מרא	words = Ruth 1:20 (Hebrew Bible); reference in the note of the check
+hebrew	1976	639	Judges 4:3	Ruth 3:1	מנוח נעמי	reference in the note of the check
+lxx		640	Judges 1:5	Ruth 1:5	Ἄλλος, πεκρίαν	the page belongs to Ruth 1
+lxx		640	Judges 1:10	Ruth 1:10	Καὶ αἵταν αὐτῇ· Ματὰ σοῦ Ἄλλος, καὶ εἶπον αὐτῇ· Οὐχὶ, μετὰ σοῦ.	the page belongs to Ruth 1
+lxx		640	Judges 1:10	Ruth 1:10	Πικράν. ⟦?⟧	the page belongs to Ruth 1
+hebrew	1982	643	I Samuel 25:13	I Samuel 2:12	בני בליעל	words = I Samuel 2:12 (Hebrew Bible); reference in the note of the check
+hebrew	1985	643	I Samuel 22:16	I Samuel 2:16	בחזקה	words = I Samuel 2:16 (Hebrew Bible); ref_checked
+hebrew	1986	643	I Samuel 22:17	I Samuel 2:17	נאצו	words = I Samuel 2:17 (Hebrew Bible); ref_checked
+hebrew	1987	643	I Samuel 22:18	I Samuel 2:18	אפוד בד	words = I Samuel 2:18 (Hebrew Bible); reference in the note of the check
+hebrew	1988	643	I Samuel 22:19	I Samuel 2:19	ומעיל קטן	words = I Samuel 2:19 (Hebrew Bible); ref_checked
+hebrew	1989	643	I Samuel 22:20	I Samuel 2:20	ישם יהוה לך זרע מן־האשה הזאת	words = I Samuel 2:20 (Hebrew Bible); reference in the note of the check
+hebrew	1990	643	I Samuel 22:22	I Samuel 2:22	ואת אשר־ישכבון את־הנשים הצבאות פתח אהל מועד הלך וגדל	82 % of the words = I Samuel 2:22 (Hebrew Bible); reference in the note of the check
+hebrew	1991	643	I Samuel 22:8	I Samuel 2:28	מכל־שבטי ישראל	words = I Samuel 2:28 (Hebrew Bible); reference in the note of the check
+aquila		643	I Samuel 22:18	I Samuel 2:18	Ἐπένδυμα ἐξαίρετον.	the page belongs to I Samuel 2
+hebrew	1992	645	I Samuel 2:9	I Samuel 2:29	[?]בחי במנחתי [?]יאכם	reference in the note of the check
+hebrew	1993	645	I Samuel 2:22	I Samuel 2:32	[?]בטת צר מעון בכל אשר־[?]ת־ישראל	words = I Samuel 2:32 (Hebrew Bible); reference in the note of the check
+hebrew	1997	645	I Samuel 2:35	I Samuel 2:36	[?]חות לו לאגורת כסף וככר־	words = I Samuel 2:36 (Hebrew Bible); reference in the note of the check
+hebrew	1998	645	-	I Samuel 3:1	יקר	words = I Samuel 3:1 (Hebrew Bible); reference in the note of the check
+hebrew	1999	647	I Samuel 3:1	I Samuel 3:2	כהות	words = I Samuel 3:2 (Hebrew Bible); reference in the note of the check
+hebrew	2006	647	I Samuel 3:15	I Samuel 3:18	הטוב	words = I Samuel 3:18 (Hebrew Bible); reference in the note of the check
+hebrew	2019	651	I Samuel 5:4	I Samuel 5:11	וישב	words = I Samuel 5:11 (Hebrew Bible); reference in the note of the check
+hebrew	2021	651	I Samuel 6:1	I Samuel 6:3	כי־השב תשיבו לו אשם אז תרפאו	words = I Samuel 6:3 (Hebrew Bible); reference in the note of the check
+hebrew	2022	651	I Samuel 6:1	I Samuel 6:7	עלות	words = I Samuel 6:7 (Hebrew Bible); reference in the note of the check
+hebrew	2023	651	I Samuel 6:7	I Samuel 6:8	תשימו בארגז מצדו	words = I Samuel 6:8 (Hebrew Bible); reference in the note of the check
+hebrew	2030	653	I Samuel 6:90	I Samuel 6:20	מי יוכל לעמד לפני יהוה	words = I Samuel 6:20 (Hebrew Bible); reference in the note of the check
+hebrew	2031	653	I Samuel 7:90	I Samuel 7:3	הסירו	words = I Samuel 7:3 (Hebrew Bible); reference in the note of the check
+hebrew	2039	655	I Samuel 8:15	I Samuel 8:13	ולאפות	words = I Samuel 8:13 (Hebrew Bible); ref_checked
+hebrew	2049	657	I Samuel 9:18	I Samuel 9:20	שלשת הימים חמדת	words = I Samuel 9:20 (Hebrew Bible); reference in the note of the check
+hebrew	2051	657	I Samuel 9:23	I Samuel 9:22	ויביאם לשכתה	words = I Samuel 9:22 (Hebrew Bible); reference in the note of the check
+hebrew	2052	657	I Samuel 9:23	I Samuel 9:24	והעליה את־השוק הנה הנשאר שים־לפניך אכל כי	89 % of the words = I Samuel 9:24 (Hebrew Bible); reference in the note of the check
+aquila		657	I Samuel 9:23	I Samuel 9:22	Εἰς τὸ γαζοφυλάκιον.	Field I Samuel 9:22; beside the Hebrew row
+hebrew	2054	659	I Samuel 10:23	I Samuel 10:2	הנה נטש אביך את־דברי האתנות	83 % of the words = I Samuel 10:2 (Hebrew Bible); reference in the note of the check
+hebrew	2057	659	I Samuel 10:13	I Samuel 10:12	למשל	words = I Samuel 10:12 (Hebrew Bible); ref_checked
+hebrew	2064	661	I Samuel 11:4	I Samuel 11:7	כאיש אחד	words = I Samuel 11:7 (Hebrew Bible); reference in the note of the check
+hebrew	2066	663	I Samuel 12:2	I Samuel 12:7	ועתה התיצבו ואשפטה אתכם לפני יהוה את כל־צדקות יהוה אשר	words = I Samuel 12:7 (Hebrew Bible); reference in the note of the check
+hebrew	2069	665	I Samuel 13:21	I Samuel 13:1	בן־שנה שאול במלכו	words = I Samuel 13:1 (Hebrew Bible); reference in the note of the check
+hebrew	2072	665	I Samuel 28:4	I Samuel 13:6	כי צר־לו כי נגש העם ויתחבאו	words = I Samuel 13:6 (Hebrew Bible); reference in the note of the check
+hebrew	2078	667	I Samuel 13:17	I Samuel 13:18	[?]ראש אחד יפנה דרך הגבול	words = I Samuel 13:18 (Hebrew Bible); reference in the note of the check
+hebrew	2082	667	I Samuel 13:21	I Samuel 13:23	[?]צא מצב פלשתים אל־מעבר	words = I Samuel 13:23 (Hebrew Bible); reference in the note of the check
+hebrew	2092	669	I Samuel 14:24	I Samuel 14:27	המטה ותראנה	words = I Samuel 14:27 (Hebrew Bible); reference in the note of the check
+hebrew	2093	669	I Samuel 14:27	I Samuel 14:28	ויעף	words = I Samuel 14:28 (Hebrew Bible); reference in the note of the check
+hebrew	2095	669	I Samuel 14:54	I Samuel 14:34	הלילה	words = I Samuel 14:34 (Hebrew Bible); reference in the note of the check
+hebrew	2098	671	I Samuel 14:38	I Samuel 14:41	הבה תמים	words = I Samuel 14:41 (Hebrew Bible); reference in the note of the check
+hebrew	2102	671	I Samuel 14:50	I Samuel 14:52	חיל	words = I Samuel 14:52 (Hebrew Bible); reference in the note of the check
+hebrew	2113	675	I Samuel 15:4	I Samuel 15:21	ראשית החרם לזבח החפץ ליהוה בעלות שמע מזבח טוב להקשיב כי חטאת־קסם מרי ואון ותרפים הפצר נא	reference in the note of the check
+hebrew	2114	675	I Samuel 15:6	I Samuel 15:26	מאסתה וימאסך	words = I Samuel 15:26 (Hebrew Bible); reference in the note of the check
+hebrew	2117	677	I Samuel 15:35	I Samuel 15:33	אמך וישסף	words = I Samuel 15:33 (Hebrew Bible); reference in the note of the check
+hebrew	2118	677	I Samuel 15:35	I Samuel 15:34	גבעת	words = I Samuel 15:34 (Hebrew Bible); reference in the note of the check
+hebrew	2130	679	I Samuel 16:91	I Samuel 16:21	נשא כלים	words = I Samuel 16:21 (Hebrew Bible); reference in the note of the check
+hebrew	2131	679	I Samuel 16:25	I Samuel 16:23	רוח אלהים	words = I Samuel 16:23 (Hebrew Bible); reference in the note of the check
+hebrew	2147	683	I Samuel 17:75	I Samuel 17:39	כי לא נסיתי ויסרם מן־הנחל בכלי ויבזהו המקל ויקלל פגר ויחזק דוד מן־הפלשתי בקלע ובאבן ויך את־הפלשתי וימיתהו וחרב אין ביד־דוד מדלק	reference in the note of the check
+hebrew	2152	685	I Samuel 18:13	I Samuel 18:12	כי־היה יהוה עמו ומעם שאול	words = I Samuel 18:12 (Hebrew Bible); reference in the note of the check
+hebrew	2163	687	I Samuel 18:29	I Samuel 18:30	צאתם שכל דוד מכל עבדי שאול וייקר שמו מאד	words = I Samuel 18:30 (Hebrew Bible); reference in the note of the check
+hebrew	2170	689	I Samuel 19:11	I Samuel 19:14	חלה הוא	words = I Samuel 19:14 (Hebrew Bible); reference in the note of the check
+hebrew	2172	689	I Samuel 19:17	I Samuel 19:16	כביר	reference in the note of the check
+hebrew	2175	689	I Samuel 19:32	I Samuel 19:22	עד־בור הגדול אשר בשכו	words = I Samuel 19:22 (Hebrew Bible); reference in the note of the check
+hebrew	2184	693	I Samuel 18:15	I Samuel 20:15	הכרית	reference in the note of the check
+hebrew	2185	693	I Samuel 18:16	I Samuel 20:16	מיד איבי	words = I Samuel 20:16 (Hebrew Bible); reference in the note of the check
+hebrew	2186	693	I Samuel 18:17	I Samuel 20:17	להשביע אהבת נפשו אהבו יפקד	80 % of the words = I Samuel 20:17 (Hebrew Bible); reference in the note of the check
+hebrew	2189	693	I Samuel 20:43	I Samuel 20:23	דבר	reference in the note of the check
+hebrew	2190	693	I Samuel 20:21	I Samuel 20:25	כפעם בפעם ויקם ויפקד מקרה	80 % of the words = I Samuel 20:25 (Hebrew Bible); reference in the note of the check
+hebrew	2192	693	I Samuel 20:29	I Samuel 20:30	בן־נעות המרדות	words = I Samuel 20:30 (Hebrew Bible); reference in the note of the check
+aquila		693	I Samuel 18:17	I Samuel 20:17	Κατὰ τὴν ψυχὴν αὐτοῦ.	the page belongs to I Samuel 20; agrees with the Septuagint of the verse
+lxx		694	I Samuel 18:17	I Samuel 20:17	Ὁμόσαι. Ἡγάπησε ψυχὴν ἀγαπῶντος αὐτὸν.	the page belongs to I Samuel 20; agrees with the Septuagint of the verse
+hebrew	2195	697	I Samuel 21:3	I Samuel 21:2	אל־מקום פלני אלמני	75 % of the words = I Samuel 21:3 (Hebrew Bible); reference in the note of the check
+hebrew	2218	703	I Samuel 23:4	I Samuel 23:1	והמה שסים את־הגרנות	words = I Samuel 23:1 (Hebrew Bible); reference in the note of the check
+hebrew	2219	703	I Samuel 23:5	I Samuel 23:3	אל־מערכות	words = I Samuel 23:3 (Hebrew Bible); reference in the note of the check
+hebrew	2220	703	I Samuel 23:6	I Samuel 23:5	וינהג	words = I Samuel 23:5 (Hebrew Bible); reference in the note of the check
+hebrew	2244	709	I Samuel 25:19	I Samuel 25:3	טובת־שכל ורע מעללים	words = I Samuel 25:3 (Hebrew Bible); reference in the note of the check
+hebrew	2255	709	I Samuel 25:23	I Samuel 25:22	כה־יעשה אלהים לאיבי דוד	words = I Samuel 25:22 (Hebrew Bible); reference in the note of the check
+hebrew	2257	711	I Samuel 25:26	I Samuel 25:28	שא	words = I Samuel 25:28 (Hebrew Bible); reference in the note of the check
+hebrew	2259	711	I Samuel 25:31	I Samuel 25:32	ברוך	words = I Samuel 25:32 (Hebrew Bible); reference in the note of the check
+hebrew	2260	711	I Samuel 25:32	I Samuel 25:33	טעמך מבוא הושע	reference in the note of the check
+hebrew	2261	711	I Samuel 25:33	I Samuel 25:34	ואולם אם־נותר	words = I Samuel 25:34 (Hebrew Bible); reference in the note of the check
+hebrew	2285	719	I Samuel 28:19	I Samuel 28:22	גם־אתה	words = I Samuel 28:22 (Hebrew Bible); reference in the note of the check
+hebrew	2296	721	I Samuel 30:15	I Samuel 30:13	כי חליתי היום שלשה	words = I Samuel 30:13 (Hebrew Bible); reference in the note of the check
+aquila		721	I Samuel 30:15	I Samuel 30:13	Ἠνωχλήθην σήμερον τρεῖς ἡμέρας. Ἠῤῥώστηκα. Τρίς.	Field I Samuel 30:13; beside the Hebrew row
+hebrew	2303	723	I Samuel 30:21	I Samuel 30:22	ובליעל הצלנו ויתנו ויתן את־הגדוד הבא	reference in the note of the check

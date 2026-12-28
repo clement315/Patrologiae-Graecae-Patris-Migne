@@ -163,6 +163,13 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Column numbers were misread on 202 pages (2400 as 2100 or 9400, 301 as 1); they are set right by a path of page offsets, checked on 12 pages of the scan. The local files under output/ keep the misread numbers.
 - Still open: 2,503 held items, the Hebrew column and the six-column arrangement of PG 16.
 
+## PG 15: rows of the six columns put into their verses (pg_hexapla_place_fix.py, 2026-12-29)
+- pg_hexapla_six_reviewed.py places a Hebrew row by the verse number read beside it and ignores the reference in the note of the check. Compared with the Westminster Leningrad Codex, 475 of about 2,230 rows stood under a wrong verse (15 read as 5, 13 as 15, 25 as 95; pages given to a wrong chapter, e.g. pp. 241-242 Exodus 32 for 29, pp. 525-526 Joshua 20 for Judges 1). 22 rows had no place at all.
+- Moved: 475 Hebrew rows, 140 Greek cells beside them (only where the Septuagint of Swete, the Field link or the Hebrew agrees with the new verse); added: 22 rows. No word was lost. The list is texts/PG015/PG015_placement_corrections.tsv; pg_hexapla_publish.py applies it again after every new upload, so keep the file.
+- Verse numbers are Montfaucon's: they differ from the Hebrew Bible in Gen 32, Exod 7-8, 21-22, Lev 5-6, Num 17, Deut 13, 23, 29, Josh 4-5, 1 Sam 21.
+- pg_hexapla_publish.py emptied every row without a column number in the readable files (280 rows, e.g. Gen 2:25); set right.
+- PG 16: use the same comparison before the six columns are arranged.
+
 ## PG 10, 18, 19, 23, 24 and 16.3: scans (pg_works.py 1.82, 2026-12-28)
 - Main scans patrologiae_cursus_completus_gr_vol_010_1, _018, _019, _023, _024 (title pages seen: right volume, Greek series); second scans PatrologiaGraeca Vol. 010, 018, 019, 023, 024. PG 10 has a further copy, ..._010_2. The DCO title list has no PG 18: its works table must come from the Elenchus and the running heads.
 - PG 16.3 (internal number 163): only the pages without Hexapla tables are read (Philosophumena, pp. 335-523, prefaces, index); second scan pt3patrologiaecur16mign (Toronto).
