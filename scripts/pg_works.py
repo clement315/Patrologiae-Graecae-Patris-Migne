@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.78"
+VERSION = "1.79"
 
 WORKS = {
     1: [
@@ -708,44 +708,162 @@ WORKS = {
         {"slug": "constitutio_cypria", "title": "Alexander IV, Constitutio Cypria; Sixtus IV, Confirmatio", "col": 0, "pages": [853, 880], "kind": "sections"},   # cols 1529-1566
     ],
     141: [
-        # John Beccus (Veccus), Constantine Meliteniota, George Metochites and others.  Main scan IA patrologiaecurs45hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_141_provisional", "title": "PG 141: John Beccus (Veccus), Constantine Meliteniota, George Metochites and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 753], "kind": "sections"},
+        # PG 141: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "veccus_de_unione", "title": "Joannes Veccus, De unione Ecclesiarum veteris et novae Romae", "col": 0, "pages": [15, 83], "kind": "sections"},   # cols 15-156
+        {"slug": "veccus_de_processione", "title": "Joannes Veccus, De processione Spiritus Sancti", "col": 0, "pages": [84, 140], "kind": "sections"},   # cols 157-274
+        {"slug": "veccus_epistola_ad_agallianum", "title": "Joannes Veccus, Epistola ad Agallianum Alexium", "col": 0, "pages": [141, 143], "kind": "sections"},   # cols 275-280
+        {"slug": "veccus_sententia_synodalis", "title": "Joannes Veccus, Sententia synodalis", "col": 0, "pages": [144, 147], "kind": "sections"},   # cols 281-288
+        {"slug": "veccus_ad_theodorum_sugdeae", "title": "Joannes Veccus, Ad Theodorum Sugdeae episcopum libri III", "col": 0, "pages": [148, 171], "kind": "sections"},   # cols 289-336
+        {"slug": "veccus_ad_constantinum", "title": "Joannes Veccus, Ad Constantinum libri IV", "col": 0, "pages": [172, 200], "kind": "sections"},   # cols 337-394
+        {"slug": "veccus_in_camateri_animadversiones", "title": "Joannes Veccus, Refutationes adversus Andronici Camateri animadversiones", "col": 0, "pages": [201, 309], "kind": "sections"},   # cols 395-612
+        {"slug": "veccus_epigraphae", "title": "Joannes Veccus, Epigraphae in sententias SS. Patrum de processione Spiritus Sancti", "col": 0, "pages": [310, 375], "kind": "sections"},   # cols 613-724
+        {"slug": "veccus_refutatio_photii", "title": "Joannes Veccus, Refutatio libri Photii de processione Spiritus Sancti", "col": 0, "pages": [377, 444], "kind": "sections"},   # cols 727-862
+        {"slug": "veccus_refutatio_georgii_cyprii", "title": "Joannes Veccus, Refutatio libri Georgii Cyprii", "col": 0, "pages": [445, 483], "kind": "sections"},   # cols 863-924
+        {"slug": "veccus_de_pace_ecclesiastica", "title": "Joannes Veccus, De pace ecclesiastica (fragmentum)", "col": 0, "pages": [484, 492], "kind": "sections"},   # cols 925-942
+        {"slug": "veccus_de_depositione_i", "title": "Joannes Veccus, De depositione sua oratio I", "col": 0, "pages": [496, 505], "kind": "sections"},   # cols 949-968
+        {"slug": "veccus_de_depositione_ii", "title": "Joannes Veccus, De depositione sua oratio II", "col": 0, "pages": [506, 527], "kind": "sections"},   # cols 969-1008
+        {"slug": "veccus_apologia", "title": "Joannes Veccus, Apologia", "col": 0, "pages": [528, 532], "kind": "sections"},   # cols 1009-1018
+        {"slug": "veccus_de_libris_suis", "title": "Joannes Veccus, De libris suis", "col": 0, "pages": [533, 536], "kind": "sections"},   # cols 1019-1026
+        {"slug": "veccus_testamentum", "title": "Joannes Veccus, Testamentum", "col": 0, "pages": [537, 538], "kind": "sections"},   # cols 1027-1030
+        {"slug": "constantinus_meliteniota_de_unione_i", "title": "Constantinus Meliteniota, De ecclesiastica unione Latinorum et Graecorum et de processione Spiritus Sancti per Filium oratio I", "col": 0, "pages": [539, 592], "kind": "sections"},   # cols 1031-1138
+        {"slug": "constantinus_meliteniota_de_unione_ii", "title": "Constantinus Meliteniota, De ecclesiastica unione Latinorum et Graecorum et de processione Spiritus Sancti per Filium oratio II", "col": 0, "pages": [593, 664], "kind": "sections"},   # cols 1139-1274
+        {"slug": "metochita_contra_planudem", "title": "Georgius Metochita, Contra Maximum Planudem", "col": 0, "pages": [665, 680], "kind": "sections"},   # cols 1275-1306
+        {"slug": "metochita_contra_manuelem_cretensem", "title": "Georgius Metochita, Contra Manuelem Cretensem", "col": 0, "pages": [681, 737], "kind": "sections"},   # cols 1307-1404
+        {"slug": "metochita_fragmenta", "title": "Georgius Metochita, Fragmenta de processione Spiritus Sancti et de unione Ecclesiarum; De dissidio Ecclesiarum fragmenta historica", "col": 0, "pages": [738, 747], "kind": "sections"},   # cols 1405-1424
     ],
     142: [
-        # Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_142; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_142_provisional", "title": "PG 142: Nicephorus Blemmydes, Gregory of Cyprus, Athanasius I of Constantinople and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 825], "kind": "sections"},
+        # PG 142: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "cyprius_expositio_fidei", "title": "Georgius Cyprius, Expositio fidei contra Veccum; Joannes Chilas, Epistola ad imperatorem", "col": 0, "pages": [117, 123], "kind": "sections"},   # cols 233-246
+        {"slug": "cyprius_contra_marcum", "title": "Georgius Cyprius, Contra Marcum", "col": 0, "pages": [124, 125], "kind": "sections"},   # cols 247-250
+        {"slug": "cyprius_apologia_pro_tomo", "title": "Georgius Cyprius, Apologia pro tomo suo", "col": 0, "pages": [126, 133], "kind": "sections"},   # cols 251-266
+        {"slug": "cyprius_epistola_ad_andronicum", "title": "Georgius Cyprius, Epistola ad Andronicum imperatorem", "col": 0, "pages": [134, 134], "kind": "sections"},   # cols 267-268
+        {"slug": "cyprius_de_processione", "title": "Georgius Cyprius, De processione Spiritus Sancti", "col": 0, "pages": [135, 149], "kind": "sections"},   # cols 269-298
+        {"slug": "cyprius_laudatio_georgii", "title": "Georgius Cyprius, Laudatio S. Georgii martyris", "col": 0, "pages": [150, 172], "kind": "sections"},   # cols 299-344
+        {"slug": "cyprius_encomium_michaelis", "title": "Georgius Cyprius, Encomium Michaelis Palaeologi", "col": 0, "pages": [173, 193], "kind": "sections"},   # cols 345-386
+        {"slug": "cyprius_encomium_andronici", "title": "Georgius Cyprius, Encomium Andronici Palaeologi", "col": 0, "pages": [194, 208], "kind": "sections"},   # cols 387-416
+        {"slug": "cyprius_chria", "title": "Georgius Cyprius, Chria", "col": 0, "pages": [209, 210], "kind": "sections"},   # cols 417-420
+        {"slug": "cyprius_encomium_maris", "title": "Georgius Cyprius, Encomium maris", "col": 0, "pages": [217, 222], "kind": "sections"},   # cols 433-444
+        {"slug": "cyprius_proverbia", "title": "Georgius Cyprius, Proverbiorum collectio", "col": 0, "pages": [223, 235], "kind": "sections"},   # cols 445-470
+        {"slug": "athanasius_cp_epistolae", "title": "Athanasius Constantinopolitanus, Epistolae", "col": 0, "pages": [240, 257], "kind": "sections"},   # cols 479-514
+        {"slug": "blemmida_de_processione", "title": "Nicephorus Blemmida, De processione Spiritus Sancti orationes II", "col": 0, "pages": [267, 302], "kind": "sections"},   # cols 533-604
+        {"slug": "blemmida_epistola_encyclica", "title": "Nicephorus Blemmida, Epistola encyclica de Marchesinia", "col": 0, "pages": [303, 305], "kind": "sections"},   # cols 605-610
+        {"slug": "blemmida_de_regis_officiis", "title": "Nicephorus Blemmida, Oratio de regis officiis", "col": 0, "pages": [307, 328], "kind": "sections"},   # cols 613-656
+        {"slug": "blemmida_de_regis_officiis_alter", "title": "Nicephorus Blemmida, Oratio de regis officiis, textus alter", "col": 0, "pages": [329, 337], "kind": "sections"},   # cols 657-674
+        {"slug": "blemmida_epitome_logica", "title": "Nicephorus Blemmida, Epitome logica", "col": 0, "pages": [343, 502], "kind": "sections"},   # cols 685-1004
+        {"slug": "blemmida_epitome_physica", "title": "Nicephorus Blemmida, Epitome physica", "col": 0, "pages": [511, 662], "kind": "sections"},   # cols 1021-1320
+        {"slug": "blemmida_expositio_in_psalmos", "title": "Nicephorus Blemmida, Expositio in Psalmos", "col": 0, "pages": [663, 813], "kind": "sections"},   # cols 1321-1622
     ],
     143: [
-        # George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia.  Main scan IA patrologiaecurs59migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_143_provisional", "title": "PG 143: George Pachymeres I: Historia (Michael Palaeologus); Ephraem chronographus; Theoleptus of Philadelphia (provisional, to be split after the OCR)", "col": 0, "pages": [1, 712], "kind": "sections"},
+        # PG 143: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "ephraemius_caesares", "title": "Ephraemius chronographus, Caesares", "col": 0, "pages": [11, 174], "kind": "sections"},   # cols 19-318
+        {"slug": "ephraemius_patriarcharum_catalogus", "title": "Ephraemius chronographus, Patriarcharum Constantinopolitanorum catalogus", "col": 0, "pages": [175, 204], "kind": "sections"},   # cols 319-378
+        {"slug": "theoleptus_de_abscondita_operatione", "title": "Theoleptus Philadelphiensis, De abscondita operatione in Christo", "col": 0, "pages": [206, 217], "kind": "sections"},   # cols 381-404
+        {"slug": "pachymeres_michael_palaeologus", "title": "Georgius Pachymeres, Michael Palaeologus (Historiarum libri I-VI)", "col": 0, "pages": [237, 514], "kind": "sections"},   # cols 443-994
     ],
     144: [
-        # George Pachymeres II: Historia (Andronicus Palaeologus) and other writings; Matthew Blastares.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_144; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_144_provisional", "title": "PG 144: George Pachymeres II: Historia (Andronicus Palaeologus) and other writings; Matthew Blastares (provisional, to be split after the OCR)", "col": 0, "pages": [1, 723], "kind": "sections"},
+        # PG 144: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "pachymeres_andronicus_palaeologus", "title": "Georgius Pachymeres, Andronicus Palaeologus (Historiarum libri VII)", "col": 0, "pages": [8, 358], "kind": "sections"},   # cols 15-716
+        {"slug": "pachymeres_descriptio_augusteonis", "title": "Georgius Pachymeres, Descriptio Augusteonis", "col": 0, "pages": [459, 461], "kind": "sections"},   # cols 917-922
+        {"slug": "pachymeres_de_processione", "title": "Georgius Pachymeres, De processione Spiritus Sancti", "col": 0, "pages": [462, 464], "kind": "sections"},   # cols 923-928
+        {"slug": "metochita_miscellaneorum_index", "title": "Theodorus Metochita, Index Miscellaneorum", "col": 0, "pages": [468, 473], "kind": "sections"},   # cols 935-946
+        {"slug": "metochita_de_aegyptiis", "title": "Theodorus Metochita, Quod omnes qui in Aegypto instituti fuerunt asperiore orationis genere uti soleant", "col": 0, "pages": [475, 477], "kind": "sections"},   # cols 949-954
+        {"slug": "blastares_syntagma_a_l", "title": "Matthaeus Blastares, Syntagma alphabeticum canonum, litterae A-Λ", "col": 0, "pages": [480, 702], "kind": "sections"},   # cols 959-1400
     ],
     145: [
-        # Nicephorus Callistus Xanthopulus I: Historia ecclesiastica, libri I-VI.  Main scan IA PatrologiaGraeca Vol. 145; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_145_provisional", "title": "PG 145: Nicephorus Callistus Xanthopulus I: Historia ecclesiastica, libri I-VI (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+        # PG 145: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "blastares_syntagma_m_o", "title": "Matthaeus Blastares, Syntagma alphabeticum canonum, litterae M-Ω; Carmina duo de officiis ecclesiae et aulae", "col": 0, "pages": [9, 110], "kind": "sections"},   # cols 9-212
+        {"slug": "magister_laudatio_gregorii", "title": "Thomas Magister (Theodulus monachus), Laudatio S. Gregorii Theologi", "col": 0, "pages": [112, 170], "kind": "sections"},   # cols 215-332
+        {"slug": "magister_pro_chandreno", "title": "Thomas Magister (Theodulus monachus), Oratio pro Chandreno", "col": 0, "pages": [171, 190], "kind": "sections"},   # cols 333-372
+        {"slug": "magister_ad_angelum", "title": "Thomas Magister (Theodulus monachus), Oratio gratulatoria ad magnum stratopedarcham Angelum", "col": 0, "pages": [191, 194], "kind": "sections"},   # cols 373-380
+        {"slug": "magister_ad_metochitam", "title": "Thomas Magister (Theodulus monachus), Oratio gratulatoria ad magnum logothetam Metochitam", "col": 0, "pages": [195, 198], "kind": "sections"},   # cols 381-388
+        {"slug": "magister_ad_niphonem", "title": "Thomas Magister (Theodulus monachus), Oratio gratulatoria ad patriarcham Niphonem", "col": 0, "pages": [199, 202], "kind": "sections"},   # cols 389-396
+        {"slug": "magister_laudatio_regis_cypri", "title": "Thomas Magister (Theodulus monachus), Laudatio regis Cypri", "col": 0, "pages": [203, 205], "kind": "sections"},   # cols 397-402
+        {"slug": "magister_epistolae", "title": "Thomas Magister (Theodulus monachus), Epistolae", "col": 0, "pages": [206, 227], "kind": "sections"},   # cols 403-446
+        {"slug": "magister_de_regis_officiis", "title": "Thomas Magister (Theodulus monachus), De regis officiis", "col": 0, "pages": [228, 251], "kind": "sections"},   # cols 447-494
+        {"slug": "magister_de_subditorum_officiis", "title": "Thomas Magister (Theodulus monachus), De subditorum officiis", "col": 0, "pages": [252, 278], "kind": "sections"},   # cols 495-548
+        {"slug": "callistus_allocutio_ad_andronicum", "title": "Nicephorus Callistus Xanthopulus, Allocutio encomiastica ad Andronicum Palaeologum", "col": 0, "pages": [284, 305], "kind": "sections"},   # cols 559-602
+        {"slug": "callistus_historia_ecclesiastica_i_vii", "title": "Nicephorus Callistus Xanthopulus, Historia ecclesiastica, libri I-VII", "col": 0, "pages": [306, 667], "kind": "sections"},   # cols 603-1332
     ],
     146: [
-        # Nicephorus Callistus Xanthopulus II: Historia ecclesiastica, libri VII-XVI.  Main scan IA patrologiaecurs40hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_146_provisional", "title": "PG 146: Nicephorus Callistus Xanthopulus II: Historia ecclesiastica, libri VII-XVI (provisional, to be split after the OCR)", "col": 0, "pages": [1, 683], "kind": "sections"},
+        # PG 146: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "callistus_historia_ecclesiastica_viii_xiv", "title": "Nicephorus Callistus Xanthopulus, Historia ecclesiastica, libri VIII-XIV", "col": 0, "pages": [12, 672], "kind": "sections"},   # cols 9-1274
     ],
     147: [
-        # Nicephorus Callistus Xanthopulus III: Historia ecclesiastica (end) and other writings; Maximus Planudes.  Main scan IA patrologiaecurs04hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_147_provisional", "title": "PG 147: Nicephorus Callistus Xanthopulus III: Historia ecclesiastica (end) and other writings; Maximus Planudes (provisional, to be split after the OCR)", "col": 0, "pages": [1, 646], "kind": "sections"},
+        # PG 147: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "callistus_historia_ecclesiastica_xv_xviii", "title": "Nicephorus Callistus Xanthopulus, Historia ecclesiastica, libri XV-XVIII", "col": 0, "pages": [10, 238], "kind": "sections"},   # cols 9-448
+        {"slug": "callistus_de_episcopis_byzantii", "title": "Nicephorus Callistus Xanthopulus, Enarratio de episcopis Byzantii et de patriarchis Constantinopolitanis", "col": 0, "pages": [239, 248], "kind": "sections"},   # cols 449-468
+        {"slug": "callistus_in_mariam_magdalenam", "title": "Nicephorus Callistus Xanthopulus, Sermo in S. Mariam Magdalenam", "col": 0, "pages": [284, 301], "kind": "sections"},   # cols 539-574
+        {"slug": "callistus_precationes", "title": "Nicephorus Callistus Xanthopulus, Precationes", "col": 0, "pages": [302, 316], "kind": "sections"},   # cols 575-600
+        {"slug": "callistus_de_excidio_hierosolymitano", "title": "Nicephorus Callistus Xanthopulus, De excidio Hierosolymitano (carmen iambicum)", "col": 0, "pages": [317, 318], "kind": "sections"},   # cols 601-604
+        {"slug": "callistus_synopsis_scripturae", "title": "Nicephorus Callistus Xanthopulus, Divinae Scripturae synopsis", "col": 0, "pages": [319, 332], "kind": "sections"},   # cols 605-632
+        {"slug": "callistus_et_ignatius_methodus", "title": "Callistus et Ignatius Xanthopuli, Methodus et regula de his qui elegerunt quiete vivere", "col": 0, "pages": [333, 436], "kind": "sections"},   # cols 633-812
+        {"slug": "callistus_patriarcha_capita_de_precatione", "title": "Callistus patriarcha, Capita de precatione", "col": 0, "pages": [437, 438], "kind": "sections"},   # cols 813-816
+        {"slug": "callistus_telicoudes_de_quieta_conversatione", "title": "Callistus Telicoudes, Capita de quieta conversatione", "col": 0, "pages": [439, 443], "kind": "sections"},   # cols 817-826
+        {"slug": "selecta_de_oratione_et_attentione", "title": "Selecta e SS. Patribus de oratione et attentione", "col": 0, "pages": [444, 446], "kind": "sections"},   # cols 827-832
+        {"slug": "callistus_cataphugiota_de_unione_cum_deo", "title": "Callistus Cataphugiota, De unione cum Deo et vita contemplativa", "col": 0, "pages": [447, 501], "kind": "sections"},   # cols 833-942
+        {"slug": "nicephorus_monachus_de_sobrietate", "title": "Nicephorus monachus, De sobrietate et cordis custodia", "col": 0, "pages": [502, 515], "kind": "sections"},   # cols 943-966
+        {"slug": "planudes_in_sepulturam_domini", "title": "Maximus Planudes, Oratio in sepulturam Domini", "col": 0, "pages": [525, 540], "kind": "sections"},   # cols 985-1016
+        {"slug": "planudes_encomium_petri_et_pauli", "title": "Maximus Planudes, Encomium SS. Petri et Pauli", "col": 0, "pages": [541, 587], "kind": "sections"},   # cols 1017-1110
+        {"slug": "planudes_interpretatio_augustini_de_trinitate", "title": "Maximus Planudes, Interpretatio capitum S. Augustini ex libro XV De Trinitate", "col": 0, "pages": [588, 596], "kind": "sections"},   # cols 1111-1128
+        {"slug": "planudes_syllogismi", "title": "Maximus Planudes, Syllogismi de processione Spiritus Sancti contra Latinos", "col": 0, "pages": [597, 597], "kind": "sections"},   # cols 1129-1130
+        {"slug": "augustinus_tractatus_in_joannem_graece", "title": "Incertus interpres, S. Augustini tractatus in Joannem de processione Spiritus Sancti, Graece", "col": 0, "pages": [598, 610], "kind": "sections"},   # cols 1131-1156
+        {"slug": "planudes_augustinus_de_cognitione_verae_vitae", "title": "Maximus Planudes, Fragmentum libri S. Augustino ascripti De cognitione verae vitae, Graece", "col": 0, "pages": [611, 612], "kind": "sections"},   # cols 1157-1164
+        {"slug": "planudes_comparatio_hiemis_et_veris", "title": "Maximus Planudes, Epistola ad Manuelem Philen (fragmentum); Comparatio hiemis et veris", "col": 0, "pages": [613, 617], "kind": "sections"},   # cols 1165-1174
+        {"slug": "planudes_versus_iambici", "title": "Maximus Planudes, Versus iambici", "col": 0, "pages": [618, 619], "kind": "sections"},   # cols 1175-1178
     ],
     148: [
-        # Nicephorus Gregoras I: Historia Byzantina, libri I-XXIV.  Main scan IA patrologiaecurs16hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_148_provisional", "title": "PG 148: Nicephorus Gregoras I: Historia Byzantina, libri I-XXIV (provisional, to be split after the OCR)", "col": 0, "pages": [1, 801], "kind": "sections"},
+        # PG 148: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "gregoras_historia_byzantina_i_xxiv", "title": "Nicephorus Gregoras, Historia Byzantina, libri I-XXIV", "col": 0, "pages": [67, 752], "kind": "sections"},   # cols 119-1450
     ],
     149: [
-        # Nicephorus Gregoras II (Historia, end; other writings); George Lapithes; Theodore Meliteniota; Nilus Cabasilas.  Main scan IA patrologiaecurs77migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_149_provisional", "title": "PG 149: Nicephorus Gregoras II (Historia, end; other writings); George Lapithes; Theodore Meliteniota; Nilus Cabasilas (provisional, to be split after the OCR)", "col": 0, "pages": [1, 569], "kind": "sections"},
+        # PG 149: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "gregoras_historia_byzantina_xxv_xxxvii", "title": "Nicephorus Gregoras, Historia Byzantina, libri XXV-XXXVII", "col": 0, "pages": [10, 252], "kind": "sections"},   # cols 9-502
+        {"slug": "gregoras_martyrium_codrati", "title": "Nicephorus Gregoras, Martyrium S. Codrati et sociorum", "col": 0, "pages": [253, 259], "kind": "sections"},   # cols 503-520
+        {"slug": "gregoras_scholia_in_synesium", "title": "Nicephorus Gregoras, Scholia in Synesium De insomniis", "col": 0, "pages": [260, 322], "kind": "sections"},   # cols 521-642
+        {"slug": "gregoras_florentius", "title": "Nicephorus Gregoras, Fragmenta ex dialogo Florentius", "col": 0, "pages": [323, 324], "kind": "sections"},   # cols 643-646
+        {"slug": "gregoras_epistolae", "title": "Nicephorus Gregoras, Epistolae", "col": 0, "pages": [327, 350], "kind": "sections"},   # cols 647-674
+        {"slug": "nilus_cabasilas_de_dissidio", "title": "Nilus Cabasilas, De dissidio Ecclesiarum", "col": 0, "pages": [355, 362], "kind": "sections"},   # cols 683-698
+        {"slug": "nilus_cabasilas_de_primatu_papae", "title": "Nilus Cabasilas, De primatu papae", "col": 0, "pages": [363, 377], "kind": "sections"},   # cols 699-728
+        {"slug": "caryophyllus_refutatio_nili", "title": "Matthaeus Caryophyllus, Refutatio Nili", "col": 0, "pages": [378, 462], "kind": "sections"},   # cols 729-878
+        {"slug": "meliteniota_sermones", "title": "Theodorus Meliteniota, Sermones IX", "col": 0, "pages": [465, 516], "kind": "sections"},   # cols 883-986
+        {"slug": "meliteniota_de_astronomia", "title": "Theodorus Meliteniota, Fragmenta ex libro de astronomia", "col": 0, "pages": [517, 527], "kind": "sections"},   # cols 987-1008
+        {"slug": "lapitha_carmen_morale", "title": "Georgius Lapitha, Carmen morale", "col": 0, "pages": [528, 546], "kind": "sections"},   # cols 1009-1046
+        {"slug": "catalogus_librorum_patmi", "title": "Catalogus librorum monasterii insulae Patmi", "col": 0, "pages": [547, 549], "kind": "sections"},   # cols 1047-1052
+        {"slug": "gregoras_addenda", "title": "Nicephorus Gregoras, Addenda ad opera", "col": 0, "pages": [557, 560], "kind": "sections"},   # cols 1067-1074
     ],
     150: [
-        # Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others.  Main scan IA PatrologiaGraeca Vol. 150; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_150_provisional", "title": "PG 150: Gregory Palamas I; Constantine Harmenopulus; Nicholas Cabasilas; Theophanes of Nicaea and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+        # PG 150: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "harmenopulus_de_haeresibus", "title": "Constantinus Harmenopulus, De haeresibus", "col": 0, "pages": [16, 20], "kind": "sections"},   # cols 19-28
+        {"slug": "harmenopulus_de_fide_orthodoxa", "title": "Constantinus Harmenopulus, De fide orthodoxa", "col": 0, "pages": [21, 26], "kind": "sections"},   # cols 29-40
+        {"slug": "harmenopulus_de_tribus_tomis_synodicis", "title": "Constantinus Harmenopulus, Narratiuncula de tribus tomis synodicis", "col": 0, "pages": [27, 27], "kind": "sections"},   # cols 41-42
+        {"slug": "harmenopulus_contra_palamam", "title": "Constantinus Harmenopulus, Tomus contra Gregorium Palamam", "col": 0, "pages": [28, 28], "kind": "sections"},   # cols 43-44
+        {"slug": "harmenopulus_epitome_canonum", "title": "Constantinus Harmenopulus, Epitome divinorum sacrorumque canonum", "col": 0, "pages": [29, 90], "kind": "sections"},   # cols 45-168
+        {"slug": "macarius_chrysocephalus_in_exaltationem_crucis", "title": "Macarius Chrysocephalus, Oratio in exaltationem S. Crucis", "col": 0, "pages": [93, 121], "kind": "sections"},   # cols 173-230
+        {"slug": "macarius_chrysocephalus_oratio_in_incursus", "title": "Macarius Chrysocephalus, Oratio in barbarorum incursus", "col": 0, "pages": [125, 125], "kind": "sections"},   # cols 237-238
+        {"slug": "macarius_chrysocephalus_prooemia_et_fragmenta", "title": "Macarius Chrysocephalus, Prooemia ad commentarios in Matthaeum et Lucam; De universali orthodoxiae solemnitate; Fragmenta ex Florilegio", "col": 0, "pages": [126, 130], "kind": "sections"},   # cols 239-248
+        {"slug": "calecas_sermo_ante_exaltationem", "title": "Joannes Calecas, Sermo dominica ante exaltationem S. Crucis", "col": 0, "pages": [133, 137], "kind": "sections"},   # cols 253-262
+        {"slug": "calecas_sermo_in_adorationem_crucis", "title": "Joannes Calecas, Sermo in tertiam jejuniorum dominicam seu adorandae crucis", "col": 0, "pages": [138, 146], "kind": "sections"},   # cols 263-280
+        {"slug": "theophanes_nicaenus_epistolae", "title": "Theophanes Nicaenus, Epistolae III", "col": 0, "pages": [150, 191], "kind": "sections"},   # cols 287-350
+        {"slug": "theophanes_nicaenus_gratiarum_actio", "title": "Theophanes Nicaenus, Oratio eucharistica pro liberatione pestis", "col": 0, "pages": [192, 193], "kind": "sections"},   # cols 351-354
+        {"slug": "cabasilas_divinae_liturgiae_expositio", "title": "Nicolaus Cabasilas, De divino altaris sacrificio (Sacrae liturgiae interpretatio)", "col": 0, "pages": [200, 261], "kind": "sections"},   # cols 367-490
+        {"slug": "cabasilas_de_vita_in_christo", "title": "Nicolaus Cabasilas, De vita in Christo libri VII", "col": 0, "pages": [262, 390], "kind": "sections"},   # cols 491-748
+        {"slug": "cabasilas_laudatio_theodorae", "title": "Nicolaus Cabasilas, Laudatio S. Theodorae Thessalonicensis", "col": 0, "pages": [393, 402], "kind": "sections"},   # cols 753-772
+        {"slug": "acindynus_iambi_adversus_palamam", "title": "Gregorius Acindynus, Iambi adversus haereses Gregorii Palamae", "col": 0, "pages": [438, 447], "kind": "sections"},   # cols 843-862
+        {"slug": "graecorum_sententiae_de_palama", "title": "Graecorum sententiae de Gregorio Palama (Joannes Calecas patriarcha et alii)", "col": 0, "pages": [448, 470], "kind": "sections"},   # cols 863-908
+        {"slug": "palamas_theophanes", "title": "Gregorius Palamas, Theophanes (dialogus de divinitate)", "col": 0, "pages": [471, 498], "kind": "sections"},   # cols 909-960
+        {"slug": "palamas_vita_petri_athonitae", "title": "Gregorius Palamas, Oratio in vitam S. Petri Athonitae", "col": 0, "pages": [516, 538], "kind": "sections"},   # cols 995-1040
+        {"slug": "palamas_ad_xenam", "title": "Gregorius Palamas, Ad Xenam monialem de passionibus et virtutibus", "col": 0, "pages": [539, 572], "kind": "sections"},   # cols 1041-1088
+        {"slug": "palamas_decalogus", "title": "Gregorius Palamas, Decalogus Christianae legis", "col": 0, "pages": [573, 578], "kind": "sections"},   # cols 1089-1100
+        {"slug": "palamas_de_hesychastis", "title": "Gregorius Palamas, Ex sermonibus de iis qui sacrae indulgent quietudini", "col": 0, "pages": [579, 586], "kind": "sections"},   # cols 1101-1116
+        {"slug": "palamas_de_oratione", "title": "Gregorius Palamas, De oratione et puritate cordis capita III", "col": 0, "pages": [587, 588], "kind": "sections"},   # cols 1117-1120
+        {"slug": "palamas_capita_cl", "title": "Gregorius Palamas, Capita physica, theologica, moralia et practica CL", "col": 0, "pages": [589, 640], "kind": "sections"},   # cols 1121-1224
+        {"slug": "palamas_hagioriticus_tomus", "title": "Gregorius Palamas, Hagioriticus tomus", "col": 0, "pages": [641, 646], "kind": "sections"},   # cols 1225-1236
+        {"slug": "sinaita_capita_per_acrostichidem", "title": "Gregorius Sinaita, Capita valde utilia per acrostichidem", "col": 0, "pages": [647, 677], "kind": "sections"},   # cols 1237-1298
+        {"slug": "sinaita_alia_capita", "title": "Gregorius Sinaita, Alia capita", "col": 0, "pages": [678, 679], "kind": "sections"},   # cols 1299-1302
+        {"slug": "sinaita_de_quiete_et_oratione", "title": "Gregorius Sinaita, De quiete et oratione", "col": 0, "pages": [680, 684], "kind": "sections"},   # cols 1303-1312
+        {"slug": "sinaita_de_quietudine_et_duobus_modis", "title": "Gregorius Sinaita, De quietudine et duobus orationis modis", "col": 0, "pages": [685, 692], "kind": "sections"},   # cols 1313-1328
+        {"slug": "sinaita_quomodo_sedere_hesychastam", "title": "Gregorius Sinaita, Quomodo oporteat sedere hesychastam ad orationem", "col": 0, "pages": [693, 701], "kind": "sections"},   # cols 1329-1346
+        {"slug": "palamas_prosopopoeiae", "title": "Gregorius Palamas, Prosopopoeiae (Animae accusatio et corporis defensio)", "col": 0, "pages": [702, 714], "kind": "sections"},   # cols 1347-1372
     ],
     151: [
         # Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents.  Main scan IA PatrologiaGraeca Vol. 151; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
@@ -2936,6 +3054,16 @@ SCAN_FIXES = {
     138: {"in_order": True, "drop": [65, 66, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 293, 337, 338, 347, 348, 393, 394, 462, 509, 510, 514, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534], "cols": {10: 9, 13: 15, 247: 455, 296: 549, 408: 761, 435: 815, 476: 893, 505: 951, 546: 1001, 552: 1013, 584: 1077, 713: 1335}},
     139: {"in_order": True, "drop": [184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 317, 319, 320, 321, 322, 323, 324, 325, 345, 346, 367, 368, 391, 392, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 581, 582, 586, 587, 588, 589, 590], "cols": {3: 9, 28: 59, 83: 169, 109: 221, 110: 223, 153: 305, 160: 319, 274: 409, 288: 503, 291: 509, 295: 519, 331: 579, 358: 633, 407: 723, 451: 811, 556: 1003, 571: 1053, 572: 1055, 596: 1085, 629: 1129, 640: 1151, 649: 1145, 662: 1173, 665: 1159, 672: 1173, 676: 1183, 693: 1225, 698: 1237, 722: 1297, 740: 1341, 743: 1349, 756: 1385}},
     140: {"in_order": True, "drop": [19, 20, 21, 22, 23, 24, 29, 30, 31, 352, 404, 405, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 615, 617, 618, 619, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 677, 678, 679, 699, 700, 701, 757, 758, 769, 774, 775, 776, 777, 838, 839, 872, 873, 874, 875, 876, 877], "cols": {11: 9, 33: 35, 162: 293, 177: 323, 204: 381, 206: 385, 212: 399, 221: 417, 247: 469, 268: 497, 316: 593, 339: 641, 341: 645, 393: 757, 395: 761, 407: 781, 414: 795, 419: 805, 423: 813, 474: 917, 483: 935, 492: 957, 498: 969, 524: 1023, 525: 1025, 527: 1031, 588: 1155, 589: 1157, 625: 1169, 651: 1221, 709: 1285, 747: 1363, 751: 1351, 754: 1357, 760: 1369, 783: 1393, 786: 1399, 853: 1529, 888: 1581}},
+    141: {"in_order": True, "drop": [339, 340, 341, 342, 343, 344, 371, 372, 373, 374, 457, 458, 463, 464, 465, 466, 467, 468, 513, 514, 607, 608, 609, 610, 611, 612, 697, 698, 699, 700, 703, 704, 705, 706], "cols": {15: 15, 27: 39, 71: 131, 75: 139, 83: 155, 84: 157, 88: 169, 93: 179, 141: 275, 144: 281, 148: 289, 172: 337, 201: 395, 310: 613, 377: 727, 445: 863, 484: 925, 496: 949, 506: 969, 528: 1009, 533: 1019, 537: 1027, 539: 1031, 593: 1139, 661: 1267, 665: 1275, 681: 1307, 683: 1311, 738: 1405}},
+    142: {"in_order": True, "drop": [634, 635], "cols": {2: 3, 117: 233, 124: 247, 126: 251, 134: 267, 135: 269, 150: 299, 173: 345, 194: 387, 209: 417, 217: 433, 223: 445, 240: 479, 267: 533, 303: 605, 307: 613, 329: 657, 343: 685, 511: 1021, 663: 1321}},
+    143: {"in_order": True, "drop": [45, 46, 48, 49, 50, 71, 72, 102, 103, 104, 105, 106, 107, 108, 359, 360, 591, 592, 605, 606, 663, 664], "cols": {11: 19, 175: 319, 206: 381, 237: 443}},
+    144: {"in_order": True, "drop": [678, 679], "cols": {4: 7, 8: 15, 459: 917, 462: 923, 468: 935, 475: 949, 480: 959}},
+    145: {"in_order": True, "drop": [], "cols": {9: 9, 10: 11, 112: 215, 171: 333, 191: 373, 195: 381, 199: 389, 203: 397, 206: 403, 228: 447, 252: 495, 284: 559, 306: 603, 533: 1059, 573: 1143, 574: 1145}},
+    146: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 227, 228, 341, 342, 343, 344, 345, 346, 347, 348, 357, 358, 359, 360, 361, 362, 363, 364, 503, 504], "cols": {12: 9, 39: 63, 179: 327, 198: 365}},
+    147: {"in_order": True, "drop": [12, 54, 55, 84, 85, 118, 119, 226, 227, 314, 315, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 510, 511], "cols": {10: 9, 14: 15, 239: 449, 284: 539, 302: 575, 317: 601, 319: 605, 333: 633, 437: 813, 439: 817, 444: 827, 447: 833, 502: 943, 525: 985, 541: 1017, 588: 1111, 597: 1129, 598: 1131, 611: 1157, 612: 1163, 613: 1165, 618: 1175}},
+    148: {"in_order": True, "drop": [221, 222, 223, 224, 225, 226, 227, 228, 309, 310, 515, 516, 517, 518, 519, 520, 521, 522, 671, 672, 673, 674], "cols": {13: 11, 67: 119, 378: 725, 381: 731}},
+    149: {"in_order": True, "drop": [41, 42, 275, 276, 325, 326, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418], "cols": {10: 9, 12: 13, 29: 51, 33: 59, 71: 135, 73: 139, 173: 343, 174: 345, 253: 503, 259: 519, 260: 521, 323: 643, 327: 647, 355: 683, 363: 699, 378: 729, 465: 883, 517: 987, 528: 1009, 547: 1047, 557: 1067}},
+    150: {"in_order": True, "drop": [152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 490, 491, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559], "cols": {16: 19, 21: 29, 27: 41, 28: 43, 29: 45, 50: 87, 93: 173, 125: 237, 126: 239, 133: 253, 138: 263, 150: 287, 192: 351, 200: 367, 262: 491, 393: 753, 438: 843, 448: 863, 471: 909, 516: 995, 539: 1041, 573: 1089, 579: 1101, 587: 1117, 589: 1121, 641: 1225, 647: 1237, 678: 1299, 680: 1303, 685: 1313, 693: 1329, 702: 1347}},
     # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
     1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
     2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)

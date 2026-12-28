@@ -60,7 +60,7 @@ shells; use a browser.
 | OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
 | Works split ready (works_121_130.sh, pg_works.py 1.76), run + upload pending | 121–130 |
 | Works split ready (works_131_140.sh, pg_works.py 1.77), run + upload pending | 131–140 |
-| OCR done (2026-12-28), works split pending | 141–150 |
+| Works split ready (works_141_150.sh, pg_works.py 1.79), run + upload pending | 141–150 |
 | Scripts ready, OCR to run (`batch_151_161.sh`, pg_works 1.78) | 151–161 |
 | Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24 |
 

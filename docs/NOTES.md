@@ -159,6 +159,14 @@ Chronological notes on decisions, test runs and errors found while building the 
 - PG 142 and 144 are the first volumes read from microfilm images alone besides PG 117.
 - Works tables provisional (one file per volume).
 
+## PG 141-150: works split (pg_works.py 1.79, 2026-12-28)
+- OCR checked 2026-12-28: mean line confidence 0.938 for the microfilm volumes 142 and 144, 0.960 to 0.985 for the others.
+- Repeated leaves by page-text comparison and by the running heads: where the column numbers go back, the pages were compared by eye on their heads. This gave repeats that the text comparison had missed: 141 pp. 607-612, 142 pp. 634-635, 143 pp. 591-592, 605-606, 663-664, 144 pp. 678-679 (a copy bound before its place), 148 pp. 309-310 and 671-674, 149 pp. 275-276 and 333, 150 pp. 157-160.
+- Column anchors from the IA running heads and `_page_numbers.json` (leafNum = PDF page - 1 for PG 141, 147, 148). PG 142, 144, 145, 148 and 150 have heads that the IA text spreads over one line or misreads; there a number is used only when it agrees with at least three neighbouring pages. An anchor at every work's first page and wherever the columns jump.
+- Pages missing in the scans (column jumps): 141 cols. 127-130, 165-168, 1263-1266; 145 cols. 1057-1058, 1139-1142; 146 cols. 323-326; 147 cols. 1159-1162; 148 cols. 721-724; 149 about cols. 47-50, 131-134, 339-342, 515-518.
+- Works from the DCO column tables (128 works). Long histories are one work each and per volume (Pachymeres, Nicephorus Callistus, Gregoras). Left out: Latin prefaces and notices, de Rubeis' notes on Georgius Cyprius (142), Possinus' observations (143, 144), Bandurius' notes (147), the Latin-only pieces (Veccus' letter to pope John, Theoleptus' Canticum, Palamas' declamations cols. 961-988), indices.
+- Differences from the DCO table, read on the pages: PG 147 the sermon on Mary Magdalene begins at col. 539 (DCO 559); PG 149 cols. 729-878 are Caryophyllus' Refutatio Nili with the text of Nilus; PG 149 cols. 883-986 Meliteniota's Sermones; PG 150 cols. 1347-1372 are Palamas' Prosopopoeiae (not a separate entry in DCO); PG 143 Ephraemius begins at col. 19.
+
 ## PG 151-161: scans (pg_works.py 1.78, 2026-12-28)
 - Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt` ("AD CONCILII FLORENTINI TEMPORA"; from PG 105 on the title page reads "Series graeca posterior"). patrologiaecurs251unkngoog, 175unkngoog, 137migngoog, 237unkngoog, the `...mign` items and the 1853-1855 microfilm copies are Series latina.
 - Main scans: 151 PatrologiaGraeca Vol. 151; 152 microfilm _1866_152; 153 patrologiaecurs36hopfgoog; 154 microfilm _1866_154; 155 PatrologiaGraeca Vol. 155; 156 patrologiaecurs95migngoog; 157 patrologicursus98migngoog; 158 microfilm _1866_158; 159 patrologiaecurs86migngoog; 160 patrologiaecurs121migngoog; 161 microfilm _1866_161.
