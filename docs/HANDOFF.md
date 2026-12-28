@@ -56,9 +56,9 @@ shells; use a browser.
 | State | Volumes |
 |---|---|
 | Uploaded to `texts/` (128 volumes, 2,290 works) | 1–9, 11–14, 17, 20–22, 25–33, 35–38, 44–64, 67–104 (86, 87 in parts), 111–148, 150 |
-| OCR done, works split pending (provisional one-file tables) | 34, 41, 42, 43, 65, 105, 106, 107, 108, 109, 110 |
-| OCR running / to run (`batch_34_66.sh`) | 40 (stopped in v5), 39, 66 |
-| Works split done, run stopped at the gap leaves (second copy has no jp2 images); rerun with the PDF of the second copy, then upload | 149 |
+| OCR done, works tables ready, to run (`works_34_110.sh`, pg_works 1.80), then upload | 34, 39, 40, 41, 42, 43, 65, 66, 105, 106, 107, 108, 109, 110 |
+| Works split done; four leaves to be read from the PDF of the second copy (`works_34_110.sh`), then upload | 149 |
+| Uploaded, to be run again (`works_34_110.sh`: added leaves were in no work) and uploaded again | 2, 116, 122, 129, 137, 140, 146, 147 |
 | Scripts ready, OCR to run (`batch_151_161.sh`, pg_works 1.78) | 151–161 |
 | Not started | 10, 15–16 (Hexapla, separate), 18, 19, 23, 24 |
 

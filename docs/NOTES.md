@@ -158,6 +158,15 @@ Chronological notes on decisions, test runs and errors found while building the 
 - The text pages that 1.73 had dropped by mistake (123 p. 572; 124 pp. 17-18; 128 pp. 395, 403, 623; 130 p. 121) are in the uploaded text.
 - READMEs: 119 volumes, 2176 works.
 
+## PG 34, 39-43, 65, 66, 105-110: works split (pg_works.py 1.80, 2026-12-28)
+- Columns read from the running heads of the main scan and, separately, of the second scan (105 and 107 have none); where both exist they agree over nearly the whole volume. Pages were dropped as repeats on the evidence of the heads, not of the text alone: 34 p. 164 and 42 pp. 445-446, 449-451 looked like copies and are not.
+- Repeated leaves: 42 (4), 43 (38), 65 (about 30), 107 (11), 108 (30), 109 (6), 110 (70); 34, 39, 40, 41, 66, 105 none. PG 106 is the worst scan so far: many pages photographed twice and out of order, about 85 leaves missing.
+- Leaves missing in the main scan and read from the second scan: 65 (1), 106 (85), 108 (14), 109 (1). PG 65 pp. 19-20 carried the text of other leaves. PG 107 has no second scan with images: cols. 61-64, 331-334, 589-592, 653-656, 737-738, 759-760, 791-794, 907-910, 933-934, 1107-1110 stay missing.
+- Not in the works (Latin only in PG): Macarius' Apophthegmata (34), Didymus De Spiritu Sancto (39), Orsiesius and most of Antonius and Isaias (40), Petavius' dissertations (42), Heinsius' notes (43), Atticus, Diadochus' Capita centum and Marcus Diaconus' Vita Porphyrii (65), Nicephorus' Vita Antonii Cauleae (106), Joseph's Laudatio Bartholomaei (105). Theodorus Mopsuestenus' fragments on the smaller epistles are one work.
+- Differences from the DCO table, read on the pages: PG 106 Geometres De malo at col. 847 (DCO 817), De quatuor fluminibus at col. 1055 (DCO 1035). PG 39 pp. 228 and 391, PG 65 p. 435 and PG 66 p. 326 have Greek that the layout step did not find; they have no lines in either run.
+- Error found in 1.70-1.79: with `in_order` the leaves added from the second scan stood at the end of the page order and so were in no work (PG 2, 116, 122, 129, 137, 140, 146, 147, 149). They now have their place in SCAN_FIXES `order`. PG 116 also gains leaves 624 and 628 (cols. 1195-1196, 1203-1204); the Miracula Demetrii begin on leaf 628, not on p. 603.
+- Checked by running 1.80 on the finished OCR of all these volumes (placeholder text for the leaves still to be read): every page has the planned column; 206 works.
+
 ## PG 141-148 and 150: upload (2026-12-28)
 - works_141_150.sh run on 2026-12-28. The columns of the work starts agree with the planned tables. 114 works; PG 147 Planudes, Syllogismi has only 14 Greek lines and is not in `works/`.
 - PG 149 not uploaded yet: its two gaps (pp. 172/173 and 258/259) are filled from patrologiaecurs35hopfgoog, which has no `_jp2` archive, only `_tif.zip` and the PDF; the run stopped there, so the columns are still those of the provisional run. The script now reads these four leaves from the PDF (SOURCE=pdf2).

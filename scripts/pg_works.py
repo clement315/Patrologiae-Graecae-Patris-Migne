@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.79"
+VERSION = "1.80"
 
 WORKS = {
     1: [
@@ -119,60 +119,252 @@ WORKS = {
         {"slug": "fragmenta", "title": "Irenaeus, Fragmenta (with the Gnostic fragments)", "col": 0, "pages": [622, 670], "kind": "sections", "cut": True},
     ],
     34: [
-        # Macarius Aegyptius, Homiliae spirituales; Macarius Alexandrinus; Palladius, Historia Lausiaca and others.  Main scan IA patrologiae_cursus_completus_gr_vol_034; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_34_provisional", "title": "PG 34: Macarius Aegyptius, Homiliae spirituales; Macarius Alexandrinus; Palladius, Historia Lausiaca and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 667], "kind": "sections"},
+        # PG 34: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "macarius_epistola", "title": "Macarius Aegyptius, Epistola", "col": 0, "pages": [214, 231], "kind": "sections"},   # cols 409-444
+        {"slug": "macarius_preces", "title": "Macarius Aegyptius, Preces", "col": 0, "pages": [232, 233], "kind": "sections"},   # cols 445-448
+        {"slug": "macarius_homiliae_spirituales", "title": "Macarius Aegyptius, Homiliae spirituales L", "col": 0, "pages": [234, 419], "kind": "sections"},   # cols 449-820
+        {"slug": "macarius_de_custodia_cordis", "title": "Macarius Aegyptius, De custodia cordis", "col": 0, "pages": [420, 429], "kind": "sections"},   # cols 821-840
+        {"slug": "macarius_de_perfectione_in_spiritu", "title": "Macarius Aegyptius, De perfectione in spiritu", "col": 0, "pages": [430, 435], "kind": "sections"},   # cols 841-852
+        {"slug": "macarius_de_oratione", "title": "Macarius Aegyptius, De oratione", "col": 0, "pages": [436, 441], "kind": "sections"},   # cols 853-864
+        {"slug": "macarius_de_patientia_et_discretione", "title": "Macarius Aegyptius, De patientia et discretione", "col": 0, "pages": [442, 453], "kind": "sections"},   # cols 865-888
+        {"slug": "macarius_de_elevatione_mentis", "title": "Macarius Aegyptius, De elevatione mentis", "col": 0, "pages": [454, 463], "kind": "sections"},   # cols 889-907
+        {"slug": "macarius_de_caritate", "title": "Macarius Aegyptius, De caritate", "col": 0, "pages": [463, 477], "kind": "sections", "cut": True},   # cols 908-935
+        {"slug": "macarius_de_libertate_mentis", "title": "Macarius Aegyptius, De libertate mentis", "col": 0, "pages": [477, 493], "kind": "sections", "cut": True},   # cols 936-968
+        {"slug": "palladius_historia_lausiaca", "title": "Palladius Helenopolitanus, Historia Lausiaca", "col": 0, "pages": [507, 639], "kind": "sections"},   # cols 995-1260
     ],
     39: [
-        # Didymus Alexandrinus, De Trinitate and other works; Amphilochius of Iconium; Nectarius and others.  Main scan IA patrologiae_cursus_completus_gr_vol_039; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_39_provisional", "title": "PG 39: Didymus Alexandrinus, De Trinitate and other works; Amphilochius of Iconium; Nectarius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 941], "kind": "sections"},
+        # PG 39: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "amphilochius_in_natalitia_christi", "title": "Amphilochius Iconiensis, Oratio I: In Christi natalem", "col": 0, "pages": [23, 26], "kind": "sections"},   # cols 35-42
+        {"slug": "amphilochius_in_occursum", "title": "Amphilochius Iconiensis, Oratio II: De occursu Christi, et de Deipara, Anna et Simeone", "col": 0, "pages": [27, 34], "kind": "sections"},   # cols 43-58
+        {"slug": "amphilochius_in_lazarum", "title": "Amphilochius Iconiensis, Oratio III: In Lazarum quatriduanum", "col": 0, "pages": [35, 37], "kind": "sections"},   # cols 59-64
+        {"slug": "amphilochius_in_mulierem_peccatricem", "title": "Amphilochius Iconiensis, Oratio IV: In mulierem peccatricem", "col": 0, "pages": [38, 49], "kind": "sections"},   # cols 65-88
+        {"slug": "amphilochius_in_diem_sabbati_sancti", "title": "Amphilochius Iconiensis, Oratio V: In diem Sabbati sancti", "col": 0, "pages": [50, 53], "kind": "sections"},   # cols 89-96
+        {"slug": "amphilochius_sententiae_et_excerpta", "title": "Amphilochius Iconiensis, Sententiae et excerpta", "col": 0, "pages": [54, 64], "kind": "sections"},   # cols 97-118
+        {"slug": "amphilochius_in_mesopentecosten", "title": "Amphilochius Iconiensis, Oratio in Mesopentecosten", "col": 0, "pages": [65, 70], "kind": "sections"},   # cols 119-130
+        {"slug": "didymus_de_trinitate", "title": "Didymus Alexandrinus, De Trinitate libri III", "col": 0, "pages": [140, 501], "kind": "sections"},   # cols 269-992
+        {"slug": "didymus_contra_manichaeos", "title": "Didymus Alexandrinus, Contra Manichaeos", "col": 0, "pages": [548, 560], "kind": "sections"},   # cols 1085-1110
+        {"slug": "didymus_fragmenta_in_vetus_testamentum", "title": "Didymus Alexandrinus, Fragmenta in Genesin, Exodum, Reges et Job", "col": 0, "pages": [561, 582], "kind": "sections"},   # cols 1111-1154
+        {"slug": "didymus_expositio_in_psalmos", "title": "Didymus Alexandrinus, Expositio in Psalmos (with further fragments on the Psalms)", "col": 0, "pages": [583, 815], "kind": "sections"},   # cols 1155-1620
+        {"slug": "didymus_fragmenta_in_proverbia", "title": "Didymus Alexandrinus, Fragmenta in Proverbia", "col": 0, "pages": [816, 827], "kind": "sections"},   # cols 1621-1644
+        {"slug": "didymus_fragmenta_in_joannem", "title": "Didymus Alexandrinus, Fragmenta in Joannem", "col": 0, "pages": [828, 831], "kind": "sections"},   # cols 1645-1652
+        {"slug": "didymus_fragmenta_in_acta", "title": "Didymus Alexandrinus, Fragmenta in Actus apostolorum", "col": 0, "pages": [832, 844], "kind": "sections"},   # cols 1653-1678
+        {"slug": "didymus_fragmenta_in_ii_corinthios", "title": "Didymus Alexandrinus, Fragmenta in Epistolam II ad Corinthios", "col": 0, "pages": [845, 870], "kind": "sections"},   # cols 1679-1730
+        {"slug": "didymus_enarratio_in_epistolas_catholicas", "title": "Didymus Alexandrinus, Enarratio in Epistolas catholicas (Greek fragments)", "col": 0, "pages": [880, 914], "kind": "sections"},   # cols 1749-1818
+        {"slug": "nectarius_de_festo_theodori", "title": "Nectarius Constantinopolitanus, Enarratio de festo S. Theodori, de jejunio atque eleemosyna", "col": 0, "pages": [916, 925], "kind": "sections"},   # cols 1821-1840
     ],
     40: [
-        # Asterius of Amasea; Nemesius, De natura hominis; Evagrius Ponticus; Pachomius and other monastic writers.  Main scan IA patrologiae_cursus_completus_gr_vol_040; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_40_provisional", "title": "PG 40: Asterius of Amasea; Nemesius, De natura hominis; Evagrius Ponticus; Pachomius and other monastic writers (provisional, to be split after the OCR)", "col": 0, "pages": [1, 657], "kind": "sections"},
+        # PG 40: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "philo_carpasius_in_canticum", "title": "Philo Carpasius, Enarratio in Canticum canticorum", "col": 0, "pages": [21, 84], "kind": "sections"},   # cols 27-154
+        {"slug": "asterius_homiliae", "title": "Asterius Amasenus, Homiliae (with appendix)", "col": 0, "pages": [89, 247], "kind": "sections"},   # cols 163-480
+        {"slug": "nemesius_de_natura_hominis", "title": "Nemesius Emesenus, De natura hominis", "col": 0, "pages": [259, 416], "kind": "sections"},   # cols 503-818
+        {"slug": "hieronymus_dialogus_de_trinitate", "title": "Hieronymus theologus Graecus, Dialogus de S. Trinitate inter Judaeum et Christianum", "col": 0, "pages": [431, 436], "kind": "sections"},   # cols 847-858
+        {"slug": "hieronymus_de_effectu_baptismi", "title": "Hieronymus theologus Graecus, De effectu baptismi; De cruce", "col": 0, "pages": [437, 440], "kind": "sections"},   # cols 859-866
+        {"slug": "serapion_adversus_manichaeos", "title": "Serapion Thmuitanus, Liber adversus Manichaeos", "col": 0, "pages": [457, 468], "kind": "sections"},   # cols 899-922
+        {"slug": "serapion_epistolae", "title": "Serapion Thmuitanus, Epistola ad Eudoxium; Epistola ad monachos", "col": 0, "pages": [469, 478], "kind": "sections"},   # cols 923-942
+        {"slug": "pachomius_praecepta", "title": "Pachomius Tabennensis, Praecepta (Greek)", "col": 0, "pages": [481, 483], "kind": "sections"},   # cols 947-952
+        {"slug": "isaias_capitula", "title": "Isaias abbas, Capitula de religiosa exercitatione et quiete; Fragmenta", "col": 0, "pages": [610, 614], "kind": "sections"},   # cols 1205-1214
+        {"slug": "evagrius_capita_practica", "title": "Evagrius Ponticus, Capita practica ad Anatolium", "col": 0, "pages": [617, 632], "kind": "sections"},   # cols 1219-1250
+        {"slug": "evagrius_rerum_monachalium_rationes", "title": "Evagrius Ponticus, Rerum monachalium rationes", "col": 0, "pages": [633, 638], "kind": "sections"},   # cols 1251-1262
+        {"slug": "evagrius_capitula_xxxiii", "title": "Evagrius Ponticus, Capitula XXXIII", "col": 0, "pages": [639, 640], "kind": "sections"},   # cols 1263-1266
+        {"slug": "evagrius_sententiae_spirituales", "title": "Evagrius Ponticus, Sententiae spirituales", "col": 0, "pages": [641, 642], "kind": "sections"},   # cols 1267-1270
+        {"slug": "evagrius_de_octo_cogitationibus", "title": "Evagrius Ponticus, De octo vitiosis cogitationibus", "col": 0, "pages": [643, 645], "kind": "sections"},   # cols 1271-1276
     ],
     41: [
-        # Epiphanius I: Panarion (first part).  Main scan IA patrologiae_cursus_completus_gr_vol_041; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_41_provisional", "title": "PG 41: Epiphanius I: Panarion (first part) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 623], "kind": "sections"},
+        # PG 41: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "vita_epiphanii", "title": "Joannes et Polybius, Vita S. Epiphanii", "col": 0, "pages": [31, 76], "kind": "sections"},   # cols 23-114
+        {"slug": "acacius_et_paulus_ad_epiphanium", "title": "Acacius et Paulus, Epistola ad Epiphanium; Epiphanii rescriptum", "col": 0, "pages": [97, 105], "kind": "sections"},   # cols 155-172
+        {"slug": "epiphanius_panarion_i_ii_1", "title": "Epiphanius Constantiensis, Panarion (Adversus haereses), libri I - II tomus 1", "col": 0, "pages": [106, 619], "kind": "sections"},   # cols 173-1200
     ],
     42: [
-        # Epiphanius II: Panarion (end), Anacephalaeosis, De fide.  Main scan IA patrologiae_cursus_completus_gr_vol_042; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_42_provisional", "title": "PG 42: Epiphanius II: Panarion (end), Anacephalaeosis, De fide (provisional, to be split after the OCR)", "col": 0, "pages": [1, 577], "kind": "sections"},
+        # PG 42: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "epiphanius_panarion_ii_2_iii", "title": "Epiphanius Constantiensis, Panarion (Adversus haereses), libri II tomus 2 - III", "col": 0, "pages": [10, 393], "kind": "sections"},   # cols 9-772
+        {"slug": "epiphanius_expositio_fidei", "title": "Epiphanius Constantiensis, Expositio fidei catholicae et apostolicae Ecclesiae", "col": 0, "pages": [394, 423], "kind": "sections"},   # cols 773-832
+        {"slug": "epiphanius_anacephalaeosis", "title": "Epiphanius Constantiensis, Anacephalaeosis", "col": 0, "pages": [424, 452], "kind": "sections"},   # cols 833-886
     ],
     43: [
-        # Epiphanius III: Ancoratus, De mensuris et ponderibus, other works and spuria.  Main scan IA patrologiae_cursus_completus_gr_vol_043; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_43_provisional", "title": "PG 43: Epiphanius III: Ancoratus, De mensuris et ponderibus, other works and spuria (provisional, to be split after the OCR)", "col": 0, "pages": [1, 713], "kind": "sections"},
+        # PG 43: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "epiphanius_ancoratus", "title": "Epiphanius Constantiensis, Ancoratus", "col": 0, "pages": [11, 151], "kind": "sections"},   # cols 11-236
+        {"slug": "epiphanius_de_mensuris_et_ponderibus", "title": "Epiphanius Constantiensis, De mensuris et ponderibus", "col": 0, "pages": [152, 179], "kind": "sections"},   # cols 237-292
+        {"slug": "epiphanius_de_xii_gemmis", "title": "Epiphanius Constantiensis, De XII gemmis", "col": 0, "pages": [180, 185], "kind": "sections"},   # cols 293-304
+        {"slug": "epiphanius_de_lxx_interpretibus", "title": "Epiphanius Constantiensis, De LXX interpretibus", "col": 0, "pages": [222, 225], "kind": "sections"},   # cols 373-380
+        {"slug": "epiphanius_de_vitis_prophetarum", "title": "Epiphanius Constantiensis, De vitis prophetarum", "col": 0, "pages": [232, 242], "kind": "sections"},   # cols 393-414
+        {"slug": "epiphanius_de_vitis_prophetarum_alter", "title": "Epiphanius Constantiensis, De vitis prophetarum, textus alter", "col": 0, "pages": [243, 248], "kind": "sections"},   # cols 415-426
+        {"slug": "epiphanius_homiliae", "title": "Epiphanius Constantiensis, Homiliae VII", "col": 0, "pages": [249, 288], "kind": "sections"},   # cols 427-506
+        {"slug": "epiphanius_de_numerorum_mysteriis", "title": "Epiphanius Constantiensis, De numerorum mysteriis", "col": 0, "pages": [289, 293], "kind": "sections"},   # cols 507-516
+        {"slug": "epiphanius_physiologus", "title": "Epiphanius Constantiensis, Physiologus", "col": 0, "pages": [294, 302], "kind": "sections"},   # cols 517-534
+        {"slug": "nonnus_paraphrasis_joannis", "title": "Nonnus Panopolitanus, Paraphrasis in Evangelium secundum Joannem", "col": 0, "pages": [412, 499], "kind": "sections"},   # cols 749-920
+        {"slug": "liturgia_praesanctificatorum", "title": "Epiphanius Constantiensis, Liturgia praesanctificatorum", "col": 0, "pages": [685, 707], "kind": "sections"},   # cols 1287-1328
     ],
     65: [
-        # Apophthegmata patrum; Marcus Eremita; Proclus, Atticus, Flavian of Constantinople; Severian of Gabala; Theophilus of Alexandria and others.  Main scan IA patrologicursus49migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_65_provisional", "title": "PG 65: Apophthegmata patrum; Marcus Eremita; Proclus, Atticus, Flavian of Constantinople; Severian of Gabala; Theophilus of Alexandria and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 677], "kind": "sections"},
+        # PG 65: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "severianus_in_dei_apparitionem", "title": "Severianus Gabalitanus, Oratio in Dei apparitionem", "col": 0, "pages": [11, 16], "kind": "sections"},   # cols 15-26
+        {"slug": "theophilus_canones", "title": "Theophilus Alexandrinus, Edictum, commonitorium et narrationes (canones)", "col": 0, "pages": [10020, 26], "kind": "sections"},   # cols 33-46
+        {"slug": "theophilus_epistolae_paschales", "title": "Theophilus Alexandrinus, Epistolae synodicae et paschales", "col": 0, "pages": [27, 35], "kind": "sections"},   # cols 47-60
+        {"slug": "theophilus_epistolae_et_fragmenta", "title": "Theophilus Alexandrinus, Epistolae et fragmenta", "col": 0, "pages": [36, 40], "kind": "sections"},   # cols 61-70
+        {"slug": "apophthegmata_patrum", "title": "Apophthegmata Patrum", "col": 0, "pages": [41, 225], "kind": "sections"},   # cols 71-440
+        {"slug": "aegyptiorum_monachorum_historia", "title": "Aegyptiorum monachorum historia sive Paradisus", "col": 0, "pages": [226, 233], "kind": "sections"},   # cols 441-456
+        {"slug": "philostorgius_historia_ecclesiastica", "title": "Philostorgius, Ex ecclesiasticis historiis epitome a Photio confecta", "col": 0, "pages": [235, 329], "kind": "sections"},   # cols 459-622
+        {"slug": "philostorgius_supplementa", "title": "Philostorgius, Supplementa Philostorgiana", "col": 0, "pages": [330, 337], "kind": "sections"},   # cols 623-638
+        {"slug": "proclus_orationes", "title": "Proclus Constantinopolitanus, Orationes", "col": 0, "pages": [356, 436], "kind": "sections"},   # cols 679-832
+        {"slug": "proclus_homiliae", "title": "Proclus Constantinopolitanus, Homiliae", "col": 0, "pages": [437, 444], "kind": "sections"},   # cols 833-848
+        {"slug": "proclus_de_traditione_missae", "title": "Proclus Constantinopolitanus, Tractatus de traditione divinae missae", "col": 0, "pages": [445, 445], "kind": "sections"},   # cols 849-850
+        {"slug": "proclus_epistolae", "title": "Proclus Constantinopolitanus, Epistolae Procli et variorum ad ipsum; fragmenta", "col": 0, "pages": [446, 464], "kind": "sections"},   # cols 851-888
+        {"slug": "flavianus_epistolae", "title": "Flavianus Constantinopolitanus, Epistolae", "col": 0, "pages": [465, 466], "kind": "sections"},   # cols 889-892
+        {"slug": "marcus_eremita_01_de_lege_spirituali", "title": "Marcus Eremita, Opusculum I: De lege spirituali", "col": 0, "pages": [473, 484], "kind": "sections"},   # cols 905-928
+        {"slug": "marcus_eremita_02_de_his_qui_putant", "title": "Marcus Eremita, Opusculum II: De his qui putant se ex operibus justificari", "col": 0, "pages": [485, 506], "kind": "sections"},   # cols 929-964
+        {"slug": "marcus_eremita_03_de_poenitentia", "title": "Marcus Eremita, Opusculum III: De poenitentia", "col": 0, "pages": [507, 516], "kind": "sections"},   # cols 965-984
+        {"slug": "marcus_eremita_04_de_baptismo", "title": "Marcus Eremita, Opusculum IV: De baptismo", "col": 0, "pages": [517, 537], "kind": "sections"},   # cols 985-1026
+        {"slug": "marcus_eremita_05_ad_nicolaum", "title": "Marcus Eremita, Opusculum V: Praecepta animae salutaria (ad Nicolaum)", "col": 0, "pages": [538, 550], "kind": "sections"},   # cols 1027-1052
+        {"slug": "marcus_eremita_06_capitula_de_temperantia", "title": "Marcus Eremita, Opusculum VI: Capitula de temperantia", "col": 0, "pages": [551, 559], "kind": "sections"},   # cols 1053-1070
+        {"slug": "marcus_eremita_07_disputatio_cum_causidico", "title": "Marcus Eremita, Opusculum VII: Disputatio cum quodam causidico", "col": 0, "pages": [560, 581], "kind": "sections"},   # cols 1071-1102
+        {"slug": "marcus_eremita_08_consultatio_intellectus", "title": "Marcus Eremita, Opusculum VIII: Consultatio intellectus cum sua ipsius anima", "col": 0, "pages": [582, 584], "kind": "sections"},   # cols 1103-1108
+        {"slug": "marcus_eremita_09_de_jejunio", "title": "Marcus Eremita, Opusculum IX: De jejunio", "col": 0, "pages": [585, 588], "kind": "sections"},   # cols 1109-1116
+        {"slug": "marcus_eremita_10_de_melchisedech", "title": "Marcus Eremita, Opusculum X: De Melchisedech", "col": 0, "pages": [589, 600], "kind": "sections"},   # cols 1117-1140
+        {"slug": "diadochus_de_ascensione", "title": "Diadochus Photicensis, Homilia de Ascensione", "col": 0, "pages": [601, 604], "kind": "sections"},   # cols 1141-1148
+        {"slug": "diadochus_contra_arianos", "title": "Diadochus (Marcus Diadochus), Homilia contra Arianos", "col": 0, "pages": [605, 613], "kind": "sections"},   # cols 1149-1166
     ],
     66: [
-        # Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others.  Main scan IA patrologiae_cursus_completus_gr_vol_066a; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_66_provisional", "title": "PG 66: Theodore of Mopsuestia; Diodore of Tarsus; Synesius of Cyrene and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 895], "kind": "sections"},
+        # PG 66: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theodorus_in_oseam", "title": "Theodorus Mopsuestenus, Commentarius in Oseam", "col": 0, "pages": [71, 114], "kind": "sections"},   # cols 123-210
+        {"slug": "theodorus_in_joelem", "title": "Theodorus Mopsuestenus, Commentarius in Joelem", "col": 0, "pages": [115, 129], "kind": "sections"},   # cols 211-240
+        {"slug": "theodorus_in_amosum", "title": "Theodorus Mopsuestenus, Commentarius in Amosum", "col": 0, "pages": [130, 160], "kind": "sections"},   # cols 241-302
+        {"slug": "theodorus_in_abdiam", "title": "Theodorus Mopsuestenus, Commentarius in Abdiam", "col": 0, "pages": [161, 167], "kind": "sections"},   # cols 303-316
+        {"slug": "theodorus_in_jonam", "title": "Theodorus Mopsuestenus, Commentarius in Jonam", "col": 0, "pages": [168, 181], "kind": "sections"},   # cols 317-344
+        {"slug": "theodorus_in_michaeam", "title": "Theodorus Mopsuestenus, Commentarius in Michaeam", "col": 0, "pages": [182, 207], "kind": "sections"},   # cols 345-396
+        {"slug": "theodorus_in_nahumum", "title": "Theodorus Mopsuestenus, Commentarius in Nahumum", "col": 0, "pages": [208, 220], "kind": "sections"},   # cols 397-422
+        {"slug": "theodorus_in_habacucum", "title": "Theodorus Mopsuestenus, Commentarius in Habacucum", "col": 0, "pages": [221, 233], "kind": "sections"},   # cols 423-448
+        {"slug": "theodorus_in_sophoniam", "title": "Theodorus Mopsuestenus, Commentarius in Sophoniam", "col": 0, "pages": [234, 245], "kind": "sections"},   # cols 449-472
+        {"slug": "theodorus_in_aggaeum", "title": "Theodorus Mopsuestenus, Commentarius in Aggaeum", "col": 0, "pages": [246, 255], "kind": "sections"},   # cols 473-492
+        {"slug": "theodorus_in_zachariam", "title": "Theodorus Mopsuestenus, Commentarius in Zachariam", "col": 0, "pages": [256, 307], "kind": "sections"},   # cols 493-596
+        {"slug": "theodorus_in_malachiam", "title": "Theodorus Mopsuestenus, Commentarius in Malachiam", "col": 0, "pages": [308, 325], "kind": "sections"},   # cols 597-632
+        {"slug": "theodorus_fragmenta_in_genesin", "title": "Theodorus Mopsuestenus, Fragmenta in Genesin", "col": 0, "pages": [326, 332], "kind": "sections"},   # cols 633-646
+        {"slug": "theodorus_expositio_in_psalmos", "title": "Theodorus Mopsuestenus, Expositio in Psalmos", "col": 0, "pages": [333, 357], "kind": "sections"},   # cols 647-696
+        {"slug": "theodorus_fragmenta_in_matthaeum_marcum_lucam", "title": "Theodorus Mopsuestenus, Fragmenta in Matthaeum, Marcum et Lucam", "col": 0, "pages": [361, 372], "kind": "sections"},   # cols 703-726
+        {"slug": "theodorus_fragmenta_in_joannem", "title": "Theodorus Mopsuestenus, Fragmenta in Joannem; Fragmentum in Acta", "col": 0, "pages": [373, 402], "kind": "sections"},   # cols 727-786
+        {"slug": "theodorus_fragmenta_in_romanos", "title": "Theodorus Mopsuestenus, Fragmenta in Epistolam ad Romanos", "col": 0, "pages": [403, 447], "kind": "sections"},   # cols 787-876
+        {"slug": "theodorus_fragmenta_in_corinthios", "title": "Theodorus Mopsuestenus, Fragmenta in Epistolas I-II ad Corinthios", "col": 0, "pages": [448, 457], "kind": "sections"},   # cols 877-896
+        {"slug": "theodorus_fragmenta_in_epistolas_minores", "title": "Theodorus Mopsuestenus, Fragmenta in Epistolas ad Galatas - Philemonem", "col": 0, "pages": [458, 484], "kind": "sections"},   # cols 897-950
+        {"slug": "theodorus_fragmenta_in_hebraeos", "title": "Theodorus Mopsuestenus, Fragmenta in Epistolam ad Hebraeos", "col": 0, "pages": [485, 493], "kind": "sections"},   # cols 951-968
+        {"slug": "theodorus_fragmenta_dogmatica", "title": "Theodorus Mopsuestenus, Fragmenta dogmatica", "col": 0, "pages": [494, 519], "kind": "sections"},   # cols 969-1020
+        {"slug": "synesius_de_regno", "title": "Synesius Cyrenensis, Oratio de regno", "col": 0, "pages": [536, 563], "kind": "sections"},   # cols 1053-1108
+        {"slug": "synesius_dion", "title": "Synesius Cyrenensis, Dion (with Philostratus, De Dione)", "col": 0, "pages": [564, 592], "kind": "sections"},   # cols 1109-1166
+        {"slug": "synesius_calvitii_encomium", "title": "Synesius Cyrenensis, Calvitii encomium", "col": 0, "pages": [593, 613], "kind": "sections"},   # cols 1167-1208
+        {"slug": "synesius_de_providentia", "title": "Synesius Cyrenensis, De providentia", "col": 0, "pages": [614, 649], "kind": "sections"},   # cols 1209-1280
+        {"slug": "synesius_de_insomniis", "title": "Synesius Cyrenensis, De insomniis", "col": 0, "pages": [650, 669], "kind": "sections"},   # cols 1281-1320
+        {"slug": "synesius_epistolae", "title": "Synesius Cyrenensis, Epistolae", "col": 0, "pages": [670, 789], "kind": "sections"},   # cols 1321-1560
+        {"slug": "synesius_homiliae", "title": "Synesius Cyrenensis, Homiliae", "col": 0, "pages": [790, 791], "kind": "sections"},   # cols 1561-1564
+        {"slug": "synesius_catastasis", "title": "Synesius Cyrenensis, Catastasis", "col": 0, "pages": [792, 795], "kind": "sections"},   # cols 1565-1572
+        {"slug": "synesius_constitutio", "title": "Synesius Cyrenensis, Constitutio (Catastasis II)", "col": 0, "pages": [796, 797], "kind": "sections"},   # cols 1573-1576
+        {"slug": "synesius_de_dono_astrolabii", "title": "Synesius Cyrenensis, De dono astrolabii", "col": 0, "pages": [798, 802], "kind": "sections"},   # cols 1577-1586
+        {"slug": "synesius_hymni", "title": "Synesius Cyrenensis, Hymni", "col": 0, "pages": [803, 817], "kind": "sections"},   # cols 1587-1616
+        {"slug": "arsenius_doctrina", "title": "Arsenius eremita, Doctrina et exhortatio", "col": 0, "pages": [818, 819], "kind": "sections"},   # cols 1617-1620
+        {"slug": "arsenius_ad_nomicum_tentatorem", "title": "Arsenius eremita, Ad nomicum tentatorem", "col": 0, "pages": [820, 821], "kind": "sections"},   # cols 1621-1624
     ],
     105: [
-        # Nicetas David Paphlago, Nicetas Byzantius and others.  Main scan IA Patrologia Graeca Vol. 105; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_105_provisional", "title": "PG 105: Nicetas David Paphlago, Nicetas Byzantius and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 715], "kind": "sections"},
+        # PG 105: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "nicetas_oratio_01", "title": "Nicetas David Paphlago, Oratio I: In nativitatem Deiparae", "col": 0, "pages": [8, 13], "kind": "sections"},   # cols 15-26
+        {"slug": "nicetas_oratio_02", "title": "Nicetas David Paphlago, Oratio II", "col": 0, "pages": [14, 18], "kind": "sections"},   # cols 27-36
+        {"slug": "nicetas_oratio_03", "title": "Nicetas David Paphlago, Oratio III: In laudem SS. Petri et Pauli", "col": 0, "pages": [19, 26], "kind": "sections"},   # cols 37-52
+        {"slug": "nicetas_oratio_04", "title": "Nicetas David Paphlago, Oratio IV: In laudem S. Andreae", "col": 0, "pages": [27, 39], "kind": "sections"},   # cols 53-78
+        {"slug": "nicetas_oratio_05", "title": "Nicetas David Paphlago, Oratio V: In laudem S. Jacobi, filii Zebedaei", "col": 0, "pages": [40, 49], "kind": "sections"},   # cols 79-98
+        {"slug": "nicetas_oratio_06", "title": "Nicetas David Paphlago, Oratio VI", "col": 0, "pages": [50, 63], "kind": "sections"},   # cols 99-126
+        {"slug": "nicetas_oratio_07", "title": "Nicetas David Paphlago, Oratio VII", "col": 0, "pages": [64, 72], "kind": "sections"},   # cols 127-144
+        {"slug": "nicetas_oratio_08", "title": "Nicetas David Paphlago, Oratio VIII: In laudem S. Jacobi Alphaei", "col": 0, "pages": [73, 81], "kind": "sections"},   # cols 145-162
+        {"slug": "nicetas_oratio_09", "title": "Nicetas David Paphlago, Oratio IX", "col": 0, "pages": [82, 97], "kind": "sections"},   # cols 163-194
+        {"slug": "nicetas_oratio_10", "title": "Nicetas David Paphlago, Oratio X", "col": 0, "pages": [98, 108], "kind": "sections"},   # cols 195-216
+        {"slug": "nicetas_oratio_11", "title": "Nicetas David Paphlago, Oratio XI: In laudem S. Matthaei apostoli", "col": 0, "pages": [109, 116], "kind": "sections"},   # cols 217-232
+        {"slug": "nicetas_oratio_12", "title": "Nicetas David Paphlago, Oratio XII: In laudem S. Matthiae apostoli", "col": 0, "pages": [117, 126], "kind": "sections"},   # cols 233-252
+        {"slug": "nicetas_oratio_13", "title": "Nicetas David Paphlago, Oratio XIII: In laudem S. Judae apostoli", "col": 0, "pages": [127, 134], "kind": "sections"},   # cols 253-268
+        {"slug": "nicetas_oratio_14", "title": "Nicetas David Paphlago, Oratio XIV: In laudem S. Marci", "col": 0, "pages": [135, 141], "kind": "sections"},   # cols 269-282
+        {"slug": "nicetas_oratio_15", "title": "Nicetas David Paphlago, Oratio XV", "col": 0, "pages": [142, 150], "kind": "sections"},   # cols 283-300
+        {"slug": "nicetas_oratio_16", "title": "Nicetas David Paphlago, Oratio XVI: In S. Theclam", "col": 0, "pages": [151, 167], "kind": "sections"},   # cols 301-334
+        {"slug": "nicetas_oratio_17", "title": "Nicetas David Paphlago, Oratio XVII", "col": 0, "pages": [168, 187], "kind": "sections"},   # cols 335-374
+        {"slug": "nicetas_oratio_18", "title": "Nicetas David Paphlago, Oratio XVIII: In S. Eustathium", "col": 0, "pages": [188, 208], "kind": "sections"},   # cols 375-416
+        {"slug": "nicetas_oratio_19", "title": "Nicetas David Paphlago, Oratio XIX: In laudem S. Hyacinthi Amastreni", "col": 0, "pages": [209, 219], "kind": "sections"},   # cols 417-438
+        {"slug": "nicetas_oratio_20", "title": "Nicetas David Paphlago, Oratio XX", "col": 0, "pages": [220, 243], "kind": "sections"},   # cols 439-486
+        {"slug": "nicetas_vita_ignatii", "title": "Nicetas David Paphlago, Vita S. Ignatii archiepiscopi Constantinopolitani", "col": 0, "pages": [244, 287], "kind": "sections"},   # cols 487-574
+        {"slug": "nicetas_in_lucam", "title": "Nicetas David Paphlago, Fragmenta expositionis in Lucae Evangelium", "col": 0, "pages": [288, 288], "kind": "sections"},   # cols 575-576
+        {"slug": "nicetas_exegesis_carminum", "title": "Nicetas David Paphlago, Exegesis carminum arcanorum Gregorii Theologi", "col": 0, "pages": [289, 291], "kind": "sections"},   # cols 577-582
+        {"slug": "nicetas_byzantinus_refutatio_epistolae_armeniae", "title": "Nicetas Byzantinus, Refutatio epistolae regis Armeniae", "col": 0, "pages": [294, 333], "kind": "sections"},   # cols 587-666
+        {"slug": "nicetas_byzantinus_confutatio_mohamedis", "title": "Nicetas Byzantinus, Confutatio Mohamedis", "col": 0, "pages": [335, 421], "kind": "sections"},   # cols 669-842
+        {"slug": "theognostus_encomium", "title": "Theognostus monachus, Encomium in omnes sanctos", "col": 0, "pages": [425, 427], "kind": "sections"},   # cols 849-854
+        {"slug": "theognostus_libellus", "title": "Theognostus monachus, Libellus ad Nicolaum I papam in causa Ignatii", "col": 0, "pages": [428, 431], "kind": "sections"},   # cols 855-862
+        {"slug": "vita_nicolai_studitae", "title": "Anonymus, Vita S. Nicolai Studitae", "col": 0, "pages": [432, 463], "kind": "sections"},   # cols 863-926
+        {"slug": "vita_josephi_hymnographi", "title": "Joannes diaconus, Vita S. Josephi Hymnographi", "col": 0, "pages": [466, 488], "kind": "sections"},   # cols 931-976
+        {"slug": "josephus_mariale_canones", "title": "Josephus Hymnographus, Mariale: canones", "col": 0, "pages": [492, 520], "kind": "sections"},   # cols 983-1040
+        {"slug": "josephus_theotocia_ex_menaeis", "title": "Josephus Hymnographus, Mariale: Theotocia ex Menaeis", "col": 0, "pages": [521, 637], "kind": "sections"},   # cols 1041-1274
+        {"slug": "josephus_theotocia_ex_paracletica", "title": "Josephus Hymnographus, Mariale: Theotocia ex Paracletica", "col": 0, "pages": [638, 706], "kind": "sections"},   # cols 1275-1412
+        {"slug": "josephus_canon_in_terraemotu", "title": "Josephus Hymnographus, Canon in terraemotus periculo", "col": 0, "pages": [707, 711], "kind": "sections"},   # cols 1413-1422
     ],
     106: [
-        # Josephus Christianus, Andreas of Caesarea, Arethas, John Geometres, Cosmas Vestitor and others.  Main scan IA patrologicursus24migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_106_provisional", "title": "PG 106: Josephus Christianus, Andreas of Caesarea, Arethas, John Geometres, Cosmas Vestitor and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 741], "kind": "sections"},
+        # PG 106: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "josephus_libellus_memorialis", "title": "Josephus (Joseppus) Christianus, Libellus memorialis", "col": 0, "pages": [12, 90], "kind": "sections"},   # cols 15-176
+        {"slug": "andreas_in_apocalypsin", "title": "Andreas Caesariensis, Commentarius in Apocalypsin", "col": 0, "pages": [10111, 10248], "kind": "sections"},   # cols 215-458
+        {"slug": "arethas_in_apocalypsin", "title": "Arethas Caesariensis, Commentarius in Apocalypsin", "col": 0, "pages": [245, 399], "kind": "sections"},   # cols 493-786
+        {"slug": "geometra_in_annuntiationem", "title": "Joannes Geometra, Sermo in SS. Deiparae Annuntiationem", "col": 0, "pages": [412, 441], "kind": "sections"},   # cols 811-846
+        {"slug": "geometra_de_malo", "title": "Joannes Geometra, Oratio de malo (On the apple)", "col": 0, "pages": [442, 432], "kind": "sections"},   # cols 847-852
+        {"slug": "geometra_hymni", "title": "Joannes Geometra, Hymni V in S. Deiparam", "col": 0, "pages": [445, 451], "kind": "sections"},   # cols 853-866
+        {"slug": "geometra_paradisus", "title": "Joannes Geometra, Paradisus (Epigrammata tetrasticha)", "col": 0, "pages": [440, 470], "kind": "sections"},   # cols 867-888
+        {"slug": "geometra_in_panteleemonem", "title": "Joannes Geometra, Elogium S. Panteleemonis", "col": 0, "pages": [471, 476], "kind": "sections"},   # cols 889-900
+        {"slug": "geometra_carmina_varia", "title": "Joannes Geometra, Carmina varia", "col": 0, "pages": [477, 525], "kind": "sections"},   # cols 901-1002
+        {"slug": "cosmas_vestitor_in_joachim_et_annam", "title": "Cosmas Vestitor, Sermo in SS. Joachim et Annam", "col": 0, "pages": [527, 530], "kind": "sections"},   # cols 1005-1012
+        {"slug": "canon_in_conceptionem_deiparae", "title": "Anonymus, Canon in festivitatem conceptionis S. Deiparae", "col": 0, "pages": [531, 533], "kind": "sections"},   # cols 1013-1018
+        {"slug": "leo_patricius_in_genesim", "title": "Leo Patricius, Epitome interpretationis in Genesim", "col": 0, "pages": [534, 535], "kind": "sections"},   # cols 1019-1022
+        {"slug": "athanasius_corinthius_fragmentum", "title": "Athanasius Corinthius, Fragmentum contra Zotum Jacobitam", "col": 0, "pages": [536, 536], "kind": "sections"},   # cols 1023-1024
+        {"slug": "octateuchi_divisio", "title": "Anonymus, Octateuchi divisio in capita", "col": 0, "pages": [537, 550], "kind": "sections"},   # cols 1025-1054
+        {"slug": "de_quatuor_fluminibus", "title": "Anonymus, De quatuor fluminibus paradisi", "col": 0, "pages": [10561, 552], "kind": "sections"},   # cols 1055-1058
+        {"slug": "collectio_in_isaiam", "title": "Anonymus, Collectio interpretationum in Isaiam (praefatio); in Psalmos", "col": 0, "pages": [553, 563], "kind": "sections"},   # cols 1059-1076
+        {"slug": "scholia_in_matthaeum", "title": "Anonymus, Scholia vetera in Matthaeum", "col": 0, "pages": [562, 611], "kind": "sections"},   # cols 1077-1172
+        {"slug": "scholia_in_marcum", "title": "Anonymus, Scholia vetera in Marcum", "col": 0, "pages": [610, 10621], "kind": "sections"},   # cols 1173-1176
+        {"slug": "scholia_in_lucam", "title": "Anonymus, Scholia vetera in Lucam", "col": 0, "pages": [612, 10641], "kind": "sections"},   # cols 1177-1216
+        {"slug": "scholia_in_joannem", "title": "Anonymus, Scholia vetera in Joannem", "col": 0, "pages": [632, 670], "kind": "sections"},   # cols 1217-1290
+        {"slug": "liturgia_basilii", "title": "Anonymus, Liturgia S. Basilii", "col": 0, "pages": [671, 673], "kind": "sections"},   # cols 1291-1308
+        {"slug": "synaxarium_i", "title": "Anonymus, Synaxarium", "col": 0, "pages": [674, 687], "kind": "sections"},   # cols 1309-1324
+        {"slug": "synaxarium_ii", "title": "Anonymus, Synaxarium alterum", "col": 0, "pages": [680, 691], "kind": "sections"},   # cols 1325-1332
+        {"slug": "formula_abjurationis_athinganorum", "title": "Anonymus, Formula abjurationis Athinganorum", "col": 0, "pages": [10700, 10700], "kind": "sections"},   # cols 1333-1334
+        {"slug": "de_festo_acathisti", "title": "Anonymus, De festo Acathisti", "col": 0, "pages": [693, 701], "kind": "sections"},   # cols 1335-1352
+        {"slug": "iambi_ascetici", "title": "Anonymus, Iambi ascetici", "col": 0, "pages": [694, 10712], "kind": "sections"},   # cols 1353-1358
+        {"slug": "interpretationes_mandatorum", "title": "Anonymus, Interpretationes divinorum mandatorum", "col": 0, "pages": [705, 716], "kind": "sections"},   # cols 1359-1382
+        {"slug": "apophthegmata", "title": "Anonymus, Apophthegmata SS. Patrum", "col": 0, "pages": [717, 718], "kind": "sections"},   # cols 1383-1386
     ],
     107: [
-        # Leo VI the Wise.  Main scan IA patrologicursus16migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_107_provisional", "title": "PG 107: Leo VI the Wise (provisional, to be split after the OCR)", "col": 0, "pages": [1, 621], "kind": "sections"},
+        # PG 107: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "basilius_exhortationes", "title": "Basilius I Macedo, Exhortationes I-II ad Leonem filium", "col": 0, "pages": [18, 37], "kind": "sections"},   # cols -43--4
+        {"slug": "leo_homiliae", "title": "Leo VI Sapiens, Homiliae et panegyrici", "col": 0, "pages": [40, 186], "kind": "sections"},   # cols 1-298
+        {"slug": "leo_exapostilaria", "title": "Leo VI Sapiens, Preces liturgicae (Exapostilaria et eothina)", "col": 0, "pages": [187, 191], "kind": "sections"},   # cols 299-308
+        {"slug": "leo_canticum_compunctionis", "title": "Leo VI Sapiens, Canticum compunctionis", "col": 0, "pages": [192, 194], "kind": "sections"},   # cols 309-314
+        {"slug": "notitiae_episcopatuum", "title": "Notitiae Graecorum episcopatuum", "col": 0, "pages": [204, 246], "kind": "sections"},   # cols 329-418
+        {"slug": "leo_novellae", "title": "Leo VI Sapiens, Novellae constitutiones", "col": 0, "pages": [247, 361], "kind": "sections"},   # cols 419-656
+        {"slug": "leo_epigrammata", "title": "Leo VI Sapiens, Epigrammata", "col": 0, "pages": [362, 366], "kind": "sections"},   # cols 657-668
+        {"slug": "leo_tactica", "title": "Leo VI Sapiens, Tactica sive de re militari", "col": 0, "pages": [369, 575], "kind": "sections"},   # cols 671-1088
+        {"slug": "leo_tactica_appendix", "title": "Leo VI Sapiens, Ad Tactica appendix", "col": 0, "pages": [576, 589], "kind": "sections"},   # cols 1089-1116
+        {"slug": "leo_oracula", "title": "Leo VI Sapiens, Oracula (with testimonia)", "col": 0, "pages": [588, 599], "kind": "sections"},   # cols 1117-1136
+        {"slug": "paraphrasis_oraculorum", "title": "Anonymus, Paraphrasis oraculorum Leonis imperatoris", "col": 0, "pages": [600, 606], "kind": "sections"},   # cols 1137-1150
     ],
     108: [
-        # Theophanes, Leo Grammaticus, an anonymous chronicler, Anastasius Bibliothecarius.  Main scan IA patrologiaecurs79migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_108_provisional", "title": "PG 108: Theophanes, Leo Grammaticus, an anonymous chronicler, Anastasius Bibliothecarius (provisional, to be split after the OCR)", "col": 0, "pages": [1, 763], "kind": "sections"},
+        # PG 108: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "vita_theophanis", "title": "Vita et laudatio S. Theophanis", "col": 0, "pages": [13, 26], "kind": "sections"},   # cols 17-44
+        {"slug": "officium_theophanis", "title": "Officium S. Theophanis", "col": 0, "pages": [27, 31], "kind": "sections"},   # cols 45-54
+        {"slug": "theophanes_chronographia", "title": "Theophanes Confessor, Chronographia", "col": 0, "pages": [32, 533], "kind": "sections"},   # cols 55-1008
+        {"slug": "vita_leonis_armeni", "title": "Anonymus, Vita Leonis Armeni (Scriptor incertus)", "col": 0, "pages": [534, 10535], "kind": "sections"},   # cols 1009-1036
+        {"slug": "leo_grammaticus_chronographia", "title": "Leo Grammaticus, Chronographia", "col": 0, "pages": [545, 602], "kind": "sections"},   # cols 1037-1164
     ],
     109: [
-        # Scriptores post Theophanem (Theophanes continuatus and others).  Main scan IA patrologiaecurs118migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_109_provisional", "title": "PG 109: Scriptores post Theophanem (Theophanes continuatus and others) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 606], "kind": "sections"},
+        # PG 109: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "theophanes_continuatus", "title": "Theophanes continuatus, Chronographia, libri I-VI", "col": 0, "pages": [13, 254], "kind": "sections"},   # cols 15-498
+        {"slug": "invectiva_contra_haereticos", "title": "Anonymus, Invectiva orthodoxorum contra haereticos (with protasis)", "col": 0, "pages": [255, 263], "kind": "sections"},   # cols 499-516
+        {"slug": "joannes_hierosolymitanus_narratio", "title": "Joannes Hierosolymitanus, Narratio de origine motuum Iconoclastarum", "col": 0, "pages": [264, 265], "kind": "sections"},   # cols 517-520
+        {"slug": "ex_miraculis_demetrii", "title": "Ex miraculis S. Demetrii martyris", "col": 0, "pages": [266, 267], "kind": "sections"},   # cols 521-524
+        {"slug": "cameniata_de_excidio_thessalonicae", "title": "Joannes Cameniata, De excidio Thessalonicae", "col": 0, "pages": [268, 326], "kind": "sections"},   # cols 525-638
+        {"slug": "cydones_monodia", "title": "Demetrius Cydones, Monodia occisorum Thessalonicae", "col": 0, "pages": [327, 333], "kind": "sections"},   # cols 639-652
+        {"slug": "vita_basilii_junioris", "title": "Gregorius monachus, Ex Vita Basilii Junioris", "col": 0, "pages": [334, 338], "kind": "sections"},   # cols 653-662
+        {"slug": "symeon_magister_annales", "title": "Symeon Magister, Annales", "col": 0, "pages": [339, 422], "kind": "sections"},   # cols 663-822
+        {"slug": "vitae_recentiorum_imperatorum", "title": "Georgius Monachus continuatus, Vitae recentiorum imperatorum", "col": 0, "pages": [423, 503], "kind": "sections"},   # cols 823-984
+        {"slug": "genesius_historia", "title": "Josephus Genesius, Historia de rebus Constantinopolitanis", "col": 0, "pages": [507, 587], "kind": "sections"},   # cols 991-1154
     ],
     110: [
-        # Georgius Monachus (Hamartolus), Chronicon.  Main scan IA patrologiaecurs144migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_110_provisional", "title": "PG 110: Georgius Monachus (Hamartolus), Chronicon (provisional, to be split after the OCR)", "col": 0, "pages": [1, 743], "kind": "sections"},
+        # PG 110: from the DCO column table (docs/dco) and the running heads of both scans (columns, repeated and missing leaves: see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
+        {"slug": "georgius_monachus_chronicon", "title": "Georgius Monachus (Hamartolus), Chronicon", "col": 0, "pages": [26, 718], "kind": "sections"},   # cols 41-1286
     ],
     111: [
         # PG 111: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
@@ -363,8 +555,8 @@ WORKS = {
         {"slug": "vita_nov_25_c", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis November, die 25 (3), col. 955", "col": 0, "pages": [482, 488], "kind": "sections"},   # cols 955-968
         {"slug": "vita_dec_11", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis December, die 11, col. 969", "col": 0, "pages": [489, 522], "kind": "sections"},   # cols 969-1036
         {"slug": "vita_dec_26_b", "title": "Symeon Metaphrastes, Vitae sanctorum (addenda): mensis December, die 26 (2), col. 1037", "col": 0, "pages": [523, 544], "kind": "sections"},   # cols 1037-1080
-        {"slug": "passiones_demetrii", "title": "Passiones S. Demetrii I-III", "col": 0, "pages": [587, 602], "kind": "sections"},   # cols 1167-1202
-        {"slug": "miracula_demetrii", "title": "Miracula S. Demetrii, libri I-III", "col": 0, "pages": [603, 697], "kind": "sections"},   # cols 1203-1398
+        {"slug": "passiones_demetrii", "title": "Passiones S. Demetrii I-III", "col": 0, "pages": [587, 601], "kind": "sections"},   # cols 1167-1202
+        {"slug": "miracula_demetrii", "title": "Miracula S. Demetrii, libri I-III", "col": 0, "pages": [10628, 697], "kind": "sections"},   # cols 1203-1398
         {"slug": "analecta_demetrii", "title": "Analecta de S. Demetrio", "col": 0, "pages": [698, 710], "kind": "sections"},   # cols 1399-1424
     ],
     117: [
@@ -3024,25 +3216,41 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 34, 39-43, 65, 66, 105-110 (pg_works 1.80): columns read from the running heads of the main scan and checked against the
+    # second scan; ids 10000+n in "order" are leaves n of the second scan that fill gaps of the main scan (works_34_110.sh)
+    34: {"in_order": True, "drop": [], "cols": {10: 1, 214: 409, 232: 445, 234: 449, 420: 821, 430: 841, 436: 853, 442: 865, 454: 889, 463: 907, 477: 935, 507: 995}},
+    39: {"in_order": True, "drop": [], "cols": {6: 1, 23: 35, 27: 43, 35: 59, 38: 65, 50: 89, 54: 97, 65: 119, 140: 269, 548: 1085, 561: 1111, 583: 1155, 816: 1621, 828: 1645, 832: 1653, 845: 1679, 880: 1749, 916: 1821}},
+    40: {"in_order": True, "drop": [], "cols": {8: 1, 21: 27, 89: 163, 259: 503, 431: 847, 437: 859, 457: 899, 469: 923, 481: 947, 610: 1205, 617: 1219, 633: 1251, 639: 1263, 641: 1267, 643: 1271}},
+    41: {"in_order": True, "drop": [], "cols": {20: 1, 31: 23, 97: 155, 106: 173}},
+    42: {"in_order": True, "drop": [283, 284, 447, 448], "cols": {6: 1, 10: 9, 394: 773, 424: 833}},
+    43: {"in_order": True, "drop": [33, 34, 35, 36, 41, 42, 43, 44, 75, 76, 77, 78, 79, 80, 81, 82, 89, 90, 113, 114, 115, 116, 117, 118, 119, 120, 131, 132, 195, 196, 397, 398, 449, 450, 607, 608, 695, 696], "cols": {6: 1, 11: 11, 152: 237, 180: 293, 222: 373, 232: 393, 243: 415, 249: 427, 289: 507, 294: 517, 412: 749, 685: 1287}},
+    65: {"in_order": True, "drop": [19, 20, 33, 34, 302, 303, 304, 305, 311, 313, 314, 315, 316, 317, 318, 319, 320, 386, 387, 420, 421, 486, 487, 488, 489, 566, 567, 568, 569, 570, 571, 618], "cols": {4: 1, 11: 15, 27: 47, 36: 61, 41: 71, 226: 441, 235: 459, 330: 623, 349: 665, 356: 679, 437: 833, 445: 849, 446: 851, 465: 889, 473: 905, 485: 929, 507: 965, 517: 985, 538: 1027, 551: 1053, 560: 1071, 582: 1103, 585: 1109, 589: 1117, 601: 1141, 605: 1149, 10020: 33}, "order": [[18, 10020], [312, 299, 300, 301, 306, 307, 308, 309, 310]]},
+    66: {"in_order": True, "drop": [], "cols": {10: 1, 71: 123, 115: 211, 130: 241, 161: 303, 168: 317, 182: 345, 208: 397, 221: 423, 234: 449, 246: 473, 256: 493, 308: 597, 326: 633, 333: 647, 361: 703, 373: 727, 403: 787, 448: 877, 458: 897, 485: 951, 494: 969, 536: 1053, 564: 1109, 593: 1167, 614: 1209, 650: 1281, 670: 1321, 790: 1561, 792: 1565, 796: 1573, 798: 1577, 803: 1587, 818: 1617, 820: 1621}},
+    105: {"in_order": True, "drop": [], "cols": {1: 1, 8: 15, 14: 27, 19: 37, 27: 53, 40: 79, 50: 99, 64: 127, 73: 145, 82: 163, 98: 195, 109: 217, 117: 233, 127: 253, 135: 269, 142: 283, 151: 301, 168: 335, 188: 375, 209: 417, 220: 439, 244: 487, 288: 575, 289: 577, 294: 587, 335: 669, 425: 849, 428: 855, 432: 863, 466: 931, 492: 983, 521: 1041, 535: 1069, 547: 1093, 559: 1117, 571: 1141, 583: 1165, 595: 1189, 607: 1213, 619: 1237, 631: 1261, 638: 1275, 707: 1413}},
+    106: {"in_order": True, "drop": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 16, 48, 59, 67, 72, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 111, 114, 115, 122, 128, 137, 139, 142, 143, 160, 165, 166, 167, 172, 174, 183, 190, 194, 200, 206, 207, 211, 227, 228, 229, 230, 231, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 260, 274, 275, 283, 289, 292, 297, 303, 304, 309, 318, 322, 324, 327, 328, 329, 331, 333, 334, 335, 343, 344, 353, 354, 359, 364, 367, 376, 380, 381, 386, 389, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 417, 421, 424, 426, 428, 430, 435, 439, 443, 444, 446, 448, 449, 450, 452, 454, 455, 457, 458, 459, 460, 461, 464, 481, 484, 493, 494, 500, 511, 557, 568, 607, 613, 621, 622, 633, 642, 648, 657, 668, 679, 684, 696, 697, 698, 702, 706, 708, 712, 713, 715, 741], "cols": {12: 15, 232: 467, 245: 493, 411: 809, 412: 811, 440: 867, 442: 847, 445: 853, 471: 889, 477: 901, 527: 1005, 531: 1013, 534: 1019, 536: 1023, 537: 1025, 553: 1059, 562: 1077, 610: 1173, 612: 1177, 632: 1217, 671: 1291, 674: 1309, 680: 1325, 693: 1335, 694: 1353, 705: 1359, 717: 1383, 10013: 19, 10043: 79, 10056: 105, 10064: 121, 10069: 131, 10081: 155, 10082: 157, 10111: 215, 10112: 217, 10113: 219, 10116: 221, 10117: 223, 10118: 225, 10125: 239, 10126: 241, 10130: 249, 10159: 287, 10166: 301, 10167: 303, 10168: 305, 10169: 307, 10171: 311, 10172: 313, 10187: 343, 10188: 345, 10199: 363, 10209: 383, 10215: 395, 10219: 403, 10225: 415, 10226: 417, 10236: 433, 10248: 457, 10281: 519, 10282: 521, 10285: 527, 10304: 561, 10322: 577, 10325: 583, 10326: 585, 10336: 605, 10337: 607, 10342: 617, 10345: 623, 10352: 637, 10363: 659, 10364: 661, 10375: 683, 10376: 685, 10383: 699, 10384: 701, 10388: 709, 10397: 727, 10402: 737, 10405: 743, 10409: 751, 10410: 753, 10451: 835, 10453: 839, 10455: 843, 10490: 913, 10492: 917, 10493: 919, 10495: 923, 10511: 955, 10514: 961, 10521: 975, 10522: 977, 10561: 1055, 10613: 1159, 10614: 1161, 10621: 1175, 10625: 1183, 10632: 1197, 10641: 1215, 10652: 1237, 10660: 1253, 10663: 1259, 10681: 1295, 10682: 1297, 10686: 1305, 10689: 1311, 10690: 1313, 10694: 1321, 10700: 1333, 10712: 1357, 10714: 1361, 10717: 1367, 10719: 1371}, "order": [[13, 10013], [15, 14], [43, 10043], [45, 44], [47, 46], [56, 10056], [58, 57], [64, 10064], [66, 65], [69, 10069], [71, 70], [81, 10081, 10082], [98, 10111, 10112, 10113, 10116, 10117, 10118], [116, 109, 110, 119, 112, 113, 10125, 10126, 124, 117, 118, 10130, 120, 121, 130, 123, 132, 125, 126, 127, 136, 129, 138, 131, 140, 133, 134, 135], [144, 145, 10159, 147, 148, 141, 150, 151, 146, 10166, 10167, 10168, 10169, 149, 10171, 10172], [168, 161, 162, 163, 164], [173, 10187, 10188, 176, 169, 170, 171, 180, 181, 182, 175, 10199, 177, 178, 179], [189, 10209], [196, 195, 10215], [199, 10219], [205, 10225, 10226], [213, 212], [215, 214, 10236], [226, 10248], [257, 10281, 10282], [259, 10285], [278, 10304], [280, 279], [282, 281], [286, 10322], [288, 287, 10325, 10326], [294, 293], [296, 295], [300, 10336, 10337], [306, 10342], [308, 307, 10345], [311, 310], [313, 312], [315, 314, 10352], [326, 319, 320, 321, 330, 323, 332, 325, 10363, 10364], [347, 10375, 10376], [355, 10383, 10384], [358, 10388], [366, 365], [369, 10397], [371, 370], [373, 372, 10402], [375, 10405], [379, 10409, 10410], [388, 387], [429, 418, 419, 420, 433, 422, 423, 10451, 425, 10453, 427, 10455, 441, 442, 431, 432, 445, 434, 447, 436, 437, 438, 451, 440], [462, 463, 456], [482, 483, 480, 10490], [486, 10492, 10493, 485, 10495], [497, 498, 495, 496], [501, 502, 499], [504, 505, 10511, 503], [508, 10514, 506, 507], [510, 509], [513, 10521, 10522], [551, 550, 10561], [559, 558], [561, 560], [563, 562], [565, 564], [567, 566], [604, 10613, 10614], [609, 608], [611, 610, 10621], [615, 614, 10625], [623, 10632], [625, 624], [627, 626], [629, 628], [631, 630, 10641], [635, 634], [637, 636], [639, 638], [641, 640], [643, 10652], [645, 644], [647, 646], [651, 10660], [653, 652, 10663], [659, 658], [661, 660], [663, 662], [665, 664], [667, 666], [672, 10681, 10682], [675, 676, 677, 10686, 673, 674, 10689, 10690], [683, 678, 685, 10694, 687, 680, 681, 682, 691, 10700, 693, 686, 695, 688, 689, 690, 699, 692, 701, 694, 703, 10712, 705, 10714, 707, 700, 10717, 710, 10719, 704, 709], [714, 711]]},
+    107: {"in_order": True, "drop": [41, 202, 203, 367, 400, 401, 406, 417, 498, 587, 590], "cols": {40: 1, 44: 9, 70: 65, 187: 299, 192: 309, 204: 329, 205: 335, 247: 419, 332: 593, 362: 657, 368: 669, 369: 671, 405: 739, 416: 761, 431: 795, 487: 911, 499: 935, 576: 1089, 585: 1111, 588: 1117, 600: 1137}, "order": [[43, 42], [405, 404], [416, 415], [589, 588]]},
+    108: {"in_order": True, "drop": [71, 79, 80, 82, 83, 84, 85, 86, 87, 88, 253, 256, 257, 258, 259, 260, 262, 264, 303, 306, 307, 308, 309, 311, 312, 315, 316, 320, 323, 504], "cols": {5: 1, 13: 17, 27: 45, 32: 55, 534: 1009, 545: 1037, 605: 1175, 616: 1201, 627: 1225, 644: 1263, 664: 1305, 10242: 469, 10407: 783, 10481: 927, 10497: 959, 10501: 967, 10529: 1023, 10531: 1027, 10535: 1035, 10547: 1059, 10557: 1079, 10569: 1103, 10571: 1107, 10577: 1119, 10581: 1127}, "order": [[81, 72, 73, 74, 75, 76, 77, 78], [248, 10242], [261, 254, 263, 255], [314, 304, 305, 317, 318, 319, 310, 321, 322, 313], [423, 10407], [494, 10481], [503, 502], [510, 10497], [513, 10501], [540, 10529], [541, 10531], [544, 10535], [555, 10547], [564, 10557], [575, 10569], [576, 10571], [581, 10577], [584, 10581]]},
+    109: {"in_order": True, "drop": [301, 302, 345, 346, 387, 388], "cols": {6: 1, 13: 15, 255: 499, 264: 517, 266: 521, 268: 525, 327: 639, 334: 653, 339: 663, 423: 823, 507: 991, 10531: 1055}, "order": [[538, 10531]]},
+    110: {"in_order": True, "drop": [211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 229, 230, 267, 268, 325, 326, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 519, 520, 539, 540, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 10583], "cols": {6: 1, 26: 41}},
     # PG 112-120 (pg_works 1.70): repeated leaves found by comparing the OCR text of the pages (the later copy dropped);
     # anchors = first page of each stretch where the IA running heads agree (IA page_numbers / searchtext), see NOTES
     112: {"in_order": True, "drop": [136, 137, 138, 139, 140, 141, 142, 144, 145, 374, 375], "cols": {36: 79, 146: 279, 210: 403, 256: 491, 265: 511, 328: 639, 416: 811, 543: 1067, 578: 1129, 645: 1267}},
     113: {"in_order": True, "drop": [248, 249, 250, 251, 252, 253, 254, 255, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505], "cols": {52: 99, 435: 813, 486: 915, 554: 1011}},
     114: {"in_order": True, "drop": [73, 704, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721], "cols": {43: 59, 75: 119, 91: 143, 319: 601, 413: 785, 438: 831, 610: 1171, 705: 1357}},
     115: {"in_order": True, "drop": [249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 261, 329, 330, 331, 332, 369, 370], "cols": {27: 47, 260: 489, 334: 605, 374: 681, 440: 809, 528: 981}},
-    116: {"in_order": True, "drop": [], "cols": {13: 13, 181: 353, 243: 481, 282: 555, 554: 1101, 589: 1175, 605: 1213}},
+    116: {"in_order": True, "drop": [], "cols": {13: 13, 181: 353, 243: 481, 282: 555, 554: 1101, 589: 1175, 599: 1197, 602: 1205, 605: 1213}, "order": [[180, 10182, 10183], [598, 10624], [601, 10628], [604, 10632]]},
     118: {"in_order": True, "drop": [316], "cols": {30: 49, 199: 383, 256: 493, 413: 801, 483: 933, 578: 1119, 631: 1229}},
     119: {"in_order": True, "drop": [515, 516, 517, 518, 519, 520, 521, 522, 543, 544, 545, 546, 547, 548, 549, 550, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604], "cols": {15: 15, 95: 171, 140: 265, 253: 495, 265: 515, 436: 857, 586: 1129}},
     120: {"in_order": True, "drop": [172, 174, 175, 177, 341, 342, 343, 344, 345, 346, 579], "cols": {23: 33, 181: 349, 222: 433, 279: 547, 309: 611, 497: 971, 532: 1045, 543: 1069, 581: 1145}},
     121: {"in_order": True, "drop": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 221, 222, 305, 306, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615], "cols": {17: 23, 20: 29, 395: 751, 420: 801}},
-    122: {"in_order": True, "drop": [49, 50, 283, 284, 376, 377, 455, 456], "cols": {10: 9, 12: 13, 61: 103, 83: 149, 192: 367, 266: 519, 268: 523, 274: 537, 275: 539, 302: 589, 306: 599, 308: 603, 311: 611, 324: 639, 348: 687, 397: 783, 407: 803, 411: 811, 414: 817, 441: 871, 443: 875, 446: 881, 449: 887, 457: 899, 462: 909, 467: 919, 469: 923, 473: 935, 509: 1007, 520: 1029, 543: 1075, 544: 1077, 563: 1115, 582: 1153, 583: 1155, 586: 1161, 599: 1187, 655: 1303, 660: 1313}},
+    122: {"in_order": True, "drop": [49, 50, 283, 284, 376, 377, 455, 456], "cols": {10: 9, 12: 13, 61: 103, 83: 149, 192: 367, 266: 519, 268: 523, 274: 537, 275: 539, 302: 589, 306: 599, 308: 603, 311: 611, 324: 639, 348: 687, 397: 783, 407: 803, 411: 811, 414: 817, 441: 871, 443: 875, 446: 881, 449: 887, 457: 899, 462: 909, 467: 919, 469: 923, 473: 935, 509: 1007, 520: 1029, 543: 1075, 544: 1077, 563: 1115, 582: 1153, 583: 1155, 586: 1161, 599: 1187, 655: 1303, 660: 1313}, "order": [[305, 10304], [310, 10310], [323, 10324], [472, 10476, 10477], [654, 10702, 10703]]},
     123: {"in_order": True, "drop": [135, 136, 139, 140, 181, 182, 215, 216, 345, 346, 423, 424, 425, 426, 431, 432, 473, 474, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 678], "cols": {53: 87, 79: 139, 82: 145, 128: 233, 263: 487, 363: 683, 593: 1099, 607: 1127, 679: 1267}},
     124: {"in_order": True, "drop": [16, 19, 20, 21, 25, 26, 27, 28, 29, 30, 31, 32, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 133, 134, 235, 236, 237, 238, 239, 240, 241, 242, 257, 258, 259, 260, 399, 400], "cols": {12: 9, 37: 35, 199: 335, 325: 563, 443: 795, 522: 953, 561: 1031, 615: 1139, 648: 1205, 685: 1279, 709: 1327}},
     125: {"in_order": True, "drop": [30, 31, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 150, 151, 306, 307, 380, 381, 464, 465, 466, 467, 602, 603, 620, 621, 634, 635, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649], "cols": {9: 9, 61: 89, 69: 105, 87: 141, 102: 171, 109: 185, 260: 483, 447: 849, 557: 1061, 592: 1131, 625: 1189, 669: 1253}},
     126: {"in_order": True, "drop": [602, 604, 608, 612, 615, 616, 619, 620], "cols": {12: 9, 41: 67, 47: 79, 50: 85, 56: 97, 60: 105, 72: 129, 83: 151, 118: 221, 134: 253, 151: 287, 161: 307, 186: 357, 223: 435, 256: 501, 288: 565, 293: 575, 415: 819, 458: 905, 490: 969, 530: 1049, 580: 1153, 600: 1193, 617: 1203, 630: 1229}},
     127: {"in_order": True, "drop": [512, 513, 552, 553, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567], "cols": {14: 19, 52: 95, 114: 219, 243: 473, 244: 475, 247: 481, 259: 505, 263: 513, 265: 517, 278: 543, 358: 703, 458: 903, 462: 911, 467: 921, 499: 985, 585: 1129, 609: 1177, 700: 1355, 763: 1481, 765: 1485}},
     128: {"in_order": True, "drop": [56, 57, 164, 165, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 462, 463, 608, 609, 628, 629, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 674, 675], "cols": {25: 41, 55: 101, 383: 749, 427: 817}},
-    129: {"in_order": True, "drop": [385, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 433, 434, 476, 520, 521], "cols": {63: 91, 71: 107, 413: 765, 458: 853, 530: 1013, 566: 1087, 573: 1101, 575: 1105, 592: 1141, 675: 1333, 724: 1433, 729: 1445}},
+    129: {"in_order": True, "drop": [385, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 433, 434, 476, 520, 521], "cols": {63: 91, 71: 107, 413: 765, 458: 853, 530: 1013, 566: 1087, 573: 1101, 575: 1105, 592: 1141, 675: 1333, 724: 1433, 729: 1445}, "order": [[529, 10519, 10521], [591, 10585], [723, 10735]]},
     130: {"in_order": True, "drop": [37, 38, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 315, 316, 351, 352, 401, 402, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 595, 596, 669, 670], "cols": {17: 19, 35: 55, 719: 1359}},
     131: {"in_order": True, "drop": [56, 57, 58, 59, 296, 297, 346, 347, 406, 407, 610, 611], "cols": {11: 9, 16: 19, 26: 39, 31: 49, 46: 79, 70: 119}},
     132: {"in_order": True, "drop": [54, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 375, 376, 519, 520], "cols": {95: 135, 96: 137, 493: 891, 591: 1083, 608: 1117, 624: 1149, 627: 1155, 678: 1257}},
@@ -3050,23 +3258,23 @@ SCAN_FIXES = {
     134: {"in_order": True, "drop": [55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 145, 146, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 279, 280, 389, 390, 513, 514, 711, 712], "cols": {25: 39, 53: 95}},
     135: {"in_order": True, "drop": [147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 227, 228, 305, 306, 326, 327, 521, 522], "cols": {10: 9, 27: 43, 179: 327, 182: 333, 222: 413, 232: 429, 237: 439, 265: 495, 268: 501, 271: 507, 277: 519, 287: 539, 298: 561, 300: 569, 328: 619, 353: 671, 382: 729, 472: 909, 480: 925, 505: 975, 535: 1031}},
     136: {"in_order": True, "drop": [51, 52, 85, 86, 87, 119, 120, 145, 146, 183, 184, 298, 299, 325, 375, 397, 421, 460, 461, 567, 568, 569, 570, 571, 572, 574, 575, 576], "cols": {10: 9, 16: 21, 78: 141, 88: 153, 92: 161, 122: 217, 147: 263, 160: 289, 166: 301, 197: 359, 204: 373, 221: 407, 268: 501, 379: 713, 407: 765, 429: 805, 477: 901, 658: 1245, 688: 1309}},
-    137: {"in_order": True, "drop": [409, 410, 411, 412, 413, 414, 419, 420, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 733, 734, 737, 738, 739, 740, 741, 742, 789, 790, 791, 792, 793, 794, 795, 796], "cols": {27: 35, 61: 103, 118: 217, 164: 309, 183: 347, 200: 381, 260: 501, 455: 875, 519: 1003, 565: 1095, 606: 1121, 643: 1195, 662: 1233, 682: 1273, 699: 1311, 714: 1341, 717: 1351, 760: 1421}},
+    137: {"in_order": True, "drop": [409, 410, 411, 412, 413, 414, 419, 420, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 733, 734, 737, 738, 739, 740, 741, 742, 789, 790, 791, 792, 793, 794, 795, 796], "cols": {27: 35, 61: 103, 118: 217, 164: 309, 183: 347, 200: 381, 260: 501, 455: 875, 519: 1003, 565: 1095, 606: 1121, 643: 1195, 662: 1233, 682: 1273, 699: 1311, 714: 1341, 717: 1351, 760: 1421}, "order": [[716, 10721, 10722]]},
     138: {"in_order": True, "drop": [65, 66, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 293, 337, 338, 347, 348, 393, 394, 462, 509, 510, 514, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534], "cols": {10: 9, 13: 15, 247: 455, 296: 549, 408: 761, 435: 815, 476: 893, 505: 951, 546: 1001, 552: 1013, 584: 1077, 713: 1335}},
     139: {"in_order": True, "drop": [184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 317, 319, 320, 321, 322, 323, 324, 325, 345, 346, 367, 368, 391, 392, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 581, 582, 586, 587, 588, 589, 590], "cols": {3: 9, 28: 59, 83: 169, 109: 221, 110: 223, 153: 305, 160: 319, 274: 409, 288: 503, 291: 509, 295: 519, 331: 579, 358: 633, 407: 723, 451: 811, 556: 1003, 571: 1053, 572: 1055, 596: 1085, 629: 1129, 640: 1151, 649: 1145, 662: 1173, 665: 1159, 672: 1173, 676: 1183, 693: 1225, 698: 1237, 722: 1297, 740: 1341, 743: 1349, 756: 1385}},
-    140: {"in_order": True, "drop": [19, 20, 21, 22, 23, 24, 29, 30, 31, 352, 404, 405, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 615, 617, 618, 619, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 677, 678, 679, 699, 700, 701, 757, 758, 769, 774, 775, 776, 777, 838, 839, 872, 873, 874, 875, 876, 877], "cols": {11: 9, 33: 35, 162: 293, 177: 323, 204: 381, 206: 385, 212: 399, 221: 417, 247: 469, 268: 497, 316: 593, 339: 641, 341: 645, 393: 757, 395: 761, 407: 781, 414: 795, 419: 805, 423: 813, 474: 917, 483: 935, 492: 957, 498: 969, 524: 1023, 525: 1025, 527: 1031, 588: 1155, 589: 1157, 625: 1169, 651: 1221, 709: 1285, 747: 1363, 751: 1351, 754: 1357, 760: 1369, 783: 1393, 786: 1399, 853: 1529, 888: 1581}},
+    140: {"in_order": True, "drop": [19, 20, 21, 22, 23, 24, 29, 30, 31, 352, 404, 405, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 615, 617, 618, 619, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 677, 678, 679, 699, 700, 701, 757, 758, 769, 774, 775, 776, 777, 838, 839, 872, 873, 874, 875, 876, 877], "cols": {11: 9, 33: 35, 162: 293, 177: 323, 203: 377, 204: 381, 206: 385, 212: 399, 221: 417, 247: 469, 268: 497, 316: 593, 339: 641, 341: 645, 393: 757, 395: 761, 407: 781, 414: 795, 419: 805, 423: 813, 474: 917, 483: 935, 492: 957, 498: 969, 524: 1023, 525: 1025, 527: 1031, 588: 1155, 589: 1157, 625: 1169, 651: 1221, 709: 1285, 747: 1363, 751: 1351, 754: 1357, 760: 1369, 783: 1393, 786: 1399, 853: 1529, 888: 1581}, "order": [[203, 10187]]},
     141: {"in_order": True, "drop": [339, 340, 341, 342, 343, 344, 371, 372, 373, 374, 457, 458, 463, 464, 465, 466, 467, 468, 513, 514, 607, 608, 609, 610, 611, 612, 697, 698, 699, 700, 703, 704, 705, 706], "cols": {15: 15, 27: 39, 71: 131, 75: 139, 83: 155, 84: 157, 88: 169, 93: 179, 141: 275, 144: 281, 148: 289, 172: 337, 201: 395, 310: 613, 377: 727, 445: 863, 484: 925, 496: 949, 506: 969, 528: 1009, 533: 1019, 537: 1027, 539: 1031, 593: 1139, 661: 1267, 665: 1275, 681: 1307, 683: 1311, 738: 1405}},
     142: {"in_order": True, "drop": [634, 635], "cols": {2: 3, 117: 233, 124: 247, 126: 251, 134: 267, 135: 269, 150: 299, 173: 345, 194: 387, 209: 417, 217: 433, 223: 445, 240: 479, 267: 533, 303: 605, 307: 613, 329: 657, 343: 685, 511: 1021, 663: 1321}},
     143: {"in_order": True, "drop": [45, 46, 48, 49, 50, 71, 72, 102, 103, 104, 105, 106, 107, 108, 359, 360, 591, 592, 605, 606, 663, 664], "cols": {11: 19, 175: 319, 206: 381, 237: 443}},
     144: {"in_order": True, "drop": [678, 679], "cols": {4: 7, 8: 15, 459: 917, 462: 923, 468: 935, 475: 949, 480: 959}},
     145: {"in_order": True, "drop": [], "cols": {9: 9, 10: 11, 112: 215, 171: 333, 191: 373, 195: 381, 199: 389, 203: 397, 206: 403, 228: 447, 252: 495, 284: 559, 306: 603, 533: 1059, 573: 1143, 574: 1145}},
-    146: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 227, 228, 341, 342, 343, 344, 345, 346, 347, 348, 357, 358, 359, 360, 361, 362, 363, 364, 503, 504], "cols": {12: 9, 39: 63, 179: 327, 198: 365}},
-    147: {"in_order": True, "drop": [12, 54, 55, 84, 85, 118, 119, 226, 227, 314, 315, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 510, 511], "cols": {10: 9, 14: 15, 239: 449, 284: 539, 302: 575, 317: 601, 319: 605, 333: 633, 437: 813, 439: 817, 444: 827, 447: 833, 502: 943, 525: 985, 541: 1017, 588: 1111, 597: 1129, 598: 1131, 611: 1157, 612: 1163, 613: 1165, 618: 1175}},
+    146: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 227, 228, 341, 342, 343, 344, 345, 346, 347, 348, 357, 358, 359, 360, 361, 362, 363, 364, 503, 504], "cols": {12: 9, 39: 63, 179: 327, 198: 365}, "order": [[178, 10187, 10188]]},
+    147: {"in_order": True, "drop": [12, 54, 55, 84, 85, 118, 119, 226, 227, 314, 315, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 510, 511], "cols": {10: 9, 14: 15, 239: 449, 284: 539, 302: 575, 317: 601, 319: 605, 333: 633, 437: 813, 439: 817, 444: 827, 447: 833, 502: 943, 525: 985, 541: 1017, 588: 1111, 597: 1129, 598: 1131, 611: 1157, 612: 1163, 613: 1165, 618: 1175}, "order": [[611, 10673, 10674]]},
     148: {"in_order": True, "drop": [221, 222, 223, 224, 225, 226, 227, 228, 309, 310, 515, 516, 517, 518, 519, 520, 521, 522, 671, 672, 673, 674], "cols": {13: 11, 67: 119, 378: 725, 381: 731}},
-    149: {"in_order": True, "drop": [41, 42, 275, 276, 325, 326, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418], "cols": {10: 9, 12: 13, 29: 51, 33: 59, 71: 135, 73: 139, 173: 343, 174: 345, 253: 503, 259: 519, 260: 521, 323: 643, 327: 647, 355: 683, 363: 699, 378: 729, 465: 883, 517: 987, 528: 1009, 547: 1047, 557: 1067}},
+    149: {"in_order": True, "drop": [41, 42, 275, 276, 325, 326, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418], "cols": {10: 9, 12: 13, 29: 51, 33: 59, 71: 135, 73: 139, 173: 343, 174: 345, 253: 503, 259: 519, 260: 521, 323: 643, 327: 647, 355: 683, 363: 699, 378: 729, 465: 883, 517: 987, 528: 1009, 547: 1047, 557: 1067}, "order": [[172, 10180, 10181], [258, 10278, 10279]]},
     150: {"in_order": True, "drop": [152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 490, 491, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559], "cols": {16: 19, 21: 29, 27: 41, 28: 43, 29: 45, 50: 87, 93: 173, 125: 237, 126: 239, 133: 253, 138: 263, 150: 287, 192: 351, 200: 367, 262: 491, 393: 753, 438: 843, 448: 863, 471: 909, 516: 995, 539: 1041, 573: 1089, 579: 1101, 587: 1117, 589: 1121, 641: 1225, 647: 1237, 678: 1299, 680: 1303, 685: 1313, 693: 1329, 702: 1347}},
     # PG 1-7: repeated leaves dropped as for PG 97-104 (PG 1 is the PatrologiaGraeca scan); anchors from the running heads
     1: {"in_order": True, "drop": [48, 49, 50, 51, 52, 53, 225, 226, 227, 228, 229, 230, 231, 454, 455, 462, 463, 464, 465, 466, 467, 468, 469, 482, 483, 484, 485, 486, 487, 526, 527, 528, 529, 530, 531, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625], "cols": {3: 9, 204: 399, 214: 419, 247: 469, 341: 657, 470: 895, 594: 1091, 666: 1195, 789: 1449}},
-    2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)
+    2: {"in_order": True, "drop": [91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 297, 298, 351, 352, 389, 390, 463, 464, 551, 552, 649, 650], "cols": {13: 15, 175: 319, 308: 581, 410: 777, 411: 783, 428: 817, 553: 1059, 598: 1149, 599: 1155, 674: 1301}, "order": [[410, 10415, 10416]]},   # cols 779-782 and 1151-1154 missing in the scan (p351-352 are second copies of p349-350)
     3: {"in_order": True, "drop": [], "cols": {14: 13, 135: 255, 262: 509, 410: 805, 532: 1049}},
     4: {"in_order": True, "drop": [275, 276], "cols": {14: 17, 150: 289, 274: 537, 277: 543, 404: 797, 528: 1045}},   # cols 539-542 missing (p275-276 are second copies of p264-265)
     5: {"in_order": True, "drop": [], "cols": {15: 15, 190: 365, 312: 609, 437: 859, 557: 1099, 710: 1405}},
@@ -4039,7 +4247,17 @@ def main():
     pos = {p: i for i, p in enumerate(order)}
 
     def position(p, last=False):
-        cand = [q for q in pos if (q >= p if not last else q <= p)]
+        if p in pos:
+            return pos[p]
+        if p > n_pdf:       # a leaf of the second scan that is not there (not read yet): its neighbour
+            for seq in fixes.get("order", []):
+                if p in seq:
+                    i = seq.index(p)
+                    for q in (seq[:i][::-1] if last else seq[i + 1:]):
+                        if q in pos:
+                            return pos[q]
+                    p = next(q for q in seq if q <= n_pdf)
+        cand = [q for q in pos if q <= n_pdf and (q >= p if not last else q <= p)]
         q = min(cand) if not last else max(cand)
         return pos[q]
     work_pages = {}
