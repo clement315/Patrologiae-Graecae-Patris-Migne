@@ -9,7 +9,8 @@ For each volume:
   1. the main scan                data/pdf/PGxxx.pdf                     (address: default_url in pg_ocr.sh)
   2. its Internet Archive OCR     data/ia/<item>/                        (running heads -> Migne columns)
   3. the second scan              data/alt/PGxxx/                        (alt_item in pg_ocr.sh): its OCR, the
-     file list and every page image leaf_NNNN.jpg, which run v5 otherwise fetches page by page
+     file list and every page image leaf_NNNN.jpg, which run v5 otherwise fetches page by page; where
+     archive.org has no page images (PG 159), the whole PDF second_scan.pdf, from which v5 draws the pages
 
 Made for a weak connection (public WiFi):
   - when the connection is lost the script waits and goes on by itself (up to --wait hours);
@@ -37,7 +38,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-VERSION = "1.0 (2026-12-30)"
+VERSION = "1.1 (2026-12-30)"
 HERE = Path(__file__).resolve().parent
 BASE = "https://archive.org"
 AGENT = {"User-Agent": "pg-ocr/fetch 1.0 (research; kraken)"}
@@ -269,6 +270,7 @@ class Volume:
             self.alt_item = "PatrologiaGraeca"
             self.alt_prefix = f"Patrologia Graeca Vol. {vol}" if vol in TWO_DIGIT else f"Patrologia Graeca Vol. {vol:03d}"
         self.alt = root / "data" / "alt" / self.tag
+        self.alt_pdf = self.alt / "second_scan.pdf"
 
     def leaves(self):
         """(leaf numbers of the second scan, those still to fetch); None: its OCR is not here yet"""
@@ -278,6 +280,8 @@ class Volume:
         if greek_words(gzip.decompress(st.read_bytes()).decode("utf-8", "replace")) < 500:
             return [], []
         n = len(json.loads(gzip.decompress(pi.read_bytes())))
+        if self.alt_pdf.exists():                      # the pages are drawn from the PDF
+            return list(range(n)), []
         gone = self.alt / "leaves_missing.json"
         gone = set(json.loads(gone.read_text())) if gone.exists() else set()
         want = [i for i in range(n) if i not in gone]
@@ -347,7 +351,14 @@ def fetch(net, v, jobs):
     say(f"second scan: {len(want)} pages, {len(want) - len(todo)} here, {len(todo)} to download")
     if not todo:
         return
-    kinds = [k for k in ("zip", "tar") if f"{v.alt_prefix}_jp2.{k}" in names] or ["tar", "zip"]
+    kinds = [k for k in ("zip", "tar") if f"{v.alt_prefix}_jp2.{k}" in names]
+    if not kinds and f"{v.alt_prefix}.pdf" in names:
+        size, md5 = item_files(net, v.root, v.alt_item)[f"{v.alt_prefix}.pdf"]
+        say(f"second scan: no page images on archive.org, the whole PDF is taken instead ({size / 1e6:.0f} MB)")
+        n = get_big(net, f"https://archive.org/download/{v.alt_item}/{quote(v.alt_prefix)}.pdf", v.alt_pdf, size, md5)
+        say(f"second scan: PDF complete, {n / 1e6:.0f} MB")
+        return
+    kinds = kinds or ["tar", "zip"]
 
     def leaf(i):
         inner = quote(f"{v.alt_prefix}_jp2/{v.alt_prefix}_{i:04d}.jp2", safe="")

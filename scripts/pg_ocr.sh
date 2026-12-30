@@ -195,7 +195,7 @@ alt_item() {
         154) printf '%s\n' "none" ;;   # PG 154: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 154, no Google copy of the Greek series found
         155) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_155" ;;   # PG 155: main scan PatrologiaGraeca Vol. 155 (no Google copy of the Greek series found); second copy the microfilm scan
         158) printf '%s\n' "none" ;;   # PG 158: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 158, no Google copy of the Greek series found
-        159) printf '%s\n' "patrologicursus44migngoog" ;;   # PG 159: PatrologiaGraeca has no Vol. 159; second copy another Google copy (with page images)
+        159) printf '%s\n' "patrologicursus44migngoog" ;;   # PG 159: PatrologiaGraeca has no Vol. 159; second copy another Google copy (PDF only, no jp2 page images: pg_fetch.py takes the PDF)
         161) printf '%s\n' "none" ;;   # PG 161: main scan the microfilm copy (1866); PatrologiaGraeca has no Vol. 161, no Google copy of the Greek series found
         141) printf '%s\n' "bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1865_141" ;;   # PG 141: PatrologiaGraeca has no Vol. 141; second copy the microfilm scan
         142) printf '%s\n' "none" ;;          # PG 142: main scan the microfilm copy (1865); PatrologiaGraeca has no Vol. 142, no Google copy of the Greek series found

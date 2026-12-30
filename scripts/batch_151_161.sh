@@ -22,7 +22,7 @@
 #    PG 152, 154, 158, 161  main the microfilm copy bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_NNN
 #             (no Google copy of the Greek series, not in PatrologiaGraeca); no second scan
 #    PG 153   main patrologiaecurs36hopfgoog, second patrologiaecurs269unkngoog (not in PatrologiaGraeca)
-#    PG 159   main patrologiaecurs86migngoog, second patrologicursus44migngoog (not in PatrologiaGraeca)
+#    PG 159   main patrologiaecurs86migngoog, second patrologicursus44migngoog (not in PatrologiaGraeca; no page images, read from its PDF)
 #    PG 156 patrologiaecurs95migngoog   157 patrologicursus98migngoog   160 patrologiaecurs121migngoog
 #  The 1853/1854 microfilm copies with the same numbers, patrologiaecurs251unkngoog, 175unkngoog,
 #  137migngoog, 237unkngoog and the ...mign items are Series latina (Innocent III).

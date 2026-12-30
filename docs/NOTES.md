@@ -215,6 +215,8 @@ Chronological notes on decisions, test runs and errors found while building the 
 - batch_151_161.sh now downloads everything first (pg_fetch.py: main PDF, its IA OCR in data/ia/, OCR, file list and all page images of the second scan in data/alt/) and starts the OCR only when it is complete; the OCR needs no network. A lost connection is waited for; size and MD5 of the PDFs and the JPEG ends are checked. FETCH_ONLY=1 stops after the downloads.
 - A volume whose second scan was matched but not merged (work/PGxxx/v5/altmap.json without output/PGxxx/best/merge_report.tsv) is no longer marked as done; an old mark is renamed batch.done.incomplete.
 - pg_ocr_volume.py 3.8.2: leaves listed in data/alt/PGxxx/leaves_missing.json are skipped.
+- The second scan of PG 159 (patrologicursus44migngoog) has no jp2 archive on archive.org, only a PDF (731 pages, as many as its OCR). pg_fetch.py 1.1 takes the PDF (data/alt/PG159/second_scan.pdf), pg_ocr_volume.py 3.8.3 draws the leaves from it.
+- First run of the downloads 2026-12-30 19:56-22:47: PG 156, 157, 158, 160, 161 complete.
 - pg_fetch.py works for other volumes too: python3 pg_fetch.py 10 18 19 23 24 163.
 
 ## PG 151-161: scans (pg_works.py 1.78, 2026-12-28)

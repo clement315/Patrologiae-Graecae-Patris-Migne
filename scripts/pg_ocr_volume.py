@@ -34,7 +34,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-VERSION = "3.8.2 (leaves missing on archive.org are skipped; small type: in PG 47-64 texts set in small type (spuria, appendices) that the layout model takes for footnotes are read (blocks high on the page or taller than 40%, at least 15% high); --redo-small; full-width blocks known to the text stage (3.5/3.6 lost the mark); --redo-wide only for pages laid out before 3.5; Greek set across the full page width is read (wide blocks, not Latin crossing text); --redo-wide; second scan under a two-digit name for PG 41, 43, 44, 46-49; kraken runs stopped when they hang; pdf2: second scan from a local PDF; map: pages of another copy; second scan: archive form from the file list, false page matches rejected, network errors skip a page; excluded pages: work/PGxxx/exclude_pages.txt; extra leaves from the second scan; word confidences)"
+VERSION = "3.8.3 (second scan without page images: drawn from its PDF; leaves missing on archive.org are skipped; small type: in PG 47-64 texts set in small type (spuria, appendices) that the layout model takes for footnotes are read (blocks high on the page or taller than 40%, at least 15% high); --redo-small; full-width blocks known to the text stage (3.5/3.6 lost the mark); --redo-wide only for pages laid out before 3.5; Greek set across the full page width is read (wide blocks, not Latin crossing text); --redo-wide; second scan under a two-digit name for PG 41, 43, 44, 46-49; kraken runs stopped when they hang; pdf2: second scan from a local PDF; map: pages of another copy; second scan: archive form from the file list, false page matches rejected, network errors skip a page; excluded pages: work/PGxxx/exclude_pages.txt; extra leaves from the second scan; word confidences)"
 GREEK_CLASS = "MainText_ColGreek"
 LATIN_CLASS = "MainText_ColLatin"
 NOTE_CLASSES = ("MainText_ColLatin", "Marginalia_Footnote")
@@ -408,6 +408,28 @@ def pdf2_image(args, leaf):
     return Image.frombytes("L", (pix.width, pix.height), pix.samples)
 
 
+def alt_leaf_from_pdf(args, cache, leaf, f):
+    """Draws leaf n of the second scan from page n + 1 of its PDF and keeps it as leaf_NNNN.jpg."""
+    from PIL import Image
+    try:
+        import pymupdf as fitz
+    except ImportError:
+        import fitz
+    if not hasattr(alt_leaf_from_pdf, "doc"):
+        doc = fitz.open(str(cache / "second_scan.pdf"))
+        n = len(json.loads(gzip.decompress((cache / "pageindex.json.gz").read_bytes())))
+        if doc.page_count != n:                     # the leaf numbers come from the OCR: they must agree
+            raise SystemExit(f"[alt] second_scan.pdf has {doc.page_count} pages, its OCR {n} - the pages cannot be assigned")
+        print(f"[alt] page images are drawn from second_scan.pdf ({n} pages)", flush=True)
+        alt_leaf_from_pdf.doc = doc
+    page = alt_leaf_from_pdf.doc[leaf]
+    zoom = args.target_height / page.rect.height
+    pix = page.get_pixmap(matrix=fitz.Matrix(zoom, zoom), colorspace=fitz.csGRAY, alpha=False)
+    tmp = f.with_name(f.name + ".part")
+    Image.frombytes("L", (pix.width, pix.height), pix.samples).save(tmp, "JPEG", quality=92)
+    tmp.replace(f)
+
+
 def alt_image(args, leaf):
     """One leaf of the second scan as a greyscale page image (cached as data/alt/PGxxx/leaf_NNNN.jpg).
 
@@ -422,6 +444,9 @@ def alt_image(args, leaf):
         gone = cache / "leaves_missing.json"        # written by pg_fetch.py: leaves archive.org does not have
         if gone.exists() and leaf in json.loads(gone.read_text()):
             raise LookupError("this leaf is not on archive.org")        # the page is skipped
+    if not f.exists() and (cache / "second_scan.pdf").exists():
+        alt_leaf_from_pdf(args, cache, leaf, f)     # no page images on archive.org (PG 159), see pg_fetch.py
+    if not f.exists():
         pre = alt_prefix(args)
         inner = urllib.parse.quote(f"{pre}_jp2/{pre}_{leaf:04d}.jp2", safe="")
         kinds = jp2_kinds(args, pre)
