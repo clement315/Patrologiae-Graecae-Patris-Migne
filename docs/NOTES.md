@@ -210,6 +210,13 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Works from the DCO column tables (128 works). Long histories are one work each and per volume (Pachymeres, Nicephorus Callistus, Gregoras). Left out: Latin prefaces and notices, de Rubeis' notes on Georgius Cyprius (142), Possinus' observations (143, 144), Bandurius' notes (147), the Latin-only pieces (Veccus' letter to pope John, Theoleptus' Canticum, Palamas' declamations cols. 961-988), indices.
 - Differences from the DCO table, read on the pages: PG 147 the sermon on Mary Magdalene begins at col. 539 (DCO 559); PG 149 cols. 729-878 are Caryophyllus' Refutatio Nili with the text of Nilus; PG 149 cols. 883-986 Meliteniota's Sermones; PG 150 cols. 1347-1372 are Palamas' Prosopopoeiae (not a separate entry in DCO); PG 143 Ephraemius begins at col. 19.
 
+## PG 151-161: downloads before the OCR (pg_fetch.py 1.0, 2026-12-30)
+- On 2026-12-30 the network of the run machine failed at 15:07: PG 156 v5 stopped at p. 363 of 540 (merge skipped, but batch.done was written), PG 157-161 had no PDF.
+- batch_151_161.sh now downloads everything first (pg_fetch.py: main PDF, its IA OCR in data/ia/, OCR, file list and all page images of the second scan in data/alt/) and starts the OCR only when it is complete; the OCR needs no network. A lost connection is waited for; size and MD5 of the PDFs and the JPEG ends are checked. FETCH_ONLY=1 stops after the downloads.
+- A volume whose second scan was matched but not merged (work/PGxxx/v5/altmap.json without output/PGxxx/best/merge_report.tsv) is no longer marked as done; an old mark is renamed batch.done.incomplete.
+- pg_ocr_volume.py 3.8.2: leaves listed in data/alt/PGxxx/leaves_missing.json are skipped.
+- pg_fetch.py works for other volumes too: python3 pg_fetch.py 10 18 19 23 24 163.
+
 ## PG 151-161: scans (pg_works.py 1.78, 2026-12-28)
 - Candidates from IA advancedsearch, checked by the TOMUS line and authors in the `_djvu.txt` ("AD CONCILII FLORENTINI TEMPORA"; from PG 105 on the title page reads "Series graeca posterior"). patrologiaecurs251unkngoog, 175unkngoog, 137migngoog, 237unkngoog, the `...mign` items and the 1853-1855 microfilm copies are Series latina.
 - Main scans: 151 PatrologiaGraeca Vol. 151; 152 microfilm _1866_152; 153 patrologiaecurs36hopfgoog; 154 microfilm _1866_154; 155 PatrologiaGraeca Vol. 155; 156 patrologiaecurs95migngoog; 157 patrologicursus98migngoog; 158 microfilm _1866_158; 159 patrologiaecurs86migngoog; 160 patrologiaecurs121migngoog; 161 microfilm _1866_161.

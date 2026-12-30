@@ -34,7 +34,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-VERSION = "3.8.1 (small type: in PG 47-64 texts set in small type (spuria, appendices) that the layout model takes for footnotes are read (blocks high on the page or taller than 40%, at least 15% high); --redo-small; full-width blocks known to the text stage (3.5/3.6 lost the mark); --redo-wide only for pages laid out before 3.5; Greek set across the full page width is read (wide blocks, not Latin crossing text); --redo-wide; second scan under a two-digit name for PG 41, 43, 44, 46-49; kraken runs stopped when they hang; pdf2: second scan from a local PDF; map: pages of another copy; second scan: archive form from the file list, false page matches rejected, network errors skip a page; excluded pages: work/PGxxx/exclude_pages.txt; extra leaves from the second scan; word confidences)"
+VERSION = "3.8.2 (leaves missing on archive.org are skipped; small type: in PG 47-64 texts set in small type (spuria, appendices) that the layout model takes for footnotes are read (blocks high on the page or taller than 40%, at least 15% high); --redo-small; full-width blocks known to the text stage (3.5/3.6 lost the mark); --redo-wide only for pages laid out before 3.5; Greek set across the full page width is read (wide blocks, not Latin crossing text); --redo-wide; second scan under a two-digit name for PG 41, 43, 44, 46-49; kraken runs stopped when they hang; pdf2: second scan from a local PDF; map: pages of another copy; second scan: archive form from the file list, false page matches rejected, network errors skip a page; excluded pages: work/PGxxx/exclude_pages.txt; extra leaves from the second scan; word confidences)"
 GREEK_CLASS = "MainText_ColGreek"
 LATIN_CLASS = "MainText_ColLatin"
 NOTE_CLASSES = ("MainText_ColLatin", "Marginalia_Footnote")
@@ -419,6 +419,9 @@ def alt_image(args, leaf):
     cache = args.root / "data" / "alt" / f"PG{args.vol:03d}"
     f = cache / f"leaf_{leaf:04d}.jpg"
     if not f.exists():
+        gone = cache / "leaves_missing.json"        # written by pg_fetch.py: leaves archive.org does not have
+        if gone.exists() and leaf in json.loads(gone.read_text()):
+            raise LookupError("this leaf is not on archive.org")        # the page is skipped
         pre = alt_prefix(args)
         inner = urllib.parse.quote(f"{pre}_jp2/{pre}_{leaf:04d}.jp2", safe="")
         kinds = jp2_kinds(args, pre)

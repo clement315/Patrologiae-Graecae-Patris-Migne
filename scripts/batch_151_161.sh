@@ -5,6 +5,11 @@
 #  Usage (inside Ubuntu / WSL):
 #    bash /mnt/e/PG_OCR/scripts/batch_151_161.sh
 #    VOLS="159 160 161" bash /mnt/e/PG_OCR/scripts/batch_151_161.sh     only some volumes
+#    FETCH_ONLY=1 bash /mnt/e/PG_OCR/scripts/batch_151_161.sh           only download, no OCR
+#
+#  Part 1 downloads everything the open volumes need (pg_fetch.py: main scans, their IA OCR, all
+#  page images of the second scans).  A lost connection is waited for (12 hours, FETCH_WAIT=<hours>).
+#  Part 2, the OCR, starts only when all of it is on the disk and needs no network any more.
 #
 #  For each volume: full run (check, pdf, v4, v5, merge, report), works, columns;
 #  then, if the page check (works/coverage.txt) names leaves of the second
@@ -30,7 +35,7 @@
 #  (about 0.5-1 GB per volume, kept on this disk only).
 #
 #  Finished volumes leave work/PGxxx/batch.done and are skipped when the
-#  script runs again; a volume that stopped is resumed (--from v5 when its
+#  script runs again (not those whose second scan broke off, e.g. PG 156 on 2026-12-30); a volume that stopped is resumed (--from v5 when its
 #  first run is complete).  One volume failing does not stop the others.
 # =====================================================================
 set -uo pipefail
@@ -42,6 +47,36 @@ mkdir -p "$ROOT/work"
 exec > >(tee -a "$LOG") 2>&1
 failed=()
 
+# the second scan was matched (altmap.json) but not read to the end: v4 and v5 were never merged
+second_scan_open() { [ -s "$ROOT/work/$1/v5/altmap.json" ] && [ ! -s "$ROOT/output/$1/best/merge_report.tsv" ]; }
+
+# ---------------------------------------------------------------- part 1: downloads
+todo=()
+for v in $VOLS; do
+    tag=$(printf 'PG%03d' "$v"); mark="$ROOT/work/$tag/batch.done"
+    if [ -f "$mark" ] && second_scan_open "$tag"; then
+        echo "$tag: the second scan was not read to the end - this volume is taken up again"
+        mv "$mark" "$mark.incomplete"
+    fi
+    [ -f "$mark" ] || todo+=("$v")
+done
+if [ ${#todo[@]} -gt 0 ]; then
+    printf '\n\033[1;36m===== downloads: PG %s  (%s) =====\033[0m\n' "${todo[*]}" "$(date '+%H:%M')"
+    if ! python3 "$S/pg_fetch.py" --root "$ROOT" --wait "${FETCH_WAIT:-12}" ${FETCH_ARGS:-} "${todo[@]}"; then
+        echo
+        echo "NOT everything is downloaded (see MISSING above) - the OCR has not been started."
+        echo "Run this script again when the connection is better; finished files are kept."
+        echo "log: $LOG"
+        bash "$S/notify.sh" "PG OCR: batch 151-161" "Downloads incomplete - run the script again" 2>/dev/null || true
+        exit 1
+    fi
+    echo "all downloads complete - the network is not needed any more"
+    bash "$S/notify.sh" "PG OCR: batch 151-161" "Downloads complete, no network needed any more" 2>/dev/null || true
+fi
+[ -n "${FETCH_ONLY:-}" ] && { echo "FETCH_ONLY: stopped before the OCR"; exit 0; }
+
+# ---------------------------------------------------------------- part 2: OCR
+
 for v in $VOLS; do
     tag=$(printf 'PG%03d' "$v")
     mark="$ROOT/work/$tag/batch.done"
@@ -51,6 +86,9 @@ for v in $VOLS; do
     [ -s "$ROOT/output/$tag/v4/summary.json" ] && from=(--from v5)
     if ! bash "$S/run_pg_volume.sh" "$v" --yes "${from[@]}"; then
         failed+=("$v"); echo "ERROR in $tag (OCR) - run this script again later, it resumes"; continue
+    fi
+    if second_scan_open "$tag"; then
+        failed+=("$v"); echo "ERROR in $tag (second scan not read to the end) - run this script again, it resumes"; continue
     fi
     if ! bash "$S/pg_ocr.sh" "$v" works; then
         failed+=("$v"); echo "ERROR in $tag (works)"; continue

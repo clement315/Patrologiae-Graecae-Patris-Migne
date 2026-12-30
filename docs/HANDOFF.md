@@ -56,7 +56,7 @@ shells; use a browser.
 | State | Volumes |
 |---|---|
 | Uploaded to `texts/` (143 volumes, 2,508 works) | 1–9, 11–14, 17, 20–22, 25–150 (86, 87 in parts) |
-| Scripts ready, OCR to run (`batch_151_161.sh`, pg_works 1.78) | 151–161 |
+| OCR running (`batch_151_161.sh`, downloads first with `pg_fetch.py`): 151–155 read, 156 second scan half read, 157–161 to run (30 December) | 151–161 |
 | Scripts ready, OCR to run after 151–161 (`batch_10_24.sh`, pg_works 1.82) | 10, 18, 19, 23, 24, and the prose pages of 16.3 (internal number 163: Philosophumena) |
 | Hexapla tables uploaded, partly corrected (`scripts/pg_hexapla_publish.py`); open: 2,503 held review items and the Hebrew column of PG 16, six-column arrangement of PG 16 | 15, 16.1–16.3 |
 
