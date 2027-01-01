@@ -2,7 +2,7 @@
 
 pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |ᴰ| = Migne's section letters in the gutter, before the line beside them; |ᴮ?| = letter not found on the image, placed from the quarter height. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-## col. 24  (PDF p. 13, main scan; image PG134_c0024.jpg)
+## col. 15  (PDF p. 13, main scan; image PG134_c0024.jpg)
 
 μάζεται. Ἕοι μο ἰ οὐάλοο Νειοιεί, σο μτοε ει τοίθς, αἰία λαίοιως εοἰατῦρλο, Μίεος νίάοίλοοι
 τοσῖλαε ἄοοσοριο. Ἐπιτομὴ ἱστοριῶν συλλεγεῖσα καὶ συγγραφεῖσα παρὰ τοῦ σοφωτάτου μονανοῦ τοῦ
@@ -10,7 +10,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Πἱειοτίο ποτίλοια εσ οτοίλοιας ἷρεο Ζυματαε· Ἐμοὶ δ´ ἐπιτομὴν ἱστορίας πεποιημένῳ οὐκ ἐπέοικε τὴν
 πραγματείαν θέσθαι πολύστιχον, οἱο..
 
-## col. 30  (PDF p. 16, main scan; image PG134_c0030.jpg)
+## col. 21  (PDF p. 16, main scan; image PG134_c0030.jpg)
 
 |ᴬ?| ἔα σοπείσίεις ἕαι σολλαίθυς τειεα. Πραίε; Ἐξήγησις τῶν ἱεγῶν καὶ θαίων κανάνων τῶς τε ἀγίοων καὶ
 σεπτῶν ἀποστόλων καὶ τῶν ἱερῶν οἰκουμενικῶν συνόδων, ἀλλὰ μὴν καὶ τῶν λοιπῶν ἁγίων Πατέρων,
@@ -21,7 +21,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἑαυτοῦ τῷ πονήματι ἐγχειρῶ, ἀλλὰ παρακληθεὶς ὑπέκυψα καὶ τῷ πόνῳ δέδωκα ἐμαυτὸν ἵνα μὴ !
 ἀνηκοΐαν κατακριθῶ.
 
-## col. 33  (PDF p. 17, main scan; image PG134_c0033.jpg)
+## col. 24  (PDF p. 17, main scan; image PG134_c0033.jpg)
 
 πρωτοσυγκρίτης καὶ δρουγγαρίου τῆς μίγλης. Οοινείηοι ροττο λίς σούακξ] ἐξ Δμνιακαι ἀφἱειοίας;
 τῷ ἐγκλείστῳ Εἰ κρὴ τὴν μαθηματικὴν ἐπιστήμην ἀποτρόπαιον ἡγεῖσθαι παντάπασιν. Πλεῖαειι κοῖς Παε

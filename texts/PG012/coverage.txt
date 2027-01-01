@@ -8,3 +8,6 @@ Catalogue: https://www.documentacatholicaomnia.eu/1815-1875%2C_Migne%2C_PG_Volum
 Missing column text can reflect Latin-only printing, incomplete OCR or unavailable passages, rather than a missing scanned leaf.
 Pages with Greek OCR but no reliable column/box assignment: none.
 Repeated column instances discarded in favour of the longest available OCR: 0.
+
+Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
+  74 pages corrected (left column, old number + difference): p773-p846 (+4)

@@ -1,6 +1,6 @@
 # Sophronius Hierosolymitanus, Epistola synodica ad Sergium
 
-Migne, PG 873, PDF pp. 171-213. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 87, pars III, PDF pp. 171-213. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 176)
 

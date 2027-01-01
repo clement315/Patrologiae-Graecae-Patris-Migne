@@ -1,6 +1,6 @@
 # Leontius Byzantinus, Triginta capita contra Severum
 
-Migne, PG 862, PDF pp. 77-84. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 86, pars II, PDF pp. 77-84. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 77)
 

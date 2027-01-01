@@ -1,12 +1,12 @@
 slug	title	pdf_pages	migne_cols	units	lines
-vita_nili_junioris	Anonymus (Bartholomaeus Cryptoferratensis), Vita S. Nili Junioris	14-89	26-166	1	3778
+vita_nili_junioris	Anonymus (Bartholomaeus Cryptoferratensis), Vita S. Nili Junioris	14-89	17-166	1	3778
 theodorus_iconiensis_vita_cyrici_julittae	Theodorus Iconiensis, Vita SS. Cyrici et Julittae	89-93	165-172	1	204
 epiphanius_vita_deiparae	Epiphanius monachus, Sermo de vita B. Virginis Deiparae	99-113	185-214	1	654
 epiphanius_vita_andreae	Epiphanius monachus, Sermo de vita S. Andreae	114-135	215-258	1	1179
 epiphanius_enarratio_syriae	Epiphanius monachus, Enarratio Syriae	136-143	259-272	1	368
-symeon_novus_theologus_orationes	Symeon Novus Theologus, Orationes XXXIII	167-258	331-464	1	179
+symeon_novus_theologus_orationes	Symeon Novus Theologus, Orationes XXXIII	167-258	333-464	1	179
 symeon_novus_theologus_divini_amores	Symeon Novus Theologus, Liber divinorum amorum	259-306	581-602	1	54
-symeon_novus_theologus_capita	Symeon Novus Theologus, Capita practica et theologica	307-349	603-680	1	1609
+symeon_novus_theologus_capita	Symeon Novus Theologus, Capita practica et theologica	307-349	607-680	1	1609
 symeon_de_alterationibus	Symeon Novus Theologus, De alterationibus animae et corporis	350-355	681-688	1	185
 symeon_de_fide	Symeon Novus Theologus, De fide	356-360	693-702	1	490
 symeon_de_tribus_modis_orationis	Symeon Novus Theologus, De tribus modis orationis	360-364	701-710	1	481
@@ -17,7 +17,7 @@ cerularius_edicta	Michael Cerularius, Edictum synodale; alia edicta; Decretum de
 cerularius_epistolae	Michael Cerularius, Epistolae V	385-418	751-818	1	1491
 samonas_de_sacramento_altaris	Samonas Gazensis, De sacramento altaris	420-425	821-832	1	288
 leo_achridanus_epistola	Leo Achridanus, Epistola ad Joannem Tranensem	426-430	835-842	1	156
-nicetas_pectoratus_centuriae	Nicetas Pectoratus (Stethatos), Centuriae III (practica, physica, gnostica)	435-516	851-1010	1	4520
+nicetas_pectoratus_centuriae	Nicetas Pectoratus (Stethatos), Centuriae III (practica, physica, gnostica)	435-516	851-1010	1	4462
 nicetas_de_salutatione_manuali	Nicetas Pectoratus, De salutatione manuali	516-517	1009-1012	1	55
 mauropus_vita_dorothei	Joannes Mauropus (Euchaitensis), Vita S. Dorothei Junioris	535-545	1051-1074	1	533
 mauropus_in_dormitionem	Joannes Mauropus (Euchaitensis), Sermo in SS. Deiparae dormitionem	546-565	1075-1114	1	830

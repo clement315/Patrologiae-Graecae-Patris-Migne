@@ -1,7 +1,7 @@
 slug	title	pdf_pages	migne_cols	units	lines
-vita_mar_12	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 12, col. 10	8-18	16-35	1	431
-vita_mar_16_a	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (1), col. 31	19-24	36-47	1	326
-vita_mar_16_b	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (2), col. 43	25-42	48-78	1	978
+vita_mar_12	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 12, col. 10	8-18	11-30	1	431
+vita_mar_16_a	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (1), col. 31	19-24	31-42	1	326
+vita_mar_16_b	Symeon Metaphrastes, Vitae sanctorum: mensis Martius, die 16 (2), col. 43	25-42	43-78	1	978
 vita_apr_10	Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 10, col. 95	51-56	95-106	1	294
 vita_apr_13	Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 13, col. 106	56-66	105-126	1	589
 vita_apr_18	Symeon Metaphrastes, Vitae sanctorum: mensis Aprilis, die 18, col. 127	67-74	127-142	1	347
@@ -28,8 +28,8 @@ vita_aug_01	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 1, col. 4
 vita_aug_02	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 2, col. 514	272-276	513-514	0	39
 vita_aug_12	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 12, col. 523	277-280	523-530	1	164
 vita_aug_15	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 15, col. 530	280-298	529-550	1	392
-vita_aug_19	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 19, col. 595	313-324	599-608	1	165
-vita_sep_05	Symeon Metaphrastes, Vitae sanctorum: mensis September, die 5, col. 618	324-348	619-634	1	602
+vita_aug_19	Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 19, col. 595	313-324	595-604	1	163
+vita_sep_05	Symeon Metaphrastes, Vitae sanctorum: mensis September, die 5, col. 618	324-348	604-634	1	588
 vita_sep_07	Symeon Metaphrastes, Vitae sanctorum: mensis September, die 7, col. 634	348-350	633-638	1	147
 vita_sep_09_a	Symeon Metaphrastes, Vitae sanctorum: mensis September, die 9 (1), col. 639	351-358	639-654	1	406
 vita_sep_09_b	Symeon Metaphrastes, Vitae sanctorum: mensis September, die 9 (2), col. 654	358-364	653-666	1	368

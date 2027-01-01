@@ -1,6 +1,6 @@
 # Procopius Gazaeus, Panegyricus in imperatorem Anastasium (et descriptio S. Sophiae)
 
-Migne, PG 873, PDF pp. 11-38. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 87, pars III, PDF pp. 11-38. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 11)
 

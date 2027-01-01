@@ -11,3 +11,7 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
+  131 pages corrected (left column, old number + difference): p4-p10 (-1), p11 (+10), p13-p15 (+14), p26-p28 (-6), p251-p252 (+2), p258 (+6), p261 (-14), p331-p338 (+2), p342-p343 (+2), p344-p345 (+4), p346-p350 (+6), p351-p392 (+8), p393-p396 (-2), p464-p469 (+2), p485-p490 (+4), p523 (+2), p587 (+2), p614 (-12), p616 (-10), p620-p624 (-4), p676 (-8), p680-p689 (-2), p702-p708 (-8), p743-p746 (+2), p749 (-20), p759 (+4), p767 (+2), p768 (-2), p780 (-12), p866-p868 (+2), p881-p886 (-6)
+  18 more repeated pages left out: p12=p26, p18=p27, p25=p11, p585=p586, p656=p676, p698=p691, p745=p755, p753=p743, p754=p744, p756=p746, p770=p780, p778=p768, p779=p767, p781=p771, p782=p772, p869=p860, p870=p861, p871=p862

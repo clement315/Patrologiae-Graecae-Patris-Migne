@@ -10,3 +10,6 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
+  50 pages corrected (left column, old number + difference): p16-p248 (-2), p285-p293 (-22), p387-p508 (-2)

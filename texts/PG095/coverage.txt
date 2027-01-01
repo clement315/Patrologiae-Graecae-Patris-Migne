@@ -24,3 +24,6 @@ Migne columns missing in the scan, filled from Google Books TM1DAQAAMAAJ:
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
+  67 pages corrected (left column, old number + difference): p135-p152 (-2), p172-p185 (+2), p215 (-4), p216-p287 (+2)

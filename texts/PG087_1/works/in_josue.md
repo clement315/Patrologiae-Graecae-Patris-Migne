@@ -1,6 +1,6 @@
 # Procopius Gazaeus, Commentarii in Josue
 
-Migne, PG 871, PDF pp. 519-543. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 87, pars I, PDF pp. 519-543. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 519)
 

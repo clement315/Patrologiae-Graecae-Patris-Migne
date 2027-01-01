@@ -1,8 +1,8 @@
 migne_col	pdf_page	side	scan	image	slice_box	lines	A	B	C	D	mean_conf
-1559	12	L	main scan	PG128_c1559.jpg	214,2950,2006,3141	1	1				0.9960
-1569	17	L	main scan	PG128_c1569.jpg	204,224,1134,2406	3					0.9493
-1571	18	L	main scan	PG128_c1571.jpg	164,164,1090,2682	4			2		0.9592
-1581	23	L	second scan	PG128_c1581.jpg	194,842,2001,2725	5	1				0.9610
+15	12	L	main scan	PG128_c1559.jpg	214,2950,2006,3141	1	1				0.9960
+25	17	L	main scan	PG128_c1569.jpg	204,224,1134,2406	3					0.9493
+27	18	L	main scan	PG128_c1571.jpg	164,164,1090,2682	4			2		0.9592
+37	23	L	second scan	PG128_c1581.jpg	194,842,2001,2725	5	1				0.9610
 41	25	L	main scan	PG128_c0041.jpg	139,1326,1070,2980	30	1	15			0.9871
 44	26	R	second scan	PG128_c0044.jpg	1082,134,2013,2794	50	1	16		44	0.9848
 45	27	L	main scan	PG128_c0045.jpg	189,181,1109,2849	53	1	15	30	44	0.9848

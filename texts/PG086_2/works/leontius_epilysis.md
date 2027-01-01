@@ -1,6 +1,6 @@
 # Leontius Byzantinus, Epilysis (solutio argumentorum Severi)
 
-Migne, PG 862, PDF pp. 84-100. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 86, pars II, PDF pp. 84-100. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 84)
 

@@ -18035,7 +18035,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σαντι, ἡμῖν δὲ τοῖς ἀνθρώποις ἀπόκρυφος, ἀγαπητὸν
 ἡγεῖται καὶ εὔχεται τὸ δούλειον ἄγειν ζαγόν, καὶ
 
-## col. 3556  (PDF p. 391, main scan; image PG873_c3556.jpg)
+## col. 3560  (PDF p. 391, main scan; image PG873_c3556.jpg)
 
 |ᴬ| ροῦ, καὶ τῆς μαρτυρικῆς ὁμηγύρεως· μεθ´ ὧν ἐτύγ-
 χανον καὶ αὐτοὶ Κῦρος καὶ Ἰωάννης οἱ μάρτυρες.
@@ -18091,7 +18091,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἠλείψατο, καὶ παραχρῆμα τὴν νόσον ἀπέθετο, καὶ
 τὴν ῥῶσιν ἀπέλαβεν. Ἡξιώθη δὲ μετὰ τῆς καλλίστης
 
-## col. 3555  (PDF p. 391, main scan; Greek on the Latin side; image PG873_c3555.jpg)
+## col. 3559  (PDF p. 391, main scan; Greek on the Latin side; image PG873_c3555.jpg)
 
 εἰς ληκύθιον, πάλιν ἄγευστος τὰ ἐνθάδε κατάλαβε, καὶ τούτῳ τοὺς πόδας ἀλειψάμενος, τῆς ὑγείας ἕξεις
 τὸ δώρημα.

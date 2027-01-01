@@ -10,3 +10,7 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   alt leaf 470 (matched to a page: False; 88 Greek words; best overlap 0.1)
+
+Column numbers checked against the printed page heads (2027-01-01; docs/column_check/):
+  numbers of the pages unchanged
+  p663-p666: the print numbers these columns 1255*-1256****

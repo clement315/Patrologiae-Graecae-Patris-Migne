@@ -1,6 +1,6 @@
 # Procopius Gazaeus, Commentarii in Numeros
 
-Migne, PG 871, PDF pp. 417-467. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 87, pars I, PDF pp. 417-467. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
 ### [beginning]  (PDF p. 417)
 

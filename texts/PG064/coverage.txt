@@ -14,3 +14,6 @@ To add them, then merge and run this step again:
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
+  220 pages corrected (left column, old number + difference): p11-p47 (+2), p71-p91 (+38), p95 (+40), p110-p111 (+66), p250-p256 (+6), p261-p294 (+6), p296-p373 (+8), p376-p444 (+12), p580 (-4)

@@ -1,7 +1,7 @@
 slug	title	pdf_pages	migne_cols	units	lines
-epistolae_1	S. Nilus, Epistolarum liber I	35-116	70-231	92	4742
-epistolae_2	S. Nilus, Epistolarum liber II	116-232	230-415	28	4990
-epistolae_3	S. Nilus, Epistolarum liber III	232-326	414-564	59	4177
+epistolae_1	S. Nilus, Epistolarum liber I	35-116	59-220	92	4742
+epistolae_2	S. Nilus, Epistolarum liber II	116-232	219-404	28	4990
+epistolae_3	S. Nilus, Epistolarum liber III	232-326	403-564	59	4177
 epistolae_4	S. Nilus, Epistolarum liber IV	326-336	563-582	3	469
 narrationes	S. Nilus, Narrationes de caede monachorum in monte Sina	336-402	589-696	1	1941
 oratio_in_albianum	S. Nilus, Oratio in Albianum	402-411	695-712	1	298
@@ -19,5 +19,5 @@ capita_paraenetica	S. Nilus, Capita paraenetica	689-697	1249-1266	2	435
 sermo	S. Nilus, Sermo	697-704	1265-1280	4	393
 spuria_tractatus_moralis	Spuria: Tractatus moralis	704-707	1279-1286	2	164
 spuria_epicteti_manuale	Spuria: Epicteti manuale (christianised paraphrase)	707-723	1285-1316	18	668
-de_octo_vitiis	S. Nilus, De octo vitiis	790-821	1449-1498	7	1528
+de_octo_vitiis	S. Nilus, De octo vitiis	790-821	1435-1498	7	1528
 orationum_fragmenta	S. Nilus, Orationum et homiliarum fragmenta	821-823	1497-1502	2	161

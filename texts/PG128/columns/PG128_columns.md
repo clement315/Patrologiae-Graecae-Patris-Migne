@@ -2,24 +2,24 @@
 
 pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |ᴰ| = Migne's section letters in the gutter, before the line beside them; |ᴮ?| = letter not found on the image, placed from the quarter height. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-## col. 1559  (PDF p. 12, main scan; image PG128_c1559.jpg)
+## col. 15  (PDF p. 12, main scan; image PG128_c1559.jpg)
 
 |ᴬ?| τῶν καὶ Φουνδαϊτῶν καὶ Βογομίλων καλουμένων καὶ Εὐχιτῶν καὶ Ἐνθουσιαστῶν καὶ Ἐγκρατητῶν καὶ
 
-## col. 1569  (PDF p. 17, main scan; image PG128_c1569.jpg)
+## col. 25  (PDF p. 17, main scan; image PG128_c1569.jpg)
 
 πατίρα; Ἐγκώμιον εἰς τὴν προσκύνησιν τῆς ὑπερ-
 αγίας Θεοτόκου, καὶ εἰς τὰ ἐγκαίνια τῆς ἁγίας
 αὐτῆς σοροῦ τῆς ἐν Χαλκοπρατίοις. Εκεοιιίειιι ἄ-
 
-## col. 1571  (PDF p. 18, main scan; image PG128_c1571.jpg)
+## col. 27  (PDF p. 18, main scan; image PG128_c1571.jpg)
 
 των τῶν θείων βίβλων λόγους ἐρανισάμενοι κατὰ
 |ᶜ?| τῶν αἱρέσεων τὴν δογματικὴν Πανοπλίαν συνέταξαν
 καὶ κατ´ αὑτῶν δὴ Ἰταλῶν διὰ τὴν προσθήκην τοῦ
 ἁγίου Ζυμβόλου καὶ τὰ ἄζυμα, κί εσ οιμπέθως ἀοίαί-
 
-## col. 1581  (PDF p. 23, second scan; image PG128_c1581.jpg)
+## col. 37  (PDF p. 23, second scan; image PG128_c1581.jpg)
 
 |ᴬ?| Ὑπόθεσις Εὐσεβίου εἰς τὸ Διάψιι ἕμα.
 Πολλάκις ζητήσας τὴν αἰτίαν τοῦ ἐπιγράφεσθαι μεταξύ τινων ψαλμῶν διάψαλμα, ὕστερον παρατηρήσας ἐν

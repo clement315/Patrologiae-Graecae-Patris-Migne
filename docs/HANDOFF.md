@@ -60,6 +60,10 @@ shells; use a browser.
 | Scripts ready, OCR to run after 151–161 (`batch_10_24.sh`, pg_works 1.82) | 10, 18, 19, 23, 24, and the prose pages of 16.3 (internal number 163: Philosophumena) |
 | Hexapla tables uploaded, partly corrected (`scripts/pg_hexapla_publish.py`); open: 2,503 held review items and the Hebrew column of PG 16, six-column arrangement of PG 16 | 15, 16.1–16.3 |
 
+Column numbers of all uploaded volumes were checked against the page heads on 2027-01-01 (`docs/column_check/`,
+`scripts/pg_colmap.tsv`, pg_works 1.83). Next step: limits of the works that were set with the old numbers (list in
+`docs/NOTES.md`, last section). New volumes: check the count against the heads before the upload.
+
 Known problems to settle in the works split:
 - PG 41: provisional columns ~+37 too high before p. 473 (IA head p. 473 = col. 907); Google heads read badly → anchors needed.
 - PG 43: resync −13 at p. 702/703 (index); 30 repeated leaves already dropped.

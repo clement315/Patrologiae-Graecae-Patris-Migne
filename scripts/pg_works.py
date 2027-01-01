@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.82"
+VERSION = "1.83"
 
 WORKS = {
     10: [
@@ -621,8 +621,8 @@ WORKS = {
         {"slug": "oecumenius_in_titum", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Titum", "col": 0, "pages": [130, 140], "kind": "sections", "cut": True},   # cols 242-261
         {"slug": "oecumenius_in_philemonem", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Philemonem", "col": 0, "pages": [140, 146], "kind": "sections", "cut": True},   # cols 262-278
         {"slug": "oecumenius_in_hebraeos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Hebraeos", "col": 0, "pages": [147, 232], "kind": "sections"},   # cols 279-450
-        {"slug": "oecumenius_in_jacobi", "title": "Oecumenius (attributed), Commentarius in Epistolam Jacobi", "col": 0, "pages": [233, 260], "kind": "sections"},   # cols 451-509
-        {"slug": "oecumenius_in_i_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam I Petri", "col": 0, "pages": [260, 296], "kind": "sections", "cut": True},   # cols 510-577
+        {"slug": "oecumenius_in_jacobi", "title": "Oecumenius (attributed), Commentarius in Epistolam Jacobi", "col": 0, "pages": [233, 262], "kind": "sections"},   # cols 459-509
+        {"slug": "oecumenius_in_i_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam I Petri", "col": 0, "pages": [262, 296], "kind": "sections", "cut": True},   # cols 509-578
         {"slug": "oecumenius_in_ii_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam II Petri", "col": 0, "pages": [296, 316], "kind": "sections", "cut": True},   # cols 578-617
         {"slug": "oecumenius_in_i_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam I Joannis", "col": 0, "pages": [316, 348], "kind": "sections", "cut": True},   # cols 618-682
         {"slug": "oecumenius_in_ii_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam II Joannis", "col": 0, "pages": [349, 356], "kind": "sections"},   # cols 683-697
@@ -3569,6 +3569,21 @@ SCAN_FIXES = {
 }
 
 
+def load_colmap(vol):
+    """pg_colmap.tsv (beside this script): PDF page -> left Migne column, read from or checked against the
+    printed page heads (January 2027), and the pages that repeat another page of the scan."""
+    f = Path(__file__).resolve().parent / "pg_colmap.tsv"
+    left, copies = {}, {}
+    if f.exists():
+        for line in f.read_text(encoding="utf-8").splitlines()[1:]:
+            v, p, c, k = (line.split("\t") + [""])[:4]
+            if int(v) == vol:
+                left[int(p)] = int(c)
+                if k:
+                    copies[int(p)] = int(k)
+    return left, copies
+
+
 def patch_ids(vol):
     """Page ids 2xxxx: Migne column xxxx taken from another copy."""
     return set(SCAN_FIXES.get(vol, {}).get("patch", {}).get("pages", {}))
@@ -4244,6 +4259,26 @@ def main():
     anchors.update({p: p - 20000 for p in patch_ids(args.vol) if p in order})
     cols, steps = fit_columns_ordered(order, main_text, main_index, alt_text, alt_index, altmap, anchors=anchors,
                                       exact=set(fixes.get("cols", {})) | patch_ids(args.vol), sparse=same)
+    # the numbers checked against the page heads count before the computed ones; pages that repeat
+    # another page are left out, and the pages are read in the order of their columns
+    left, copies = load_colmap(args.vol)
+    if left:
+        again = [p for p in order if p in copies and copies[p] in best]
+        order = [p for p in order if p not in again]
+        for p in order:
+            if p in left:
+                cols[p] = (left[p], left[p] + 1)
+        moved, num = [], [left[p] for p in order if p in left]
+        if len(num) == len(set(num)):       # (PG 25: cols. 449-456 are printed twice, the order stays)
+            key, last = {}, 0
+            for p in order:
+                last = left.get(p, last)
+                key[p] = last
+            new = sorted(order, key=key.get)
+            moved = [p for p, q in zip(order, new) if p != q]
+            order = new
+        report.append(f"columns of {sum(p in left for p in order)} pages from pg_colmap.tsv; "
+                      f"{len(again)} repeated pages left out, {len(moved)} positions changed")
     try:   # page -> left/right Migne column, for checking against the running heads
         pc = Path(args.root) / "output" / f"PG{args.vol:03d}" / "works"
         pc.mkdir(parents=True, exist_ok=True)

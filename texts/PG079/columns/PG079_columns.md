@@ -2,7 +2,7 @@
 
 pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |ᴰ| = Migne's section letters in the gutter, before the line beside them; |ᴮ?| = letter not found on the image, placed from the quarter height. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-## col. 36  (PDF p. 19, main scan; image PG079_c0036.jpg)
+## col. 25  (PDF p. 19, main scan; image PG079_c0036.jpg)
 
 Ἄθλησις τῶν ὁσίων Πατέρων ἡμῶν τῶν ἐν Σινᾷ
 ὅρει τελειωθέντων. Ἀπὸ διαφόρων τόπων καὶ χω-
@@ -25,14 +25,14 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θαθεῖ, καὶ δυναστείᾳ περιῤῥεόμενος ἀσκητικὴν ἀντ-
 πλλάττετο ἀγωγήν. ἀάπείτακαο Νίο ραιτία ὅοι.
 
-## col. 37  (PDF p. 19, main scan; Greek on the Latin side; image PG079_c0037.jpg)
+## col. 26  (PDF p. 19, main scan; Greek on the Latin side; image PG079_c0037.jpg)
 
 σίῳ Νείλῳ πατρὶς ἡ Κωνσταντίνου ἐτύγχανεν πόλις,
 ἧς τῷ περιόντι τῆς εὐγενείας καὶ ἔπαρχος ἐχρημά-
 τισε, πλούτῳ δὲ βαθεῖ, καὶ δυναστείᾳ περιῤῥεόμενος
 τὴν ἀσκητικὴν ἀντηλλάττετο ἀγωγήν. ἀάπίταμάσ
 
-## col. 41  (PDF p. 21, main scan; image PG079_c0041.jpg)
+## col. 30  (PDF p. 21, main scan; image PG079_c0041.jpg)
 
 |ᴬ| ⟦?⟧ Ε. Νις.
 ⟦?⟧ μισας ἄσσισιιμα, Οἱ Νλα ἕιρις Βοείτιαι, ἄσηίτιι
@@ -91,7 +91,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ πασα ἑτωροταιοτίε ἀσωίος. βγοννασθὶ ραρατοσων-
 ⟦?⟧ ἄις´ ἀχῆις τεῖς ἀρήλατιε Χραηηος λεξτοσίοκειισ
 
-## col. 46  (PDF p. 24, main scan; image PG079_c0046.jpg)
+## col. 35  (PDF p. 24, main scan; image PG079_c0046.jpg)
 
 παντήκοντα καὶ ἑκατὸν κεφαλαίοις· διαιρούμενος.
 τὸν τῆς προσευχῆς. δὲ ἐν τούτοις ὁ θεῖος ἀνὴρ ἀνα-
@@ -102,12 +102,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τητα, καὶ τὴν ἐν λόγοις μαρτυρούμενα δόναμιν·
 ⟦?⟧ θατιι« ἕοκιειν Ν Οταιίοκιει πιοπαειίεα ἐκ Ταιέ-
 
-## col. 52  (PDF p. 27, main scan; image PG079_c0052.jpg)
+## col. 41  (PDF p. 27, main scan; image PG079_c0052.jpg)
 
 του υἱοῦ κατειληφὼς συνῆν τοῖς Πατράσιν, βάρβα-
 ροί τινες ἐξαίφνης ἐπελθόντες, ὡς θῆρες τὸν υἵὸν
 
-## col. 56  (PDF p. 29, main scan; image PG079_c0056.jpg)
+## col. 45  (PDF p. 29, main scan; image PG079_c0056.jpg)
 
 Τό γε μὴν τῶν λόγων κράτος, εἴπερ δή τι τῶν ἁπάν-
 των ἄλλων, καὶ τότε μᾶλλον, εἴπερ ἄλλοτέ ποτε
@@ -131,7 +131,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ ίετι ἀεττεείοκεοι εται, σανι απιθο ἱπερανπιστεε
 ⟦?⟧ κααίπικαι ἰΟξ εἴσοτεικ μοκοιείπσαε αἰινκίκεααι,
 
-## col. 57  (PDF p. 29, main scan; image PG079_c0057.jpg)
+## col. 46  (PDF p. 29, main scan; image PG079_c0057.jpg)
 
 |ᴬ?| ⟦?⟧ ατε [αι οὐςέ σαίσκηςισ εγραι εαπείωγονα Λοιεέτεεινια
 ⟦?⟧ σοποτεταε, εεἰεπΠλεείνιοτκοι οτᾶιοταπι άσαιτα, εε,
@@ -176,7 +176,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ σιαπιλριιι αμρέσεσει Μοίλιοιιλοεατιι σεί Ἕξιμιεον, Κτα-
 ρλιταεισε. Ανἄν« Καὶ ὁ τὰς τῶν ἁγίων δὲ πολιτείας
 
-## col. 61  (PDF p. 31, main scan; image PG079_c0061.jpg)
+## col. 50  (PDF p. 31, main scan; image PG079_c0061.jpg)
 
 Τοδε. Ὅτι διαφέρουσι τῶν ἐν πόλεσιν ἀσκου-
 μένων οἱ ἐν ἐρήμῳ ἡσυχάζοντες, κἂν παλλοῖς τῶν
@@ -220,7 +220,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Περὶ ἐργασίας νοός. Ε. Τὴν ἀρχὴν τῆς κατὰ Θεόν-
 εἰκόκλείας ποιεῖσθαι ἔνοντν
 
-## col. 62  (PDF p. 32, main scan; image PG079_c0062.jpg)
+## col. 51  (PDF p. 32, main scan; image PG079_c0062.jpg)
 
 ρίξω σε τῆς πρὸς Θεὸν φιλίας, καὶ τοῦ ἔρωτος τοῦ
 |ᴮ?| ἀσθάρτου καὶ οὐρανίου καθότι τοὺς περὶ κατανύ-
@@ -240,7 +240,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εὖ οἶδα, ὑπὲρ ἡμῶν ἐξιλεοῦσθαι τὸ Θεῖον· Οὐ απεί-
 ⟦?⟧ τίαοι ἐμείάαι. ἰάρε τκ νἰε, σὶ τεί πιίκίνισ ἱειιρογία
 
-## col. 70  (PDF p. 36, main scan; image PG079_c0070.jpg)
+## col. 59  (PDF p. 36, main scan; image PG079_c0070.jpg)
 
 Ἀβλαβίῳ νοταρίῳ, Η. Π, ορίει.
 Ἀβραμίῳ πρεσβυτέρῳ,iβ, ἑλ.
@@ -276,7 +276,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἀλκιδιάδῃ ἢ Ἀλκιφιάδῃ,,
 |ᶜ| Ἀλκιδιάδη ἢ Ἀλκιβιάδῃ σχολαστ.,
 
-## col. 72  (PDF p. 37, main scan; image PG079_c0072.jpg)
+## col. 61  (PDF p. 37, main scan; image PG079_c0072.jpg)
 
 |ᴬ?| Ἐλένῃ ἱλλουστρία,!θ.
 Ἐλευθερίῳ. , Λθ, Αϊ.
@@ -396,7 +396,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Δρακοντίῳ. ! ΜΑ.
 ἀρακοντίῳ βίνδικι, i αϊ.
 
-## col. 73  (PDF p. 37, main scan; image PG079_c0073.jpg)
+## col. 62  (PDF p. 37, main scan; image PG079_c0073.jpg)
 
 βήνωνι διακόνῳ, Ἡθέ, θΕ.
 Σώτλῳ χαρτουλαρίῳ. ?. τᾶ.
@@ -442,7 +442,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θθνεοφίλῷ καγκελλαρίῳ,!, αθ.
 Θεοφίλῷ μοναχῷ,.
 
-## col. 75  (PDF p. 38, main scan; image PG079_c0075.jpg)
+## col. 64  (PDF p. 38, main scan; image PG079_c0075.jpg)
 
 Κεκροπιῳ ταξεώτῃ. i, Τ.
 Κλεάρχῳ νουμεραρίῳ. ἴ, σθ.
@@ -549,7 +549,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Λουσίᾳ, ἢ Αυσίᾳ πρεσβυτέρῳ,Ἦ,
 Λυκούργῳ ἱλλουστρίῳ, Π, ῒ.
 
-## col. 76  (PDF p. 39, main scan; image PG079_c0076.jpg)
+## col. 65  (PDF p. 39, main scan; image PG079_c0076.jpg)
 
 Περίῳ συγκλητικῷ,! θ.
 Πινδάρῳ πρεσουτέρῳ,Π, Β.
@@ -651,7 +651,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Σωκρατίῳ ἐξκέπτωρι, Η, βέ.
 Σωσάνδρῳ πριμισκρινίῳ, Γ,Β,
 
-## col. 77  (PDF p. 39, main scan; image PG079_c0077.jpg)
+## col. 66  (PDF p. 39, main scan; image PG079_c0077.jpg)
 
 Σωτηρίχῳ,ν, βά.
 Δωφρονίῳ μοναχῷ) βα, ὃξ
@@ -713,7 +713,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ βίλωνι,, αρο-
 ἀχλῶνι ἐπισκόπῳ. θ
 
-## col. 78  (PDF p. 40, main scan; image PG079_c0078.jpg)
+## col. 67  (PDF p. 40, main scan; image PG079_c0078.jpg)
 
 |ᴬ?| βίλωνι ἱλλουστρίῳ, ἢ. Δα.
 βίλωνι πρεσβυτέρῳ,, δὴ.
@@ -780,7 +780,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 άπερ τις ἐπιποθεῖ, καὶ στέργει, Π, Β.
 Ἀπεστάλθαι λέγεται ὁ Υἱὸς,! θ.
 
-## col. 79  (PDF p. 40, main scan; image PG079_c0079.jpg)
+## col. 68  (PDF p. 40, main scan; image PG079_c0079.jpg)
 
 |ᴬ?| ⟦?⟧ Χίλωνι δοματστίκῦ. ? ἐξε
 Χιονίῳ σελεντιαρίῳ, ΓῬ, τθ.
@@ -845,7 +845,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Διὰ τοῦ, Ἱερεμίου ὁ Κύριος εἴρηκεν, i,
 ἀιὰ τοῦτο Ἑβραῖοί ποτε ἁμαρτάνοντες, Π.
 
-## col. 80  (PDF p. 41, main scan; image PG079_c0080.jpg)
+## col. 69  (PDF p. 41, main scan; image PG079_c0080.jpg)
 
 Μιὰ τοῦτο ὥσπερ τινὰς λιμένας, ! ἆθα
 ικαιοσύνη ἐστὶν ἡ μὲν τις,Ὁτὸ,
@@ -905,7 +905,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Εἰ μὴ ὄντα σε εἰς τὸ εἶναι,, σθ.
 Ει μὴ τῶν μακαρίων, καὶ ὄντως. ! δθ.
 
-## col. 82  (PDF p. 42, main scan; image PG079_c0082.jpg)
+## col. 71  (PDF p. 42, main scan; image PG079_c0082.jpg)
 
 ⟦?⟧ εν σθησμονῃ, φησιν, ἄρτωνν, εί, ἰ.
 Ἐν Πνεύματι ἀγέ καὶ πυρὶ, i, ἀτδ.
@@ -983,7 +983,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἡδέως πάνυ ὁ Χριστὸς, ..
 Ἡδονὴ ἄγκιστρόν ἐστι,ν, α.
 
-## col. 83  (PDF p. 42, main scan; image PG079_c0083.jpg)
+## col. 72  (PDF p. 42, main scan; image PG079_c0083.jpg)
 
 |ᴬ?| Ἡδύνατο ὃ Θεὸς σβέσαι.Ἦ, ἐέ
 Ἡ εἰς Θεὸν ἐλπὶς καθά φησιν.!, ἐθ.
@@ -1040,7 +1040,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Κακῶς τὰς εὐπορωτέρας τῶν,i β.
 Καλὰ μὲν πάνυ λαλεῖς, ἓ Οβ.
 
-## col. 84  (PDF p. 43, main scan; image PG079_c0084.jpg)
+## col. 73  (PDF p. 43, main scan; image PG079_c0084.jpg)
 
 Κἂν τῷ πλήθει τῶν πείρασμῶν, Ηί, Οἰθ.
 ξἂν ὡς λέγεις ἀπαῤῥηἀίαστος,, ἐξΕ.
@@ -1097,13 +1097,13 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μὴ ἀποκρίνου, φησὶ Σόλομὼν,ἢν.
 Μὴ ἀφθέντος πωρὸς οὐκ ἂν ἐφάνη, Α, οῦὶ
 
-## col. 86  (PDF p. 44, main scan; Greek on the Latin side; image PG079_c0086.jpg)
+## col. 75  (PDF p. 44, main scan; Greek on the Latin side; image PG079_c0086.jpg)
 
 Νῦν αὔκαιρον εἰπεῖν τινα τῶν, ἓ. ΤΤ.
 Νῦν τῷ διαβόλῳ, καὶ ταῖς, γ, ἵε.
 Νωθρός τις ὑπάρχων,ν, Οθ.
 
-## col. 87  (PDF p. 44, main scan; image PG079_c0087.jpg)
+## col. 76  (PDF p. 44, main scan; image PG079_c0087.jpg)
 
 |ᴬ?| Ὅπερ ὁ Σειρὰχ περὶ θογατρὸς,, ἰθᾶ.
 τὉ ποιῶν, φησὶ, πάντα, καὶ, i .
@@ -1171,7 +1171,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 οὐ βλέπεις παρεζευγμένῆν τῷ, Ηί, κ.
 οὗ βούλομαι, λέγεις, ἐκστῆνάι, i. δα.
 
-## col. 88  (PDF p. 45, main scan; image PG079_c0088.jpg)
+## col. 77  (PDF p. 45, main scan; image PG079_c0088.jpg)
 
 εθεὲν τὸ σύνολον παραβλάψει, !, δΕ.
 |ᴬ?| ⟦?⟧ τ. Πιὸ
@@ -1220,7 +1220,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Οὐ ᾑρὴ πάροβον διδόναι,Ὦ, ὲ
 υφείλεις εὐχαριστεῖν τῷ Θεῷ,, α.
 
-## col. 89  (PDF p. 45, main scan; image PG079_c0089.jpg)
+## col. 78  (PDF p. 45, main scan; image PG079_c0089.jpg)
 
 |ᴬ?| ᾶν εἴδὸς ἀκαθαρσίας. Ὦ, αθα,
 Ἡᾶν κτίσμα διὰ λόγου καὶ σοφίας. ! ξ
@@ -1290,7 +1290,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Πῶς οὐκ ἐγκαλόπτει ἐγκρατεῖς,, Ιθʹ.
 Πῶς προφήτης παρὰ τῷ Ἡσαίᾳ.;θ.
 
-## col. 90  (PDF p. 46, second scan; image PG079_c0090.jpg)
+## col. 79  (PDF p. 46, second scan; image PG079_c0090.jpg)
 
 |ᴬ?| Ῥαὰβ πλατυσμὸς ἑρμηνεύεται,! Εδ.
 Ῥάδιον καταλαβεῖν ἔστιν, ! ἀδδ.
@@ -1367,7 +1367,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Τινὲς τῶν ἀδελφῶν δυσκόλως,, ἄτε.
 Τινὲς ὑπὲρ τὸ δέον τῇ ἐννοίᾳ, !θα.
 
-## col. 91  (PDF p. 46, second scan; image PG079_c0091.jpg)
+## col. 80  (PDF p. 46, second scan; image PG079_c0091.jpg)
 
 |ᴬ?| Τί ξενίζῃ βλέπων πονηρότατόν σε, ?, Τέ.
 Τί ποιήσεις, τί δράσειξ, ὅταν, Ιν, ἱὲ.
@@ -1438,7 +1438,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Τῷ δευτέρῳ ληστῇ εἴρηται.,.
 Τῷ νέφει πολλάκις τῆς τοῦ διαβόλου,-
 
-## col. 92  (PDF p. 47, second scan; image PG079_c0092.jpg)
+## col. 81  (PDF p. 47, second scan; image PG079_c0092.jpg)
 
 βάγεσθε τὸν ἄρτον ὕμων,Ἦ,θ.
 τασί τινες μετὰ τὸν κατακλυσμὸν, i Μ.
@@ -1479,13 +1479,13 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ ἄκοντας, προσφεύγειν τοῖς ἐλαχίστοις, καὶ σώ-
 |ᴮ| ζεσθαι.
 
-## col. 93  (PDF p. 47, second scan; Greek on the Latin side; image PG079_c0093.jpg)
+## col. 82  (PDF p. 47, second scan; Greek on the Latin side; image PG079_c0093.jpg)
 
 Ῥευδεῖς οἱ υἷοὶ τῶν ἀνθρώπων. Π. Ἕ.
 ιλὸν τὸ γράμμα τῆς θεοπνεύστου. !ε.
 Ῥυχὴ ἐγκαταλειφθεῖσα ὑπὸ τοῦ Θεοῦ, Γγ, Ε.
 
-## col. 95  (PDF p. 48, second scan; image PG079_c0095.jpg)
+## col. 84  (PDF p. 48, second scan; image PG079_c0095.jpg)
 
 |ᴬ| τὴν ἐμὴν ταπείνωσιν, οὐ γὰρ δὴ ἐγὼ πρὸς τουτό γε
 ὀκνηρός. Εἴρηκε τοίνυν τις πρὸ ἡμῶν, ὅτι λόγος
@@ -1538,7 +1538,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Λούσασθαι διὰ μεταμελείας, καὶ καθαροὶ γίνεσθε
 ἀπὸ τῶν πονηριῶν ὑμῶν διὰ τῆς καθαρᾶς ἱκεσίας.
 
-## col. 96  (PDF p. 49, second scan; image PG079_c0096.jpg)
+## col. 85  (PDF p. 49, second scan; image PG079_c0096.jpg)
 
 |ᴬ| Ἐφ´ ὕβρει, καὶ ἀτιμίᾳ, καὶ ἐπιβουλῇ τῇ καθ´
 ἡμῶν διὰ παντὸς ἱδρῦσθαι βούλονται οἱ δαίμονες,
@@ -1592,7 +1592,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νιιντος μεγίστων κακῶν πρόξενος τοῖς ἀνθρώποις γί-
 ⟦?⟧ νετεξ.
 
-## col. 99  (PDF p. 50, second scan; image PG079_c0099.jpg)
+## col. 88  (PDF p. 50, second scan; image PG079_c0099.jpg)
 
 |ᴬ?| Ὁ ποιῶν, φησὶ, πάντα, καὶ μετασκευάζων, καὶ
 ἐκτρέπων εἰς τὸ πρωῒ σκιὰν θανάτου, καὶ νόκτα εἰ-
@@ -1644,7 +1644,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἵνα ἐπιστάμεθα τίς ἐστι κατὰ τὴν ἀκρίβειαν ἡ φύσις
 τοῦ Θεοῦ, ἀλλ´ ἵνα νοήσωμεν τὰ ὑπὸ τοῦ Θεοῦ χαρι-
 
-## col. 100  (PDF p. 51, second scan; image PG079_c0100.jpg)
+## col. 89  (PDF p. 51, second scan; image PG079_c0100.jpg)
 
 |ᴬ| σθέντα ἡμῖν μυρία ἀγαθὰ δωρήματα, ἅπερ καὶ δια-
 λεγόμεθα τοῖς μαθητευομένοις.
@@ -1695,7 +1695,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θέτῃ ἁμιλληθῇ τις τῷ βίῳ. Πάντες οὖν ἄνθρωποι καθ´
 ἑκάστην χρῄζομεν τῶν δι´ εὐχῆς καθαρσίων· ἡ γὰρ
 
-## col. 103  (PDF p. 52, second scan; image PG079_c0103.jpg)
+## col. 92  (PDF p. 52, second scan; image PG079_c0103.jpg)
 
 |ᴬ| εὐχὴ πᾶσαν τὴν ἐπιγινομένην ἡμῖν ἀκαθαρσίαν ἐκ-
 πλύνει. Κατὰ μὲν γὰρ τὸ δεῖνον βάπτισμα ἅπαξ ἐν
@@ -1770,7 +1770,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πάντα τὸν χρόνον τῆς ζωῆς ἐν ὑπνηλίᾳ δαπανᾷν, καὶ
 μηκέτι καλεῖσθαι ἄνθρωπον ζῶντα, ἀλλὰ νεκροτάφιον,
 
-## col. 104  (PDF p. 53, second scan; image PG079_c0104.jpg)
+## col. 93  (PDF p. 53, second scan; image PG079_c0104.jpg)
 
 |ᴬ| ὑυχὴν νεκρὰν ἐν τῷ ζῶντι σώματι πανολεθρίας ἐν-
 θάίαντα, καὶ μηκέτι βλέπειν τὸ φῶς τῶν ἀνθρώπων,
@@ -1830,7 +1830,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τρόφιμοι τῆς καλῆς ἀγρυπνίας, οἱ τὴν κιθάραν τοῦ
 Δασιδ τῷ τῆς γλώττης ἑαυτῶν πλήκτρῳ κρούειν
 
-## col. 107  (PDF p. 54, second scan; image PG079_c0107.jpg)
+## col. 96  (PDF p. 54, second scan; image PG079_c0107.jpg)
 
 |ᴬ| προθυμούμενοι, καὶ ἐν τῷ οἰκείῳ λάρυγγι, καθὼς
 λέγει ὁ Προφήτης, τὰς ὑψώσεις τοῦ Θεοῦ ἀναμέλ-
@@ -1887,7 +1887,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λῆς ἕως ποδῶν, ἧς οὐκ ἂν δύναιο καθαρθῆναι, εἰ μὴ
 ἐκ νυκτὸς ὀρθρίζει τὸ πνεῦμά σου πρὸς τὸν Θεὸν τὸν
 
-## col. 108  (PDF p. 55, second scan; image PG079_c0108.jpg)
+## col. 97  (PDF p. 55, second scan; image PG079_c0108.jpg)
 
 |ᴬ| φοντίζοντα ἡμᾶς τοῖς θείοις προστάγμασι, καὶ ζωο-
 ποιοῦντα τοὺς ἐν τῇ ἀμελείᾳ νενεκρωμένους, καὶ τῆς
@@ -1944,7 +1944,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μὴ θέλε τὸν ἡγούμενόν σου εἶναι σοφὸν τῷ λόγῳ
 ⟦?⟧ κα Θεεσ κιν. Θ.
 
-## col. 111  (PDF p. 56, second scan; image PG079_c0111.jpg)
+## col. 100  (PDF p. 56, second scan; image PG079_c0111.jpg)
 
 |ᴬ| οὐ γὰρ πάντως οἱ σοφοὶ τῷ λόγῳ εὐαρεστοῦσε τῷ
 Θεῷ, ἀλλ´ ἐκεῖνο ζήτησον, ὅπως ἂν μέχρι τέλους ὑπο-
@@ -2000,7 +2000,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δυνατὸν δοῦναι τὰ ἀγαθὰ, ὅταν ὑστερώμεθα, καὶ
 σπανιζώμεθα τούτων.
 
-## col. 112  (PDF p. 57, main scan; image PG079_c0112.jpg)
+## col. 101  (PDF p. 57, main scan; image PG079_c0112.jpg)
 
 |ᴬ| μὴ πρόχειρον ὁρῶμεν, μηδὲ ῥᾴβιον τὸ λαβεῖν τὴν
 αἴτησιν, μηδὲ γινώσκωμεν ὁποῖον ἔσται τὸ συμβησό-
@@ -2054,7 +2054,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κοον οὖς; «Πῶς ᾅσομαι τὴν ᾠδὴν Κυρίου ἐπὶ γῆς
 ἀλλοτρίας, ὁ ἔνθα ἐχῖνοι, καὶ ἴβεις, καὶ νυκτικόρακες
 
-## col. 115  (PDF p. 58, second scan; image PG079_c0115.jpg)
+## col. 104  (PDF p. 58, second scan; image PG079_c0115.jpg)
 
 |ᴬ| τῶν πονηρῶν πνευμάτων ἐννοσσεύουσι, κατὰ τὸ γε-
 γραμμένον; ἔνθα ὀνοκένταυροι καὶ δαίμονες ὁρ-
@@ -2101,7 +2101,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τι ἐξαιτοῦντες, καὶ μὴ κομιζόμενοι συμφερόντως (οὐ
 γὰρ πάντως ἅπερ φιλοῦμεν καὶ ὠφελεῖ)· τὸ γὰρ τί
 
-## col. 116  (PDF p. 59, second scan; image PG079_c0116.jpg)
+## col. 105  (PDF p. 59, second scan; image PG079_c0116.jpg)
 
 |ᴬ| προσευξόμεθα, φησὶ, καθ´ ὃ δεῖ, οὐκ οἴδαμπν, γογγύ-
 ζουσιν εὐθὺς χαλεπαίνοντες, καὶ δυσανασχετοῦντες
@@ -2155,7 +2155,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 «Μὴ στενοχωρεῖσθε· μᾶλλον δὲ πλατύνθητε, καθά-
 περ οὖν ἡ ἐμὴ καρδία πεπλάτυται.»
 
-## col. 119  (PDF p. 60, main scan; image PG079_c0119.jpg)
+## col. 108  (PDF p. 60, main scan; image PG079_c0119.jpg)
 
 |ᴬ| τὴν ὁδὸν τῆς αἰωνίου ζωῆς, μὴ λαμβάνων κατὰ νοῦν,
 ὡς ὀλίγον ὕστερον κρίσις ἔσται τῶν ἑκάστῳ βεβιω-
@@ -2207,7 +2207,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Εἰ ἐκ πολλῆς χαρμονῆς λυπηρὰ ὑμῖν ἐπῆλθεν,
 προσδόκησον πάντως, ὅτι τὴν πολλὴν λύπην εἰς μεί-
 
-## col. 120  (PDF p. 61, second scan; image PG079_c0120.jpg)
+## col. 109  (PDF p. 61, second scan; image PG079_c0120.jpg)
 
 |ᴬ| ζονα τῆς πρώτης εὐθυμίας παρακληθεὶς μεταβαλεῖ ὁ
 Θεός.
@@ -2257,7 +2257,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἀνάγνωθε, τί Κορινθίοις ἐπιστέλλει ὁ μακάριος
 Παῦλος· «Ἡ ἐπιστολὴ ἡμῶν ὑμεῖς ἐστε, καὶ ἐγγε-
 
-## col. 123  (PDF p. 62, second scan; image PG079_c0123.jpg)
+## col. 112  (PDF p. 62, second scan; image PG079_c0123.jpg)
 
 |ᴬ| γραμμένη οὐκ ἐν πλαξὶ λιθίναις, ἀλλ´ ἐν πλαξὶ καρ-
 δίας σαρκίναις, οὐ μέλανι, ἀλλὰ Πνεύματι τοῦ Θεοῦ
@@ -2317,7 +2317,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῇ ῥομφαίᾳ διακελεύεται Κύριος ἐμφορεῖσθαι κρέατός
 τε καὶ αἵματος· καὶ ὄρη καὶ βουνοὶ τοὺς τῆς σκιρ-
 
-## col. 124  (PDF p. 63, second scan; image PG079_c0124.jpg)
+## col. 113  (PDF p. 63, second scan; image PG079_c0124.jpg)
 
 |ᴬ| τήσεως ἐπερωτῶνται λόγους· καί· «Τί πέπονθας,
 θάλασσα. ὅτι ἔφῦγες, καὶ σὺ, Ἰορδάνη, ὅτι ἐστράφης
@@ -2373,7 +2373,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὁ ἀσεβὴς ἐν ὕψεσι μεγάλοις·» τουτέστι, συνεχωρήθη
 ὀψωβῆναι κατὰ τὸν κόσμον τοῦτον. Συγκεχώρηται δὲ
 
-## col. 127  (PDF p. 64, second scan; image PG079_c0127.jpg)
+## col. 116  (PDF p. 64, second scan; image PG079_c0127.jpg)
 
 |ᴬ| οὐκ ἀκρίτως, ἀλλ´ ἵνα λίαν μετάρσιος ἐκφανθεὶς;
 κἀκεῖθεν καταπεσὼν ἀνίατον συντριβὴν ὑπομείνῃ.
@@ -2429,7 +2429,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καταβεβηκότα ἐξ οὐρανοῦ, καὶ ζωὴν αἰώνιον ἡμῖν
 χαριζόμενον.
 
-## col. 128  (PDF p. 65, second scan; image PG079_c0128.jpg)
+## col. 117  (PDF p. 65, second scan; image PG079_c0128.jpg)
 
 |ᴬ| Οὐπ ἀφ´ ἑαυτοῦ κινούμενος, ἀλλ´ ὑφ´ ἑτέρων ἀναγ-
 καζόμενος γεγράφηκάς μοι· Πῶς δύναται ὁ Υἱὸς
@@ -2484,7 +2484,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 του ἐπάτησε τὸν Σατανᾶν τὸν ἐξαπατήσαντα πρώην
 τοὺς πρωτοπλάστους, καὶ οὕτω πεπλήρωται τὸ ὑπὸ
 
-## col. 131  (PDF p. 66, second scan; image PG079_c0131.jpg)
+## col. 120  (PDF p. 66, second scan; image PG079_c0131.jpg)
 
 |ᴬ| τῆς προφήτιδος Δεβόῤῥας βεβοημένον ἐν ᾄσμασιν·
 «Καταπατήσει τοὺς ἐχθρούς μοῦ ἡ ἐμὴ δυναμωθεῖσα
@@ -2539,7 +2539,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αὐτου;
 ⟦?⟧ ταίνποι· ε
 
-## col. 132  (PDF p. 67, main scan; image PG079_c0132.jpg)
+## col. 121  (PDF p. 67, main scan; image PG079_c0132.jpg)
 
 |ᴬ?| Ἐπωφελὲς ἂν εἴη ὡς ἐπὶ τὸ πλεῖστον τὸ σταυ-
 ροειδῶς εὔχεσθαι· οὕτω γὰρ εὐλογούμεθα παρὰ τοῦ
@@ -2592,7 +2592,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ὁ σταυρὸς Χριστοῦ τοῦ φιλανθρωποτάτου τοὺς
 πρυτοὺς δευτέρους ἀπέδειξε διὰ τὴν σφῶν ἀλαζο-
 
-## col. 135  (PDF p. 68, second scan; image PG079_c0135.jpg)
+## col. 124  (PDF p. 68, second scan; image PG079_c0135.jpg)
 
 |ᴬ| νείαν καὶ ὑπερηφάνειαν. Καί φησιν ὁ Ἀπόστολος
 τοῖς Ἰουδαίοις, ὅτι «Ὑμῖν ὑπῆρχεν ἀναγκαῖον χο-
@@ -2644,7 +2644,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Οἱ τὰς ψυχὰς ἕαυτων ἀγνίζειν σπουδάζοντες, οὐ
 μόνον ἄρτου καὶ ὕδατος νοητοῦ εὐπορήσουσιν, ἀλλὰ
 
-## col. 136  (PDF p. 69, second scan; image PG079_c0136.jpg)
+## col. 125  (PDF p. 69, second scan; image PG079_c0136.jpg)
 
 |ᴬ| γὰρ καὶ κρεῶν ἐπιτεύξονται· τέλειον γάρ ἐστιν ἡ
 στερεὰ τροφὴ, ὥς φησιν ὁ Ἀπόστολος· καὶ προ-
@@ -2701,7 +2701,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοίνυν ὁ Χριστός φησιν· «Ὁ Θεὸς, ὁ Θεός μου,
 πρόσχες μοι.» Θεὸς μὲν τῶν ὅλων ὁ Πατὴρ σὺν τῷ
 
-## col. 139  (PDF p. 70, second scan; image PG079_c0139.jpg)
+## col. 128  (PDF p. 70, second scan; image PG079_c0139.jpg)
 
 |ᴬ| Υίῳ ἐν τῷ κτίσαι τὰ πάντα; Θεὸς δὲ τοῦ Υίου ὁ
 Πατὴρ λέγεται, κατὰ τὴν ἔνσαρκον οἰκονομίαν. Ὦ
@@ -2753,7 +2753,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μεῤῥᾶς, γλυκὺ εὐθέως καὶ προσηνὲς λίαν τοῦτο
 ἀπειργάσατο,
 
-## col. 140  (PDF p. 71, second scan; image PG079_c0140.jpg)
+## col. 129  (PDF p. 71, second scan; image PG079_c0140.jpg)
 
 |ᴬ| ⟦?⟧ ΡΖʹ. ΜΑΝ Μοζα.
 «Ἡμεῖς δὲ, φησὶν ὁ ἅγιος Μωϋσῆς, οὐκ οἴδαμεν τί
@@ -2807,7 +2807,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐγώ σοι πάλιν καὶ νῦν τὰ αὐτὰ προσαγάγοιμι σὺν
 πραότητι ῥήματα, ἅπερ καὶ πάλαι ἐπέσταλκα, ὅτι
 
-## col. 143  (PDF p. 72, main scan; image PG079_c0143.jpg)
+## col. 132  (PDF p. 72, main scan; image PG079_c0143.jpg)
 
 |ᴬ| ὥσπερ τὴν ἀρχὴν ἐκ χοὸς ἄνθρωπος ἀνεδείχθη τῇ δο-
 νάμει καὶ τῇ τέχνῃ τοῦ πανσόφου καὶ πάντα ἰσχύον-
@@ -2863,7 +2863,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θεοφόροις καὶ θεηγόροις ἀνδράσιν.
 ΡΙΕʹ. εςς Τῷ αὐτῷ.
 
-## col. 144  (PDF p. 73, main scan; image PG079_c0144.jpg)
+## col. 133  (PDF p. 73, main scan; image PG079_c0144.jpg)
 
 |ᴬ?| ἤθεια, καὶ τὸ ζητεῖν ἐκδίκησιν, ἔχει (τοῦτο γάρ πως
 καὶ ταπεινότητος), ἀλλὰ τὸ πρεσβεύειν ὑπὲρ ἡμῶν τῷ
@@ -2914,7 +2914,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐν ἑαυτοῖς, πειράζουσι καὶ παραπικραίνουσι τὸν
 Κύριον·» διὰ τοῦτο κάλυμμα ἐπετίθει τῷ οἰκείῳ
 
-## col. 147  (PDF p. 74, main scan; image PG079_c0147.jpg)
+## col. 136  (PDF p. 74, main scan; image PG079_c0147.jpg)
 
 |ᴬ| ἀπαστράπτοντι προσώπῳ, καὶ οὕτως διελέγετο τοῖς
 νοητοῖς καὶ Αἰγυπτιάζουσι τῇ φρονήσει.
@@ -2963,7 +2963,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σπισάντων, νῦν δὲ καταλυόντων τὸ προλαβὸν νομοθέ-
 τημα.
 
-## col. 148  (PDF p. 75, main scan; image PG079_c0148.jpg)
+## col. 137  (PDF p. 75, main scan; image PG079_c0148.jpg)
 
 |ᴬ?| Νόμιζε μοι τὴν τοῦ Θεοῦ σοφίαν μητέρα τινὰ εἶναι,
 καὶ νῦν μὲν τῷ νηπίῳ τὸν μαστὸν ἐπιδιδουσαν, καὶ βοῶ-
@@ -3017,7 +3017,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀγαθότητι. Πλὴν εἰ κἀγὼ, φησὶν, ἀγαθός, καὶ φιλ-
 ἄνθρωπος, ἀλλὰ σὺ μὴ ἐπιλανθάνου ὧν κακως δι-
 
-## col. 151  (PDF p. 76, main scan; image PG079_c0151.jpg)
+## col. 140  (PDF p. 76, main scan; image PG079_c0151.jpg)
 
 |ᴬ| ενοήθης τε καὶ ἔπραξας· γνῶθι γὰρ ὅτι εἰς Κύριον
 τὸν Θεόν σου ἠσέβησας, καὶ δεήθητι πενθῶν διὰ
@@ -3071,7 +3071,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Θεοῦ διαφεύξεται ἄνθρωπος ὑπέροπτος πενίας, καὶ
 πένητος ἀφόβως κατατρέχων.
 
-## col. 152  (PDF p. 77, second scan; image PG079_c0152.jpg)
+## col. 141  (PDF p. 77, second scan; image PG079_c0152.jpg)
 
 |ᴬ| ⟦?⟧ ΡΛΘ.. ΕδΝῳ ΛλΝα.
 Οἱ ἐξ ὅλης διανοίας τὸν παντέφορον ἐπιβοώμενοι
@@ -3119,7 +3119,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πίσκοπος τῶν Ἱεροσολύμων· «Ἢ δοκεῖτε ὅτι κενῶς
 λέγει ἡ Γραφὴ πρὸς φθόνον;» τουτέστιν, οὐκ ἀκαί-
 
-## col. 155  (PDF p. 78, second scan; image PG079_c0155.jpg)
+## col. 144  (PDF p. 78, second scan; image PG079_c0155.jpg)
 
 |ᴬ| ρως, ἀλλὰ καὶ λίαν εὐκαίρως τε καὶ εὐστόνως ἡ
 θεία Γραφὴ κατὰ τοῦ φθόνου λαλεῖ· πᾶσα γὰρ ἁγία
@@ -3174,7 +3174,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τητος αὐτοῦ πάντα τὰ ἀνθρώπινα. Κἂν γὰρ ὑπάρχει
 καὶ νυν, καὶ εἰς τοὺς αἰῶνας ἐν τῷ ἁγίῳ σώματι τῷ
 
-## col. 156  (PDF p. 79, second scan; image PG079_c0156.jpg)
+## col. 145  (PDF p. 79, second scan; image PG079_c0156.jpg)
 
 |ᴬ| πρώην ἐπὶ τοῦ Πιλάτου σταυρωθέντι, καὶ ταφέντι,
 καὶ ἀναστάντι ἐκ νεκρῶν, ἀλλ´ ὅμως οὐκέτι πείσεται
@@ -3230,7 +3230,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αὐτοῦ εἰς τὸ πονεῖν, καὶ ἐγενήθη ἀνὴρ γεωργός.»
 Καὶ ὁ προφήτης δὲ Ἱερεμίας λέγει· «Δὸς τὴν καρ-
 
-## col. 159  (PDF p. 80, main scan; image PG079_c0159.jpg)
+## col. 148  (PDF p. 80, main scan; image PG079_c0159.jpg)
 
 |ᴬ| δίαν σου εἰς τὸν ὦμον σου·« τουτέστιν, τὰ ἀγαθὲ
 βουλεύματα εἰς ἔργον ἐξάγαγο πρακτικὸς γενό-
@@ -3279,7 +3279,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἀνέγνως πολλάκις, τί γράφει ὁ ἅγιος Μωϋσῆς
 ⟦?⟧ κατῖ πτεληρ ὁ ρίχαπιλ· κρὶ ποροεινηξααιν ἐνδρ ἦας ὥτε οτας
 
-## col. 160  (PDF p. 81, second scan; image PG079_c0160.jpg)
+## col. 149  (PDF p. 81, second scan; image PG079_c0160.jpg)
 
 |ᴬ| σιεποίηκε λουτῆρα χαλκοῦν, καὶ τὴν βάσιν αὐτοῦ
 ὁμοίως χαλκῆν ἐκ τῶν κατόπτρων νηστευουσῶν,
@@ -3331,7 +3331,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σθὲν ὑπὸ τοῦ Μωϋσέως, διέμεινεν ἄφθαρτον. Δῆλον
 ὅτι τῇ τοῦ Θεοῦ βουλήσει καὶ δυνάμει. Τῇ γὰρ αὐτῇ
 
-## col. 163  (PDF p. 82, main scan; image PG079_c0163.jpg)
+## col. 152  (PDF p. 82, main scan; image PG079_c0163.jpg)
 
 |ᴬ| δυνάμει καὶ Ἐνὼχ θνητὸς ὧν μετετέθη, καὶ ἀθάνα-
 τος μέχρι νῦν πεφύλακται.
@@ -3378,7 +3378,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δαιμονίας σαθρώτερον, οὐδὲν ἀδρανέστερον, οὐδὲν
 ἀθλιώτερον.
 
-## col. 164  (PDF p. 83, second scan; image PG079_c0164.jpg)
+## col. 153  (PDF p. 83, second scan; image PG079_c0164.jpg)
 
 |ᴬ| ηξίωνται τοῦ θεσπεσίου Ἰωάννου τοῦ Κωνπταντινου-
 πόλεως ἐπισκόπου τοῖς λόγοις περιτυχεῖν; ὧν καὶ
@@ -3435,7 +3435,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βοηθὸς πρὸς το τεκνογονῆσαι, ὡς μήπω μηδὲν ἁμαρ-
 τήσαντες, εὐλογοῦνται ὑπὸ Θεοῦ, αὐξηθῆναι καὶ
 
-## col. 167  (PDF p. 84, second scan; image PG079_c0167.jpg)
+## col. 156  (PDF p. 84, second scan; image PG079_c0167.jpg)
 
 |ᴬ| πληθυνθῆναι, καὶ κατακυριεῦσαι πάσης τῆς οἰκου-
 μένης. Πῶς οὖν, ὡς λέγεις, προήμαρτεν ὁ Ἀδὰμ
@@ -3487,7 +3487,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παράκλησις, εὐωδιάζει τὸν σεσηπότα ταῖς πράξεσιν
 ἄνθρωπον· δέχεται γὰρ καὶ δέησιν ῥυπαρὰν ὁ φιλ-
 
-## col. 168  (PDF p. 85, main scan; image PG079_c0168.jpg)
+## col. 157  (PDF p. 85, main scan; image PG079_c0168.jpg)
 
 |ᴬ| ανθρωπότατος Δεσπότης Χριστὸς ἐκ στόματος ῥυ-
 παροῦ ἐν ταπεινώσει προσφερομένην πολλῇ. Καὶ
@@ -3537,7 +3537,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῆς ὑπερβολῆς τοῦ λεγομένου σαφήνειαν.
 «. Ἀνασταυροῦντες, φησὶ, τὸν Υἱὸν τοῦ Θεοῦ, καὶ
 
-## col. 171  (PDF p. 86, second scan; image PG079_c0171.jpg)
+## col. 160  (PDF p. 86, second scan; image PG079_c0171.jpg)
 
 |ᴬ| παραδειγματίζοντες.» Ἀνασταυροῦσι δ´ αὐτὸν αἷς
 ρετικοὶ, οὐ μόνον οἱ κακῶς ἀναβαπτίζειν ἐπινει-
@@ -3591,7 +3591,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ Σλίτε. Βεμ ΜΚΕ.
 Πῶς τολμᾷς τὸ Πνεῦμα τὸ ἅγιον δοῦλον προσ-
 
-## col. 172  (PDF p. 87, second scan; image PG079_c0172.jpg)
+## col. 161  (PDF p. 87, second scan; image PG079_c0172.jpg)
 
 |ᴬ| αγορεύειν, τὸ διὰ τοῦ ἀσπίλου βαπτίσματος πάντας
 τοὺς πιστεύοντας ἐλευθεροῦν; Λέγει γὰρ ὁ Ἀπόστο-
@@ -3646,7 +3646,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δὲ ἀγαθὸς καὶ ἑτέροις ἀγαθὸς, μαρτυρίαν σοι παροι-
 μιώδη παρέξω· «Τέκνον γὰρ, φησὶν, ἐὰν κακὸς
 
-## col. 175  (PDF p. 88, main scan; image PG079_c0175.jpg)
+## col. 164  (PDF p. 88, main scan; image PG079_c0175.jpg)
 
 γένῃγμόνος ἀντλήσεις τὰ κακά· ἐὰν δὲ σοφὸς, ἔσῃ
 σεαυτῷ, καὶ τῷ πλησίω, ε
@@ -3698,7 +3698,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἄκουσον, τί λέγει Ζαχαρίας ὁ προφήτης, τὴν τετρα-
 κέρατον τοῦ Σατανᾶ θεασάμενος δύναμιν· «ἄρα τοὺς
 
-## col. 176  (PDF p. 89, main scan; image PG079_c0176.jpg)
+## col. 165  (PDF p. 89, main scan; image PG079_c0176.jpg)
 
 βφθαλμούς μου, καὶ ἴδον τέσσαρα κέρατα, τὰ δια-
 σκορπίσαντα τὸν Ἰούδαν, καὶ τὸν Ἰσραήλ.»
@@ -3754,7 +3754,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 οὐχ ἡμεῖς οὕτως· μὴ γένοιτο· ἀλλ´ ὁρῶμεν τὸν οὐ-
 |ᴰ| ⟦?⟧ κε Κααίι.«ΙΒ. κἵονθι, αιαι, ρααείτω.ε Θσο.
 
-## col. 179  (PDF p. 90, second scan; image PG079_c0179.jpg)
+## col. 168  (PDF p. 90, second scan; image PG079_c0179.jpg)
 
 |ᴬ| ρανὸν, καὶ τὸν πεποιηκότα θαυμάζομεν. Οὐ γαρ
 Θεὸν ὑπάρχειν τὸν οὐρανὸν νοοῦμεν, ἀλλ´ ἔργον εἶναι
@@ -3808,7 +3808,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χοῦσα ἔπεσε κάτω, καὶ καθεσθεῖσα μόνη ἐν τῷ σκό-
 τει ἔκλαυσε σφόδρα σφόδρα, καὶ ἐκ τῶν ταύτης δα-
 
-## col. 180  (PDF p. 91, second scan; image PG079_c0180.jpg)
+## col. 169  (PDF p. 91, second scan; image PG079_c0180.jpg)
 
 |ᴬ| κρύων γέγονεν ἡ ὑγρὰ οὐσία, παρερχόμενός τις τῶν
 ἡμετέρων ἀδελφῶν, ἠρώτησέ σε, εἴ γε πάντα καὶ
@@ -3893,7 +3893,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Χορδαὶ πλείους ἁρμονίως συντεθειμέναι, καὶ μου-
 σικῶς ἑκάστη ἐν οἰκείᾳ χώρᾳ τεταγμένη, αἱ πολλαί
 
-## col. 183  (PDF p. 92, second scan; image PG079_c0183.jpg)
+## col. 172  (PDF p. 92, second scan; image PG079_c0183.jpg)
 
 |ᴬ| εἰσιν ἐντολαὶ τοῦ Θεοῦ, καὶ τὰ περὶ πλειόνων δόγ-
 ματα, οὐδεμίαν ἔχοντα πρὸς ἄλληλα διαφωνίαν
@@ -3947,7 +3947,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ῥώσεώς τε καὶ ῥώμης; Προβλέπων τοίνυν ὁ Κύριος
 τὰς φονοκτονίας, ἅσπερ ποιεῖν ἔμελλες, προκατελά-
 
-## col. 184  (PDF p. 93, main scan; image PG079_c0184.jpg)
+## col. 173  (PDF p. 93, main scan; image PG079_c0184.jpg)
 
 |ᴬ| βετό σου τὴν ἄφατον μανίαν τῷ δεσμῷ, καὶ τῇ ἀνάγκῃ
 τῆς πολυωδύνου, καὶ πολυτρόπου ἀσθενίας.
@@ -4003,7 +4003,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 φωλεύοντα ἐν ἡμῖν, καὶ πρὸς τὸν θάνατον τῆς ἀδικίας
 τὴν ψυχὴν ἐπισπεύδοντα.
 
-## col. 187  (PDF p. 94, main scan; image PG079_c0187.jpg)
+## col. 176  (PDF p. 94, main scan; image PG079_c0187.jpg)
 
 |ᴬ| ⟦?⟧ λὰ τ α ἃ πν ἃ ατ τ ὲᾷετατὮ σεα
 Ἥδεται ὁ ἡμέτερος Κύριος Σωτὴρ καὶ Χριστὸς
@@ -4058,7 +4058,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἀνευφημοῦμεν, δοξάζομεν, ὑμνοῦμεν, προσκυνου-
 μεν Πατέρα, καὶ Υἱὸν, καὶ ἅγιον Πνεῦμα, μίαν
 
-## col. 188  (PDF p. 95, main scan; image PG079_c0188.jpg)
+## col. 177  (PDF p. 95, main scan; image PG079_c0188.jpg)
 
 δύναμιν, μίαν θεότητα, μίαν ἐξουσίαν, ἓν θέλημα,
 Τριάδα ὁμοούσιον δοξάζομεν, καὶ ὁμολογοῦμεν μο-
@@ -4108,7 +4108,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ τῆς ἀγάπης, ὁμοθυμαδὸν μετέχομεν τῶν χαρι-
 σμάτων τοῦ ἁγίου Πνεύματος.
 
-## col. 191  (PDF p. 96, second scan; image PG079_c0191.jpg)
+## col. 180  (PDF p. 96, second scan; image PG079_c0191.jpg)
 
 |ᴬ| Θεοῦ σοφία τὸν εἰρημένον ἅψασα λύχνον ηὗρε τὴν
 δραχμὴν τὴν ἀπολωλυῖαν.
@@ -4160,7 +4160,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 φαινομένην τῶν σωμάτων γύμνωσιν τούτοις περισκέ-
 πωμεν. Ἡ δὲ δευτέρα, τουτέστιν ἡ Θεοτόκος, τηλι-
 
-## col. 192  (PDF p. 97, second scan; image PG079_c0192.jpg)
+## col. 181  (PDF p. 97, second scan; image PG079_c0192.jpg)
 
 |ᴬ| καύτην σοφίαν ἐπεδείξατο, καὶ ποικιλτικὴν ἐπιστή-
 μην, ὥστε ἐκ τῶν ἐρίων τοῦ ἐξ αὐτῆς γεννηθέντος
@@ -4214,7 +4214,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δὲ Πνεύματος ἁγίου παρουσία, ἐκεῖ μηδόλως μολυ-
 σμὸς ἐννοείσθω.
 
-## col. 195  (PDF p. 98, second scan; image PG079_c0195.jpg)
+## col. 184  (PDF p. 98, second scan; image PG079_c0195.jpg)
 
 |ᴬ| Ὁ τόπος ὁ καλούμενος Αἰνὼν πέραν τοῦ Ἰορδάνου
 ἐτύγχανεν. Αἰνὼν δὲ ἑρμηνεύεται ὀφθαλμὸς βασά-
@@ -4274,7 +4274,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἕτεροι μὲν ἑπιταγὰς μᾶλλον παρὰ μοναχων μετὰ
 χαρᾶς καὶ προθυμίας δέχονται, ἤπερ ἐπιτάσσουσιν.
 
-## col. 196  (PDF p. 99, second scan; image PG079_c0196.jpg)
+## col. 185  (PDF p. 99, second scan; image PG079_c0196.jpg)
 
 |ᴬ| Πνωσκουσι γὰρ Θεῷ ὑπακούοντες, καὶ Θεῷ τὴν χά-
 οιν παρέχοντες, καὶ τιμηθησόμενοι παρὰ Θεοῦ κατ´
@@ -4329,7 +4329,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Υἱὸς ἐνυπόστατος· οὐκ ἄναρχος ὁ Υἱὸς, αἴτιος γὰρ
 αὐτοῦ ὁ Πατὴρ, καθ´ ὃ Πατὴρ, οὐ καθ´ ὃ Κτίστης.
 
-## col. 199  (PDF p. 100, second scan; image PG079_c0199.jpg)
+## col. 188  (PDF p. 100, second scan; image PG079_c0199.jpg)
 
 |ᴬ| Ὅρα δὲ πῶς λέγει ἐν Εὐαγγελίοις αὐτὸ τὸ ἀπαύγα.
 σμα· «Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου,» φῶς ἐκ φω-
@@ -4385,7 +4385,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀπαύστως λαλῶν τὰ μηδὲν ὠφελοῦντα, πεπλατυ-
 σμένῳ τῷ στόματι, καὶ ἀκαθέκτῳ τῇ γλώττῃ, καὶ
 
-## col. 200  (PDF p. 101, main scan; image PG079_c0200.jpg)
+## col. 189  (PDF p. 101, main scan; image PG079_c0200.jpg)
 
 |ᴬ| μόνον τὴν σαυτοῦ κενοδοξίαν, καὶ ἀνθρωπαρεσκίαν
 πληροφορῶυ, καὶ ἄθλια αἰχμαλωτίζων γύναια· τί
@@ -4452,7 +4452,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 συνοχὴν, καὶ τὸν πειρασμὸν οὐδαμῶς ἐλαττώσει,
 οὐδὲ μειώσει, μᾶλλον δὲ αὐξήσει, καὶ θρέψει, καὶ
 
-## col. 203  (PDF p. 102, main scan; image PG079_c0203.jpg)
+## col. 192  (PDF p. 102, main scan; image PG079_c0203.jpg)
 
 |ᴬ| κραταιώσει, καὶ θάλψει, καὶ πολυπλασιάσει. Διόπερ
 μὴ χαύνως καὶ ἀπεριμερίμνως τὸν βίον διοδεύσως
@@ -4504,7 +4504,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ τότε ὀφθήσεται πᾶσα ἡ ἀτιμία σου.«Ἐν γὰρ τῷ
 θείῳ ἐκείνῳ καὶ φρικτῷ δικαστηρίω πάντα σοι παρα-
 
-## col. 204  (PDF p. 103, main scan; image PG079_c0204.jpg)
+## col. 193  (PDF p. 103, main scan; image PG079_c0204.jpg)
 
 |ᴬ| στήσεται εἰς πρόσωπον τὰ κακὰ, ἅπερ ἐνταῦθα
 πέπραχας, ἵνα βλέπων, καὶ ἐπιγνοὺς εἰς αἰσχύνην
@@ -4558,7 +4558,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σοι καὶ τὸν Βαπτιστὴν Ἰωάννην λέγειν, ὅτι γεννή-
 ματα ἐχιδνῶν τινας ἀπεκάλεσεν, ἰώδεις τὸν τρόπον
 
-## col. 207  (PDF p. 104, second scan; image PG079_c0207.jpg)
+## col. 196  (PDF p. 104, second scan; image PG079_c0207.jpg)
 
 |ᴬ| κρίνειν, ὅτι Γαλάτας δεύτερον ἀνοήτους προσεῖπεν,
 καὶ τοὺς προφήτας τῷ τῆς ὕβρεως ἐγκλήματι ὑπ-
@@ -4612,7 +4612,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σύνης, καὶ μὴ τῷ ἀγαθῷ Δεσπότῃ ἐπάγωμεν τὰ ἐγ-
 κλήματα.
 
-## col. 208  (PDF p. 105, second scan; image PG079_c0208.jpg)
+## col. 197  (PDF p. 105, second scan; image PG079_c0208.jpg)
 
 |ᴬ| ⟦?⟧ ΡΙΖʹ. ΑΘΑα ΕΚᾳ.
 Ὅμοιος ὑπάρχεις τῷ λέγοντι, ὅτι Ἤθελον ἰδεῖν
@@ -4666,7 +4666,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενος, προνοεῖ πάντων, οὐκ εἰς τὸ κατ´ ἀξίαν τῶν
 ὅπ´ αὐτοῦ προνοουμένων βλέπων, ἀλλ´ εἰς τὸ ἑαυτοῦ
 
-## col. 211  (PDF p. 106, second scan; image PG079_c0211.jpg)
+## col. 200  (PDF p. 106, second scan; image PG079_c0211.jpg)
 
 |ᴬ| ἐκλεκτικόν τε καὶ παντὸς ἀγαθοῦ παρεκτικόν. Διὲ
 καὶ τροφὴν ἐλέω καὶ οἰκτιρμῷ δίδωσι τοῖς εἰς αὐτὸν
@@ -4722,7 +4722,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αναστρεφόμενος τὸ κατὰ σάρκα, πᾶσιν ἡμῖν ἐνεδεί-
 ξατο, καὶ ζηλοῦν προσέταξε λέγων· «Μάθετε ἀπ´
 
-## col. 212  (PDF p. 107, main scan; image PG079_c0212.jpg)
+## col. 201  (PDF p. 107, main scan; image PG079_c0212.jpg)
 
 |ᴬ| ἐμου, ὅτι πρᾶός εἶμι καὶ ταπεινὸς τῇ καρδίᾳ, καὶ
 ἀνάπαυσιν βεβαίαν εὑρήσετε ταῖς ὑμετέραις ψυχαῖς.»
@@ -4774,7 +4774,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ ΜαιιΕ. τι. ΦΒ. Δ Ζοσὶ. ι, ἃ. Ολιπι. «τ. Ε.
 ⟦?⟧ Βεαί, ἄκα, x.
 
-## col. 215  (PDF p. 108, main scan; image PG079_c0215.jpg)
+## col. 204  (PDF p. 108, main scan; image PG079_c0215.jpg)
 
 Οἱ τῇ δικαιοσύνῃ πολλὰ ἐνιδρώσαντες κᾶν που καὶ
 ἡττηθῶσι πρὸς βραχὺ τῇ βίᾳ τῶν πειρασμῶν, οὐκ
@@ -4821,7 +4821,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πὔεικτος, κομίζων τοὺς ψυχωφελεῖς λόγους, καὶ
 ἐμπιπλῶν τὴν νοητὴν οἰκίαν τῶν θείων κειμηλίων.
 
-## col. 216  (PDF p. 109, second scan; image PG079_c0216.jpg)
+## col. 205  (PDF p. 109, second scan; image PG079_c0216.jpg)
 
 |ᴬ?| Οὐ βούλομαί σε τῇ οἰήσει προκόπτειν, ἀλλὰ τῷ
 ἔργῳ τῆς καλλίστης πολιτείας, καὶ τῆς θεογνω-
@@ -4872,7 +4872,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοῦ μείζονος Μανασσῆ, ἵν´ ἡμεῖς ζητωμεν τὰς τού-
 των σημασίας.
 
-## col. 219  (PDF p. 110, second scan; image PG079_c0219.jpg)
+## col. 208  (PDF p. 110, second scan; image PG079_c0219.jpg)
 
 |ᴬ| τούς τε ἐξ Ἰουδαίων, καὶ τοὺς ἀπὸ τῶν ἐθνῶν τῶ
 Χριστῷ πιστεύοντας σκιογραφουσιν, οἴτινες πρώην
@@ -4923,7 +4923,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 «Εἰ ὀνειδίζεσθε ἐν ὀνόματι Χριστοῦ, μακάριοί ἐστε,»
 Καὶ ὁ Κύριος εἴρηκε διὰ τοῦ Ἡσαΐου· Ὀνειδισμὸν
 
-## col. 220  (PDF p. 111, second scan; image PG079_c0220.jpg)
+## col. 209  (PDF p. 111, second scan; image PG079_c0220.jpg)
 
 |ᴬ| ἀνθρώπων μηδαμῶς φοβηθῆτε.« Δι´ αὐτοῦ δὲ βοᾷ
 ἐν τῷ Εὐαγγελίῳ· «Μακάριοί ἐστε, ὅταν ὀνειδίσωσιν
@@ -4980,7 +4980,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μὴ θέλε καθορᾷν, τί πράττει ὁ κοσμικός· ἀπέστης
 γὰρ τοῦ κόσμου, καὶ τῆς ἀγχόνης τοῦ βίου. Μὴ οὖν
 
-## col. 223  (PDF p. 112, main scan; image PG079_c0223.jpg)
+## col. 212  (PDF p. 112, main scan; image PG079_c0223.jpg)
 
 |ᴬ| ὅρα τὸ βιωτικὸν ἔργον, ἀλλὰ πρόσεχε σεαυτῷ μόνῳ,
 καὶ φρόντιζε, ὅπως κατὰ τὸ πρέπον τοῖς ἀσκηταῖς
@@ -5030,7 +5030,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μεθυστὴς, ἢ πόρνος, ἢ τοκογλύφος, ἢ θρασὺς ἢ τυμ-
 βωρύχος ἐτύγχανεν, οὐ θέλεις σώφρονι λογισμῷ χρη
 
-## col. 224  (PDF p. 113, second scan; image PG079_c0224.jpg)
+## col. 213  (PDF p. 113, second scan; image PG079_c0224.jpg)
 
 |ᴬ| σάμενος, κρείττων γενέσθαι τῆς τοῦ ἀδίκου, κα
 ἀνοσίου πατρὸς κακοφροσύνης;
@@ -5080,7 +5080,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἰδίας θεότητος, ἔμεινε γὰρ Θεὸς καὶ μετὰ τὴν σάρ-
 κωσιν, Θεὸς μὲν ἀληθινὸς κατὰ τὸ ἀόρατον, ἄνθρω-
 
-## col. 227  (PDF p. 114, second scan; image PG079_c0227.jpg)
+## col. 216  (PDF p. 114, second scan; image PG079_c0227.jpg)
 
 Ἕτεροι μὲν ἐπ´ ἁμπελῶσιν, καὶ ἐλαιῶσι, καὶ κτή-
 νεσι, καὶ πλήθει τῶν οἱκετῶν, καὶ οἴκοις περιφανέσι.
@@ -5138,7 +5138,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Διόπερ «Ἀνδρίζου, καὶ κραταιούσθω ἡ καρδία σου,
 καὶ ὑπόμεινον τὸν Κύριον,« ἵνα σε ἐλεήσῃ,
 
-## col. 228  (PDF p. 115, second scan; image PG079_c0228.jpg)
+## col. 217  (PDF p. 115, second scan; image PG079_c0228.jpg)
 
 |ᴬ?| Πῶς μικρὸν λέγεις ὑπάρχειν ἁμάρτημα, δι´ οὗ
 Θεὸς ἀθετεῖται, καὶ Θεὸς ἀτιμάζεται διὰ τῆς παρα-
@@ -5193,7 +5193,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοῦ Θεοῦ, καὶ λάβε τὴν ἀτιμίαν σου, ὅπως ἂν εἰς
 συναίσθησιν ἐλθὼν, σαυτὸν ἐπιγνῷς, καὶ καταγνοὺς
 
-## col. 231  (PDF p. 116, second scan; image PG079_c0231.jpg)
+## col. 220  (PDF p. 116, second scan; image PG079_c0231.jpg)
 
 |ᴬ| τῆς σαυτοῦ φαυλότητος, δυνηθῇς φωτισθῆναι· ὅρ.
 θρος γὰρ ψυχῆς ἁμαρτημάτων ἐπίγνωσις καὶ κατά-
@@ -5249,7 +5249,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀμελῶν τῆς σαυτοῦ σωτηρίας διὰ τῆς περὶ τὰ ἔπη
 σπουδῆς, πρόκριμα δὲ, καὶ τύπος, καὶ παγὶς δει-
 
-## col. 232  (PDF p. 117, second scan; image PG079_c0232.jpg)
+## col. 221  (PDF p. 117, second scan; image PG079_c0232.jpg)
 
 |ᴬ| κθείης ἄλλοις, ὁπόσοι ἄτακτοι, καὶ συρφετοί, καὶ
 βλέκας ὁπάρχοντες, οὐδεμίαν εἰ φροντίει τῆς ἀρετῆς
@@ -5305,7 +5305,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενός τι τοὺς πονηροὺς λογισμοὺς, καὶ πρὸς ἔργα
 βλαβερὰ ἐκδῆναι κατασπεύδων. καὶ ξένον οὐδὲν
 
-## col. 235  (PDF p. 118, second scan; image PG079_c0235.jpg)
+## col. 224  (PDF p. 118, second scan; image PG079_c0235.jpg)
 
 |ᴬ| ὑπομένεις, ἄριστε, Γέγραπται γάρ· Εἰσερχομένων
 ἡμῶν λοιπὸν εἰς τὴν νοητὴν ἁγίαν γῆν τῆς θείας
@@ -5358,7 +5358,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καλῶς ἀναλύσας παρὰ τοὺς πόδας τοῦ Χριστοῦ εὐ-
 φρανθῇς αἰωνίως.
 
-## col. 236  (PDF p. 119, main scan; image PG079_c0236.jpg)
+## col. 225  (PDF p. 119, main scan; image PG079_c0236.jpg)
 
 |ᴬ| τῶν ἀποστόλων γενόμενοι, λύχνοι τινὲς ὑπῆρχον ἐν
 σκοτιᾷ φαίνοντες, καὶ ἀστέρες ἀπλανεῖς, τὴν ἀφεγγη
@@ -5413,7 +5413,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τησομένους τοῖς τὸν μονήρη μετερχομένοις βίον. Τίς
 γὰρ δὴ οὐ μετ´ ἱκεσίας πολλῆς χωρηγήσει, οὐ μόνον
 
-## col. 239  (PDF p. 120, second scan; image PG079_c0239.jpg)
+## col. 228  (PDF p. 120, second scan; image PG079_c0239.jpg)
 
 |ᴬ| τὰ τῆς χρείας, ἀλλὰ καὶ τὰ ὑπὲρ χρείαν, τοῖς εὐσε-
 βῶς, καὶ σεμνῶς, καὶ ἐναρέτως βιοῦσιν; Εἰ γὰρ
@@ -5468,7 +5468,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Προσεχόντως τῷ μοναδικῷ τάγματι, καὶ νηφᾶλεως
 κεχρῆσθαι δεῖ· τοῦ γὰρ γυμνικοῦ ἀγῶνος, ὁ ἡμέτερος
 
-## col. 240  (PDF p. 121, main scan; image PG079_c0240.jpg)
+## col. 229  (PDF p. 121, main scan; image PG079_c0240.jpg)
 
 |ᴬ| ἀγὼν δυσχερέστερός ἐστιν, ἐκεῖ μὲν γὰρ ἀθλητῶν
 σώματα κλίνεται ὀρθοῦσθαι ῥᾳδίως δυνάμενα, ἐν-
@@ -5523,7 +5523,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κτοις συντυχίαις τὰ νοσήματα τῆς ψυχῆς. Ἕοικε
 γὰρ ὁ νοῦς τῶν προσφάτως τῆς κακίας ἀνακεχωρη-
 
-## col. 243  (PDF p. 134, main scan; image PG079_c0243.jpg)
+## col. 232  (PDF p. 134, main scan; image PG079_c0243.jpg)
 
 |ᴬ| κότων, σώματι ἀρξαμένῳ ἐκ μακρᾶς ἀῤῥωστίας
 ἀναλαμβάνειν, ᾧπερ καὶ μικρά τις πρόφασις, τῆς
@@ -5578,7 +5578,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ διηνεκοῦς στάσεως, καὶ ἀσαλεύτου διαγωγῆς.
 Τοὺς φορυτοὺς, καὶ τὴν σποδιὰν, καὶ τὸν πολὺν
 
-## col. 244  (PDF p. 135, second scan; image PG079_c0244.jpg)
+## col. 233  (PDF p. 135, second scan; image PG079_c0244.jpg)
 
 |ᴬ| βόρβορον τῶν Ἑλληνικῶν βίβλων, ἵνα τί μοι σπου-
 δαίως συναθροίζεις μετὰ τὴν ἀποταγὴν ἐν τῷ μονα-
@@ -5633,7 +5633,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ πανοργίλους, καὶ μισοθεωτάτους τῶν μοναχῶν,
 ἀποτιναξαμένους μὲν τὴν ἡσυχίαν τὴν πρέπουσαν,
 
-## col. 247  (PDF p. 136, second scan; image PG079_c0247.jpg)
+## col. 236  (PDF p. 136, second scan; image PG079_c0247.jpg)
 
 |ᴬ| καὶ τὴν δι´ εὐχῶν, καὶ ψαλμῶν λειτουργίαν, καὶ ἐπι-
 λαθομένους τοῦ ἱεροῦ ἐπαγγέλματός τε καὶ σχήμα-
@@ -5702,7 +5702,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῆς ἁμαρτίας βαρύτερον, διὸ καὶ παρὰ τοῖς θεοφόροις
 ἀνδράσι μολίβδῳ παρείκασται.
 
-## col. 248  (PDF p. 137, main scan; image PG079_c0248.jpg)
+## col. 237  (PDF p. 137, main scan; image PG079_c0248.jpg)
 
 |ᴬ?| Ἀν ἐκ τοῦ βάθους τῆς καρδίας πρὸς Θεὸν στενά-
 ξωμεν, εἰσακούσεται πάντως, καὶ δείξει θαυμάσια
@@ -5758,7 +5758,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λέμῳ, καὶ τὴν μὲν πόλιν ῥηγνύντος διὰ μηχανημά-
 των σατανικῶν, τὸν δὲ βασιλέα, τὸν νοῦν φημι, ἐκ
 
-## col. 251  (PDF p. 138, second scan; image PG079_c0251.jpg)
+## col. 240  (PDF p. 138, second scan; image PG079_c0251.jpg)
 
 |ᴬ| τυφλοῦντος ὥσπερ τὸν Σεδεκίαν, καὶ παῖδας δεσμοῦν-
 τος, καὶ εἰς Βαβυλῶνα τὴν ἀλληγορουμένην ἀπάγον.
@@ -5814,11 +5814,11 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πως τὴν τῶν ἐπουρανίων ἀγγέλων καταλόγοις μὴ
 συναριθμηθείης, ἁμιλλόμενος ταῖς ἀφθάρτοις ἐκεί-
 
-## col. 250  (PDF p. 138, second scan; Greek on the Latin side; image PG079_c0250.jpg)
+## col. 239  (PDF p. 138, second scan; Greek on the Latin side; image PG079_c0250.jpg)
 
 κράτωρ.» Γεγράφηκα δὲ ταῦτα, ὡς πρὸς τὰ ἐμφερόμενα τῇ ἐπιστολῇ σου ὑπερέχων ἀπόκρισιν.
 
-## col. 252  (PDF p. 139, second scan; image PG079_c0252.jpg)
+## col. 241  (PDF p. 139, second scan; image PG079_c0252.jpg)
 
 |ᴬ| ναις δυνάμεσι, τὸ φθαρτὸν τοῦτο, καὶ εὐτελὲς, καὶ
 θνητὸν περικείμενος σκῆνος;
@@ -5870,7 +5870,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὅπλα πολλοῖς πολέμοις τῶν ἐναντίων ἀντιπαρατά-
 ξασθαι, καὶ διαρκέσαι δυνάμενα.
 
-## col. 255  (PDF p. 140, second scan; image PG079_c0255.jpg)
+## col. 244  (PDF p. 140, second scan; image PG079_c0255.jpg)
 
 |ᴬ| ⟦?⟧ ϟϛί. λθ.Μᾳ ΕΓΚi.
 Εὔγε τῶν ὑμετέρων κατὰ τὴν ἀναχώρησιν ἀρε-
@@ -5929,7 +5929,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενον μὴ ἀναβαίνειν διὰ βαθμίδων κακίας, καὶ ἐπ-
 ηρμένου φρονήματος εἰς τὸ θυσιαστήριον, ἵνᾳ
 
-## col. 256  (PDF p. 141, second scan; image PG079_c0256.jpg)
+## col. 245  (PDF p. 141, second scan; image PG079_c0256.jpg)
 
 |ᴬ| μὴ ἀποκαλυφθῇ ἡ ἀσχημοσύνη σου δι´ ἐγκαταλή-
 ψεως· καὶ τότε γνώσονται, φησὶ, που ἐστιν αὐτῶν ἡ
@@ -5997,7 +5997,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὅτι πολλῷ πλέον ὁ Θεὸς φροντίζων ἡμῶν διεγείρει
 ψυχὰς εὐσεβεστάτας πρὸς τὸ πάντα τὰ πρὸς τὰς
 
-## col. 259  (PDF p. 142, second scan; image PG079_c0259.jpg)
+## col. 248  (PDF p. 142, second scan; image PG079_c0259.jpg)
 
 |ᴬ| χρείας διακονῆσαι ἡμῖν. Ἐὰν δὲ ἡμεῖς ὁκνῶμεν, καὶ
 ἁμελῶμαν τῶν ἐπιβαλλόντων τῷ πνευματικῷ πρά-
@@ -6046,7 +6046,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βάλλεται τράπεζα. Ἄλλῳ γὰρ ἄλλως τὴν περιωδίαν,
 καὶ τὴν δίαιταν προσφέρει ὁ ἰατρός.
 
-## col. 260  (PDF p. 143, second scan; image PG079_c0260.jpg)
+## col. 249  (PDF p. 143, second scan; image PG079_c0260.jpg)
 
 |ᴬ| σθω πυκνότερον, καὶ ἄλλος τῇ πικρίᾳ τοῦ ἀψινθίου
 περαστυφούσθω, καὶ ἕτερος τῆς τοῦ ἐλλεβόρου
@@ -6107,7 +6107,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑπάρχειν σεαυτὴν στεῤῥοτέραν, κατὰ τὸν τοῦ παρθέ-
 νου φρονήματος ἐδρασμόν.
 
-## col. 263  (PDF p. 144, second scan; image PG079_c0263.jpg)
+## col. 252  (PDF p. 144, second scan; image PG079_c0263.jpg)
 
 |ᴬ| Μὴ ὡς ἕτυχε, καὶ ἀβασανίστως μετατιθῶμεν ἕαυ-
 τοὺς ἀπὸ τόπων εἰς τόπους, μᾶλλον δὲ στήκωμεν
@@ -6160,7 +6160,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λοῦντες, σπουδάσωμεν μᾶλλον εὐφρᾶναι αὐτὸν δι´
 ἐπιμελείας, καὶ ἀγαθοεργίας,
 
-## col. 264  (PDF p. 145, second scan; image PG079_c0264.jpg)
+## col. 253  (PDF p. 145, second scan; image PG079_c0264.jpg)
 
 Φησὶν ἡ προφητεία· «Τὸ ὕδωρ τῆς Νευριεὶμ ἔρης
 μον ἔσται, καὶ ξηρανθήσεται, καὶ ὁ χόρτος αὐτῆς
@@ -6221,7 +6221,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ χειραγωγεῖ πρὸς πᾶσαν δικαιοσύνην, καὶ νοη-
 ματίζει πρὸς τὴν τελείαν εὐσέβειαν.
 
-## col. 267  (PDF p. 146, second scan; image PG079_c0267.jpg)
+## col. 256  (PDF p. 146, second scan; image PG079_c0267.jpg)
 
 |ᴬ| ⟦?⟧ ΡΚἕν. ταΕε « Μίλιτα κιε-
 Ἐζήτησέ σε πολλάκις τὸ πνεῦμα τῆς δειλίας, καὶ
@@ -6274,7 +6274,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μὴ μόνον ἤ τῶν Γραφῶν παρέστω ἀνάγιωσις,
 ἀλλὰ καὶ εὐχὴ, καὶ ψαλμὸς, καὶ ἐγκράτεια, ἀγρυπνία
 
-## col. 268  (PDF p. 147, second scan; image PG079_c0268.jpg)
+## col. 257  (PDF p. 147, second scan; image PG079_c0268.jpg)
 
 τε, καὶ χαμευνία, καὶ ἡσυχία, καὶ τὸ ἔργον τῶν ὁ
 χειρῶν.
@@ -6330,7 +6330,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐπιθυμίας ἐμβάλλουσι τοῖς ἀγωνιζομένοις. Ἀλλ´ οὐκ
 ἀθυμητέον ἐπὶ τούτῳ· μᾶλλον γὰρ νευρούμεθα κατὰ
 
-## col. 271  (PDF p. 148, second scan; image PG079_c0271.jpg)
+## col. 260  (PDF p. 148, second scan; image PG079_c0271.jpg)
 
 |ᴬ| τῶν ἐχθρῶν ἡμῶν διὰ τῆς ἐνοχλήσεως· πλεῖον γὰρ
 τῶν ἓν ἐπαγγελίαις ἀγαθῶν βεβαιούμεθα, ἐν τῷ ἐπὶ
@@ -6392,7 +6392,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χάριτος, ἅπερ ζητεῖν εὐθέμως ὀφείλομεν, Οὕτω γὰρ
 -
 
-## col. 272  (PDF p. 149, second scan; image PG079_c0272.jpg)
+## col. 261  (PDF p. 149, second scan; image PG079_c0272.jpg)
 
 |ᴬ| ἂν τὸ μὲν τόξον τῶν δονατῶν τῇ κακίᾳ δαιμόνων ἀσθε-
 νήσει κατατοξευόντων ἡμᾶς τοῖς τῆς ἡδυπαθείας
@@ -6452,7 +6452,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐγχωρεῖ καὶ μετὰ τὴν συμβεβηκυῖαν πτῶσιν πάλιν
 τυχεῖν διὰ τῆς μετανοίας τῆς ἐν τῇ ἀρχῇ ἀπαθείας,
 
-## col. 275  (PDF p. 150, second scan; image PG079_c0275.jpg)
+## col. 264  (PDF p. 150, second scan; image PG079_c0275.jpg)
 
 |ᴬ| καὶ ἰσχύος. Πᾶς γὰρ ὁ διὰ μετάνοιαν καὶ δεήσεως
 ζητεῖν, λήψεται τῷ προσήκοντι καιρῷ πάλιν τῆς ἐξ
@@ -6506,7 +6506,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θαυμαστὰ, ἔνδοξά τε, καὶ ὑπερυψούμενα εἰς αἰῶνας
 ⟦?⟧ αίυνος.
 
-## col. 276  (PDF p. 151, second scan; image PG079_c0276.jpg)
+## col. 265  (PDF p. 151, second scan; image PG079_c0276.jpg)
 
 |ᴬ| τέρας, δηλαδὴ τὰς αἰσχρὰς ἐνθυμήσεις τῷ νῷ
 παριστάνουσιν, ἐρεθιζούσας τοῦτον, καὶ λίαν παρα-
@@ -6563,7 +6563,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑπερβαίνειν τὰ ὅρια τῆς ἀναγκαίας χρείας· μέτρον
 γὰρ δὴ ἄριστον τῆς τῶν βρωμάτων ἢ τῶν πομάτων
 
-## col. 279  (PDF p. 152, second scan; image PG079_c0279.jpg)
+## col. 268  (PDF p. 152, second scan; image PG079_c0279.jpg)
 
 |ᴬ| Τί μοι προσφέρεις τοὺς τῶν Ἑλλήνων σοφοὺς,
 τοὺς βαθεῖς τοὺς πώγωνας ἕλκοντας, καὶ ἀναβεβλη-
@@ -6620,7 +6620,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 συνηγορῆσαι ἢ βοηθῆσαι κολαζομένῳ εἰς τοὺς αἰῶ-
 νας ἰσχύσει.
 
-## col. 280  (PDF p. 153, main scan; image PG079_c0280.jpg)
+## col. 269  (PDF p. 153, main scan; image PG079_c0280.jpg)
 
 Πολλάκις σοι εἴρηκα, καὶ νῦν δέ φημι, ὅτι διὰ
 τῆς μαγείας ὑπὸ τοῦ Τυανέως Ἀπολλωνίου γεγενη-
@@ -6682,7 +6682,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εἰς Χριστὸν τὸν Σωτῆρα πίστεως, ἀνηκέστοις δὲ
 κλιματῆρσι περιπεσόντες, καίτοι χρηστὰ ἐλπίσαντες,
 
-## col. 283  (PDF p. 154, main scan; image PG079_c0283.jpg)
+## col. 272  (PDF p. 154, main scan; image PG079_c0283.jpg)
 
 |ᴬ| διὰ τὴν τῶν κοράκων δῆθεν καλλίστην δειχθεῖσαν
 σημασίαν, μετὰ μυρίας ζημίας καὶ βασάνους, ὕστε-
@@ -6736,12 +6736,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βάνουσάν σε, τὴν λέγουσαν· Τὰ Τανταλιστῶν φάγονται
 Κροταλισταί.
 
-## col. 282  (PDF p. 154, main scan; Greek on the Latin side; image PG079_c0282.jpg)
+## col. 271  (PDF p. 154, main scan; Greek on the Latin side; image PG079_c0282.jpg)
 
 λυρᾶς, τῇ δὲ θείᾳ προνοίᾳ τὰ καθ´ ἑαυτοὺς λοιπὸν ἐπιτρέψαντες, πανταχόθεν τὴν ἰδίαν ψυχὴν πρὸς
 Θεὸν ἐπανάγωσιν.
 
-## col. 284  (PDF p. 155, second scan; image PG079_c0284.jpg)
+## col. 273  (PDF p. 155, second scan; image PG079_c0284.jpg)
 
 |ᴬ| Καλῶς γε πάνυ πράττεις, ταῖς νηστείαις, καὶ ταῖς
 χαμευνίαις, τῇ τε χρηστῇ ἀγρυπνίᾳ, καὶ τῇ πυκνῇ
@@ -6794,7 +6794,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἠωλάγησε σεός τε καὶ ωθσῆς. Πάντα τοίνυν γνώσει
 λοφιζόμενος θείᾳ, καὶ γνώσει λέγων καὶ πράττων,
 
-## col. 287  (PDF p. 156, second scan; image PG079_c0287.jpg)
+## col. 276  (PDF p. 156, second scan; image PG079_c0287.jpg)
 
 |ᴬ| φιλόθεε, ἀναμφιβόλως εἰς τὴν βασιλείαν τῶν οὔ-
 ρανῶν συνεισελεύσῃ σὺν τοῖς μοναχοῖς, ὡς καλὸς
@@ -6848,7 +6848,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ ΡΞΑʹ.. ΚΝ ΚΓΚΕΑΑi.
 Εἰ μὲν πρὸς Θεὸν ἔχων τὸν ἔρωτα τῆς ψυχῆς, κατ-
 
-## col. 288  (PDF p. 157, main scan; image PG079_c0288.jpg)
+## col. 277  (PDF p. 157, main scan; image PG079_c0288.jpg)
 
 |ᴬ| εσάδεις σαυτὸν ψαλμοῖς, καὶ ὕμνοις, καὶ ᾠδαῖς
 πναυματικαῖς κατὰ τὴν παράδοσιν τῶν ἀποστόλων,
@@ -6905,7 +6905,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὅτι μικρᾶς ἡδονῆς, καὶ ἅμα τῷ τελεσθῆναι παρο-
 δευούσης, τὴν αἰώνιον ἀνταλλάττῃ φλόγα. Οὐαί σοι,
 
-## col. 291  (PDF p. 158, second scan; image PG079_c0291.jpg)
+## col. 280  (PDF p. 158, second scan; image PG079_c0291.jpg)
 
 θεσι καὶ καταδουλούμενος τοῖς πονηροῖς, ἐκβληθήσῃ
 μὲν τῆς μακαριότητος ἐκείνης τῆς ἀθανάτου, ἀθὰ
@@ -6961,7 +6961,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἁμαρτίας. Μετὰ δὲ ταῦτα λοιπὸν προβεβηκότος χρό-
 νου, καὶ τῆς κακῆς συνηθείας δυσαποσπάστου κατα
 
-## col. 292  (PDF p. 159, second scan; image PG079_c0292.jpg)
+## col. 281  (PDF p. 159, second scan; image PG079_c0292.jpg)
 
 |ᴬ| σκευασθείσης, τότε δὴ, τότε τοῖς γεννητικοῖς μορίοις
 πλησιάσας ὁ δαίμων, αἰφνίδιον τὰ τῆς σαρκὸς ἐξ-
@@ -7020,7 +7020,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑπολήψεις αὐτοῦ. Ἐπειδὴ οὖν βίζα τῆς κατὰ τὸ σῶμα
 πράξεως τυγχάνει ἡ φιλόσαρκος γνώμη, πρόῤῥιζον
 
-## col. 295  (PDF p. 160, second scan; image PG079_c0295.jpg)
+## col. 284  (PDF p. 160, second scan; image PG079_c0295.jpg)
 
 |ᴬ| ταύτην ἄνελε, πρὶν πρὸς τὸ ἕξω προκύψῃ καὶ βλα-
 στήση τὸ κακόν, καὶ στελεχωθῇ λοιπόν· ὥστε ἀναγκα-
@@ -7079,7 +7079,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λιασώμεθα καὶ εὐφρανθῶμεν ἐν αὐτῇ.» Ἀνοίξατε
 μοι λοιπόν, οἱ ἄγγελοι τοῦ Θεοῦ, πύλας δικαιοσύνης
 
-## col. 296  (PDF p. 161, main scan; image PG079_c0296.jpg)
+## col. 285  (PDF p. 161, main scan; image PG079_c0296.jpg)
 
 |ᴬ| εἰσελθὼν ἐν αὐταῖς. «Ἐξομολογήσομαί σοι, ὅτι ἐπ-
 ἡκουσάς μου, καὶ ἐγένου μοι εἰς σωτηρίαν. Εὐ-
@@ -7134,7 +7134,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 «Πάντοτε οὖν χαίρετε, ἀδιαλείπτως προσεύχεσθε, ἐν
 παντὶ εὐχαριστεῖτε· τοῦτο γάρ ἐστι τὸ θέλημα τοῦ
 
-## col. 299  (PDF p. 162, second scan; image PG079_c0299.jpg)
+## col. 288  (PDF p. 162, second scan; image PG079_c0299.jpg)
 
 |ᴬ| «Ὁ κόσμος παράγεται καὶ ἡ ἐπιθυμία, « φησὲν
 Ἰωάννης, ὃν ἐφίλει ὁ Ἰησοῦς διὰ τὴν καθαρότητα
@@ -7190,7 +7190,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σαντο· δικαιοσύνη τε ἐκ τοῦ οὐρανοῦ τουτέστιν ἐχ
 τοῦ νοὸς, προέκυψεν τοῖς οἰκτειρμοῖς τοῦ Θεοῦ ἡ τοῦ
 
-## col. 300  (PDF p. 163, main scan; image PG079_c0300.jpg)
+## col. 289  (PDF p. 163, main scan; image PG079_c0300.jpg)
 
 Ἰησοῦ διανομή. «Καὶ γὰρ ὁ Κύριος δώσει χρηστό-
 τητα, καὶ ἡ γῆ ἡμῶν δώσει τὸν καρπὸν» τοῦ πνεύ-
@@ -7245,7 +7245,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀλλότριος. Διατί οὖν ὥσπερ οἰκείων τῶν ἀλλοτρίων
 ἀντιποιῇ, βαρείας σαυτῷ τὰς πέδας τῆς ὕλης κατά-
 
-## col. 303  (PDF p. 164, main scan; image PG079_c0303.jpg)
+## col. 292  (PDF p. 164, main scan; image PG079_c0303.jpg)
 
 |ᴬ| σκευάζων, καὶ τὸν ταλανισμὸν τοῦ προφήτου ἐφέλ-
 κεις; Οὐαὶ γὰρ, φησὶ, τῷ συνάγοντι τὰ οὐκ ὄντα αὔ-
@@ -7300,7 +7300,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐστὶν ἀσπάζεσθαι τὸ καλόν. Τί δ´ ἂν εἴη τοῦτο, ἢ τὸ
 πίστει βεβαίᾳ καὶ ἀψευδεῖ ῥιζωθέντας ἡμᾶς; καὶ
 
-## col. 304  (PDF p. 165, main scan; image PG079_c0304.jpg)
+## col. 293  (PDF p. 165, main scan; image PG079_c0304.jpg)
 
 |ᴬ| ἰσχυροποτηθέντας, πᾶσαν ἐπὶ Κύριον ῥίπτειν φρον-
 τίδα καὶ μέριμναν;
@@ -7354,7 +7354,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ εἰς λέξεις νοητὰς βούλεσθαι ἡδέως τὴν Γραφὴν
 ἐκλαμβάνειν. Κέρας τοίνυν σωτηρίας τὴν ἀπάθειαν
 
-## col. 307  (PDF p. 166, second scan; image PG079_c0307.jpg)
+## col. 296  (PDF p. 166, second scan; image PG079_c0307.jpg)
 
 |ᴬ| νόησον, οἶκον δὲ τοῦ Δαυϊδ τὴν Ἐκκλησίαν. Εἰ τοίνων
 καὶ αὐτὸς τοῦ οἴκου ὑπάρχεις τοῦ νοουμένου Δαυτδ
@@ -7407,7 +7407,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ πολλοὺς ἄλλους ἀγύρτας καὶ φαύλους διατρέ-
 φων· μᾶλλον δὲ τῷ Θεῷ εὐχαρίστει τῷ καὶ τὰς χεῖ-
 
-## col. 308  (PDF p. 167, second scan; image PG079_c0308.jpg)
+## col. 297  (PDF p. 167, second scan; image PG079_c0308.jpg)
 
 |ᴬ| ρας δόντι σοι, καὶ προνουμένῳ σου. Εἰ δὲ Θεοῦ ἐπι-
 λανθανόμνος τὰς χεῖράς σου προσκυνεῖς, φοβήθητι.
@@ -7465,7 +7465,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Κῆτος δὲ νῦν τὸν διάβολον λέγω. Πλὴν ἵνα μὴ τὴν
 συμμετρίαν ἐκβαίνειν δόξω, συντόμως λέξω ἱστορίαν
 
-## col. 311  (PDF p. 168, main scan; image PG079_c0311.jpg)
+## col. 300  (PDF p. 168, main scan; image PG079_c0311.jpg)
 
 |ᴬ| ἀρχαίαν· καὶ τάχα δυσωπηθήσῃ· ρείδεσθαι τῶν κατὰ
 ψυχὴν ἀσθενούντων. Κάρπος τις γέγονεν ἐπίσκοπος
@@ -7519,7 +7519,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ζεις γὰρὲξ ἀδικίας πολλὰ, οὐ γινώσκεις δὲ, τίνι σῦν
 ἄγεις αὐτὰ, ὡς εἴρηκεν ὁ ἀαυτὸ.
 
-## col. 312  (PDF p. 169, second scan; image PG079_c0312.jpg)
+## col. 301  (PDF p. 169, second scan; image PG079_c0312.jpg)
 
 |ᴬ| Ὅποῦ ἐντολὴ Θεοῦ, ἐκαῖ πάντως καὶ πειρασμὸς,
 καὶ ἐπιβουλὴ τοῦ ἐχθροῦ. Καὶ πειθέτω σε Ἀδὰμ ἐν
@@ -7576,7 +7576,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρὸς ἐκκαυθέντος. Ὑπῆρχον γὰρ ἐν τῷ βάθει τῆς κοι-
 λίας τοῦ νοητοῦ ᾅδου. Ἐκυκλώθην ὑπὸ γλώσσης ἀκα-
 
-## col. 315  (PDF p. 170, main scan; image PG079_c0315.jpg)
+## col. 304  (PDF p. 170, main scan; image PG079_c0315.jpg)
 
 |ᴬ| θάρτου, καὶ λόγου ψευδοῦς. Ἡγγισεν ἡ ψυχή μου
 ἕως θανάτου· περιέχον με πάντοθεν κακὰ, καὶ οὐκ
@@ -7631,7 +7631,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 προσευχόμενοι, καὶ τῇ ἀρετῇ ἀνακουφιζόμενοι εἰς τὰ
 ἐπουράνια· ὅταν δὲ πρὸς τὸ κακὸν ῥέψομεν, ἐκβαλλό-
 
-## col. 316  (PDF p. 171, second scan; image PG079_c0316.jpg)
+## col. 305  (PDF p. 171, second scan; image PG079_c0316.jpg)
 
 |ᴬ| μαθα τοῦ θείου παραδείσου, καὶ τοὺς δαρματίνους
 νιτῶνας τῶν παθῶν ἐνδυσάμενοι, τῇ ἁμαρτίᾳ πα-
@@ -7687,7 +7687,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θήσεται.» Διόπερ καὶ ὁ ἅγιος Δαυϊδ ἀντὶ συνηγο-
 ρίας τίθησι τοῦτο λέγων· «Πρόσχες πρὸς τὴν δέη-
 
-## col. 319  (PDF p. 172, main scan; image PG079_c0319.jpg)
+## col. 308  (PDF p. 172, main scan; image PG079_c0319.jpg)
 
 |ᴬ| σίν μου, ὅτι ἐταπεινώθην σφόδρα. « Καὶ πάλιν
 φησίν· «Ἴδε τὴν ταπείνωσίν μου, καὶ τὸν κόπον
@@ -7745,7 +7745,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θανατῶσαι, ἢ ἵππους κλάσαι, νηστεύουσι κατηρα-
 μένην, καὶ βδελυρὰν νηστείαν, καὶ ἀγρυπνοῦσι πρὸς
 
-## col. 320  (PDF p. 173, second scan; image PG079_c0320.jpg)
+## col. 309  (PDF p. 173, second scan; image PG079_c0320.jpg)
 
 ἂκ τύχωσι τῆς τούτων ἐμφανείας, καί τινα μὲν εἰς
 ἔργον ἐξάγουσιχ, ἓν δὲ τοῖς πλείστοις ἀποτυγχά-
@@ -7794,7 +7794,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 στεύειν ὁμοούσιον εἶναι τὸ Πνεῦμα τὸ ἅγιον τῷ
 Πατρὶ καὶ τῷ Υίῷ. Ἡμεῖς δὲ οὕτως ἔχομεν, καὶ
 
-## col. 323  (PDF p. 174, main scan; image PG079_c0323.jpg)
+## col. 312  (PDF p. 174, main scan; image PG079_c0323.jpg)
 
 |ᴬ| οὕτω πιστεύομεν παρὰ Πατέρων θείων δεδιδαγμένοι,
 καὶ οὕτως ὁμολογοῦμεν, ὁμοούσιον εἶναι τῷ Πατρὶ
@@ -7848,7 +7848,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βλάπτει ποτὲ, ἢ ἄνδρα, ἢ γοναῖκα. Ἡ γὰρ εἰς Χρι-
 στὸν πίστις ἐκαθάρισέν τε καὶ ἀεὶ καθαρίζει τοὺς
 
-## col. 324  (PDF p. 175, main scan; image PG079_c0324.jpg)
+## col. 313  (PDF p. 175, main scan; image PG079_c0324.jpg)
 
 ⟦?⟧ Ξα.. κτα Κλίλομοιῳ.
 Ἔἴγνων ποτέ τινα ἄνθρωπων ἐξ εὐθείας βίψαντα
@@ -7900,7 +7900,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θεὶς ἐξαίφνης, καὶ παρὰ προσδοκίαν ἐπ´ αὐτοῦ τοῦ
 οἰκείου ξύλου ἀνεσκολοπίζετο, προστάξει τοῦ βασι-
 
-## col. 327  (PDF p. 176, main scan; image PG079_c0327.jpg)
+## col. 316  (PDF p. 176, main scan; image PG079_c0327.jpg)
 
 |ᴬ| λέως τοῦ πρότερον ὑπὲρ τὴν ἑαυτοῦ ψυχὴν ἐγαπῆ-
 σαντος αὐτόν· Μαρδοχαῖος δὲ, ὁ πρὸς τὸν Θεὸν ἔχων
@@ -7958,7 +7958,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νοητῶς λεγόμενα κανονίζων, οὐδαμῶς σκανδαλισθήσῃ
 καθ´ ἡμῶν. Πάντα οὖν εἰς ἑαυτὸν νόησον τὰ τυπικῶς
 
-## col. 328  (PDF p. 177, main scan; image PG079_c0328.jpg)
+## col. 317  (PDF p. 177, main scan; image PG079_c0328.jpg)
 
 |ᴬ| συμβήατα, καὶ πραχθέντα τοῖς ἀρχαίοις. Φησὶ γὰρ ὁ
 Ἀτεάσεολος· « Ὑμεῖς ναὸς Θεοῦ ἐστε· οὖν ὁ ἐκ
@@ -8018,7 +8018,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἑαυτοῦ κάκιστα ἔργα, ἐκ τοῦ βάθους τῆς καρδίας
 στενάξης, τότε σωθήση.» Καὶ πειθέτω σε ὁ ταπεινὸς
 
-## col. 331  (PDF p. 178, second scan; image PG079_c0331.jpg)
+## col. 320  (PDF p. 178, second scan; image PG079_c0331.jpg)
 
 |ᴬ| τελώνης ἐν στεναγμῷ μικράν τινα δέησιν προσκο-
 μίσας, καὶ παραχρῆμα μυρίων ὀφλημάτων δεξάμενος
@@ -8073,7 +8073,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὸ διεγηγερμένον τῆς χάριτος, καὶ τὸ δαπανητικὸν
 τῶν ἁμαρτιῶν μάνθανε.
 
-## col. 332  (PDF p. 179, main scan; image PG079_c0332.jpg)
+## col. 321  (PDF p. 179, main scan; image PG079_c0332.jpg)
 
 Πληχηματωδης τις, καὶ ἄλογος ὑπάρχων, καν δο-
 κεῖς φρονιμώτατος εἶναι, τοῦ μὲν Θεοῦ ἀπαρνῇ τὴν
@@ -8135,7 +8135,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ τὸ κόκκινον λέγω, εἰς τὴν ἐναντίαν ταῦτα ἕξιν
 καταστήσειν εἴρηκεν, ἵνα χρηστὰς ὑποτείνη τοῖς
 
-## col. 335  (PDF p. 180, main scan; image PG079_c0335.jpg)
+## col. 324  (PDF p. 180, main scan; image PG079_c0335.jpg)
 
 ἀνθρώποις τὰς ἐλπίδας. Μεγάλη τοίνυν τῆς μετα-
 |ᴬ| νοίας ἡ δύναμις, εἴγε ἡμᾶς ὥσπερ χιόνα ἐργάζεται,
@@ -8193,7 +8193,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῷ τησοῦ, ὡς Πέτρος, καὶ Ἀνδρέας, καὶ ἀνελθόντες
 εἰς Νηθφαγὴ, νέοις ὀφθαλμοῖς βλέπουσιν, ὑπὸ παί-
 
-## col. 336  (PDF p. 181, main scan; image PG079_c0336.jpg)
+## col. 325  (PDF p. 181, main scan; image PG079_c0336.jpg)
 
 |ᴬ| δων τὸν ἐκ Δαυϊδ εὐφημούμενον τοῖς νέοις τῶν φοινί-
 κων βλαστήμασι, τὸν ἀεὶ ξένα ποιοῦντα καὶ παρά-
@@ -8247,7 +8247,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δοξίαν, καὶ τὴν ἀνθρωπαρεσκίαν, ἀριστερὰ γὰρ
 ἀληθῶς ἐστιν ἡ τοιαύτη κατάστασις, δικαίως τὰ μὲν
 
-## col. 339  (PDF p. 182, main scan; image PG079_c0339.jpg)
+## col. 328  (PDF p. 182, main scan; image PG079_c0339.jpg)
 
 |ᴬ| ἑαυτῶν κατορθώματα κρυπτοῦσιν ἐκ τῶν ἀνθρώπων.
 τὰ δὲ οἰκεῖα ἐλαττώματα ἐνώπιον ἁπάντων ἐξαγο-
@@ -8331,7 +8331,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 προσηκόντως, δῆλον ὅτι, μετὰ τοῦ μηδὲν ἀγαθὸν λα-
 βεῖν παρὰ τοῦ Θεοῦ, καὶ τιμωρηθήσονται.
 
-## col. 340  (PDF p. 183, second scan; image PG079_c0340.jpg)
+## col. 329  (PDF p. 183, second scan; image PG079_c0340.jpg)
 
 |ᴬ| ⟦?⟧ ΞΙʹ. ΑΟΕi Ο.
 Ἴσως τὴν Γραφὴν οὐκ ἀνέγνως τὴν λέγουσαν ἐκ
@@ -8390,7 +8390,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τέτακται τάξει.
 ⟦?⟧ Ρʹ. εῦ Ἄλλλα ΟΤὮ.
 
-## col. 343  (PDF p. 184, main scan; image PG079_c0343.jpg)
+## col. 332  (PDF p. 184, main scan; image PG079_c0343.jpg)
 
 |ᴬ| ἄδει, καὶ ὁ διαλεγόμενός σοι ἐκ τῆς Γραφῆς πεπλη
 ρωμένῳ ἀνοίας, καὶ ὑπνοῦντι, ἐγρηγοράτος τοῦ
@@ -8448,7 +8448,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὅμματι. Τὸ γὰρ ἄνω θέατρον καθαρὰς καὶ ἀληθεῖς
 ἐκφέρει τὰς ψήφους, καὶ ἀπροσωπολήπτους. Ἐκεῖνο
 
-## col. 344  (PDF p. 185, main scan; image PG079_c0344.jpg)
+## col. 333  (PDF p. 185, main scan; image PG079_c0344.jpg)
 
 |ᴬ| τοιγαροῦν τέρπειν βούλου τὸ θέατρον τῇ τῶν ἔργων
 τῶν χρηστῶν τερπνότητι, κἀκεῖθεν ἕλκε τοὺς μακα-
@@ -8502,7 +8502,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εἰδέναι ὑπισχνουμένῳ, πολλάκις δὲ καὶ θεολογεῖν
 ἀποτολμῶντι, ὅπου καὶ ἡ ἀλήθεια ἀνέφικτος, καὶ ὁ
 
-## col. 347  (PDF p. 186, second scan; image PG079_c0347.jpg)
+## col. 336  (PDF p. 186, second scan; image PG079_c0347.jpg)
 
 |ᴬ| στοχασμὸς ἐπικίνδυνος, ζῶντι δὲ τῶν ἐν βορβόρῳ
 κυλινδουμένων χοίρων ἀτιμότερον; Εἰ δέ γε ποτὲ
@@ -8557,7 +8557,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐπ´ ἀνθρώπους ἐπὶ νυσταγμάτων κοίτας, τότε ἀνα-
 καλύπτει νοῦν ἀνθρώπων ἐν εἴδεσι φόβου τοιούτοις
 
-## col. 348  (PDF p. 187, second scan; image PG079_c0348.jpg)
+## col. 337  (PDF p. 187, second scan; image PG079_c0348.jpg)
 
 ⟦?⟧ ττονρς φληξγηιῃῃῃ ἤτρρῃγρρχ
 Ἐπειδὴ τρισὶ φωναῖς ἀρνήσεως ὁ Πέτρος ἐτραυ-
@@ -8607,7 +8607,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μεγάλας κληρονομίας ἀθρόον δραμεῖν πρὸς σὲ παρ-
 εσκεύασεν· καὶ ἐπὶ τοῦτο δὲ δοξάζομεν τὸν Θεόν,
 
-## col. 351  (PDF p. 188, main scan; image PG079_c0351.jpg)
+## col. 340  (PDF p. 188, main scan; image PG079_c0351.jpg)
 
 |ᴬ| ⟦?⟧ ΞΕʹ.Ελα ΚΤοχίᾳ.
 Τὸ βοῦν, καὶ ἄρκτον ἅμα, καὶ λέοντα, καὶ ἑξῆς,
@@ -8661,7 +8661,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τε, καὶ τέρπεται, καὶ προπλατύνεται, ἐπαναπαυόμε-
 νος ταῖς ἡμετέραις φαυλότησιν· οὕτως εἰρηνευόντων,
 
-## col. 352  (PDF p. 189, main scan; image PG079_c0352.jpg)
+## col. 341  (PDF p. 189, main scan; image PG079_c0352.jpg)
 
 |ᴬ| καὶ ὁμονοούντων ἡμῶν, καὶ κρατούντων τῆς λύττης,
 συστέλλεσθαι, καὶ ταπεινοῦσθαι εἴωθεν ὁ πονηρὸς,
@@ -8713,7 +8713,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νους χαυνωθήσῃ, οὔτε πρὸς τὰς ὕβρεις ἀγριανθήσῃ.
 Οὐ αικρὸν τὸ παρὰ μικρόν· παρὰ μικρὸν γὰρ,
 
-## col. 355  (PDF p. 190, main scan; image PG079_c0355.jpg)
+## col. 344  (PDF p. 190, main scan; image PG079_c0355.jpg)
 
 καὶ παρὰ μίαν νύκτα ὁ Ἰούδας εἰς τὴν βασιλείαν
 τοῦ Θεοῦ εἰσελήλυθε, καὶ παρ´ ὀλίγον ὁ ἄνθρωπος
@@ -8771,7 +8771,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ ἑκατέρας παραβαλὼν τὰς ἡμέρας, οὐκ ἂν δεη-
 θείης παρ´ ἄλλου νουθετεῖσθαι. Ἀρκέσει γὰρ ἡ ἑκα-
 
-## col. 356  (PDF p. 191, second scan; image PG079_c0356.jpg)
+## col. 345  (PDF p. 191, second scan; image PG079_c0356.jpg)
 
 |ᴬ| τέρας ἡμέρας σύγκρισις, δεῖξαί σοι τὸ μέγεθος τῆς
 τε κατὰ τὴν ἐκκλησίαν καὶ τὰ μοναστήρια ὠφε-
@@ -8827,7 +8827,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ποις, καὶ πρεσβυτέροις, καὶ πᾶσι τοῖς διακόνοις τὴν
 χορηγίαν ποιουμένοις τοῦ σώματος καὶ τοῦ τιμίου
 
-## col. 359  (PDF p. 192, main scan; image PG079_c0359.jpg)
+## col. 348  (PDF p. 192, main scan; image PG079_c0359.jpg)
 
 |ᴬ| αἵματος συνεργοῦσαι συμπράττουσι, καὶ συνεπι-
 σχύουσιν. Ταῦτα δὲ γράφω, ἵνα μαθόντες τὸ φοβερὸν
@@ -8893,7 +8893,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀλλ´ ἐκ νεότητος τοῦ ἀνθρώπου γέγραπται, ἵνα δει-
 χθῇ, ὅτι ἐξ ἐπισπορᾶς τοῦ διαβόλου τὰ φαῦλα κεκτή-
 
-## col. 360  (PDF p. 193, main scan; image PG079_c0360.jpg)
+## col. 349  (PDF p. 193, main scan; image PG079_c0360.jpg)
 
 |ᴬ| μεθα, καὶ ῥᾳδίως μᾶλλον ὑπ´ ἐχθροῦ θελγόμενοι πρὸς
 τὸ κακὸν ῥέπομεν· «Ἐχθρὸς γὰρ ἄνθρωπος ἐπ-
@@ -8946,7 +8946,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δύναται, οὔτ´ ἀκοῦσαι ὑγιές· ἂν δὲ βιασάμενος διαῤ-
 ῥήξῃς τὸ νέφος τῆς δυσμενείας, τότε ἰσχύσεις ἀντι-
 
-## col. 363  (PDF p. 194, second scan; image PG079_c0363.jpg)
+## col. 352  (PDF p. 194, second scan; image PG079_c0363.jpg)
 
 |ᴬ| λαβέσθαι τῆς ἄνω φαιδρότητος. Τὸ γὰρ πρὸς τὸν
 πλήσιον ἀποθέμενος μῖσος, ἀγάπης ἐμπλησθήσῃ τῆς
@@ -9002,7 +9002,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κεκράτηκε, τοῖς ἐκπιοῦσιν ἐπιλέγειν τό· Ζήσῃς.
 Ταῦτά μοι εἴρηται πρὸς τὴν σὴν ἐπερώτησιν.
 
-## col. 364  (PDF p. 195, second scan; image PG079_c0364.jpg)
+## col. 353  (PDF p. 195, second scan; image PG079_c0364.jpg)
 
 |ᴬ| Μὴ ἀναμένωμεν πρῶτοι προσαγορευθῆναι, καὶ
 μετὰ τοῦτο προσειπεῖν· τετυφωμένης γὰρ, καὶ ἀπο-
@@ -9057,7 +9057,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τί ἄρα ἔσται ὁπίσω αὐτοῦ;» τουτέστι μετέπειτα,
 Καὶ ὁ Σαοὺλ λέγει τῷ Δαυΐδ· «Ὅμοσόν μοι, ὅτι οὐ
 
-## col. 367  (PDF p. 196, second scan; image PG079_c0367.jpg)
+## col. 356  (PDF p. 196, second scan; image PG079_c0367.jpg)
 
 |ᴬ?| μὴ ἐξολοθρεύσεις τὸ σπέρμα μου ὁπίσω μου « τουτ-
 έστι μετὰ ταῦτα, μετὰ τὴν ἐμὴν, φησὶν, ἀποβίωσιν,
@@ -9111,7 +9111,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σαι τετόλμηκας τῇ σεπτῇ Ἐκκλησίᾳ, ὥσπερ ποτὲ ὁ
 Μανασσῆς εἴδωλά τινα βδελυρὰ καθίδρυσεν ἐπὶ τὸν
 
-## col. 368  (PDF p. 197, second scan; image PG079_c0368.jpg)
+## col. 357  (PDF p. 197, second scan; image PG079_c0368.jpg)
 
 |ᴬ| ναὸν τοῦ Θεοῦ. Πέπαυσο τοίνυν ἐν προσποιήσει δῆθεν
 διδασκαλίας πνευματικῆς τὰ Μανιχαίων μυθεύματα
@@ -9167,7 +9167,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νατοῦ· ἀλλὰ τὴν μὲν φύσιν νόει θεοπρεπῶς, τὰ δὲ
 ταπεινότερα τῶν ῥημάτων δέχου οἰκονομικῶς.
 
-## col. 371  (PDF p. 198, second scan; image PG079_c0371.jpg)
+## col. 360  (PDF p. 198, second scan; image PG079_c0371.jpg)
 
 |ᴬ| ⟦?⟧ ΡΚΔʹ. τΤ Λλῖν ΠεθτΕΚΤοε!.
 Διὰ τί οἱ οὐράνιοι ῥήτορες πτεροφόροι τῇ Γραφῇ
@@ -9221,7 +9221,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μεταβάλλοντος, καὶ φύσιν ὑπερβαίνοντος.
 Ὅπερ οὐκ ἂν γένοιτο κωλύοντος τοῦ Θεοῦ, τοῦτο
 
-## col. 372  (PDF p. 199, second scan; image PG079_c0372.jpg)
+## col. 361  (PDF p. 199, second scan; image PG079_c0372.jpg)
 
 |ᴬ| ἐπ´ αὐτὸν ἀναφέρειν ἔθος τῇ θεοπνεύστῳ Γραφῇ, ὡς
 δι´ ὧν Θεὸς γίνεσθαι συγχωρεῖ, σχεδὸν ταῦτα ποι-
@@ -9274,7 +9274,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὴν φίλην τῷ Σωτῆρι, καταδέχου μᾶλλον τὰ γινόμενα
 γίνεσθαι, ὡς οἰκονομεῖ Κύριος, καὶ δειχθήσῃ φιλό-
 
-## col. 375  (PDF p. 200, main scan; image PG079_c0375.jpg)
+## col. 364  (PDF p. 200, main scan; image PG079_c0375.jpg)
 
 |ᴬ?| Ὁ ὑπὲρ τῆς ἑτέρων ἀνθρώπων πρὸς Θεὸν παῤῥης
 σίας καὶ εὐαρεστίας εὐχαριστῶν ἀγαθοήθως τῷ παν-
@@ -9329,7 +9329,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 « Ὑποτάγηθι τῷ Κυρίῳ, καὶ ἱκέτευσον, εσησὶ
 ἐν τριακοσ τρ καὶ ἔκτῳ ψαλμῷ, « καὶ ἕλπισον, καὶ
 
-## col. 376  (PDF p. 201, main scan; image PG079_c0376.jpg)
+## col. 365  (PDF p. 201, main scan; image PG079_c0376.jpg)
 
 |ᴬ| ἐξοίσει ὡς φως τὴν δικαιοσύνην σου, «ἀπο σκότους
 τῶν θλιβερῶν, τῶν ἐναποπνιγόντων τὸν λογισμὸν,
@@ -9385,7 +9385,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τίς δὲ οἶδε τὰ μέλλοντα; Κακῶς ζυγοστατεῖς, πονηρὰ
 τῶν ἀγαθῶν ἀνθαιρούμενος, τὰ μάταια, καὶ ψευδό-
 
-## col. 379  (PDF p. 202, second scan; image PG079_c0379.jpg)
+## col. 368  (PDF p. 202, second scan; image PG079_c0379.jpg)
 
 |ᴬ| μενα τῶν ἀληθινῶν προτιμῶν, τὰ πρόσκαιρα τῶν
 αἰωνίων προτάσσων, τὴν παρερχομένην ἀντὶ τῆς
@@ -9442,7 +9442,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πάνυ τὸ αὐτὸ ἐπευχόμεθά σοι, ἄνθρωπε τοῦ Κυρίου,
 Πλατύναι Κύριος, καὶ αὐξήσαι, φαιδρόναι τε καὶ
 
-## col. 380  (PDF p. 203, second scan; image PG079_c0380.jpg)
+## col. 369  (PDF p. 203, second scan; image PG079_c0380.jpg)
 
 |ᴬ| μεγαλύναι τὸν οἱκόν σοῦ, λαμπρύναι τοῦτον ὁ Θεὸς,
 καὶ ἐμπλήσαι τῶν μυρίων ἀγαθῶν, καὶ πᾶσιν ἀνορῷ.
@@ -9502,7 +9502,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κατ´ οἶκον ἐπὶ τραπέζης, καὶ δημοσίᾳ ἐν τοῖς θεά-
 τροις λέγεσθαι, πρὸς λύμην τῶν ἀκουόντων, ὅπερ
 
-## col. 383  (PDF p. 216, second scan; image PG079_c0383.jpg)
+## col. 372  (PDF p. 216, second scan; image PG079_c0383.jpg)
 
 |ᴬ| ῥήματα, δι´ ὧν ἀγόμεθα εἰς οὐρανοὺς, τῇ σιγῇ κατα-
 χωννυσθαι. Ἀλλ´ οὐκ ἔλαθες, φαρμακέ· ἐπιφθέγξο-
@@ -9555,7 +9555,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρότητος. Οὐ γάρ ἐστι δυνατὸν μὴ πρότερον ἐκκα-
 θαρθέντα καλῶς, καὶ τῶν βιωτικῶν ἁπάντων ἀνώτερον
 
-## col. 384  (PDF p. 217, second scan; image PG079_c0384.jpg)
+## col. 373  (PDF p. 217, second scan; image PG079_c0384.jpg)
 
 |ᴬ| γενόμενον, εἰς ταύτην τῶν λόγων τὴν ἐπιθυμίαν
 ἐλθεῖν. Καὶ τοῦτο ῥᾴδιον συνιδεῖν ἐκ τῶν καὶ πρὸς
@@ -9614,7 +9614,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σθαι· πολλάκις γὰρ ἀντὶ μὲν τῆς παραμυθίας τῶν
 Χρημάτων τούτων, ἑτέραν ἀφορμὴν διατροφῆς τοῖς
 
-## col. 387  (PDF p. 218, second scan; image PG079_c0387.jpg)
+## col. 376  (PDF p. 218, second scan; image PG079_c0387.jpg)
 
 |ᴬ| πένησιν ὁ Θεὸς ἐδωρήσατο. Τοῦτον δὲ διὰ τοῦ ὅπο-
 μεῖναι τὸ ναυάγιον, δοκιμώτερον ποιεῖ, καὶ πλείονα
@@ -9671,7 +9671,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῆς φλογὸς, φαντάσματα εἶναι τὴν φλόγα νομίσῃ,
 συνεχώρησε καυθῆναι τοὺς ἐμβαλόντας αὐτοὺς, δει-
 
-## col. 388  (PDF p. 219, second scan; image PG079_c0388.jpg)
+## col. 377  (PDF p. 219, second scan; image PG079_c0388.jpg)
 
 |ᴬ| κιὼς, ὅτι πῦρ μὲν ἦν ἀληθῶς τὸ ὁρώμενον· οὐ γὰρ ἂν
 καὶ κληματίδα, καὶ στυππίον, καὶ τοσαῦτα κατέφαγε
@@ -9724,7 +9724,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἡρώτησάς με· Τίνος ἕνεκεν ἀγαθοί τινες ἄνδρες
 ἀπευκτέοις τισὶ περιπίπτουσιν, οἷον, ἀλγήμασι σώ-
 
-## col. 391  (PDF p. 220, second scan; image PG079_c0391.jpg)
+## col. 380  (PDF p. 220, second scan; image PG079_c0391.jpg)
 
 |ᴬ| ματος μέχρι θανάτου, ἢ ἐκστάσει φρενῶν, ὥσπερ
 Καλλίτυχος ὁ Σελεντιάριος· ἢ δαίμονι συντρίβοντι
@@ -9776,7 +9776,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 στει τραφήσονται, φησὶν ὁ Ἡσαΐας· τότε, δηλαδὴ
 μετὰ τὴν τοῦ Χριστοῦ ἐπιδημίαν, συμβοσκηθήσεται
 
-## col. 392  (PDF p. 221, main scan; image PG079_c0392.jpg)
+## col. 381  (PDF p. 221, main scan; image PG079_c0392.jpg)
 
 |ᴬ| λύκος μετὰ ἀρνὸς, καὶ πάρδαλις συναναπαύσεται
 ἐρίφῳ, καὶ μοσχάριον, καὶ λέων, καὶ ταῦρος ἅμα
@@ -9838,7 +9838,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ ἐπὶ τὸ βέλτιον μεθαρμοσθῆναι σχῆμα. Γέγρα-
 πται γὰρ, ὅτι «Ἔθετο ἔρημον εἰς λίμνας καὶ διεξ-
 
-## col. 395  (PDF p. 222, second scan; image PG079_c0395.jpg)
+## col. 384  (PDF p. 222, second scan; image PG079_c0395.jpg)
 
 |ᴬ| δους ὑδάτων, καὶ κατώκισεν ἐκεῖ πεινῶντας, καὶ
 συνεστήσαντο πόλεις κατοικεσίας, καὶ ἔσπειραν
@@ -9892,7 +9892,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χεν, καὶ μέχρι πολλοῦ προΐει τὰ πράγματα, ἀπεναν-
 τίας εἶναι δοκοῦντα τῇ ὑποσχέσει, ὕστερον δὲ μεί-
 
-## col. 396  (PDF p. 223, second scan; image PG079_c0396.jpg)
+## col. 385  (PDF p. 223, second scan; image PG079_c0396.jpg)
 
 |ᴬ| ζονα τῶν προσδοκηθέντων ἐγένετο· καὶ ἐπὶ τοῦ
 σταυροῦ δὲ οὐκ εὐθέως, οὐδὲ ἐν προοιμίοις καὶ ἐν ἀρ-
@@ -9950,7 +9950,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἐπειδὴ γνησίου μοι φίλου μακαριωτάτου Εὐκαρ-
 πίου υἱὸς ὑπάρχεις, ἄγαν κηδόμενος τῆς σῆς σωτη
 
-## col. 399  (PDF p. 224, second scan; image PG079_c0399.jpg)
+## col. 388  (PDF p. 224, second scan; image PG079_c0399.jpg)
 
 |ᴬ| ρίας καὶ τῶν ὑπολήψεων, γράφω τὸ ὠφελοῦν σε-
 Ἀπόθου τοίνυν τοὺς χρυσοῦς δακτυλίους, καὶ τὰ δύ-
@@ -10007,7 +10007,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Θεὸς τὸ αἴτημα παρασχεῖν. Αἰ γὰρ προσπίπτουσαι
 θλίψεις ἡμῖν, τὰς εἰς Θεὸν ἐλπίδας ἐξανθοῦσι. Τέγρα-
 
-## col. 400  (PDF p. 225, second scan; image PG079_c0400.jpg)
+## col. 389  (PDF p. 225, second scan; image PG079_c0400.jpg)
 
 |ᴬ| πται γάρ· « Θλίψις ἐπὶ θλίψει, καὶ ἐλπὶς ἐπὶ ἐλπίδι.«
 Ἔτι γὰρ μικρὸν, καὶ ὁ ἐρχόμενος ἤξει, καὶ οὐ χρο-
@@ -10064,7 +10064,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δρῶντες ἀνεπαισχύντως. Νυνὶ δὲ τοσοῦτον ἔλαμψεν
 εἰς ἡμᾶς τὸ φῶς τοῦ Χριστοῦ τοῦ πανυψίστου Θεοῦ,
 
-## col. 403  (PDF p. 226, second scan; image PG079_c0403.jpg)
+## col. 392  (PDF p. 226, second scan; image PG079_c0403.jpg)
 
 |ᴬ| ὥστε κἂν μηδαμῶς πταίσωμεν κατὰ τὸ φαινόμενον,
 μόνον δὲ λογισμοῖς πονηροῖς ἐν ἀποκρύφῳ φιλικα
@@ -10123,7 +10123,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 συνηθείας, ἀπὸ δὲ ἕξεως φύσις ἐγγίνεσθαι εἴωθε. κα
 λεπὸν δὲ καὶ δύσκολον μετακινῆσαι ἢ μεταβαλεῖν
 
-## col. 404  (PDF p. 227, second scan; image PG079_c0404.jpg)
+## col. 393  (PDF p. 227, second scan; image PG079_c0404.jpg)
 
 |ᴬ| ούσιν, πλὴν τῷ Θεῷ δυνατόν, ούσις γὰρ οὐκ ἀντι-
 τάσστται τῷ Θεῷ.» Ἐὰν γὰρ ὑπάρχωσιν αἱ ἁμαρ-
@@ -10181,7 +10181,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὰ πνευματικὰ τῆς πονηρίας, καὶ πρὸς τὸ σῶμα τὸ
 ἴδιον, καὶ τὰς ἐν αὐτῷ φλεγμαινούσας διαφόρους ἡδο-
 
-## col. 407  (PDF p. 228, second scan; image PG079_c0407.jpg)
+## col. 396  (PDF p. 228, second scan; image PG079_c0407.jpg)
 
 ἐ ἐξ αἰτιῶν τινῶν συμβαίνοντας ὀλεθρίους λογισμούς.
 Διὸ κἂν ἐπιθυμίαι φλεγμαίνωσι, καὶ ἡδοναὶ ῥυπαραὶ,
@@ -10241,7 +10241,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 διάνοιαν, καὶ ὠκλακότες πιστοὶ, ὕστερον μεγάλως
 ἐνδυναμωθήσονται εἷς τὴν τῶν ἐναντίων ἀναίρεσιν.
 
-## col. 408  (PDF p. 229, second scan; image PG079_c0408.jpg)
+## col. 397  (PDF p. 229, second scan; image PG079_c0408.jpg)
 
 |ᴬ| Καὶ τοῦτο ἄρα ἐστίν, ὅπερ προφητεύουσα ἡ πιστο-
 τάτη μήτηρ τοῦ Σαμουὴλ Ἄννα ἔλεγε· «Τόξον δυνα-
@@ -10300,7 +10300,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τε καὶ τοῖς ἄλλοις παθήμασιν ὁπλίζονται καθ´ ἡμῶν
 οἱ δαίμονες· ταῦτα γὰρ ἵπποι, καὶ ἄρματα λέγονται
 
-## col. 411  (PDF p. 230, second scan; image PG079_c0411.jpg)
+## col. 400  (PDF p. 230, second scan; image PG079_c0411.jpg)
 
 |ᴬ?| ὁ τῆς ἐναντίας δυνάμεως· ἡμεῖς δὲ ἐν ὀνόματι Κυρίον
 Θεοῦ ἡμῶν ἐπικελευσόμεθα. Ἀρκεῖ γὰρ ἡμῖν πρὸς
@@ -10357,7 +10357,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παρεκτεινόμενα ἀγαθὰ, νηφαλέως τε καὶ σπουδαίως
 ἑαυτοὺς κατεπείξωμεν.
 
-## col. 412  (PDF p. 231, second scan; image PG079_c0412.jpg)
+## col. 401  (PDF p. 231, second scan; image PG079_c0412.jpg)
 
 |ᴬ| Ἡ κατὰ φύσιν διαγωγὴ ἡμῖν τε καὶ τοῖς ζώοις ἡ
 αὐτὴ ὥρισται παρὰ τοῦ Δημιουργοῦ. «Ἰδοὺ γὰρ
@@ -10409,7 +10409,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ ΛΕʹ... ΛΛΒχεῳ ΜοζζΑλοΝΤi.
 Μέγα βοήθημά ἐστιν ἐν καιρῷ τῶν πειρασμῶν
 
-## col. 415  (PDF p. 232, second scan; image PG079_c0415.jpg)
+## col. 404  (PDF p. 232, second scan; image PG079_c0415.jpg)
 
 |ᴬ| ἡ κατὰ Θεὸν ὑπομονή. δησὶ γὰρ ὁ Κύριος· «Ἐν
 τῇ ὑπομονῇ ὑμῶν κτήσασθε τὰς ψωχὰς ὁμῶν.!
@@ -10468,7 +10468,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ευχόμενος, καὶ παρακούεις τῶν τοῦ Θεοῦ ἐντολων.
 Ἐὰν ἐπακούσῃς, εἰσακουσθήσῃ. ἀέξαι τὸν Θεὸν
 
-## col. 416  (PDF p. 233, main scan; image PG079_c0416.jpg)
+## col. 405  (PDF p. 233, main scan; image PG079_c0416.jpg)
 
 |ᴬ| νομοθετοῦντα, καὶ δέχεταί σε εὐχόμενος. Ἐὰν δὲ
 παρακούσῃς, τοῦ Δεσπότου τῶν ὅλων καταφρονῶν,
@@ -10525,7 +10525,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μήτηρ τὸ κλαυθμυριζόμενον νήπιον, ποθεινῶς καὶ
 φιλοστόργως ἐναγκαλιζομένη, καὶ τὸν ἑαυτῆς μαστὸν
 
-## col. 419  (PDF p. 234, main scan; image PG079_c0419.jpg)
+## col. 408  (PDF p. 234, main scan; image PG079_c0419.jpg)
 
 |ᴬ| παρέχουσα, καὶ παράκλησιν ἱκανὴν τῷ βρέφει προσ-
 αγομένη, καὶ πολλὴν πληροφορίαν. Ταῦτα δὲ οὕτως
@@ -10582,7 +10582,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κοπιάσασι δεδωρημένος Θεός. Περὶ δὲ τῶν ἐν λογι-
 σμοῖς τε, καὶ γαργαλισμοῖς ποικίλως ἐν τῷ ἐμπύρῳ
 
-## col. 420  (PDF p. 235, second scan; image PG079_c0420.jpg)
+## col. 409  (PDF p. 235, second scan; image PG079_c0420.jpg)
 
 |ᴬ| βρασμῷ, καὶ ταῖς ἐπιθομίαις τῶν σωμάτων, νῦν
 λάξω σοι, τέκνον ἐμὸν ἄριστον, καὶ ἀσφαλίζου τὴν
@@ -10644,7 +10644,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 προφήτης ἐκ προσώπου τῶν παγιδευομένων, ὅτι
 «Ἔσπευσα τοῦ μὴ βλέπειν, διότι ἀθεσίαν, καὶ τα-
 
-## col. 423  (PDF p. 236, second scan; image PG079_c0423.jpg)
+## col. 412  (PDF p. 236, second scan; image PG079_c0423.jpg)
 
 |ᴬ| λαιπωρίαν ἐπικέκλημαι μᾶλλον.» Πᾶς γὰρ ἄνθρω-
 πος μὴ ἀκούων τοὺς λόγους τοῦ Κυρίου πρὸς τὴν
@@ -10704,7 +10704,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πατέρων σοῦ, καὶ πάππων θαυμαστὴν σωφροσύνην.
 Θεῷ μὲν διηνεκῶς σὺ προσανέχειν σπουδάζων,
 
-## col. 424  (PDF p. 237, second scan; image PG079_c0424.jpg)
+## col. 413  (PDF p. 237, second scan; image PG079_c0424.jpg)
 
 |ᴬ| ναταπτύων τε τῶν ὡραίων τοῦ βίου, νστεύων τε
 καθ´ ἑκάστην ἡμέραν, καὶ εὐχαῖς, καὶ ἐλεημοσύναις
@@ -10762,7 +10762,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀδελφῶν πολιτεύεσθαι, καὶ τοῖς γυψὶν ἴσα πέτεσθαι
 διὰ τῆς ἐγκρατείας, ἢ τὸ σῶμα καταλυθῆναι, καὶ
 
-## col. 427  (PDF p. 238, main scan; image PG079_c0427.jpg)
+## col. 416  (PDF p. 238, main scan; image PG079_c0427.jpg)
 
 |ᴬ?| μηκέτι μήτε ἑαυτῷ μήτε ἄλλῳ χρησιμεῦσαι, καὶ τῆς
 νόσου πολλάκις πολλὴν ἐπίτασιν δεξαμένης τῷ χρόνῳ,
@@ -10824,7 +10824,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Πολλοὶ θαῤῥοῦντες ἑαυτοῖς διά τινας ἀρετὰς, καὶ
 μὴ προσδοκήσαντες εἰσελεύσεσθαι πρὸς αὐτοὺς τοὺς
 
-## col. 428  (PDF p. 239, second scan; image PG079_c0428.jpg)
+## col. 417  (PDF p. 239, second scan; image PG079_c0428.jpg)
 
 |ᴬ| πολιορκοῦντας τὴν ψυχὴν, καὶ ἐκπορθοῦντας δαίμο-
 νας μέγα πεφρονήκασι. Ἀλλ´ ὅμως παρ´ ἐλπίδας
@@ -10875,7 +10875,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ θρηνεῖν τὰ οἰκεῖα σφάλματα, μεγάλη γὰρ του-
 τόγε ὀδύνη, καὶ αἰκία, καὶ κόλασις. Διὰ τοῦτο καὶ ἆθλον
 
-## col. 431  (PDF p. 240, main scan; image PG079_c0431.jpg)
+## col. 420  (PDF p. 240, main scan; image PG079_c0431.jpg)
 
 |ᴬ| δικαιοσύνης χαρίζεται ὁ Θεὸς τῷ ἀνθρωπῷ τῷ διὰ
 τῆς ἐξομολογήσεως ἑαυτὸν κατατρύχοντι. Λέγε γὰρ,
@@ -10933,7 +10933,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ζεται Κύριος τοῖς διὰ πίστεως καὶ ἐλπίδος ὑπομένου-
 σιν αὐτόν. Διόπερ φησὶν ὁ Ἱερεμίας, ὅτι «Ἀγαθὸς
 
-## col. 432  (PDF p. 241, second scan; image PG079_c0432.jpg)
+## col. 421  (PDF p. 241, second scan; image PG079_c0432.jpg)
 
 |ᴬ| Κύριος τοῖς ὑπομένουσιν αὐτὸν, καὶ τῇ ψυχῇ τῇ ἐκ-
 ζητούσῃ αὐτόν.«
@@ -10986,7 +10986,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενοι ὑπερέχοντας ἑαυτῶν, μὴ τὰ ἑαυτοῦ ἕκαστος
 σκοποῦντες, ἀλλὰ καὶ τὰ ἑτέρων ἕκαστοι. Εἰ
 
-## col. 435  (PDF p. 242, second scan; image PG079_c0435.jpg)
+## col. 424  (PDF p. 242, second scan; image PG079_c0435.jpg)
 
 |ᴬ| τις σοφὸς, καὶ ἐπιστήμων ἓν ὑμῖν, δειξάτω τὰ ἔργα
 αὐτοῦ ἐν πραότητι σοφίας; «
@@ -11053,12 +11053,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σκυλθῆναι, καὶ γνοφωθῆναι, καὶ παραδοθῆναι, καὶ
 διαβιβασθῆναι δι´ ὕδατος, καὶ πυρὸς, καὶ ὁμίχλης,
 
-## col. 434  (PDF p. 242, second scan; Greek on the Latin side; image PG079_c0434.jpg)
+## col. 423  (PDF p. 242, second scan; Greek on the Latin side; image PG079_c0434.jpg)
 
 καὶ σάλου, καὶ τελευταῖον ἐξελθεῖν εἰς χαρὰν, καὶ ἀνάψυξιν, καὶ ἀέρα ἐλευθερίας, καὶ θεάσασθαι τὸ
 φῶς τῆς μακαριότητος.
 
-## col. 436  (PDF p. 243, second scan; image PG079_c0436.jpg)
+## col. 425  (PDF p. 243, second scan; image PG079_c0436.jpg)
 
 |ᴬ| ⟦?⟧ ΟΘʹ. κὶ ΕκοΜα ΠερεκΕΕΒ.
 Ἀανθάνει καὶ ἴππου ὀξύτης, ἐὰν μὴ ᾖ ἅμιλλα,
@@ -11112,7 +11112,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀποπνιγόμενοι, μόνον στενάξαντες, καὶ τὰς οἰκείας
 συμφορὰς τῷ Θεῷ ἀναδείξαντες εἰς οἰκτιρμοῦς, καὶ
 
-## col. 439  (PDF p. 244, second scan; image PG079_c0439.jpg)
+## col. 428  (PDF p. 244, second scan; image PG079_c0439.jpg)
 
 |ᴬ| ἔλεον αὐτὸν ἐπεσπάσαντο, ὥστε καὶ παρὰ προσδο-
 κίαν λελύτρωνται τῶν κακῶν. Σύνηθες γὰρ τῷ φιλαν-
@@ -11164,7 +11164,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ληψιν τῶν συνακουμβισάντων τῇ αὐτοῦ ἐνδόξῳ παρ-
 αρτύων σοφίᾳ.
 
-## col. 440  (PDF p. 245, main scan; image PG079_c0440.jpg)
+## col. 429  (PDF p. 245, main scan; image PG079_c0440.jpg)
 
 |ᴬ| ⟦?⟧ ϟλʹ. ϛ.ω χΑεα ἀλλλιετῃ,
 Τὰς ἀφορμὰς τῆς ἔχθρας ἐξόρισον, καὶ ἰδοὺ θῆρες
@@ -11219,7 +11219,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Κἱρήκατε πάνυ ἐν ταῖς ἡμέραις ταύταις τεθλῖφθαι
 ὑπὸ τῶν βλασφήμων, καὶ ἀλόγων ἐνθυμημάτων, ὧν
 
-## col. 443  (PDF p. 246, main scan; image PG079_c0443.jpg)
+## col. 432  (PDF p. 246, main scan; image PG079_c0443.jpg)
 
 |ᴬ| εἰσήγαγον ὑμῖν οἱ πάμφαυλοι δαίμονες. Καὶ οὐ
 θαῦμα· νικηθέντες γὰρ παρ´ ὑμῶν ἐπὶ ταῖς προ-
@@ -11278,7 +11278,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ παρηγορηθήσεσθε τὰ συμβάντα γυμνώσαντες
 ἀνθρώπῳ μυριάκις ὑπὸ τῶν δαιμόνων πολεμηθέντι,
 
-## col. 444  (PDF p. 247, main scan; image PG079_c0444.jpg)
+## col. 433  (PDF p. 247, main scan; image PG079_c0444.jpg)
 
 |ᴬ| καὶ δήγματα λαβόντι; Καὶ γὰρ ὅταν τις ὑπὸ ἐχίδνης
 δηχθῇ, καὶ εὑρὼν ἕτερον ἄνθρωπον ὑπὸ ἐχίδνης
@@ -11333,7 +11333,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σθης ἀσχήμονι, ὅπως μιμήσῃ τὸν δίκαιον Ἰησοῦν
 τὸν Κύριον τῶν ὅλων, τὰ τοιαῦτα καὶ τηλικαῦτα
 
-## col. 447  (PDF p. 248, main scan; image PG079_c0447.jpg)
+## col. 436  (PDF p. 248, main scan; image PG079_c0447.jpg)
 
 |ᴬ| παθόντα ὑπὸ τῶν δούλων αὐτοῦ τῶν εὐεργετηθέντων.
 καὶ μηδόλως κατ´ αὐτῶν ἀγανακτοῦντα, ἀλλὰ καὶ
@@ -11390,7 +11390,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σθαι ἐπὶ τοῖς ἐπταισμένοις, καὶ τὸ μισεῖν καὶ βδε-
 λύττεσθαι πᾶν αἰσχρὸν ἐλάττωμα προπεπραγμένον
 
-## col. 448  (PDF p. 249, main scan; image PG079_c0448.jpg)
+## col. 437  (PDF p. 249, main scan; image PG079_c0448.jpg)
 
 |ᴬ| ἡμῖν. Διότιπερ λέγει ἐν τῇ προφητείᾳ ὁ Θεὸς, ὅτι
 «Μνησθήσεσθε τὰς ὁδοὺς ὑμῶν τὰς πονηράς, καὶ
@@ -11445,7 +11445,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑπῆρχεν. Εἰ τοίνυν ἡ ἀληθεστάτη θύρα, τοῖς μὲν ἄλ-
 λοις φανερὰ καὶ δήλη ἐτύγχανεν, ἄδηλος δὲ καὶ
 
-## col. 451  (PDF p. 250, main scan; image PG079_c0451.jpg)
+## col. 440  (PDF p. 250, main scan; image PG079_c0451.jpg)
 
 ἀφανὴς τοῖς Σοδομηνοῖς ἦν· οὐκοῦν καὶ Ἰησοῦς ὃ
 Χριστὸς ὁ Κύριος τῶν ὅλων, τισὶ μὲν ἐφαίνετο μετὰ
@@ -11499,7 +11499,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σκῃς, μνημονεύειν Κυρίου τοῦ Θεοῦ σου.
 «Συνάγων, φησὶν, σεὶ ἀσκὸν ὕδατα θαλάσσης, ὁ
 
-## col. 452  (PDF p. 251, second scan; image PG079_c0452.jpg)
+## col. 441  (PDF p. 251, second scan; image PG079_c0452.jpg)
 
 |ᴬ| τουτέστιν ὥσπερ εἰς τὸν ἀσκόν, οὕτως ἔνδον τῶν
 τεθέντων ὁρίων τὴν θάλασσαν ὁ Θεὸς συναθροίξει, καὶ
@@ -11556,7 +11556,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἔνδυμα, καὶ ποτὸν τῶν πενομένων. Ταῦτα γὰρ καὶ τὰ
 τοιαῦτα ἐνυπάρχοντά σοι, καὶ ὁσημέραι πλεονάζοντά
 
-## col. 455  (PDF p. 252, second scan; image PG079_c0455.jpg)
+## col. 444  (PDF p. 252, second scan; image PG079_c0455.jpg)
 
 |ᴬ| τε καὶ αὔξοντα, οὐκ ἀργὸν, οὐδὲ ἄκαρπόν σε δείξει
 Χριστῷ τῷ Θεῷ τῶν ἁπάντων, ἐν τῇ ἡμέρᾳ τῆς
@@ -11615,7 +11615,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Χριστοῦ ἡμῖν δοθεῖσαν πᾶσιν ἀνάστασιν ἐμφαίνομεν,
 τελεσθεῖσαν κατὰ τὴν Κυριακήν.
 
-## col. 456  (PDF p. 253, main scan; image PG079_c0456.jpg)
+## col. 445  (PDF p. 253, main scan; image PG079_c0456.jpg)
 
 |ᴬ| «Οὐ μόνον περὶ ἀργοῦ ῥήματος εὐθύνας ἀπαιτη-
 θήσῃ κατὰ τὴν τοῦ μέλλοντος ἡμέραν τῆς οἰκούμενι-
@@ -11670,7 +11670,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρίαν σώματος δουλωθέντος καὶ καταπονηθέντος τῇ
 ἁμαρτίᾳ. «Ὦ γὰρ κτίσις, φησὶν, ἐλευθερωθήσεται
 
-## col. 459  (PDF p. 254, second scan; image PG079_c0459.jpg)
+## col. 448  (PDF p. 254, second scan; image PG079_c0459.jpg)
 
 |ᴬ| ἀπὸ τῆς δουλεία καὶ τῆς φθορᾶς εἰς δόξαν τῆς
 ἐλευθερίας,» καὶ ἀφθαρσίας, καὶ ἀϊδιότητος, καὶ
@@ -11727,7 +11727,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πῶς τὴν ἄλλων ψυχῶν προστασίαν καὶ ἐπιμέλειαν
 ἐγχειρισθῆναι σπουδάζεις, ὦ ἄνθρωπε;
 
-## col. 460  (PDF p. 255, main scan; image PG079_c0460.jpg)
+## col. 449  (PDF p. 255, main scan; image PG079_c0460.jpg)
 
 Παρακέκληκάς με καὶ διὰ γραμμάτων σοῦ, καὶ διὰ
 τῶν κεκομικότων τὰ γράμματα, ὥστε παρηγορίαν
@@ -11784,7 +11784,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ὅτι χρεὼν περιμένειν, καὶ σκοπεῖν μετ´ εὐχῆς
 καὶ ἐλπίδος, τί ποιήσει Κύριος, ἀνάγνωθι τὸ μέρος
 
-## col. 463  (PDF p. 256, main scan; image PG079_c0463.jpg)
+## col. 452  (PDF p. 256, main scan; image PG079_c0463.jpg)
 
 |ᴬ| τῶν Πράξεων, ἔνθα φησὶν ὁ Λουκᾶς, ὅτι «Ἦμεν
 διατρίβοντες ἡμέρας τινὰς ἐν Φιλίπποις τῇ πόλει. «
@@ -11839,7 +11839,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἐπὶ πολὺ τῆς ἡλικίας προκόψας ὁ θεσπέσιος Δαυΐδ,
 εὐχαριστῶν μεγάλως τῷ ἐκλεξαμένῳ αὐτὸν Θεῳ,
 
-## col. 464  (PDF p. 257, main scan; image PG079_c0464.jpg)
+## col. 453  (PDF p. 257, main scan; image PG079_c0464.jpg)
 
 φησὶ περὶ τὰ τελευταῖα τῆς εὐλογίας, ὅτι Νῦν μόλις
 |ᴬ| εὗρεν ὁ δοῦλός σου τὴν καρδίαν ἑαυτοῦ εἰς τὸ εὔξα-
@@ -11895,7 +11895,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 προστασίᾳ, μηδέποτε δὲ λαβόντες δαιμόνων πεῖραν
 τὸ σύνολον· διότι οὐδὲ πάνυ περὶ αὐτῶν τῷ διαβό-
 
-## col. 467  (PDF p. 258, second scan; image PG079_c0467.jpg)
+## col. 456  (PDF p. 258, second scan; image PG079_c0467.jpg)
 
 |ᴬ| λῳ μέλει, μᾶλλον δὲ κατὰ τῶν τὸν μονήρη καὶ ἡσύ-
 χιον ἑλομένων βίον, τὴν ἀχφήκη τῶν μυρίων πειρα-
@@ -11955,7 +11955,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ ἀροτριώντων· οὐκ ἐπίσταται τὰς τῶν ὁρνέων
 διαρπαγάς· οὐκ οἶδε τὰς θλίψεις τῆς ἀδροχίας, καὶ
 
-## col. 468  (PDF p. 259, second scan; image PG079_c0468.jpg)
+## col. 457  (PDF p. 259, second scan; image PG079_c0468.jpg)
 
 φλογμῶν ξηρασίας ἐν αὐτῷ χειμῶνι πολλάκις γινο-
 μένας, ἢ μετὰ τὸναύξηθῆναι πάλιν γεννήματα θρεμ-
@@ -12008,7 +12008,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἤνεσα, ἵνα μὴ πολλάκις ἀκούσῃς παρά τινος τὸ, «Ἰα-
 τρὲ, θεράπευσον σεαυτὸν, πρῶτον τὰ μεγάλα νο-
 
-## col. 471  (PDF p. 260, main scan; image PG079_c0471.jpg)
+## col. 460  (PDF p. 260, main scan; image PG079_c0471.jpg)
 
 |ᴬ| σοῦντα, καὶ τότε λοιπὸν ποιοῦ ἐπιμέλειαν καὶ ἰατρείαν
 ψυχῶν.
@@ -12056,7 +12056,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γασίας· ὅπως μὴ ἀμελήσαντες ἑαυτῶν ἀπολέσωμεν
 τὴν θέρμην τῆς χάριτος, διὰ τὴν τοῦ τρόπου χαυνό-
 
-## col. 472  (PDF p. 261, second scan; image PG079_c0472.jpg)
+## col. 461  (PDF p. 261, second scan; image PG079_c0472.jpg)
 
 |ᴬ| τητα. Διόπερ παρεγγυᾷ κράζων ὁθεῖος Ἀπόστολος· « Τὸ
 πνεῦμα μὴ σβέννυτε. « Ἀλλὰ καὶ τῆς παλαιᾶς πολλάκις
@@ -12111,7 +12111,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σεις τὸ ὦτίον, καὶ πειθαρχήσεις λέγοντι, «Μὴ οὖν
 βασιλευέτω ἡ ἁμαρτία ἐν τῷ θνητῷ ὑμῶν σώ-
 
-## col. 475  (PDF p. 262, main scan; image PG079_c0475.jpg)
+## col. 464  (PDF p. 262, main scan; image PG079_c0475.jpg)
 
 |ᴬ| ματι, μηδὲ παριστάνετε τὰ μέλη ὑμῶν δοῦλα τῇ
 ἀνομίᾳ· ἀλλὰ παραστήσατε ἑαυτοὺς τῷ Θεῷ ὡς ἐκ
@@ -12165,7 +12165,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 «Εὐλογήσω σε καὶ ὑμνήσωσε, Κύριε, ὅτε
 ὠργίσθης μοι, καὶ ἀπέστρεψας τὸ πρόσωπόν σου
 
-## col. 476  (PDF p. 263, second scan; image PG079_c0476.jpg)
+## col. 465  (PDF p. 263, second scan; image PG079_c0476.jpg)
 
 |ᴬ| ἀπ´ ἐμοῦ, καὶ μετὰ τοῦτο, ἠλέησάς με, καὶ ἐβοήθη
 σάς μοι, καὶ παρεκάλεσάς με.»
@@ -12221,7 +12221,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἔνθα μηδεὶς ὑπάρχει συνηγορήσων, ἢ παραιτησό-
 μενος. Ὡς οὖν διὰ τοῦ φοβεροῦ ἐκείνου καὶ αἰωνίου
 
-## col. 479  (PDF p. 264, second scan; image PG079_c0479.jpg)
+## col. 468  (PDF p. 264, second scan; image PG079_c0479.jpg)
 
 |ᴬ| πυρὸς μελλούσης διελθεῖν τῆς ψυχῆς σου, μὴ ἀμε-
 λήσῃς, μηδὲ καταφρονήσῃς, ἀλλὰ μετανόησον, ὡς
@@ -12278,7 +12278,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀσφαλείας ἐπὶ τῆς γῆς ὑμῶν.» Οἶδας δὲ, τίς ὁ
 θειότερος ἄρτος, καὶ τίς ἡ ἀσφάλεια. Ἡσφάλισα
 
-## col. 480  (PDF p. 265, second scan; image PG079_c0480.jpg)
+## col. 469  (PDF p. 265, second scan; image PG079_c0480.jpg)
 
 |ᴬ| μὲν γάρ σε, φησὶν, ἐγὼ τῇ δεξιᾷ μου, καὶ δώσω
 εἰρήνην ἐπὶ τῆς γῆς ὑμῶν (εἱρήνην προσαγορεύων
@@ -12334,7 +12334,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ ΡΠΕʹ. ειὶ Τῳ αὐτῷ.
 Πρόσωπον τῆς ψυχῆς ἡ θεοειδὴς μορφὴ, τουτέστιν
 
-## col. 483  (PDF p. 266, main scan; image PG079_c0483.jpg)
+## col. 472  (PDF p. 266, main scan; image PG079_c0483.jpg)
 
 |ᴬ| ἡ καθαρότης τοῦ νοῦ, καὶ τὸ τῆς ἁγίας καὶ ἄκηλι.
 δώτου φύσεως αὐτοειδές τε καὶ ἔκλαμπρον· νῶτος
@@ -12389,7 +12389,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ναντας τὰ σκυθρωπὰ ὡς ποταμὸς εἰρήνης, καὶ ὡς
 χειμάῤῥους ἐπικλύζων δόξαν ἐθνῶν.« Ὁ δὲ Ἀκύ-
 
-## col. 484  (PDF p. 267, main scan; image PG079_c0484.jpg)
+## col. 473  (PDF p. 267, main scan; image PG079_c0484.jpg)
 
 |ᴬ| λας ἡρμήνευσεν, ἀπὸ παντοθαπίας· ὁ δὲ Σύμμαχος
 λέγει, ἀπὸ λύπης· Θεοδοτίων δὲ, ἀπὸ πλήθους.
@@ -12442,7 +12442,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βοῶντος· «Ἑλέησόν με, ὁ Θεὸς, καὶ σωσόν με·.
 ὁ ἐχθρὸς ὑποφθέγγεται τῇ ψυχῇ λέγων· Ὁργίσθητί
 
-## col. 487  (PDF p. 268, second scan; image PG079_c0487.jpg)
+## col. 476  (PDF p. 268, second scan; image PG079_c0487.jpg)
 
 |ᴬ| μοι, ὁ Θεὸς, καὶ ἀπόλεσόν με. Καὶ πάλιν, πολλάκις
 τοῦ ἀνθρώπου ὁλοκαρδίως ἐξομολογοῦντος καὶ
@@ -12498,7 +12498,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ τὴν δριμεῖαν πύρωσιν, καὶ τὰ ἄλλα· οὗτοι πάντες,
 κἄν τε κληρικοὶ, Ναζωραῖοι, καὶ ἀποτεταγμένοι
 
-## col. 488  (PDF p. 269, main scan; image PG079_c0488.jpg)
+## col. 477  (PDF p. 269, main scan; image PG079_c0488.jpg)
 
 |ᴬ| ὁπάρχωσι, προσφευγέτωσαν τῷ νοουμένῳ Δαυΐδ,
 τουτέστι Χριστῷ Ἰησοῦ τῷ φιλανθρωποτάτῳ μετὰ
@@ -12541,7 +12541,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 |ᴰ| γον,» οὐχὶ πολύ. Πάντως γὰρ μετὰ ταῦτα, οὐκ εἰς
 ἔρημον, ἀλλ´ εἰς πλήρη πειρασμῶν καὶ θλίψεων δια-
 
-## col. 491  (PDF p. 270, main scan; image PG079_c0491.jpg)
+## col. 480  (PDF p. 270, main scan; image PG079_c0491.jpg)
 
 |ᴬ| γωγὴν ἐκθλιβήσεσθε, καὶ ἐκτρυχωθήσεσθε γυμναζό-
 μενοι καὶ δοκιμαζόμενοι.
@@ -12599,7 +12599,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Οὐκ ὀλίγον χρόνον τοῖς τοῦ διαβόλου θελήμασιν
 ἔζησας. Ζῆσόν ποτε καὶ τῷ βουλήματι τοῦ πεποιη
 
-## col. 492  (PDF p. 271, second scan; image PG079_c0492.jpg)
+## col. 481  (PDF p. 271, second scan; image PG079_c0492.jpg)
 
 |ᴬ| κότος σε. Δούλευσόν ποτε καὶ τοῖς νόμοις Χριστοῦ
 τοῦ πανυψίστου Θεοῦ. Οὐδὲν ψυχῆς λογικῆς ἀντάξιον,
@@ -12654,7 +12654,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χομένων, βασανιζόμενοι καὶ ἀλγοῦντες οἱ δαίμονες,
 ὥσπερ τινὸς δικαίου καὶ πολεμιστοῦ ἀνδρὸς ἐπι-
 
-## col. 495  (PDF p. 272, second scan; image PG079_c0495.jpg)
+## col. 484  (PDF p. 272, second scan; image PG079_c0495.jpg)
 
 |ᴬ| δραμόντος κατ´ αὐτῶν τοῦ θεοσεβους ἔργου, φλεγό-
 μενοι κινοῦνται, καὶ μαίνονται μᾶλλον τότε, καὶ
@@ -12708,7 +12708,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ριος, πολλῷ μᾶλλον ἡμῖν εὑρεθήσεται φωτίζων, πα-
 ρακᾶλων, ἰμένος, ὑποστηρίζων, ἀντιλαμβανόμενος,
 
-## col. 496  (PDF p. 273, second scan; image PG079_c0496.jpg)
+## col. 485  (PDF p. 273, second scan; image PG079_c0496.jpg)
 
 |ᴬ| οἰκειούμενος· εὑρίσκεται δι´ εὐχῆς καὶ ἐλπίδος με-
 γάλης.
@@ -12763,7 +12763,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ΣΚϛʹ.;. Τῷ αὐτῷ
 «Τίς οἶδε,» Τολομὼν γέγραφεν, «εἰ τὸ πνεῦμα τοῦ
 
-## col. 499  (PDF p. 288, main scan; image PG079_c0499.jpg)
+## col. 488  (PDF p. 288, main scan; image PG079_c0499.jpg)
 
 |ᴬ| ἀνθρώπου,» δηλαδὴ τοῦ δικαίου, «ἀναβήσεται ἄνω;;
 τε« Πρὸ γὰρ τελευτῆς, φησὶν ὁ Σιρὰχ, μὴ μακαρί-
@@ -12818,7 +12818,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μοί ἐστιν ὁ τόπος, ἵνα κατοικήσω. Καὶ ἐρεῖς ἐν τῇ
 καρδίᾳ σου· Τίς ἐγέννησέ μοι τούτους; Ἐγὼ δὲ
 
-## col. 500  (PDF p. 289, second scan; image PG079_c0500.jpg)
+## col. 489  (PDF p. 289, second scan; image PG079_c0500.jpg)
 
 ἄτεκνος, καὶ χήρα, καὶ ἀποκεκλεισμένη, καὶ μισου-
 μένη τὸ πρὶν, καὶ ἀπωσμένη ἀπὸ Κυρίου Θεοῦ μου.
@@ -12870,7 +12870,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παραχώρησιν ἐκ τῆς τοιαύτης πονηρίας, καὶ κακο-
 σχόλου φάλαγγος, ἕν τι ἀπατηλὸν, καὶ πολύτεχνον
 
-## col. 503  (PDF p. 290, second scan; image PG079_c0503.jpg)
+## col. 492  (PDF p. 290, second scan; image PG079_c0503.jpg)
 
 |ᴬ| πεμφθὲν, δίκην προδρόμου, ἢ κατασκόπου βαρβάρου.
 ἀνέρχεται πρὸς τὴν ψυχὴν διὰ τῆς ἐνθυμήσεως,
@@ -12923,7 +12923,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τεύῃ, μεγάλως ἀγωνίζῃ, μὴ συνδόξαζε, μηδὲ συνήδου,
 μηδὲ συγκατατίθεσο αὐτοῖς, ἀλλὰ μᾶλλον καὶ τραχύν-
 
-## col. 504  (PDF p. 291, second scan; image PG079_c0504.jpg)
+## col. 493  (PDF p. 291, second scan; image PG079_c0504.jpg)
 
 |ᴬ| θητι κατ´ αὐτῶν, καὶ ὁργίσθητι κατὰ τὴν Γραφὴν πρὸς
 αὐτούς· «Ἐκκλίνατε ἀπ´ ἐμοῦ,» ὦ λύκοι, καὶ ψυ-
@@ -12980,7 +12980,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εὔχονται, καὶ ψάλλουσι, καί τινα αἰτοῦσι δωρήματα
 ἐξ οὐρανοῦ χορηγηθῆναι αὐτοῖς, καὶ τοῖς πλησίον
 
-## col. 507  (PDF p. 292, second scan; image PG079_c0507.jpg)
+## col. 496  (PDF p. 292, second scan; image PG079_c0507.jpg)
 
 |ᴬ| ὑπηρετοῦσι, καὶ πρὸς τὴν ἐργασίαν τῶν χειρῶν
 προθυμοῦνται, μετὰ τοῦ μὴ ἀμελεῖν καὶ τῆς ἀνα-
@@ -13036,7 +13036,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γοντι, μὴ ἀρκεῖν τὴν ἐξομολόγησιν εἰς μετά-
 Πάνυ μοι δοκεῖς τὴν θείαν ἠγνοηκέναι ραφὴν,
 
-## col. 508  (PDF p. 293, second scan; image PG079_c0508.jpg)
+## col. 497  (PDF p. 293, second scan; image PG079_c0508.jpg)
 
 |ᴬ| διόπερ πρὸς ἕν τι μέρος ταύτης μόνον ὀργὴν ἐμφαῖ-
 νον Θεοῦ τὸν λογισμὸν νενευκὼς, τὴν διὰ πάσης σχε-
@@ -13096,7 +13096,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ῥήμασι μικροῖς, καὶ ὁμολογίᾳ τῆς Χριστοῦ βασιλείας;
 Σκόπει τοίνυν, πρεσβύτερε, μὴ μόνον ἀποτομίαν καὶ
 
-## col. 511  (PDF p. 294, second scan; image PG079_c0511.jpg)
+## col. 500  (PDF p. 294, second scan; image PG079_c0511.jpg)
 
 |ᴬ| ὀργὴν ἐν ταῖς ἱεραῖς βίβλοις κηρυσσομένην Θεοῦ.
 ἀλλὰ καὶ φιλανθρωπίαν ἀναρίθμητον, καὶ ἀνεξιχνία-
@@ -13155,7 +13155,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὴν οἰκείαν ἀσθένειαν· εἴπερ οἱ μὲν τῶν ἀνθρώπων
 ἀνθίστανται σὺν ἀνδρείᾳ πολλῇ, οἱ δὲ οὐκ ἰσχύουσι
 
-## col. 512  (PDF p. 295, second scan; image PG079_c0512.jpg)
+## col. 501  (PDF p. 295, second scan; image PG079_c0512.jpg)
 
 |ᴬ| πρὸς τοὺς πειρασμοὺς, εὐάλωτοι ὄντες, καὶ τανεῖς
 πρὸς τὴν πτῶσιν. Ἐφ´ ἅπασι δὲ, ὅσα προεῖπον, προσ-
@@ -13213,7 +13213,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀφ´ ἡμῶν,» ἀλλὰ σπλαγχνίσθητι ἐφ´ ἡμῖν, ὦ Δέ-
 σποτα, κάμφθητι πρὸς ἔλεον. «Κλῖνον τὸ οὓς σου
 
-## col. 515  (PDF p. 296, main scan; image PG079_c0515.jpg)
+## col. 504  (PDF p. 296, main scan; image PG079_c0515.jpg)
 
 |ᴬ| εἰς τὴν δέησιν ἡμῶν· ἐξέγειρον τὴν δυναστείαν σου-
 καὶ ἐλθὲ εἰς τὸ σωσαι ἡμᾶς, ὅτε θέλεις, καὶ ὡς
@@ -13265,7 +13265,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ψυχῆς, πολὺ τῆς σωματικῆς ἀῤῥωστίας ἀργαλεωτέ-
 ραν. «Ἔπεσε γὰρ, φησὶν, Ὀζίας ὁ βασιλεὺς ἀπὸ
 
-## col. 516  (PDF p. 297, main scan; image PG079_c0516.jpg)
+## col. 505  (PDF p. 297, main scan; image PG079_c0516.jpg)
 
 |ᴬ| τοῦ δικτυωτοῦ καὶ ἠῤῥώστησεν ἀῤῥωστίαν θανατη-
 φόρον,» τοῦ βασιλικωτάτου νοὸς δηλαδὴ πεπτω-
@@ -13294,61 +13294,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λοις, καὶ ταῖς ἄλλαις μυρίαις ὀφθαλμοπλανίαις,
 καὶ ταῖς ἰπποδρομίαις, ἀλλὰ τότε μάλιστα τοὺς
 
-### col. 516 continued  (PDF p. 302, second scan; image PG079_c0516_302.jpg)
-
-|ᴬ| τοῦ Θεοῦ συμμαχίαν πρὸς τὰ ἐν χερσὶ σπουδαζόμενα.
-Ἐὰν γὰρ τῆς σπουδῆς ἡ εὐχὴ προηγήσεται, οὐχ εὖ-
-ρήσει πάροδον κατὰ τῆς ψυχῆς ἡ εὐπερίστατος καὶ
-ποικίλη ἁμαρτία. Τῆς γὰρ τοῦ Θεοῦ μνήμης τῇ καρ-
-δίᾳ καθιδρυμένης, ἄπρακτοι μένουσιν αἱ τοῦ ἀντικει-
-μένου ἐπίνοιαι, πανταχοῦ τῆς δικαιοσύνης ἐν τοῖς
-ἀμφισβητουμένοις μεσιτευούσης. Χωρίζεται δὲ ἀπὸ
-Θεοῦ πᾶς ἄνθρωπος, ὁ μὴ βουλόμενος διὰ προσευχῆς
-τῷ Θεῷ συνάπτειν ἑαυτόν.
-Μέγα μὲν τὸ μηδέποτε καταδέχεσθαι πτῶμα· εἰ
-δὲ κατὰ συναρπαγήν ποτε τοῦ ἐχθροῦ πταῖσμά τι
-προσγένηται, προσφευκτέον τῇ χρηστοτέρᾳ ἐλπίδι
-Ἀεὶ γὰρ πρὸς τὰ ἐναντία ῥέπουσιν αἱ ῥοπαὶ τῶν ἄν-
-θρώπων. Εἴωθε δὲ καὶ ἡ πνευματικὴ διδασκαλία ἐξ-
-|ᴮ| ελαύνειν τὸν ἐναποτεθέντα ταῖς ψυχαῖς τῆς κακίας
-καπνόν. Ὁμοίως δὲ καὶ οἱ πανάγιοι λόγοι δύναμιν
-θείαν ἐπιφέρονται, καὶ ἰσχύουσιν ἀπὸ τῆς καχεξίας
-μεταῤῥυθμίσαι εἰς ἀγαθοεξίαν τὸν ἀναγινώσκοντα
-μετὰ πόθου.
-Τὸν τῶν μεγίστων γλιχόμενον, οὐ χαύνως, καὶ δια-
-κεκλασμένως, οὔθ´ ὥσπερ ἐν παρέργῳ, ἀλλὰ σπου-
-δαίως, καὶ γενναίως ἀνάγκη τῶν ἔργων ἐφάπτεσθαι.
-Ὥσπερ ὁ καπνὸς ἀναχθεὶς εἰς τὸν ἀέρα σημεῖον
-τῆς οἰκείας φύσεως οὐχ ὑπελείπετο, καὶ κηρὸς ἐν
-πυρὶ γενόμενος οὐκ ἔτι εὑρίσκεται· οὕτως ἐπὶ πολὺ
-|ᶜ| παρακαλοῦντός σου τὸν φιλάνθρωπον Κύριον, καὶ
-καθικετεύοντος, ἐὰν φθάσῃ ἐπὶ σὲ ἡ θεῖα χάρις καὶ
-δύναμις, τὰ νῦν ἐπικρατοῦντα πάθη εἰς ἀφανισμὸν
-περιστήσεται. Οὐ γὰρ ὑπομένει τὸ σκότος, τὴν τοῦ
-φωτὸς παρουσίαν, οὔτε νόσος ἵσταται ἐπιλαβούσης
-ὑγείας. Οὐκ ἐνεργεῖ οὖν τὰ πάθη παρούσης τῆς ἀπα-
-θείας.
-Τὸ «Μυρμηκολέων ὤλετο παρὰ τὸ μὴ ἔχειν βο-
-ρὰν,» τοιοῦτόν τι σημαίνειν ἔοικε. Τὸ γὰρ ἐνεδρευ-
-στικὸν τοῦ πάθους τοῦ μιαροῦ δεῖξαι θέλων ὁ μακά-
-ριος Ἰὼβ, σύνθετον ἐξεῦρεν αὐτοῦ τὴν προσηγορίαν,
-ἐκ τοῦ θρασυτάτου λέοντος, καὶ ἐκ τοῦ πάντων αὐτε-
-λεστάτου μύρμηκος συνθεὶς τοῦνομα. Αί μὲν γὰρ
-προσβολαὶ τῶν παθῶν ἀπὸ εὐτελῶν φαντασιῶν ἄρ-
-|ᴰ| χονται πρῶτον, μύρμηκος δίκην λανθανόντως προσ-
-έρπουσαι· τὰ δὲ τελευταῖα ἐπὶ μέγαν ἐξαίρεται ὅγκον
-ὡς οὐκ ἔλαττον λέοντος ἐπιδρομέως τῷ παρατυχόντι
-παρασχεῖν τὸν κίνδυνον. Ὅθεν χρὴ τὸν ἀγωνιστὴν
-τότε παλαίειν πρὸς τὰ πάθη, ὅταν ὡς μύρμηκες
-προσέρχωνται, δέλεαρ τὴν εὐτέλειαν προβαλλόμενα.
-Ἐὰν γὰρ ἐπὶ τὴν τοῦ λέοντος φθάσωσιν ἰσχὺν ἐλθεῖν,
-δυσκαταγώνιστα γίνεται. Δεῖ τοίνυν αὐτοῖς βορὰν μὴ
-παρέχειν. Βορὰ δὲ τούτων εἰσὶν αἱ διὰ τῶν αἰσθή-
-σεων εἰσερχόμεναι τῶν αἰσθητῶν εἰκόνες· αὗται γὰρ
-τρέφουσι τὰ πάθη, ἕκαστον εἴδωλον ἐκ διαδοχῆς ὁπλί-
-ζουσαι κατὰ τῆς ψυχῆς.
-
-## col. 519  (PDF p. 298, main scan; image PG079_c0519.jpg)
+## col. 508  (PDF p. 298, main scan; image PG079_c0519.jpg)
 
 |ᴬ| εὐκτηρίους οἴκους καταλαμβάνεις, ὅτι βλέπεις
 πάντας· τοὺς ἀφρονεστέρους πρὸς τὰς τῶν ἵππων
@@ -13366,7 +13312,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πείρᾳ ἐγνώκαμεν, καὶ οἱ μεθ´ ἡμᾶς γνώσονται, ὅτι
 μεγάλα δύναται πίστις, καὶ δέησις ἐξ ὅλης δυνά-
 
-## col. 520  (PDF p. 299, second scan; image PG079_c0520.jpg)
+## col. 509  (PDF p. 299, second scan; image PG079_c0520.jpg)
 
 |ᴬ| μεως ἀπερισπάστως, καὶ ἀρεμβάστως προσφερομένη
 Χριστῷ τῷ παντεπόπτῃ Θεῳ, καὶ τοσοῦτον, ὅσῳ καὶ
@@ -13423,61 +13369,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐμῆς ψυχικῆς ἀσθενείας. Ἀπαλλαγείην τῆς ἀνοσίου,
 καὶ ὁμαρτητικῆς φθορᾶς· ἐλεύθερος γενοίμην τῆς
 
-### col. 520 continued  (PDF p. 304, second scan; image PG079_c0520_304.jpg)
-
-|ᴬ| ἐστι τὸ δοῦναι ἡμῖν πνευματικὰς πτέρυγας, ἵνα καὶ
-νῦν τὰ ὀλέθρια πάθη, καὶ ἐν τῇ ἐξόδῳ τὰς δαιμονι-
-κὰς φάλαγγας ὁρμώσας καθ´ ἡμῶν, ὑπερπτῆναι ἰσχύ-
-σωμεν. Οὐχ ἁπλῶς δὲ τοῖς τυχοῦσι τὴν θείαν τῶν
-πνευματικῶν χάριν δωρεῖται ὁ Κύριος, ἀλλὰ τοῖς
-μετὰ πόνου καὶ μόχθου, καὶ ἱδρῶτος αἰτουμένοις νῦ-
-κτωρ, καὶ μεθ´ ἡμέραν. Οὐκοῦν πλέον πάντων τὴν
-εὐκτικὴν λατρείαν μεταχειρισώμεθα.
-Μέχρις ἂν σὺ μετὰ πάσης εὐνοίας, καὶ φόβου, καὶ
-εὐλαβείας ἀναβλέπης πρὸς τὸν σεαυτοῦ Δεσπότην,
-κἀκεῖνος δηλονότι εὐμενως σοι, καὶ φιλοστόργως
-προσέχει, καὶ οὐκ ἂν δυνηθείη πρὸς σὲ ὁ Σατανᾶς,
-οὐ πάθος, οὐ συμφορὰ, οὐχ ἁμαρτία πᾶσα. Ὅταν δὲ
-σὺ ἀποστερῶν τοῦ Δεσποτικοῦ φόβου, καὶ ἐπιλάθῃ
-|ᴮ| τοῦ οἰκείου Σωτῆρος, τότε καὶ αὐτὸς ἀποστρέφει τὸ
-πρόσωπον ἀπὸ σου, καὶ λοιπὸν γενήσῃ παντὶ κακῷ
-ὑποχείριος. Ὅπερ ἐπιστάμενός τις τῶν ἁγίων ηὔ-
-χετο λέγων, μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἁπ´
-ἐμοῦ, καὶ μὴ ἐκκλίνῃς ἐν ὁργῇ ἀπὸ τοῦ δούλου
-Εἰ οἱ ἐχθροὶ τῆς ζωῆς ἡμῶν δαίμονες οὐκ ἀποκά-
-μνουσί ποτε, οὐδὲ παύονται παρενοχλοῦντες, καὶ
-πειράζοντες, ἐνεδρεύοντές τε, καὶ ἐφόδους ποιούμε
-νοι, οὐδὲ ἡμεῖς ὀφείλομεν ὀκνεῖν, καὶ ἀκηδιᾷν, καὶ
-ἀποκάμνειν, καὶ παύεσθαι τοῦ ἐπικαλεῖσθαι πρὸς
-βοήθειαν ἡμῶν τὸ τίμιον Χριστοῦ ὄνομα, καὶ διὰ
-τοῦτο βασανίζειν, καὶ ἐκθλίβειν τοὺς θλίβοντας. Με-
-|ᶜ| γάλη γὰρ βάσανος, καὶ ἔκθλιψις, καὶ φόβος τοῖς πο-
-νηροῖς πνεύμασιν ἡ προσευχὴ τῶν πιστῶν.
-ταν ποτὲ ἐν συναισθήσει γενόμενος τῶν ψεκτῶς
-πεπραγμένων σοι βύθιον στεναγμὸν ἀναπέμψῃς,
-τότε γνῶθι τετυχηκέναι θείας ἐπισκέψεώς τε καὶ
-ἀρωγῆς. Ἐπεὶ δὲ φοβεῖσθαι λέγεις, καὶ τρέμειν τὸν
-ἄνωθεν ἐρχόμενον δικαστὴν, ἐγώ σοι λέγω, ὅτι οὐκ
-ἀπογνωστέον, ὦ βέλτιστε, προσκαρτερητέον δὲ μᾶλ-
-λον τῇ ἐνεκτικῇ λατρείᾳ, καὶ ἀγρυπνίᾳ, καὶ στερε-
-μνίῳ ἐλπίδι, καὶ ἐλπιστέον σωθῆναι. Οὸκ ἁπος
-γνωστέων τοίνυν, ὡς εἴρηται, μάλιστα τοῦ δεινοῦ
-παλαμναίου λίαν γανυμένου, καὶ γεγηθότος, καὶ
-πλέον ἐπεμβαίνοντος ταῖς νευούσαις εἰς ἀπόγνωσιν
-|ᴰ| ψυχαῖς.
-Ἡ γυνὴ ἐκείνη, ἧς τὸ Εὐαγγέλιον μέμνηται, ἡ
-τὴν γῆν μολύνασα τοῖς τοῦ ἀφάτου αἵματος στα-
-γετοῖς, εἰς πρόσωπον πάσης ψυχῆς ἀκαθάρτου λαμ-
-βάνεται. Πίστει γὰρ ὑπερβαλούσῃ χρησαμένη ἐκείνη
-καὶ ἀψαμένη κρασπέδου Δεσποτικοῦ, εὐθὺς ἐξήρανε
-τὴν τοῦ αἵματος πηγήν. Ἐξ οὗ διδασκόμεθα, ὅτι
-παντὶ ἀνθρώπῳ φοβουμένῳ διὰ τὰς ἁμαρτίας, πι-
-στεύοντι δὲ, καὶ ἐπικαλουμένῳ Χριστὸν τὸν υἱὸν τοῦ
-Θεου, ἀνατέλλει ὁ τῆς δικαιοσύνης ἥλιος δικαιο-
-ποιῶν τὸν ἐξαμαρτήσαντα, καὶ θεραπείαν διὰ τῶν
-ἀχράντων πτερύγων δωρούμενος
-
-## col. 523  (PDF p. 300, second scan; image PG079_c0523.jpg)
+## col. 512  (PDF p. 300, second scan; image PG079_c0523.jpg)
 
 |ᴬ| ἀνομίας καὶ τῶν δεσμῶν αὐτῆς· μη ἐνεργείτω ἐν
 ἐμοὶ ἡ τυραννὶς τῆς κακίας· μὴ κατακρατείτων μου
@@ -13592,6 +13484,60 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 θρωπίνῃ ζωῇ καταμίγνυται. Ταυτησὶ δέ ἐστιν αἴτιον
 τὸ μὴ παραλαμβάνεσθαι παρὰ τῶν ἀνθρώπων τὴν
 
+## col. 516  (PDF p. 302, second scan; image PG079_c0516_302.jpg)
+
+|ᴬ| τοῦ Θεοῦ συμμαχίαν πρὸς τὰ ἐν χερσὶ σπουδαζόμενα.
+Ἐὰν γὰρ τῆς σπουδῆς ἡ εὐχὴ προηγήσεται, οὐχ εὖ-
+ρήσει πάροδον κατὰ τῆς ψυχῆς ἡ εὐπερίστατος καὶ
+ποικίλη ἁμαρτία. Τῆς γὰρ τοῦ Θεοῦ μνήμης τῇ καρ-
+δίᾳ καθιδρυμένης, ἄπρακτοι μένουσιν αἱ τοῦ ἀντικει-
+μένου ἐπίνοιαι, πανταχοῦ τῆς δικαιοσύνης ἐν τοῖς
+ἀμφισβητουμένοις μεσιτευούσης. Χωρίζεται δὲ ἀπὸ
+Θεοῦ πᾶς ἄνθρωπος, ὁ μὴ βουλόμενος διὰ προσευχῆς
+τῷ Θεῷ συνάπτειν ἑαυτόν.
+Μέγα μὲν τὸ μηδέποτε καταδέχεσθαι πτῶμα· εἰ
+δὲ κατὰ συναρπαγήν ποτε τοῦ ἐχθροῦ πταῖσμά τι
+προσγένηται, προσφευκτέον τῇ χρηστοτέρᾳ ἐλπίδι
+Ἀεὶ γὰρ πρὸς τὰ ἐναντία ῥέπουσιν αἱ ῥοπαὶ τῶν ἄν-
+θρώπων. Εἴωθε δὲ καὶ ἡ πνευματικὴ διδασκαλία ἐξ-
+|ᴮ| ελαύνειν τὸν ἐναποτεθέντα ταῖς ψυχαῖς τῆς κακίας
+καπνόν. Ὁμοίως δὲ καὶ οἱ πανάγιοι λόγοι δύναμιν
+θείαν ἐπιφέρονται, καὶ ἰσχύουσιν ἀπὸ τῆς καχεξίας
+μεταῤῥυθμίσαι εἰς ἀγαθοεξίαν τὸν ἀναγινώσκοντα
+μετὰ πόθου.
+Τὸν τῶν μεγίστων γλιχόμενον, οὐ χαύνως, καὶ δια-
+κεκλασμένως, οὔθ´ ὥσπερ ἐν παρέργῳ, ἀλλὰ σπου-
+δαίως, καὶ γενναίως ἀνάγκη τῶν ἔργων ἐφάπτεσθαι.
+Ὥσπερ ὁ καπνὸς ἀναχθεὶς εἰς τὸν ἀέρα σημεῖον
+τῆς οἰκείας φύσεως οὐχ ὑπελείπετο, καὶ κηρὸς ἐν
+πυρὶ γενόμενος οὐκ ἔτι εὑρίσκεται· οὕτως ἐπὶ πολὺ
+|ᶜ| παρακαλοῦντός σου τὸν φιλάνθρωπον Κύριον, καὶ
+καθικετεύοντος, ἐὰν φθάσῃ ἐπὶ σὲ ἡ θεῖα χάρις καὶ
+δύναμις, τὰ νῦν ἐπικρατοῦντα πάθη εἰς ἀφανισμὸν
+περιστήσεται. Οὐ γὰρ ὑπομένει τὸ σκότος, τὴν τοῦ
+φωτὸς παρουσίαν, οὔτε νόσος ἵσταται ἐπιλαβούσης
+ὑγείας. Οὐκ ἐνεργεῖ οὖν τὰ πάθη παρούσης τῆς ἀπα-
+θείας.
+Τὸ «Μυρμηκολέων ὤλετο παρὰ τὸ μὴ ἔχειν βο-
+ρὰν,» τοιοῦτόν τι σημαίνειν ἔοικε. Τὸ γὰρ ἐνεδρευ-
+στικὸν τοῦ πάθους τοῦ μιαροῦ δεῖξαι θέλων ὁ μακά-
+ριος Ἰὼβ, σύνθετον ἐξεῦρεν αὐτοῦ τὴν προσηγορίαν,
+ἐκ τοῦ θρασυτάτου λέοντος, καὶ ἐκ τοῦ πάντων αὐτε-
+λεστάτου μύρμηκος συνθεὶς τοῦνομα. Αί μὲν γὰρ
+προσβολαὶ τῶν παθῶν ἀπὸ εὐτελῶν φαντασιῶν ἄρ-
+|ᴰ| χονται πρῶτον, μύρμηκος δίκην λανθανόντως προσ-
+έρπουσαι· τὰ δὲ τελευταῖα ἐπὶ μέγαν ἐξαίρεται ὅγκον
+ὡς οὐκ ἔλαττον λέοντος ἐπιδρομέως τῷ παρατυχόντι
+παρασχεῖν τὸν κίνδυνον. Ὅθεν χρὴ τὸν ἀγωνιστὴν
+τότε παλαίειν πρὸς τὰ πάθη, ὅταν ὡς μύρμηκες
+προσέρχωνται, δέλεαρ τὴν εὐτέλειαν προβαλλόμενα.
+Ἐὰν γὰρ ἐπὶ τὴν τοῦ λέοντος φθάσωσιν ἰσχὺν ἐλθεῖν,
+δυσκαταγώνιστα γίνεται. Δεῖ τοίνυν αὐτοῖς βορὰν μὴ
+παρέχειν. Βορὰ δὲ τούτων εἰσὶν αἱ διὰ τῶν αἰσθή-
+σεων εἰσερχόμεναι τῶν αἰσθητῶν εἰκόνες· αὗται γὰρ
+τρέφουσι τὰ πάθη, ἕκαστον εἴδωλον ἐκ διαδοχῆς ὁπλί-
+ζουσαι κατὰ τῆς ψυχῆς.
+
 ## col. 517  (PDF p. 303, second scan; image PG079_c0517.jpg)
 
 |ᴬ| μηδὲ ἀπελπίσῃς, ἀλλ´ ἀνακαινίσας τοὺς πρὸς Θεὸν
@@ -13645,6 +13591,60 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λειαν;
 Ἐκ τοῦ λέγειν τὸν ἅγιον· «Τίς δώσει μοι ττέρυ
 γας ὡσεὶ περιστερᾶς;» διδασκόμεθα, ὅτι παρὰ Θεοῦ
+
+## col. 520  (PDF p. 304, second scan; image PG079_c0520_304.jpg)
+
+|ᴬ| ἐστι τὸ δοῦναι ἡμῖν πνευματικὰς πτέρυγας, ἵνα καὶ
+νῦν τὰ ὀλέθρια πάθη, καὶ ἐν τῇ ἐξόδῳ τὰς δαιμονι-
+κὰς φάλαγγας ὁρμώσας καθ´ ἡμῶν, ὑπερπτῆναι ἰσχύ-
+σωμεν. Οὐχ ἁπλῶς δὲ τοῖς τυχοῦσι τὴν θείαν τῶν
+πνευματικῶν χάριν δωρεῖται ὁ Κύριος, ἀλλὰ τοῖς
+μετὰ πόνου καὶ μόχθου, καὶ ἱδρῶτος αἰτουμένοις νῦ-
+κτωρ, καὶ μεθ´ ἡμέραν. Οὐκοῦν πλέον πάντων τὴν
+εὐκτικὴν λατρείαν μεταχειρισώμεθα.
+Μέχρις ἂν σὺ μετὰ πάσης εὐνοίας, καὶ φόβου, καὶ
+εὐλαβείας ἀναβλέπης πρὸς τὸν σεαυτοῦ Δεσπότην,
+κἀκεῖνος δηλονότι εὐμενως σοι, καὶ φιλοστόργως
+προσέχει, καὶ οὐκ ἂν δυνηθείη πρὸς σὲ ὁ Σατανᾶς,
+οὐ πάθος, οὐ συμφορὰ, οὐχ ἁμαρτία πᾶσα. Ὅταν δὲ
+σὺ ἀποστερῶν τοῦ Δεσποτικοῦ φόβου, καὶ ἐπιλάθῃ
+|ᴮ| τοῦ οἰκείου Σωτῆρος, τότε καὶ αὐτὸς ἀποστρέφει τὸ
+πρόσωπον ἀπὸ σου, καὶ λοιπὸν γενήσῃ παντὶ κακῷ
+ὑποχείριος. Ὅπερ ἐπιστάμενός τις τῶν ἁγίων ηὔ-
+χετο λέγων, μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἁπ´
+ἐμοῦ, καὶ μὴ ἐκκλίνῃς ἐν ὁργῇ ἀπὸ τοῦ δούλου
+Εἰ οἱ ἐχθροὶ τῆς ζωῆς ἡμῶν δαίμονες οὐκ ἀποκά-
+μνουσί ποτε, οὐδὲ παύονται παρενοχλοῦντες, καὶ
+πειράζοντες, ἐνεδρεύοντές τε, καὶ ἐφόδους ποιούμε
+νοι, οὐδὲ ἡμεῖς ὀφείλομεν ὀκνεῖν, καὶ ἀκηδιᾷν, καὶ
+ἀποκάμνειν, καὶ παύεσθαι τοῦ ἐπικαλεῖσθαι πρὸς
+βοήθειαν ἡμῶν τὸ τίμιον Χριστοῦ ὄνομα, καὶ διὰ
+τοῦτο βασανίζειν, καὶ ἐκθλίβειν τοὺς θλίβοντας. Με-
+|ᶜ| γάλη γὰρ βάσανος, καὶ ἔκθλιψις, καὶ φόβος τοῖς πο-
+νηροῖς πνεύμασιν ἡ προσευχὴ τῶν πιστῶν.
+ταν ποτὲ ἐν συναισθήσει γενόμενος τῶν ψεκτῶς
+πεπραγμένων σοι βύθιον στεναγμὸν ἀναπέμψῃς,
+τότε γνῶθι τετυχηκέναι θείας ἐπισκέψεώς τε καὶ
+ἀρωγῆς. Ἐπεὶ δὲ φοβεῖσθαι λέγεις, καὶ τρέμειν τὸν
+ἄνωθεν ἐρχόμενον δικαστὴν, ἐγώ σοι λέγω, ὅτι οὐκ
+ἀπογνωστέον, ὦ βέλτιστε, προσκαρτερητέον δὲ μᾶλ-
+λον τῇ ἐνεκτικῇ λατρείᾳ, καὶ ἀγρυπνίᾳ, καὶ στερε-
+μνίῳ ἐλπίδι, καὶ ἐλπιστέον σωθῆναι. Οὸκ ἁπος
+γνωστέων τοίνυν, ὡς εἴρηται, μάλιστα τοῦ δεινοῦ
+παλαμναίου λίαν γανυμένου, καὶ γεγηθότος, καὶ
+πλέον ἐπεμβαίνοντος ταῖς νευούσαις εἰς ἀπόγνωσιν
+|ᴰ| ψυχαῖς.
+Ἡ γυνὴ ἐκείνη, ἧς τὸ Εὐαγγέλιον μέμνηται, ἡ
+τὴν γῆν μολύνασα τοῖς τοῦ ἀφάτου αἵματος στα-
+γετοῖς, εἰς πρόσωπον πάσης ψυχῆς ἀκαθάρτου λαμ-
+βάνεται. Πίστει γὰρ ὑπερβαλούσῃ χρησαμένη ἐκείνη
+καὶ ἀψαμένη κρασπέδου Δεσποτικοῦ, εὐθὺς ἐξήρανε
+τὴν τοῦ αἵματος πηγήν. Ἐξ οὗ διδασκόμεθα, ὅτι
+παντὶ ἀνθρώπῳ φοβουμένῳ διὰ τὰς ἁμαρτίας, πι-
+στεύοντι δὲ, καὶ ἐπικαλουμένῳ Χριστὸν τὸν υἱὸν τοῦ
+Θεου, ἀνατέλλει ὁ τῆς δικαιοσύνης ἥλιος δικαιο-
+ποιῶν τὸν ἐξαμαρτήσαντα, καὶ θεραπείαν διὰ τῶν
+ἀχράντων πτερύγων δωρούμενος
 
 ## col. 521  (PDF p. 305, main scan; image PG079_c0521.jpg)
 
@@ -33830,13 +33830,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ν πην καὶ εὐπρέπειαν οἴκου σοῦ, παριστάναι ταῖς θύ-
 ραις τοῦ ναοῦ τοῦ ἁγίου σοῦ, ἀνάπτειν λύχνον σκηνδ.
 
-## col. 1410  (PDF p. 769, second scan; image PG079_c1410.jpg)
-
-σραιημε, πάντως γὰρ τοῖς εὐ λαβέσιν ἡ μάθη-
-σις καὶ τοῦ χρόνου καὶ τῶν ὀνομάτων ὁπουδάζε
-|ᴮ?| ται, κοινωνεῖν ταῖς μνήμαις τῶν ἁγίων ἐθέλου-
-
-## col. 1423  (PDF p. 777, main scan; image PG079_c1423.jpg)
+## col. 1409  (PDF p. 777, main scan; image PG079_c1423.jpg)
 
 ἀσκητικὸν βίον ποθοῦντες, πᾶσι τοῖς τοῦ κόσμου
 χαίρειν εἰπόντες, κατῴεουν τὴν ἔρημον. Μεθ´ ὧν
@@ -33850,35 +33844,35 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μύων, ἀπὸ Ἀραβίας ἕως Αλγύπτου καὶ θ λάσσης
 Ἔρυθρας κτὰ τὴν ἔρημον παρατεταμένων· Γειξ
 
-## col. 1424  (PDF p. 777, main scan; image PG079_c1424.jpg)
+## col. 1410  (PDF p. 777, main scan; image PG079_c1424.jpg)
 
 ἀρείσιο, πάντως γὰρ τοῖς εὐλαβέσιν ἡ μάθη-
 σις καὶ τοῦ χρόνου καὶ τῶν ὀχομάτων σπρυδάζε-
 |ᴮ?| ται, κοινωνεῖν ταῖς μνήμαις τῶν ἁγίων ἐθέλου-
 
-## col. 1426  (PDF p. 778, main scan; image PG079_c1426.jpg)
+## col. 1412  (PDF p. 778, main scan; image PG079_c1426.jpg)
 
 ταα ἀρχαρίους, εἰνο ἀρχαίους, τ εὶ, βιτίρῖεπιτε,
 μικροσχήμους, καὶ μεγαλοσχήμους, θεί, ραττα τειε
 
-## col. 1433  (PDF p. 782, main scan; image PG079_c1433.jpg)
+## col. 1419  (PDF p. 782, main scan; image PG079_c1433.jpg)
 
 ταῖς κόμαις τῆς κεφαλῆς, οἰ, μιαροφαγεῖν, λσε;
 καὶ γυναιξὶ προσπαίζειν, εί, σαεανιε, σοπίεριε
 
-## col. 1435  (PDF p. 783, second scan; image PG079_c1435.jpg)
+## col. 1421  (PDF p. 783, second scan; image PG079_c1435.jpg)
 
 Πίεου γοτὺίε; Ἰωάννην μέγιστον φωστῆρα τῆς οἰκου-
 μένης τὸν Βυζαντίδος πρόεδρον, Οἰθ., Οἱ ορααὶ Βοεεί-
 
-## col. 1439  (PDF p. 785, second scan; image PG079_c1439.jpg)
+## col. 1425  (PDF p. 785, second scan; image PG079_c1439.jpg)
 
 μρλεο; εἰ Οἰ Λόγος εἰς τὴν προσκύνησιν τῆς
 ἁγίας ἀλύσεως τοῦ ἁγίου καὶ κορυφαίου τῶν ἀπο-
 στόλων Πέτρου, εο ὑπόμνημα. Ποίρλε; Ὅσοι τῶ
 τοῦ κορυφαίου τῶν ἀποστόλων θείῳ ἔρωτι γενό-
 
-## col. 1444  (PDF p. 787, second scan; image PG079_c1444.jpg)
+## col. 1430  (PDF p. 787, second scan; image PG079_c1444.jpg)
 
 |ᴬ| Κοντάκιον τοῦ ὁσίου, ἦχος πὰ. δ· Τῇ ὑπερμάχῳ
 στρατηγῷ τὰς φρυγανώδεις τῶν παθῶν τῶν ἐκ
@@ -33903,7 +33897,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀπ´ ἀλλήλων. Ἐπεὶ οὖν ὁ μακάριος Νεῖλος τὸ
 ὅρος κατῆλθε τοῦ Σινᾷ καὶ συνῆν τοῖς Παεράσε
 
-## col. 1446  (PDF p. 788, second scan; image PG079_c1446.jpg)
+## col. 1432  (PDF p. 788, second scan; image PG079_c1446.jpg)
 
 |ᴬ?| ἔνθα καὶ τὸ στόμα τοῦ Πόντου ἀνοίγεται, ἱ τισ ιο-
 Τῇ αὐτῇ ἡμέρᾳ ιδ´ Ἰανουαρίου μνήμη τοῦ ἑσίου
@@ -33930,7 +33924,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὁ εἷς τὸ ξίφος ἤθελε σφάξαι· τοτὲ ἠγόρασεν αὐ-
 τὸν Ἐπίσκοπος, καὶ ἀπέλυσε, καὶ καλῶς Θιὼ
 
-## col. 1447  (PDF p. 789, main scan; image PG079_c1447.jpg)
+## col. 1433  (PDF p. 789, main scan; image PG079_c1447.jpg)
 
 |ᴬ| ⟦?⟧ σαα λαγοίίσκτι σίσιδαηι μιλπᾷξ σι τὐξει ἓα ποπίατι βς-
 ⟦?⟧ τα, ἐβέφας ξετι βο πισασάαιαηι φγσχασκα δαι σῶιι-
@@ -33980,7 +33974,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 |ᴰ| ⟦?⟧ Ἰια Πειοτίω Νξείθαωσ αμωίαρίχε ὅκ Πία, σωσῦ ἕῃ Μοιιοίος
 ⟦?⟧ σίστωσφνεομλως ἄστοοσασῖλε, σάσα ποφατνι λατλατί,
 
-## col. 1450  (PDF p. 790, second scan; image PG079_c1450.jpg)
+## col. 1436  (PDF p. 790, second scan; image PG079_c1450.jpg)
 
 |ᴬ?| Περὶ τῶν ὁκτὼ τῆς κακίας λογισμῶν ἤτοι παθῶν
 ἐπιχειρήσαντες γράψαι, γαστριμαργίας λέγω καὶ πορ-
@@ -34005,7 +33999,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἄγειν τὴν ψυχὴν εἰς ἀκηδίαν καὶ χαύνωσιν. Καὶ πά-
 λιν οὐ πᾶσιν ἁρμόδιον εἶπον εἶναι τὴν τῶν λαχάνων
 
-## col. 1451  (PDF p. 791, second scan; image PG079_c1451.jpg)
+## col. 1437  (PDF p. 791, second scan; image PG079_c1451.jpg)
 
 |ᴬ| μετάληψιν, οὐδὲ πᾶσι τὴν τῶν ὁσπρίων, οὐδὲ τὴν
 τοῦ ξηροῦ ἄρτου τροφήν. Καὶ ἄλλον μὲν εἰρήκασιν
@@ -34052,7 +34046,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ποιόν. Ἐπεὶ γὰρ μαργαίνειν ἐστὶ τὸ μαίνεσθαι,
 |ᴰ?| γαστρὸς μὲν μανία περὶ τὸ ποσὸν καταγίνεται· λαι-
 
-## col. 1454  (PDF p. 792, second scan; image PG079_c1454.jpg)
+## col. 1440  (PDF p. 792, second scan; image PG079_c1454.jpg)
 
 |ᴬ| μοῦ, περὶ τὸ ποιόν· τινὲς δὲ καὶ ἄμφω γαστριμαργίαν
 ὠνόμασαν. Αὕτη προφασίζεται στόμαχον, καὶ ἦπαρ,
@@ -34112,7 +34106,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ τῆς συμμέτρου. Τοῦτο δὲ καὶ ἐπὶ τῆς ἄλλης
 ἀσκήσεως οἱ ἐχθροὶ ποιοῦσιν.
 
-## col. 1455  (PDF p. 793, second scan; image PG079_c1455.jpg)
+## col. 1441  (PDF p. 793, second scan; image PG079_c1455.jpg)
 
 |ᴬ| Παραβάλλοντες εἰς οἴκους κοσμικῶν, τότε μάλι-
 στα τῆς ἐγκρατείας ἀνθεξόμεθα· μήποτε διὰ
@@ -34160,7 +34154,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 στων ῥεύσεων.
 Λέοντα μὲν κολακεύσας, πολλάκις ἡμερώσεις·
 
-## col. 1458  (PDF p. 794, second scan; image PG079_c1458.jpg)
+## col. 1444  (PDF p. 794, second scan; image PG079_c1458.jpg)
 
 |ᴬ| γαστέρα δὲ θεραπεύσας, ἀγριωτέραν παρασκευά-
 σεις.
@@ -34202,7 +34196,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐντολὴ, κελεύει τὴν κεφαλὴν ὄφεως τηρεῖν· τουτ-
 έστι, τὴν ἀρχὴν τοῦ βλαβεροῦ λογισμοῦ, δι´ ἧς ἔρπειν
 
-## col. 1459  (PDF p. 795, main scan; image PG079_c1459.jpg)
+## col. 1445  (PDF p. 795, main scan; image PG079_c1459.jpg)
 
 |ᴬ| εἰς τὴν ἡμετέραν ἐπιχειρεῖ ψυχήν· μήποτε τῇ
 παραδοχῇ τῆς κεφαλῆς, καὶ τὸ λοιπὸν σῶμα συν-
@@ -34258,7 +34252,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γυναικός.
 θεῦγε συντυχίας γυναικῶν, καὶ μὴ δῷς αὐταῖς
 
-## col. 1462  (PDF p. 796, second scan; image PG079_c1462.jpg)
+## col. 1448  (PDF p. 796, second scan; image PG079_c1462.jpg)
 
 |ᴬ| παῤῥησίαν. Πρώτῃ συντυχίᾳ, καὶ τὸ βλέμμα τείνας
 σαι κάτω, λαλοῦσι πράως, καὶ δακρύουσι συμπαθῶς
@@ -34311,7 +34305,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ποῦ· οὐ γὰρ ἐκριζωταὶ τῶν παθῶν ἐσμεν, ἐλλ´ ἀντ-
 γωνισταί.
 
-## col. 1463  (PDF p. 797, second scan; image PG079_c1463.jpg)
+## col. 1449  (PDF p. 797, second scan; image PG079_c1463.jpg)
 
 |ᴬ| Παρὺς ὁ τῆς πορνείας δαίμων, καὶ σφοδρῶς ἐπιτί-
 θεται τοῖς κατὰ τοῦ πάθους ἀγωνιζομένοις, καὶ μᾶλ-
@@ -34355,7 +34349,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Θεοῦ. Λαβομένη γὰρ ψυχῆς χλιαρᾶς, εὔλογα δοκεῖ
 |ᴰ| ὑποτίθεσθαι· γῆρας μακρὸν, ἀσθένειαν σώματος, ἐγ-
 
-## col. 1466  (PDF p. 798, second scan; image PG079_c1466.jpg)
+## col. 1452  (PDF p. 798, second scan; image PG079_c1466.jpg)
 
 |ᴬ| κατάλειψιν συγγενῶν καὶ φίλων, καὶ τοιαῦτας ἄλλας
 προφάσεις· καὶ λοιπὸν εἰσδυομένη καὶ περιλαμβά-
@@ -34410,7 +34404,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μένη, τυφλοῖ τὸν νοῦν τῷ καπνῷ, καὶ φθείρτι
 διάκρισιν· καὶ λοιπὸν σφαλερὰ πάντα πράττει καὶ
 
-## col. 1467  (PDF p. 799, second scan; image PG079_c1467.jpg)
+## col. 1453  (PDF p. 799, second scan; image PG079_c1467.jpg)
 
 |ᴬ| συγκεχυμένα. Ἐταράχθη γὰρ, φησὶν, ἀπὸ θυμοῦ
 ὁ ὀφθαλμός μου. Καὶ αὖθις· Θυμὸς ἐν κόλπῳ
@@ -34460,7 +34454,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῆς ψυχῆς, ὅλην τὴν εὐτονίαν αὐτῆς καὶ καρτερίαν
 παραλύει, καὶ σκοτίζει, καὶ καταφέρει καὶ καταβα-
 
-## col. 1470  (PDF p. 800, second scan; image PG079_c1470.jpg)
+## col. 1456  (PDF p. 800, second scan; image PG079_c1470.jpg)
 
 |ᴬ| πτίζει τέλεον, καὶ καθάπερ σὴς ἱμάτιον, καὶ ξύλον
 σκώληξ, διαμασσᾶται ταύτην καὶ ἀποπνίγει, καὶ οὐ
@@ -34513,7 +34507,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τίθεται μάλιστα· διὸ καὶ μεσημβρινὸς καλεῖται· φρί-
 κην ἐμποιῶν καὶ ἀτονίαν, καὶ μῖσος πρὸς αὐτόν τε
 
-## col. 1471  (PDF p. 801, second scan; image PG079_c1471.jpg)
+## col. 1457  (PDF p. 801, second scan; image PG079_c1471.jpg)
 
 |ᴬ| τὸν τόπον, καὶ τοὺς συνδιατρίβοντας ἀδελφοὺς, καὶ
 ῥαθυμίαν εἰς εὐχὴν καὶ ἀνάγνωσιν· ὑποβάλλει δὲ
@@ -34569,7 +34563,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἡρώτησέ τις τὸν γέροντα, λέγων· Ἀκηδιῶ, Πά-
 τερ. Ὁ δέ φησιν· Οὔπω, τέκνον, ἔγνως οὔτε τὴν πε-
 
-## col. 1474  (PDF p. 802, second scan; image PG079_c1474.jpg)
+## col. 1460  (PDF p. 802, second scan; image PG079_c1474.jpg)
 
 |ᴬ| ριμένουσαν τοὺς σπουδαίους ἀπόλαυσιν, οὔτε τὴν κό-
 λασιν τῶν ῥᾳθύμων. Ἐπεὶ σκωλήκων εἰ πάντως
@@ -34619,7 +34613,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μάτην ἑκοπίασαν οἱ οἰκοδομοῦντες· καὶ αὖθις τὸ
 ἀποστολικόν· Τί γὰρ ἔχεις ὃ οὐκ ἔλαβες; εἰ δὲ καὶ
 
-## col. 1475  (PDF p. 803, second scan; image PG079_c1475.jpg)
+## col. 1461  (PDF p. 803, second scan; image PG079_c1475.jpg)
 
 |ᴬ| Γῆ μὲν σήπει βότρυν ἐπισυρόμενον· ἀρετὴν δὲ
 φθείρει κενοδοξία.
@@ -34669,7 +34663,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λην πόλιν χαλεπώτατος τύραννος. Αὕτη γὰρ καὶ τὸ
 διάβολον ἀπὸ τοῦ οὐρανοῦ κατεκρήμνισεν. Ὅταν
 
-## col. 1478  (PDF p. 804, second scan; image PG079_c1478.jpg)
+## col. 1464  (PDF p. 804, second scan; image PG079_c1478.jpg)
 
 οὖν αἰσθώμεθα ταύτης, ἐξουδενώσωμεν ἑαυτοὺς, ὡς
 ἐρήμους παντὸς ἀγαθοῦ, καὶ ἀχρήστους καὶ ἀποβλή-
@@ -34714,7 +34708,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ται φύσιν· ἡ δ´ ὑπερηφανία δύναμιν ἀγγελικὴν κατ-
 επάλαισεν.
 
-## col. 1479  (PDF p. 805, second scan; image PG079_c1479.jpg)
+## col. 1465  (PDF p. 805, second scan; image PG079_c1479.jpg)
 
 |ᴬ| Ἡ ὑπερηφανία, φαντασίας ἐπάγει τῇ ψυχῇ φο-
 δεράς.
@@ -34764,7 +34758,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δέν τι μέγα περὶ ἑαυτοῦ φαντάζεσθαι.
 Ἀμαρτωλὸς ἐνίκησε δίκαιον, ὁ Τελώνης τὸν ξα-
 
-## col. 1482  (PDF p. 806, second scan; image PG079_c1482.jpg)
+## col. 1468  (PDF p. 806, second scan; image PG079_c1482.jpg)
 
 |ᴬ| ρισαῖον. Ὁ μὲν ἔργα δικαιοσύνης ἔδειξεν, εἰπών,
 ὅτι Νηστεύω δὸς τοῦ τασβάτου, καὶ τὰ ἐξῆς· ὁ δὲ,
@@ -34817,7 +34811,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενος.
 Καὶ τοῦτο πανουργία δαιμόνων, τὸ βλαβεροῖς προσ-
 
-## col. 1483  (PDF p. 807, second scan; image PG079_c1483.jpg)
+## col. 1469  (PDF p. 807, second scan; image PG079_c1483.jpg)
 
 |ᴬ| ὦποις ὁμιλοῦντας, μὴ παραυτίκα βλάπτειν πολλά-
 κις, ἀλλὰ μετὰ καιρὸν, μηδ´ εἰς αὐτὰ τὰ πρόσωπα·
@@ -34863,7 +34857,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σιν τῆς ἁμαρτίας ἀγνόν. Ἀγνοὶ γὰρ πάντες ἁπλῶς
 Οἱ ἅγιοι.
 
-## col. 1486  (PDF p. 808, second scan; image PG079_c1486.jpg)
+## col. 1472  (PDF p. 808, second scan; image PG079_c1486.jpg)
 
 |ᴬ| Ποικίλος ὁ τῆς λαγνείας δαίμων· τοῖς μὲν ἀπείροις
 ὑποτίθησι, πεῖραν ἅπαξ λαβεῖν, πρὸς μόνην ἡδονῆς
@@ -34892,7 +34886,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ὁ μὴ τῆς ἄνω δόξης γευσάμενος, οὐκ ἂν τῆς
 |ᶜ| κάτω ῥᾳδίως καταφρονήσει.
 
-## col. 1487  (PDF p. 809, second scan; image PG079_c1487.jpg)
+## col. 1473  (PDF p. 809, second scan; image PG079_c1487.jpg)
 
 |ᴬ| Ἀρχὴ ἀποταγῆς μοναχοῦ, φοβεῖσθαι τὸν Θεόν-
 ἄφοβος δὲ μοναχός, ἔξω τῶν πυλῶν τῆς βασιλείας αὐ-
@@ -34945,7 +34939,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀῶρον ἀγαθὸν μοναχοῦ παρθενία, ἀρματηλάτην
 ποιοῦσα εἰς οὐρανοὺς σὺν τῷ ἀγίῳ Ἡλίᾳ· δι´ ὃ μο-
 
-## col. 1490  (PDF p. 810, second scan; image PG079_c1490.jpg)
+## col. 1476  (PDF p. 810, second scan; image PG079_c1490.jpg)
 
 |ᴬ| ναχὸς ταύτης ἐραστὴς γενόμενος, ἐπίβα τῷ πυρίνῳ
 ἄρματι, δροσιζόμενος δυσὶν ὀχετοῖς δακρύων ἐκ σῶν
@@ -35000,7 +34994,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Τίλιος μὴ ἐπιδυέτω ἐπὶ τῷ παροργισμῷ μο-
 ναχοῦ.
 
-## col. 1491  (PDF p. 811, second scan; image PG079_c1491.jpg)
+## col. 1477  (PDF p. 811, second scan; image PG079_c1491.jpg)
 
 |ᴬ| δὲ μοναχοῦ, ταράσσει μονήν.
 τχον ψαλμῳδίας μὴ ἀνανεύου, μοναχέ· αὕτη γὰρ
@@ -35047,7 +35041,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἰσότης ἀδελφῶν ὑπερηφανίαν σκορπίζει, καὶ τα-
 πεινοφροσύνην ῥιζοῖ.
 
-## col. 1494  (PDF p. 812, second scan; image PG079_c1494.jpg)
+## col. 1480  (PDF p. 812, second scan; image PG079_c1494.jpg)
 
 |ᴬ| Ἰσάγγελος ἔσται μοναχὸς κοιλίας καταφρονῶν, καὶ
 κραιπάλην οὐκ ἀγαπῶν.
@@ -35102,7 +35096,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μωϋσέως τὸ πρᾶον ἐπίλεξαι, μοναχὲ, ἵνα τὴν
 καρδίαν ἀκρότομον οὔσαν εἰς λίμνας ὑδάτων μετα-
 
-## col. 1495  (PDF p. 813, second scan; image PG079_c1495.jpg)
+## col. 1481  (PDF p. 813, second scan; image PG079_c1495.jpg)
 
 ὡς καλὸν ἢ πραὕτης· Ἐαὶ ὕβατος ἀναπαύύσεως!
 ⟦?⟧ ἀφέμρεφώ μα..
@@ -35155,7 +35149,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ονειδίζων μοναχοὺς ἀσκητὴς, παρὰ Θεῷ ἄτιμος,
 καὶ παρὰ ἀνθρώποις βδελυκτός.
 
-## col. 1498  (PDF p. 814, second scan; image PG079_c1498.jpg)
+## col. 1484  (PDF p. 814, second scan; image PG079_c1498.jpg)
 
 |ᴬ| Ὁ μὴ κρατῶν γλώσσης αὐτοῦ μοναχὸς ἐν καιρῷ
 ὀργῆς, οὐδὲ παθῶν κρατήσει ὁ τοιοῦτος.
@@ -35211,7 +35205,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὀνειδισμοῦ, ὅση σοι δύναμις· Θεὸς γὰρ τοὺς ἐπιστρέ-
 φοντας οὐκ ἀπωθεῖται.
 
-## col. 1499  (PDF p. 815, second scan; image PG079_c1499.jpg)
+## col. 1485  (PDF p. 815, second scan; image PG079_c1499.jpg)
 
 |ᴬ| καρδίᾳ σοῦ κατὰ τοῦ ἀδελφοῦ σοῦ, μοναχὲ, ἵνα δυνα-
 τὸς ἧς τοῦ λέγειν· Ἄφες ἡμῖν τὰ ὁφειλήματα, καὶ
@@ -35265,15 +35259,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ὑμνολογία μοναχοῦ ἀκατάπαυστος ἔστω· τὰ γὰρ
 Σεραφὶμ ἀκαταπαύστως δοξολργεῖ.
 
-### col. 1499 continued  (PDF p. 822, second scan; Greek on the Latin side; image PG079_c1499_822.jpg)
-
-του γένους ἐλπίδες, ἐν οὐρανῷ βασιλέα συγγενῆ κεκτημέναι, ὃς καὶ πάλιν μετὰ τῆς αὐτῆς σαρκὸς
-πᾶσιν ὀφθήσεται.
-ἠφανίσθησαν μαραινόμενοι· ἡ δὲ τῷ καρπῷ διὰ παντὸς βρίθουσα, τὰ πέρατα τῆς γῆς περιέλαβε
-τοῖς βλαστήμασιν.
-Τοῦ αὐτοῦ, ἐκ τοῦ εἰς τὴν αὐτὴν ἑορτὴν
-
-## col. 1502  (PDF p. 816, second scan; image PG079_c1502.jpg)
+## col. 1488  (PDF p. 816, second scan; image PG079_c1502.jpg)
 
 |ᴬ| Ὁμνος πνευματικὸς ἤτω ἐν τῷ στόματί σοῦ,
 μοναχὲ, ἐπικουφίζων σοῦ τὸ βάρος τῶν ἐπερχομάνωι
@@ -35327,7 +35313,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὴν γὰρ ψυχὴν τοῦ πλησίον ἀπόλλει, καὶ τὴν ἑαυτοῦ
 οὺ διασώζει.
 
-## col. 1503  (PDF p. 817, main scan; image PG079_c1503.jpg)
+## col. 1489  (PDF p. 817, main scan; image PG079_c1503.jpg)
 
 |ᴬ| Ῥάλλων συνετῶς μοναχὸς, ἐπισυνάγει πλῆθος,
 καὶ ἐν Ἐκκλησίᾳ ἐπαινεθήσεται· ψάλλων μοναχὸς
@@ -35372,7 +35358,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 οὐρανὸς μεθ´ ἡμῶν τοῖς ἀπίστοις. Ὧν γὰρ ἐξ ἀναστά-
 σεως Δεσπότην ἐδέξατο, τῇ τῆς ἀναστάσεως βλέ-
 
-## col. 1506  (PDF p. 818, second scan; image PG079_c1506.jpg)
+## col. 1492  (PDF p. 818, second scan; image PG079_c1506.jpg)
 
 |ᴬ| πει συναθετούμενον δόξῃ. Κοινωνήσει προθύμως
 ὑμῖν τοῦ πολέμου καὶ ἡ γῆ. Συκοφαντουμένην γὰρ
@@ -35432,7 +35418,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σπερμάτων παραδείγματι χρῆται, καίτοιγε λαμπρό-
 τερον ἔχων παράδειγμα, τὴν ἐκ μήτρας τῶν ἀνθρώ-
 
-## col. 1507  (PDF p. 819, second scan; image PG079_c1507.jpg)
+## col. 1493  (PDF p. 819, second scan; image PG079_c1507.jpg)
 
 πων πρόοδον. Πάττεται μὲν γὰρ ὡς ἐν τάφῳ τῇ
 |ᴬ| μήτρᾳ οὐχ ὑπάρχον τὸ βρέφος· τοῖς παρὰ τὸν φύ-
@@ -35611,6 +35597,14 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κέρδους ζημίας προελθόντος. Κατενεχθέντες, ἤρθη-
 μεν εἰς ὕψος· ὠσθέντες, εἰς οὐρανὸν [οὐρανοὺς]
 ἀνηνέχθημεν. Ἔσω τοῦ παραδείσου πληγέντες, ἔξω
+
+## col. 1499  (PDF p. 822, second scan; Greek on the Latin side; image PG079_c1499_822.jpg)
+
+του γένους ἐλπίδες, ἐν οὐρανῷ βασιλέα συγγενῆ κεκτημέναι, ὃς καὶ πάλιν μετὰ τῆς αὐτῆς σαρκὸς
+πᾶσιν ὀφθήσεται.
+ἠφανίσθησαν μαραινόμενοι· ἡ δὲ τῷ καρπῷ διὰ παντὸς βρίθουσα, τὰ πέρατα τῆς γῆς περιέλαβε
+τοῖς βλαστήμασιν.
+Τοῦ αὐτοῦ, ἐκ τοῦ εἰς τὴν αὐτὴν ἑορτὴν
 
 ## col. 1500  (PDF p. 822, second scan; image PG079_c1500.jpg)
 

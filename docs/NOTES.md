@@ -224,3 +224,14 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Main scans: 151 PatrologiaGraeca Vol. 151; 152 microfilm _1866_152; 153 patrologiaecurs36hopfgoog; 154 microfilm _1866_154; 155 PatrologiaGraeca Vol. 155; 156 patrologiaecurs95migngoog; 157 patrologicursus98migngoog; 158 microfilm _1866_158; 159 patrologiaecurs86migngoog; 160 patrologiaecurs121migngoog; 161 microfilm _1866_161.
 - Second scans: PatrologiaGraeca Vol. 156, 157, 160; 153 patrologiaecurs269unkngoog (Cantacuzenus; its TOMUS line is unreadable); 159 patrologicursus44migngoog; 151 _1865_151 and 155 _1866_155 microfilm (expected not to match); 152, 154, 158, 161 none.
 - Works tables provisional (one file per volume).
+
+## Column numbers checked against the page heads (pg_works.py 1.83, 2027-01-01)
+- Found while choosing sample pages: in 18 volumes the sample's column number differed from the printed one. Cause: `fit_columns_ordered` started with a wrong offset or missed a re-synchronisation (repeated leaf = -4, missing leaf = +4 columns per leaf).
+- The heads of the pages were read again from the page images (digits only, both corners) and fitted with changes allowed only between leaves; doubtful places were read by eye. Result: `scripts/pg_colmap.tsv` (volume, PDF page, left column, copy of page). `pg_works.py` 1.83 uses it after its own count, leaves the copies out and sorts the pages by column (not where the print uses numbers twice: PG 25 cols. 449-456).
+- 13,159 pages in 80 volumes corrected; 323 repeated pages left out (PG 92 133, 88 46, 85 34, 86.1 18, 140 18, 82 12, 83 12). Of two copies the one with more well-read text is kept.
+- Files changed: works/*.md (marks, `(PG v, N)` in the headings, order), works.tsv, columns/*, coverage.txt (last section), text.txt of the volumes with repeated pages. Image names keep the old number.
+- PG 47-63: Greek and Latin on facing pages have the same numbers, left column = PDF page + c. PG 60 was +2 up to p. 388 and from p. 606, PG 63 wrong by -6 to +4 over most of the volume, PG 50 -2 from p. 225, PG 56 +2 before p. 98 and +22 on pp. 285-293.
+- PG 106 pp. 109-144 really alternates between two sequences (leaves bound in the wrong order); checked by eye, right as it was. PG 108 unchanged.
+- PG 122: seven columns of leaves from the second scan were missing in columns.md (not in the .tsv/.jsonl); added.
+- PG 119: pages of Jacobi 233-262, I Petri 262-296.
+- Open: works whose limits were set with the old column numbers begin some columns too early or too late, e.g. PG 68 book IX (col. 587), PG 69 Leviticus 539, Numeri 589, Deuteronomium 643, Psalmi 717, PG 79 Epistulae II 203, III 365, IV 545, PG 93 Hesychius 1339, 1391, 1467, 1479, Leontius 1613, 1669. To be settled with the DCO table on the corrected columns (the DCO table itself is 3-4 columns low in PG 45 and in PG 113 De legationibus).

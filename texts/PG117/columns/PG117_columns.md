@@ -2,11 +2,11 @@
 
 pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |ᴰ| = Migne's section letters in the gutter, before the line beside them; |ᴮ?| = letter not found on the image, placed from the quarter height. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-## col. 12  (PDF p. 7, main scan; image PG117_c0012.jpg)
+## col. 13  (PDF p. 7, main scan; image PG117_c0012.jpg)
 
 ⟦?⟧ γιβν Βετειθκε τε
 
-## col. 16  (PDF p. 9, main scan; image PG117_c0016.jpg)
+## col. 17  (PDF p. 9, main scan; image PG117_c0016.jpg)
 
 |ᴬ?| Εὐγενεῖ καὶ ξιλομούσῳ μτιραείῳ Ἰωάννῃ ἔραγ-
 κίσκῳ τῷ Ἀλβάνῳ, Πέτρος Ποσσῖνος ἐκ τῆς
@@ -15,7 +15,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐγκείμενος εἰς μελέτην τῆς Ἑλληνικῆς γλώσσης, εἰς
 τόσον προβέβηκας, ὥστε οὐ καθαρῶς καὶ ἀμέμπτως
 
-## col. 19  (PDF p. 10, main scan; image PG117_c0019.jpg)
+## col. 20  (PDF p. 10, main scan; image PG117_c0019.jpg)
 
 |ᴬ| μόνον, ἀλλὰ κοσμίως τε καὶ καλλιγράφως ἐπιστέλ-
 λαιν ἐκαίνῃ τῇ διαλέκτῳ. Ἐγὼ γοῦν ἐπὶ τῷ γε
@@ -61,7 +61,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Κὕροι βοηθοὺς πάντας ἐκ τῶν πραγμάτων,
 Κράτους συναργοὺς, συμμάχους ἐν ταῖς μάχαιςς
 
-## col. 20  (PDF p. 11, main scan; image PG117_c0020.jpg)
+## col. 21  (PDF p. 11, main scan; image PG117_c0020.jpg)
 
 |ᴬ| Παθων λυτρωτὰς, φαρμακευτὰς τῶν νότων·
 Ἐν τῇ κρίσει πλέον δὲ πρὸς τὸν Δεσπότην
@@ -117,7 +117,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 οὔτος ὁ Ἰησοῦς ἐγένετο μὲν οἱὸς τοῦ Ναυὴ, ειά-
 ⟦?⟧ «ίεαι «ει. «. « Μαιιὸ. ν, ἃ.
 
-## col. 23  (PDF p. 12, main scan; image PG117_c0023.jpg)
+## col. 24  (PDF p. 12, main scan; image PG117_c0023.jpg)
 
 |ᴬ| δοχος δὲ Μωϋσέως τοῦ νομοθέτου τῶν Ἑβραων·
 ἀνὴρ ἀνδρεῖος καὶ στρατηγικός. Καὶ γὰρ τὴν Ἱεριχὼ,
@@ -175,7 +175,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἄρνοντος προσκυνῆσαι τοῖς εἰδώλοις. Ἐπεὶ δὰ οὐκ
 ἐπείσθη, εἰς πῦρ βληθεὶς, καὶ ἐξελθὼν ἀβλαβὴς, καὶ
 
-## col. 24  (PDF p. 13, main scan; image PG117_c0024.jpg)
+## col. 25  (PDF p. 13, main scan; image PG117_c0024.jpg)
 
 |ᴬ?| θηριομαχήσας, καὶ μηδὲν ἀδικηθεὶς, τέλος κοντα-
 ρίῳ πληγεὶς, καὶ βαστάζων τὰ ἔντερα αὐτοῦ ταῖς
@@ -225,7 +225,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σιείσσης.
 Ματίλισσα ἡ μάρτυς ἦν μὲν ἐπὶ τῶν χρόνων
 
-## col. 27  (PDF p. 14, main scan; image PG117_c0027.jpg)
+## col. 28  (PDF p. 14, main scan; image PG117_c0027.jpg)
 
 Διοκλητιανοῦ· εἶχε δὲ τὴν οἴκησιν πλησίον τῆς πέ-
 λεοις Νικομηδείας, ἐννέα ἑτῶν ὑπάρχουσα. Διαβλη-
@@ -280,12 +280,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χήλῳ αὕτοῦ σίβηρα βαρία, καὶ διὰ τῆς μέσης ἄγε-
 σθαι· καὶ λέγει αὐτῷ· Μὰ τοὺς θεοὺς, Βαβύλα, πρέ-
 
-## col. 26  (PDF p. 14, main scan; Greek on the Latin side; image PG117_c0026.jpg)
+## col. 27  (PDF p. 14, main scan; Greek on the Latin side; image PG117_c0026.jpg)
 
 λαίψανον παραβόθη; τῇ γῇ. Ἡἰὸ ἁγία αὐτοῦ ψυχὴ ἀναλθοῦσα ἐν οὐρανοῖς, ματὰ τῶν ἁγίων εὐ-
 φραίνεται.
 
-## col. 28  (PDF p. 15, main scan; image PG117_c0028.jpg)
+## col. 29  (PDF p. 15, main scan; image PG117_c0028.jpg)
 
 |ᴬ| ⟦?⟧ τεαε σοε ὃ τλοιάς. Ὦ δὲ εχπσν· ἔεοια μτε περᾶπαε
 βασιλεῦ, ὡς οὐδὲ σοὶ τὸ διάθημα. Τότα ἀπεφήνατο ὁ
@@ -336,7 +336,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Μνήμη τοῦ ἁγίου Βωσέως τοῦ τομοθέτοο.
 Μωϋσῆς ὁ προφήτης καὶ νομοθέτης γέγονεν υἱὸς
 
-## col. 31  (PDF p. 16, main scan; image PG117_c0031.jpg)
+## col. 32  (PDF p. 16, main scan; image PG117_c0031.jpg)
 
 ἑνὸς τῶν Ἑβραίοιν, γεννηθεὶς ἐν Αἰγύπτῳ. Ἐπεὶ
 δὲ πρόσταγμα ἦν τοῦ ξαραὼ βασιλέως Αἰγύπτου, τὰ
@@ -392,7 +392,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βαβδίων ῥοΐνων ἑκαθαρίστων. Καὶ οὕτως, ἀπὸ
 πρωΐας ἕως μεσημβρίας, τυπτόμενος, καὶ τιμωρού-
 
-## col. 32  (PDF p. 17, main scan; image PG117_c0032.jpg)
+## col. 33  (PDF p. 17, main scan; image PG117_c0032.jpg)
 
 |ᴬ| μενος, ἀπῆλθε βασταζόμενος ὑπὸ δημίων, καὶ ἐτέθη
 ἐν τῷ οἴκῳ αὐτοῦ, ὥσπερ νεκρός. Καὶ ματὰ μικρὸν
@@ -447,7 +447,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κύλου, καὶ της συνοδίας αὐτων.
 Εὐδόξιος ὁ τοῦ Χριστοῦ μάρτυς ὑπῆρχεν· ἐπὶ
 
-## col. 35  (PDF p. 18, main scan; image PG117_c0035.jpg)
+## col. 36  (PDF p. 18, main scan; image PG117_c0035.jpg)
 
 |ᴬ| Τραΐανοῦ βασιλέως Ῥωμαίων, κόμης τὴν τάξιν.
 Ἔχων δὲ ὑφ´ ἑαυτοῦ στρατιώτας μυρίους, καὶ χι-
@@ -504,7 +504,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑποδήματα σιδηρᾶ μετὰ ἤλων ὀξέων; καὶ φορῶν
 αὐτὰ περιεπάτει, δοξάζων τὸν Θεόν. Εἶτα κρεμα-
 
-## col. 36  (PDF p. 19, main scan; image PG117_c0036.jpg)
+## col. 37  (PDF p. 19, main scan; image PG117_c0036.jpg)
 
 |ᴬ?| Ἄθλησις τοῦ ἁγίου μάρτωρος Εὐψυχίου.
 Εὐψύχιος ὁ μάρτυς ὑπῆρχεν ἀπὸ Καισαρείας τῆς
@@ -557,7 +557,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρειν τῷ Θεῷ μαθ´ ἡμῶν, διότι ὑπάρχεις ἄτεκνος,
 Ἑλυπήθᾳ δὲ ἕνακεὶμ, καὶ οὖν ὁπέστρεψεν εἰς τὸν
 
-## col. 38  (PDF p. 20, main scan; image PG117_c0038.jpg)
+## col. 39  (PDF p. 20, main scan; image PG117_c0038.jpg)
 
 ταια
 τα
@@ -568,7 +568,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ε
 ⟦?⟧ εὐλσι ἄίς
 
-## col. 39  (PDF p. 20, main scan; image PG117_c0039.jpg)
+## col. 40  (PDF p. 20, main scan; image PG117_c0039.jpg)
 
 |ᴬ| οἶκον αὐτοῦ, ἀλλ´ ἀπαλθὼν εἰς τὴν ἔρημον, ἐνήστευ-
 σεν ἡμέρας τεσσαράκουτα παρακαλῶν τὸν Θεὸν, βου-
@@ -622,7 +622,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἡ μάρτυς Μηνοδώρα, μετὰ Νυμφοδώρας καὶ Μη.
 τροδώσας τῶν ἀδαλοῶν αὐτῆς, ὑπῆονεν ἐπὶ τῆς δας
 
-## col. 40  (PDF p. 21, main scan; image PG117_c0040.jpg)
+## col. 41  (PDF p. 21, main scan; image PG117_c0040.jpg)
 
 |ᴬ| πιλείας Μαξιμιανοῦ, ἐκ τῆς χώρας Βιθονίας, κατοι-
 κοῦσα ἐν τοῖς πυβίοις, ἔνθα τὰ θερμὰ ἐξέρχουται
@@ -682,7 +682,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρίων ὠμοβύρσων τὰς ψύας καὶ τὴν κοιλίαν Καὶ ματὰ
 ταῦτα εὐχαριστοῦσα, διὰ ξίφους ἐτμήθη τὴν καφαλήν.
 
-## col. 43  (PDF p. 22, main scan; image PG117_c0043.jpg)
+## col. 44  (PDF p. 22, main scan; image PG117_c0043.jpg)
 
 |ᴬ?| Μνήμη τῆς ὁσίας Θεοδώρως τῆς ἐν Ἀλεξανθρείᾳ.
 Ἡὁσία Θεοδώρα ὑπῆρχεν ἐπὶ τῆς βασιλείας Τήνω.
@@ -735,12 +735,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοὺς πόδας σχοινίοις λεπτοῖς, σύρεται κατὰ τὰς πλα-
 τείας, καὶ ῥυμας τῆς πόλεως Ἰκονίτυ, ἕως τὸ αἷμα
 
-## col. 42  (PDF p. 22, main scan; Greek on the Latin side; image PG117_c0042.jpg)
+## col. 43  (PDF p. 22, main scan; Greek on the Latin side; image PG117_c0042.jpg)
 
 αὐτῷ τῷ θυσιασιηρίῳ τὸν ἅχιον ὑμῶς, καὶ ἀπανθρώπως ἐφόνευσαν, καὶ παρέδωκε τῷ Κυρίῳ τὸ
 πνεῦμα αὐτοῦ,
 
-## col. 44  (PDF p. 23, main scan; image PG117_c0044.jpg)
+## col. 45  (PDF p. 23, main scan; image PG117_c0044.jpg)
 
 ἀναπνοῆς τὸν Χριστὸν ἐπικαλούμενος, προστάξει
 τὴν ψυχὴν τῷ Θεῷ.
@@ -793,7 +793,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λατίας ὑπῆρχε πρεσβύτερος εὐλαβὴς ὄνομα Ἰουλια-
 νός. Διὰ δὲ τὸν διωγμὸν ἔφυγε, καὶ ἀπῆλθεν εἰς
 
-## col. 47  (PDF p. 24, main scan; image PG117_c0047.jpg)
+## col. 48  (PDF p. 24, main scan; image PG117_c0047.jpg)
 
 |ᴬ| ὅρος δασύ. Καὶ κατεκρύπτετο ἓν σπηλαίῳ, μετὰ
 καὶ ἄλλων τεσσαράκοντα καὶ δυο ἐγίων. Ὅντος δὲ
@@ -847,7 +847,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λευκίας· Τρέχοντι δὲ αὐτῷ ἀπαντήσασά τις γυνὴ
 ἀπεσπόγγιζε μετὰ λινοῦ τὰ αἵματα αὐτοῦ, καὶ ἠσπά-
 
-## col. 48  (PDF p. 25, main scan; image PG117_c0048.jpg)
+## col. 49  (PDF p. 25, main scan; image PG117_c0048.jpg)
 
 ἀγρίας, καὶ τυφθεὶς ἰσχυρῶς, παρέδωκε τῷ Κυρίῳ
 τὸ πνεῦμα αὐτοῦ. Ματὰ δὲ θάνατον αὐτοῦ, ἐγένετο
@@ -902,7 +902,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ματάγοντες, ἐκρατήθησαν παρὰ τοῦ τῆς Θρᾴκης
 στρατηγοῦ. Καὶ πρῶτον μὲν ἐτύφθησαν ῥάβδοις, καὶ
 
-## col. 51  (PDF p. 26, main scan; image PG117_c0051.jpg)
+## col. 52  (PDF p. 26, main scan; image PG117_c0051.jpg)
 
 |ᴬ| ἐξέσθησαν, ἕως ἐφάνη τὰ ὅστᾶ αὐτῶν. Ἔπειτα κο-
 πέντες χεῖρας, πόδας, ὠτία, ἀπεῤῥίφησαν ἐν τῇ γῇ.
@@ -959,7 +959,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λεως τῆς Θράκης ἐπὶ Ἀντωνίνου Καίσαρος Ῥ-
 μαίων. Τὸν Χριστὸν δὲ κηρύττουσα, ἐκρατήθη παρὰ
 
-## col. 52  (PDF p. 27, main scan; image PG117_c0052.jpg)
+## col. 53  (PDF p. 27, main scan; image PG117_c0052.jpg)
 
 τοῦ Ἀντιόχου τοῦ τῆς αὐτῆς πόλεως ἄρχοντος. Καὶ Α«
 ὁμολογήσασα ἑαυτὴν Χριστιανὴν, ἐτύφθη αφοδρῶς.
@@ -1025,7 +1025,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νῆναι αὐτῇ παρά τινος τροφήν. Κατ´ οἰκονομίαν δὲ
 Θεοῦ ὄρνις ἡ λεγομένη ἀηδὼν, φέρουσα μικρὰ
 
-## col. 55  (PDF p. 28, main scan; image PG117_c0055.jpg)
+## col. 56  (PDF p. 28, main scan; image PG117_c0055.jpg)
 
 Ἄθλησις τῶν ἁγίων μαρτύρων Ἀροκίας τῆς χή-
 βαας, καὶ Γεμινιανοῦ τοῦ πνευματικοῦ οἱοῦ
@@ -1066,13 +1066,13 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ προσευχόμενυς πάσας τὰς ἡμέρας τῆς ζωῆς
 αὕτου· ἐκπληρων καὶ τὴν τοῦ κεγάλου ἁποστόλου
 
-## col. 54  (PDF p. 28, main scan; Greek on the Latin side; image PG117_c0054.jpg)
+## col. 55  (PDF p. 28, main scan; Greek on the Latin side; image PG117_c0054.jpg)
 
 γενῶν αὐτοῦ παραδόθη
 δὲ μακαρία αὐτοῦ Φυχὴ ἀναλθοῦσα εἰς οὐρανοὺς,, ματὰ τῶν ἁγίων εὐ-
 φραίναται αἰωνίως, ἐν Χριστῷ Ἰησοῦ τῷ Κυρίῳ ἡμῶν.
 
-## col. 56  (PDF p. 29, main scan; image PG117_c0056.jpg)
+## col. 57  (PDF p. 29, main scan; image PG117_c0056.jpg)
 
 |ᴬ| Παύλου παραίνεσιν. Καὶ γὰρ ἔχαιρε μετὰ χαιρόντων,
 καὶ ἔκλαια ματὰ κλπιόνιων. Ἀαὶ δὰ παριάσσρσυ ἀπὶ τοῦ
@@ -1130,7 +1130,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μέδων ἀπελθὼν πρὸς τὸν Τρόφιμον, ἐγένατο Χριστια-
 νός. Καὶ γνωσθέντες ἀπεκεφαλίσθησαν ἀμφότεροι,
 
-## col. 59  (PDF p. 30, main scan; image PG117_c0059.jpg)
+## col. 60  (PDF p. 30, main scan; image PG117_c0059.jpg)
 
 |ᴬ| Ἄλησις τοῦ ἁγίου ἱερομάρεερος Ἰσυνουνα-
 ρρίοι·, ἐπισκόπου Πενεβεντοῦ, καὶ τῆς συνοδίρς
@@ -1184,12 +1184,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μετονομασθεῖσα Ἰωάννης, πρὸς τὸ μὴ γνωρίζεσθαι.
 Νιμιζομένη δὲ ἀνὴρ, ἐλοιδορήθη παρὰ γυναινός
 
-## col. 58  (PDF p. 30, main scan; Greek on the Latin side; image PG117_c0058.jpg)
+## col. 59  (PDF p. 30, main scan; Greek on the Latin side; image PG117_c0058.jpg)
 
 ἀπόφασιν ἐδέξαντο. Ἀναφθείσης· οὖν καμίθνω μαγάλης, χαίροντες καὶ δοξάζοντες τὸν Θεὸν, εἰσ-
 ἥλθον ἐν αὐτῇ, καὶ ἐτελειώθησαν.
 
-## col. 60  (PDF p. 31, main scan; image PG117_c0060.jpg)
+## col. 61  (PDF p. 31, main scan; image PG117_c0060.jpg)
 
 |ᴬ| τινος ὑποβληθείσης ὑπὸ τοῦ διαβόλου, ὅτι τὰ ἀνδρὸς
 εἰς αὐτὴν διεπράξατο· καὶ ἐρευνηθεῖσα παρὰ παρ-
@@ -1246,7 +1246,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἡμέρᾳ, πρὸς τὸν Θεὸν ὃν ἐκ βρέφους ποθήσαντες
 ἐθεράπευσαν, ἐξεδήμησαν.
 
-## col. 63  (PDF p. 32, main scan; image PG117_c0063.jpg)
+## col. 64  (PDF p. 32, main scan; image PG117_c0063.jpg)
 
 |ᴬ?| Ἄθλησις τοῦ ἁγίου μάρτυρος Θεοδώρου, τοῦ ἐν
 Πέργῃ τῆς Παμρυλίας μαρτυρήσαντος.
@@ -1302,12 +1302,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 στρέφων, καὶ βαπτίζων. Οὕτω δὲ ποιῶν, διαβλήθη
 παρὰ τῶν εἰδωλολατρῶν τῷ τῆς χῶρας ἄρχοντι,
 
-## col. 62  (PDF p. 32, main scan; Greek on the Latin side; image PG117_c0062.jpg)
+## col. 63  (PDF p. 32, main scan; Greek on the Latin side; image PG117_c0062.jpg)
 
 ἀβλαβὴς ἐξελθὼν, προστάξει τοῦ βασιλέως, τὴν ἱαρὰν αὐτοῦ ἀπετμήθη κεφαλήν· καὶ οὕτως ἐτε-
 λειώθη.
 
-## col. 64  (PDF p. 33, main scan; image PG117_c0064.jpg)
+## col. 65  (PDF p. 33, main scan; image PG117_c0064.jpg)
 
 |ᴬ| εἰπόττων πρὸς αὐτὸν, ὅτι τοὺς μεγίστους θεοὺς
 ορονεῖ, καὶ πάντας ἀναπείθαι σέβεσθαι καὶ προσκυ-
@@ -1358,7 +1358,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ὁ γὰρ Θεὸς ἡλέησε τοὺς Νινευΐτας ματανοή-
 σαντας. Προφητεύσας δὲ καὶ ἄλλα πολλὰ, ἐτελεύ-
 
-## col. 67  (PDF p. 34, main scan; image PG117_c0067.jpg)
+## col. 68  (PDF p. 34, main scan; image PG117_c0067.jpg)
 
 Μνήμη τοῦ ὁσίου Ἰωνᾶ τοῦ Ππτέρος Θεοδώγ σι,
 καὶ Θεοφάνους τῶν ὁμολγητων.
@@ -1410,12 +1410,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πριστιανῶν δεσμίων, πρεσβυτέρων, διακόνων, ἁγίων
 γυναιπῶν καὶ παρθένενν. Καὶ δραμσῦσα αἵπα πρὸς
 
-## col. 66  (PDF p. 34, main scan; Greek on the Latin side; image PG117_c0066.jpg)
+## col. 67  (PDF p. 34, main scan; Greek on the Latin side; image PG117_c0066.jpg)
 
 μὴ δυνάμενος λαλεῆσαι, ἕως οὗ γεννηθῇ ὁ οἷός σοῦ. Καὶ διέμεινε κωφὸς καὶ ἄλαλος, ἕως ἐγεννήθη
 ὁ Ἰωάννης.
 
-## col. 68  (PDF p. 35, main scan; image PG117_c0068.jpg)
+## col. 69  (PDF p. 35, main scan; image PG117_c0068.jpg)
 
 |ᴬ| τὰς παρθένου;· Διὰ τί ἐν δασμοῖς κατένεσθες Ἐκεῖναι
 δὲ ἀποκριθαῖται εἴπον. Αιὰ τὸν Χριστὸν, ὅπς ὁπὰρ
@@ -1470,7 +1470,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀπελθεῖν, καὶ μιάναι αὐτὴν, ἐσχίσθη πέτρα, καὶ
 ὑπεδέξατο, ὑπάρχουσαν ἐτῶν ἐνενήκοντα.
 
-## col. 71  (PDF p. 36, main scan; image PG117_c0071.jpg)
+## col. 72  (PDF p. 36, main scan; image PG117_c0071.jpg)
 
 ⟦?⟧ κε ἄνάμνησις τῶν ούσειν· τοῦ μπγέ λρω σαισμοῦ.
 καὶ τῆς τοῦ πριδὸς ἐν ἀέρι ἀρπαγῆς.
@@ -1525,7 +1525,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Εἶτα φοβηθεῖσα, ἵνα μὴ γνωρισθῇ ὑπὸ τοῦ κατρὸς
 αὐτῆς, ἐνδυσαμένη ἀνδρεία ἱμάτια, καὶ ματασχη-
 
-## col. 72  (PDF p. 37, main scan; image PG117_c0072.jpg)
+## col. 73  (PDF p. 37, main scan; image PG117_c0072.jpg)
 
 |ᴬ| μασθεῖσα εἰς ἄνδρα, καὶ μετονομάσασα ἑαυτὴν
 Σμάραγδον, ἀπῆλθεν εἰς ἀνδρεῖον μοναστήριον, εἰς ὃ
@@ -1579,7 +1579,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ πᾶσαν συμφορὰν καὶ Αύπην ἑτοίμως ἀποδιῶνον
 ἕως τῆς σήμερον.
 
-## col. 75  (PDF p. 38, main scan; image PG117_c0075.jpg)
+## col. 76  (PDF p. 38, main scan; image PG117_c0075.jpg)
 
 Ἄθλησις τοῦ ἁγίου μάρτυρος Καλλιστράτου, καὶ
 τῆς συνοδίας αὐτοῦ, τὸν ἀριθμὸν οπδ´.
@@ -1636,7 +1636,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐκράτησε τὸν ἅγιον· οἴτινες διδαχθέντες παρ´ αὐτοῦ
 κατὰ τὴν ὁδὸν, ἐπίστευσαν τῷ Χριστῷ. Καὶ γνοὺς
 
-## col. 76  (PDF p. 39, main scan; image PG117_c0076.jpg)
+## col. 77  (PDF p. 39, main scan; image PG117_c0076.jpg)
 
 |ᴬ| τοῦτο ὁ ἄρχων, προσέταξεν ἀπαχθέντας εἰς Νίκαιαν
 ἀποκεφαλισθῆναι. Τὸν δὲ ἅγιον Μάρκον σύρων ἀπὸ
@@ -1690,7 +1690,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 νος ἐπίσκοπος, καὶ πολλὰς Ἐκκλησίας συστησάμενος
 ἐπ´ ὀνόματι Χριστοῦ καὶ τῶν ἁγίων, ἐτελειώθη.
 
-## col. 79  (PDF p. 40, main scan; image PG117_c0079.jpg)
+## col. 80  (PDF p. 40, main scan; image PG117_c0079.jpg)
 
 |ᴬ?| Ἄθλησις τῶν ἁγίων μαρτύρων, Ἐιψιμίας, ἓ πτα
 σης, καὶ τῆς συνοδίας αὐτῶν.
@@ -1742,7 +1742,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὁ ἀμηρᾶς τῶν Σαρακηνῶν κατὰ τῆς χώρας ἐκείνης,
 ἐκράτησε τοὺς ἁγίους· καὶ ἠνάγκασεν ἀρνήφασθαι
 
-## col. 80  (PDF p. 41, main scan; image PG117_c0080.jpg)
+## col. 81  (PDF p. 41, main scan; image PG117_c0080.jpg)
 
 |ᴬ| τὸν Χριστὸν καὶ μαγαρίσαι. Οἱ δὲ ὅσιοι Πατέρες
 οὐκ ἐπείσθησαν, ἀλλ´ ἀντέστησαν αὐτῷ, ἐμπτύσαν.
@@ -1808,7 +1808,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρας ἐκαρτέρησε ζῶν, μὴ μετασχὼν τροφῆς. Καὶ μέχρι
 τέλους εὐχαριστῶν, παρέδωκε τὸ πνεῦμα.
 
-## col. 83  (PDF p. 42, main scan; image PG117_c0083.jpg)
+## col. 84  (PDF p. 42, main scan; image PG117_c0083.jpg)
 
 |ᴬ?| ἄ-
 Ἄθλησις τῶν ἁγίων Κυποιανοῦ κααὶ Ἰρυστίνηης.
@@ -1863,7 +1863,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὴν σύνεσιν, ἐπέγνω τὴν ἀλήθειαν, καὶ ἐπίστευσεν
 εἰς Χριστόν. Καὶ βαπτισθείς, χειροτονεῖται ἐπί-
 
-## col. 84  (PDF p. 43, main scan; image PG117_c0084.jpg)
+## col. 85  (PDF p. 43, main scan; image PG117_c0084.jpg)
 
 |ᴬ| καὶ πρὸς Θεὸν ἐπιστρέφων, καὶ βαπτίζων. Ἔμαθε δὲ
 Ἱεροθίου τοῦ ἐπισκόπου Καὶ συναγράθατο θιβλία
@@ -1918,7 +1918,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ριτ, μὴ στήσῃς αὐτοῖς τὴν ἁμαρτίαν ταύτην. Ἔτι δὲ ἐμπνέοντα, ἦλθον οἱ στρατιῶται, καὶ ἀκαιθ
 φάθισαν αὐτόν· καὶ οὕτως ἐτελειώθη.
 
-## col. 87  (PDF p. 44, main scan; image PG117_c0087.jpg)
+## col. 88  (PDF p. 44, main scan; image PG117_c0087.jpg)
 
 Ἡ κοίμησις τοῦ ὁσίου Πατρὸς ἡμῶν Παόλοιν
 Παῦλος ὁ ἐπικληθεὶς διὰ τὸν τρόπον Ἀπλοῦς,
@@ -1975,7 +1975,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βασιλείας Λακίοω, μὴ ὁποστελλόμενοι τὸ εὐνολον,
 ἀλλὰ παῤῥησίᾳ ὁμολογοῦντες τὸν Χριστὸν, καὶ τὴν
 
-## col. 88  (PDF p. 45, main scan; image PG117_c0088.jpg)
+## col. 89  (PDF p. 45, main scan; image PG117_c0088.jpg)
 
 |ᴬ| τοντες· διὰ τοῦτο κρατηθέντας καὶ αὐτοὶ παρὰ τῶν
 αἰδωλολατρῶν, καὶ δαθέντας ἀλύσεσι οιδηραῖς, τῷ τῆς
@@ -2031,7 +2031,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοῦ βασιλέως, ἀνεχώρησεν εἰς τὴν ἔρημον· καὶ
 ἀπελθὼν καταμόνας ἡσύχαζεν, ἓν μόνον ἱμάτιον
 
-## col. 91  (PDF p. 46, main scan; image PG117_c0091.jpg)
+## col. 92  (PDF p. 46, main scan; image PG117_c0091.jpg)
 
 |ᴬ| φέρων νυκτὸς καὶ ἡμέρας, καὶ τρεφόμενος ἐκ τῶν
 φυομένων βοτανῶν. Διήρκεσε δὲ ἡ ζωὴ αὐτοῦ μέχρε
@@ -2086,7 +2086,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 χειρῶν καὶ τῶν τδῶν τοὺς δακτύλους ἀποκοπεῖσα,
 ἀτελειεῦθῃ.
 
-## col. 92  (PDF p. 47, main scan; image PG117_c0092.jpg)
+## col. 93  (PDF p. 47, main scan; image PG117_c0092.jpg)
 
 |ᴬ?| Χριστοῦ, ἕκαστος τῶν ἁγίων ἀποστόλων ἀπελθὼν
 εἰς τὴν λαχοῦσαν αὕτῳ χώραν, ἐδίδασκεν. Ἔλανε
@@ -2138,7 +2138,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρηθῆναι. Κατὰ δὲ τὴν ὁδὸν περιεπάτει ἔμπροσθεν
 αὐτῶν ἄγγελος τοῦ Θεοῦ, ὁδηγῶν αὐτούς. Εἶτα πα-
 
-## col. 95  (PDF p. 48, main scan; image PG117_c0095.jpg)
+## col. 96  (PDF p. 48, main scan; image PG117_c0095.jpg)
 
 ραστάντες τῷ ἄρχοντι, πρῶτος ὁ Βάκχος ἀγωνισά-
 μενος ἐν αὐταῖς ταῖς βααάνοις ἐπέθανεν. Ὁ ξὲ
@@ -2193,7 +2193,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κοσμουμίνη λίθοις, καὶ μαργαρίταις, καὶ χρυσῳ,
 καὶ τῇ λοιπῇ φαντασίᾳ· ὡς καὶ τὸν ἀέρα πληροῦσθαι
 
-## col. 96  (PDF p. 49, main scan; image PG117_c0096.jpg)
+## col. 97  (PDF p. 49, main scan; image PG117_c0096.jpg)
 
 κύρου. Τῶν ἕλλων οὖν ἐπισκόπειν ἀποστρεψάντων
 τοὺς ὀφθαλμοὺς, μόνος ὁ Νόννος ἔβλεπεν αὐτὴν ἀτε-
@@ -2249,7 +2249,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 λοιπῶν παρθένων. Εἶτα καλῶς βιώσασα, ἐν εἱρήνῃ
 ἐτελειώθη
 
-## col. 99  (PDF p. 50, main scan; image PG117_c0099.jpg)
+## col. 100  (PDF p. 50, main scan; image PG117_c0099.jpg)
 
 |ᴬ?| Ἄθλησις τοῦ ἁγίου ἀωροθέου, ἀονιεπισκόπου
 πόλεως Τύρου.
@@ -2305,12 +2305,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Βασανιζομένου δὲ αὐτοῦ διὰ τοῦτο, μαθοῦσα ᾖ ἀδελαὶ
 αὐτοῦ Εὐλαμπία τὸ γινόμενον, κατῆλθεν ἐκ τοῦ
 
-## col. 98  (PDF p. 50, main scan; Greek on the Latin side; image PG117_c0098.jpg)
+## col. 99  (PDF p. 50, main scan; Greek on the Latin side; image PG117_c0098.jpg)
 
 αὐταῖς ταῖς βασάνοις, διὰ τὴν εἰς Χριστὸν ὁμολογίαν, ἀπέθανε· καὶ παρέθετο τὴν μακαρίαν αὐτοῦ
 ψυχὴν τῷ Χριστῷ, πολλὰ καὶ ψοχωφελῆ συγγράμματα πρότερον συνθεὶς, καὶ καταλιπών.
 
-## col. 100  (PDF p. 51, main scan; image PG117_c0100.jpg)
+## col. 101  (PDF p. 51, main scan; image PG117_c0100.jpg)
 
 ὅοους, καὶ περιεπλάκη τῷ ἀδελφῷ μέσον τοῦ ὄχλου, ἢ
 καὶ συνηγωνίζετο αὔτῷ· ὅθεν ἐμβληθέντες εἰς λέ-
@@ -2363,7 +2363,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σίλλης, ὑπῆρχεν μὲν ἐκ τῆς πόλτως Ταρσου,
 συγγενὴς οὔσα τοῦ ἁγίου ἀποστόλου Παύλου. Με
 
-## col. 103  (PDF p. 52, main scan; image PG117_c0103.jpg)
+## col. 104  (PDF p. 52, main scan; image PG117_c0103.jpg)
 
 |ᴬ| ἤρχετο δὲ τὴν ἱατρικὴν τέχνην. Ἀλλὰ μαθητευθεῖσα
 ὑπ´ αὐτοῦ, κατέλιπε καὶ τὴν τέχνην, καὶ πάντα
@@ -2420,7 +2420,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὸ πρωτότυπον διαβαίνει. Ὁ γὰρ προσκυνῶν τὴν
 εἰκόνα καὶ τιμῶν, ποοσκυνεῖ ἐν αὐτῇ καὶ τιμᾷ τοῦ
 
-## col. 104  (PDF p. 53, main scan; image PG117_c0104.jpg)
+## col. 105  (PDF p. 53, main scan; image PG117_c0104.jpg)
 
 Ἄθλησις τῶν ἁγίων καρτύρων Πρόβου, Τράχου,
 καὶ ἀνδρονίκου.
@@ -2474,7 +2474,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοὺς δὲ τῶν Ἑλλήνων θεοὺς ψευδεῖς ἀποδείξασα,
 καὶ λίθους καὶ ξύλα, καὶ σαθρὰν ὕλην· τύπτεται
 
-## col. 107  (PDF p. 54, main scan; image PG117_c0107.jpg)
+## col. 108  (PDF p. 54, main scan; image PG117_c0107.jpg)
 
 |ᴬ| ἀνηλεῶς, καὶ ματὰ σουβλίειν πεπορανμέντων τοὺς
 πόδας διακαίεται. Εἶτα εἰς φυλακὴν ἐμβάλλεται.
@@ -2530,7 +2530,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ σίουι. Κσστρασζοει, καὶ α Πσίσει
 Οὗτοι οἱ ἅγιοι ὑπῆρχον ἐπὶ Νέρωνες τοῦ βασι-
 
-## col. 108  (PDF p. 55, main scan; image PG117_c0108.jpg)
+## col. 109  (PDF p. 55, main scan; image PG117_c0108.jpg)
 
 |ᴬ| λίως ἐν τῇ Ῥώμῃ· ἦν δὲ ὁ Ναζάριος ὑἱὸς Ἀφρι-
 κανοῦ καὶ Περπετούας, τῶν βαπτισθέντων παρὰ τοῦ
@@ -2588,7 +2588,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βίῳ προσελθεῖν, καὶ Χριστῷ δουλεθειν, καὶ θαρα-
 παύειν αὐτὸν διὰ καθάρσεως, καὶ τῆς τῶν ἐντολῶν
 
-## col. 111  (PDF p. 56, main scan; image PG117_c0111.jpg)
+## col. 112  (PDF p. 56, main scan; image PG117_c0111.jpg)
 
 |ᴬ| ἐργασίας, ἐν εἰρήνῃ ἐτελειώθη· τὸ μὲν ἱερὸν πνεῦμα
 αὐτοῦ παραδοὺς τῷ Κυρίῳ, τὸ δὲ τίμιον αὐτοῦ λεῖ-
@@ -2642,12 +2642,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γάλα χαρίσματα. Καὶ τολλὰ προφητεύσας ματὰ
 τε τοῦ Ἰσραὴλ, καὶ κατὰ τῶν ἐθνῶν, ἔδωκε τη
 
-## col. 110  (PDF p. 56, main scan; Greek on the Latin side; image PG117_c0110.jpg)
+## col. 111  (PDF p. 56, main scan; Greek on the Latin side; image PG117_c0110.jpg)
 
 τις ἐκρύβη ἐν κόπρῳ. Ὕστερον δὲ γυνή τις ἀπὸ Καππαδοκῶν τυφλὴ ἐκ θείας ὁπτασίας ἀπελ-
 θοῦαα εἰς Ἱερουσαλὴμ, καὶ εὐροῦσα τὴν κεφαλὴν, ἀνέβλεψεν.
 
-## col. 112  (PDF p. 57, main scan; image PG117_c0112.jpg)
+## col. 113  (PDF p. 57, main scan; image PG117_c0112.jpg)
 
 |ᴬ| μεῖον· ἤξειν τὸν Κύριον ἐπὶ γῆς ἀνθρώποις συν-
 αναστρεφόμενον. Καὶ ἔδωκε τέρας ὅτι ὅτε δύνῃ
@@ -2705,7 +2705,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἑκατὸν εἴκοσι ἁγίων.
 Σαδὼθ ὁ μάρτυς ὑπῆρχεν ἐπὶ Σαβωρίου βασιλέως
 
-## col. 115  (PDF p. 58, main scan; image PG117_c0115.jpg)
+## col. 116  (PDF p. 58, main scan; image PG117_c0115.jpg)
 
 |ᴬ| Περσῶν· διὰ δὲ τὴν εἰς Χριστὸν πίστιν κρατηθες
 καὶ προσαχθεὶς αὐτῷ· καὶ μὴ πεισθεὶς λατρεῦσαι
@@ -2763,7 +2763,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῇ ἡμέρᾳ τῆς Πεντηκοστῆς, ὥρᾳ τρίτῃ τῆς ἡμέρας,
 κατῆλθε τὸ Πνεῦμα τὸ ἅγιον ἐν εἶδει πυρίγωον γλωσ-
 
-## col. 116  (PDF p. 59, main scan; image PG117_c0116.jpg)
+## col. 117  (PDF p. 59, main scan; image PG117_c0116.jpg)
 
 |ᴬ| δωκεν αὐτοῖς χαρίσματα διάφορα, καὶ προφητείας.
 Καὶ οὐ μόνον ἐκείνοις, ἀλλὰ καὶ τοῖς ματέπειτα.
@@ -2816,7 +2816,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μενα κατέστρσψαν· καὶ αὐσεβήσαντας, ὡς ἀσεβεῖς
 παρὰ τῶν ἀφρόνων ἀσεβῶν ἐλογίσθησαν. Ὅταν κρα-
 
-## col. 119  (PDF p. 60, main scan; image PG117_c0119.jpg)
+## col. 120  (PDF p. 60, main scan; image PG117_c0119.jpg)
 
 |ᴬ| τηθέντες· παρέστησαν τῷ δικάζοντι. Ὁ ξὲ πᾶσαν
 πεῖραν αὐτοῖς βασάνων προσήγαγε· καὶ γὰρ ἕτυψεν
@@ -2870,12 +2870,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ρεσκεῦασάς με κοπιᾶεαι· εἰς Ῥώμην· ἐγὼ δὲ προε-
 τάττω σοι ἀγαγεῖν τὸν λίθου, καὶ θεῖναι ἐτένω τοῦ
 
-## col. 118  (PDF p. 60, main scan; Greek on the Latin side; image PG117_c0118.jpg)
+## col. 119  (PDF p. 60, main scan; Greek on the Latin side; image PG117_c0118.jpg)
 
 ταντο· εὐχαριστοῦντας Χριστῷ τῷ βασιλεῖ τῶν αἰῶνων μέχρι θανάτου, ὅτι ἠξιώθησαν ὑπὲρ αὐτοῦ ἀπο-
 Τῇ αὐτῇ ἡμέρᾳ
 
-## col. 120  (PDF p. 61, main scan; image PG117_c0120.jpg)
+## col. 121  (PDF p. 61, main scan; image PG117_c0120.jpg)
 
 Ἄθλησις τοῦ ἁγίου ἱπρομάρευρος Ἀλεξάνδροω,
 καὶ τῶν σὺν αὐτῷ. Ἦακ λείοω, Ἄννης, Θεοδό-
@@ -2928,7 +2928,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καρὰ τοῦ ἄρχοντος διὰ τὸν Χριστὸν, ἐκ δαυτέρου
 |ᴰ| αραμασθεῖσα ξέεται· καὶ εἰς φοῦρνον ἐκπυρωθέντα
 
-## col. 123  (PDF p. 62, main scan; image PG117_c0123.jpg)
+## col. 124  (PDF p. 62, main scan; image PG117_c0123.jpg)
 
 |ᴬ| ἐμβάλλαται. Τῇ Χριστοῦ δὲ χάριτι τούτου ῥυσθεῖσα,
 ἄγεται παρὰ τοῦ ἄρχοντος ἐτὶ τὸ Βοζάντιον. Εἶτα
@@ -2986,7 +2986,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἄλησις τοῦ ἁγίου μάρτυρος  ρέθα, καὶ τῆς
 Οὗτος ἦν πρῶτος τῆς πόλεως Νεγρᾶς ἐν Αίβιωπίᾳ,
 
-## col. 124  (PDF p. 63, main scan; image PG117_c0124.jpg)
+## col. 125  (PDF p. 63, main scan; image PG117_c0124.jpg)
 
 |ᴬ| ἐπὶ τῆς βασιλείας Ἰουστίνου· τῆς μὲν Αἰθεωπίας
 βασιλεύοντος Ἑλασβαᾶν τοῦ χριστιανικωτάτου· τῶν
@@ -3044,7 +3044,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τείχους, καὶ σφάζονται ματὰ μαχαιρῶν· ἔνθα καὶ
 τί λείψανα αὐτων κατετέθεσαν
 
-## col. 127  (PDF p. 64, main scan; image PG117_c0127.jpg)
+## col. 128  (PDF p. 64, main scan; image PG117_c0127.jpg)
 
 |ᴬ?| ⟦?⟧ Ἃ ἢ αὔτῃ ἡμᾶρᾳ
 Ἄθλησις τοῦ ἁγίου μάρτυρος· Οὐάροω καὶ τῶν
@@ -3100,7 +3100,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τούμενοι ἀνηλεῶς ἐπὶ τὴν γῆν, ὑπὸ ἀνδρῶν, καὶ
 γυναικῶν, καὶ παίδων, παρέθεντο τῷ Θεῷ τὰς ἁγίας
 
-## col. 128  (PDF p. 65, main scan; image PG117_c0128.jpg)
+## col. 129  (PDF p. 65, main scan; image PG117_c0128.jpg)
 
 αὐτοῦ μαρτυροῦντας, ζῶντας μὲν θαρσοποιῶν πρὸς
 τὸ μαρτύριον, τελειωθέντας δὲ ἀγαπῶν καὶ τιμῶν,
@@ -3156,7 +3156,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κίας· εὐγενὴς πάνυ. Κρατηθεῖσα δὲ, καὶ παραστᾶσα
 τῳ ἄρχοντι, ἡρωτήθη ὄνομα, καὶ πόλιν, καὶ γονεῖς.
 
-## col. 131  (PDF p. 66, main scan; image PG117_c0131.jpg)
+## col. 132  (PDF p. 66, main scan; image PG117_c0131.jpg)
 
 |ᴬ| Καὶ ἀπακρίθη, εἰποῦσα· Ὅτι Χριστιανὴ μὲν καλοῦ.
 μαι· πόλιν δὲ ἔχω τὴν ἄνω Ἱερουσαλήμ· καὶ τατ-
@@ -3213,7 +3213,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σιν, ἐτελειώθη, ταφεὶς ἐν αὐτῷ τῷ ὄρει τῆς ἐρήμουν
 ⟦?⟧ πεστααι αἰοτίεεοι, ἀεεεεία, ἰαυε ἰε σδλλεινα σιτταὶ
 
-## col. 132  (PDF p. 67, main scan; image PG117_c0132.jpg)
+## col. 133  (PDF p. 67, main scan; image PG117_c0132.jpg)
 
 Μνήμη τοῦ ὁσίου Πατρὸς ἡμῶν Ἀβραμίσυ.
 Ὁ ὅσιος Ἀβράμιος ἦν μὲν Χριστιανῶν υἱός.
@@ -3269,7 +3269,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 φυλακῆς, καὶ τὸν ἄρχοντα ἐλεγξάντων, ἠρώτησεν ὁ
 ἄρχων, ὅτι πόθεν ἐκτήσαντο τὴν παῤῥησίαν. Καὶ
 
-## col. 135  (PDF p. 68, main scan; image PG117_c0135.jpg)
+## col. 136  (PDF p. 68, main scan; image PG117_c0135.jpg)
 
 |ᴬ| μαθὼν, ὅτι ἐκ τοῦ Ἐπιμάχου, κρεμάσας αὐτὸν ἔξεεν.
 Ἰσταμένης δὲ κάτωθεν μονοφθάλμου κόρης, καὶ
@@ -3323,7 +3323,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πόλει· ἐν ᾖ καὶ συνηθροίζοντο Χριστιανοὶ, τὸν ἀρι-
 θιιὰν δισχίλιοι. Καὶ διδάσκων αὐτοὺς, ἐκράτησεν
 
-## col. 136  (PDF p. 69, main scan; image PG117_c0136.jpg)
+## col. 137  (PDF p. 69, main scan; image PG117_c0136.jpg)
 
 |ᴬ| ἐπὶ ἔτη δεκαέξ. Καὶ ἐκοιμήθη ἐν εἰρήνῃ. Ὁ δὲ
 Ἀμπλίας ἐπίσκοπος τῆς Ὁδυσσουπόλεως ἐγένετο,
@@ -3380,7 +3380,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Θιὸν, καὶ εὐχαριστοῦσαι αὐτῷ, τὰς μακαρίας αὐτῶν
 ἀφῆκαν ψυγάς.
 
-## col. 139  (PDF p. 70, main scan; image PG117_c0139.jpg)
+## col. 140  (PDF p. 70, main scan; image PG117_c0139.jpg)
 
 Ἄθλησις τῶν ἁγίωνν μαρτύρων Ἰωάννοιν, ἐπισκό-
 που, καὶ Ἰακώβοιν, πρεσβυτέροω, τοῦ ἐπικαλου-
@@ -3437,7 +3437,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὠμοῖς. Εἴτα ἐκριζοῦνται τοὺς ὁδόντας. Τιμεερουμέ-
 νων δὲ ἔλεγεν ὁ δοὺξ πρὸς τὸν ἅγιον Καρτέριον,
 
-## col. 140  (PDF p. 71, main scan; image PG117_c0140.jpg)
+## col. 141  (PDF p. 71, main scan; image PG117_c0140.jpg)
 
 |ᴬ| ὅτι Σὺ μόνος ἁπέστησας τὸν λαὸν τῆς τοῦ βασιλέως
 ὑποταγῆς; Ὁ δὲ ἔλεγεν, ὅτι Οὐ συνεβούλευσα τῷ
@@ -3486,7 +3486,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πατριάρχην, περὶ οὗ προαφήτευσα, μετὰ τρίτην ἡμέ-
 ραν ἐκοιμήθη.
 
-## col. 143  (PDF p. 72, main scan; image PG117_c0143.jpg)
+## col. 144  (PDF p. 72, main scan; image PG117_c0143.jpg)
 
 Ἄθλησις τοῦ ἁγίου μάρτερος Πορφυρίοιν.
 Πορφύριος ὁ μάρτυς ὑπῆρχεν ἐπὶ βασιλείας Αὐ-
@@ -3541,7 +3541,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὁ Γαλακτίων πρὸς αὐτὴν, οὐκ ἠσπάζετο αὐτήν.
 Ἑρωτησάσης δὲ ἐκείνης, Διὰ τί οὕτω ποιεῖς; εἴπεν·
 
-## col. 144  (PDF p. 73, main scan; image PG117_c0144.jpg)
+## col. 145  (PDF p. 73, main scan; image PG117_c0144.jpg)
 
 |ᴬ| Διότι οὐχ ὑπάρχεις Χριστιανή. Ἢ δὲ ἀκούσασα,
 εὐθέως συνέθετο γενέσθαι Χριστιανή. Πρεσβυτέρου
@@ -3599,7 +3599,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γῶν ἀπεπκίγη παρὰ τῶν Ἀρειανῶν, μετὰ τοῦ ἰδίου
 μ φορίου.
 
-## col. 147  (PDF p. 74, main scan; image PG117_c0147.jpg)
+## col. 148  (PDF p. 74, main scan; image PG117_c0147.jpg)
 
 |ᴬ?| Ὦ ἀνάμνησις τῆς πεσούσης ἐξ οἰφανοῦ κόνεως,
 ητοι τέφρας, ἢ στακτῆς-
@@ -3655,7 +3655,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μωρηθέντες ἀρνήσασθαι τὸν Χριστὸν, καὶ θῦσαι τοῖς
 σαι, ἀλλὰ μᾶλλον μεγάλῃ τῇ φωνῇ τὸν Χρισεὸν
 
-## col. 148  (PDF p. 75, main scan; image PG117_c0148.jpg)
+## col. 149  (PDF p. 75, main scan; image PG117_c0148.jpg)
 
 |ᴬ| ὁμολογήσαντες, Θεὸν εἶναι ἀληθινὸν καὶ δημιουργὸν
 οὐρανου καὶ γῆς, καὶ πάντων τῶν ἐν αὐτοῖς, πρῶτον
@@ -3711,7 +3711,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Κεωνσταντινουπόλει μετὰ τοῦ οἰκείου ἀνδρὸς, δεκα-
 πέντε οὖσα ἑτῶν. Καὶ γενομένη συνήθης παρθένῳ
 
-## col. 151  (PDF p. 76, main scan; image PG117_c0151.jpg)
+## col. 152  (PDF p. 76, main scan; image PG117_c0151.jpg)
 
 |ᴬ| τινὶ, ὀνόματι Εὐγενίᾳ, καὶ τὴν αὐτῆς ζηλώσασα πα
 λιτείαν, οὐκ ἀφίστατο τῶν ἐκκλησιῶν τοῦ Θεοῦ,
@@ -3768,7 +3768,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κατέκοψαν. Καὶ οὕτω τὸ πνεῦμα τῷ Θεῷ παρέθετῳ.
 Τῇ αὐτῇ ἡμέρᾳ
 
-## col. 152  (PDF p. 77, main scan; image PG117_c0152.jpg)
+## col. 153  (PDF p. 77, main scan; image PG117_c0152.jpg)
 
 |ᴬ?| νώρας απκαβοκίας· καταφρονῶν δὲ τῶν εἰδόιλων.
 καὶ τὸν Χριστὸν παῤῥησίᾳ κηρύττων, ἐκρατήθη
@@ -3825,7 +3825,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παρὰ μάγου· καὶ μηδὲν ἀδικηθεὶς, ποιεῖ τὸν μάγον
 Χριστιανόν. Ὀρυχθεὶς δὲ τοὺς ὀφθαλμούς, τὴν κε-
 
-## col. 155  (PDF p. 78, main scan; image PG117_c0155.jpg)
+## col. 156  (PDF p. 78, main scan; image PG117_c0155.jpg)
 
 ταῦτα, καὶ μακαρίσασα τὸν ἅγιον, ἐκρατήθη. Καὶ
 δαθεῖσα δῦα φοίνιξιν ἐπικλινθεῖσιν ἀλλήλοις, εἶτα
@@ -3877,7 +3877,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παλλὰ, ἐταλαιώθη.
 ⟦?⟧ -
 
-## col. 156  (PDF p. 79, main scan; image PG117_c0156.jpg)
+## col. 157  (PDF p. 79, main scan; image PG117_c0156.jpg)
 
 |ᴬ?| Νφήμη τοῦ ὁσίου Πατρὸς ἡμων Ἰνάννσυ τοῦ
 Ελεήμονος, πατριάρχου Ἀλεξανδοείας.
@@ -3932,7 +3932,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κατὰ καρδίας πληγεὶς, τελειοῦται, διὰ τὸ μὴ θῦσαι
 τῷ Ἡλίῳ καὶ τῷ Κυρί. Ἔτι δὲ ἐμπνέων ἔφη πρὸς
 
-## col. 159  (PDF p. 80, main scan; image PG117_c0159.jpg)
+## col. 160  (PDF p. 80, main scan; image PG117_c0159.jpg)
 
 τὸν βασιλίσκον, καὶ τὸν ἀδελφὸν αὐτοῦ, ὅτι, Αβριον
 κατὰ τήνδε τὴν ὥραν ὑτ´ ἀλλήλων φονευθήσεσθε
@@ -3986,7 +3986,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ταλιλαίας ἀπὸ Βηθσαῖδᾶ. Μετὰ δὲ τὴν ἀνάληψιν τοῦ
 Κυρίου πολλὰ θαύματα ποιήσας, ἐπὶ Τραϊανοῦ τοῦ
 
-## col. 160  (PDF p. 81, main scan; image PG117_c0160.jpg)
+## col. 161  (PDF p. 81, main scan; image PG117_c0160.jpg)
 
 |ᴬ| βασιλέως παραγένετο καὶ εἰς Ἱεράπολιν, μετὰ τῶν
 ἐπτὰ θυγατέρων αὐτου, καὶ Μαριάμνῃς τῆς ἀδελρῆς
@@ -4041,7 +4041,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δὲ τίμιον αὐτοῦ λείψανον ἐτάφη παρὰ πιστῶν, καὶ εὐλα-
 ξῶν ἀνδρῶν, βρύον ἰάματα τοῖς προσερχομένοις αὐτῷ.
 
-## col. 163  (PDF p. 82, main scan; image PG117_c0163.jpg)
+## col. 164  (PDF p. 82, main scan; image PG117_c0163.jpg)
 
 |ᴬ?| Ἡ σφαγὴ τοῦ ἁγίου Ἰκώσου, ἀδελφοῦ τοῦ ἁγίου
 Ἰωίννου τοῦ βεολόχου.
@@ -4095,13 +4095,13 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὑποκειμένην σάρκα τὸ πῦρ δαπανῆσαν, εἰς τὴν γ
 ἐξέπεσε, διατρυπηθείσης αὐτοῦ τῆς χειρός. Καν
 
-## col. 162  (PDF p. 82, main scan; Greek on the Latin side; image PG117_c0162.jpg)
+## col. 163  (PDF p. 82, main scan; Greek on the Latin side; image PG117_c0162.jpg)
 
 καὶ καταλιπὼν ἐκεῖσε, ἀπῆλθεν εἰς Ἱράπολιν τῆς Συρίας· κἀκεῖ διδάξας πολλοὺς τὸν λόγον τοῦ Χρι-
 στοῦ, καὶ βαπτίσας, τελειοῦται.
 Τῇ αὐτῇ ἡμέρᾳ
 
-## col. 164  (PDF p. 83, main scan; image PG117_c0164.jpg)
+## col. 165  (PDF p. 83, main scan; image PG117_c0164.jpg)
 
 |ᴬ| τοῦτου γινομένου, οὐδὲ ὅλως ἀπεστράφη πρὸς τὸν
 βωμὸν, ἀλλ´ ᾑρετίσατο κατακαῆναι τὴν χεῖρα, ἢ
@@ -4155,7 +4155,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τύρησε. Καθ´ ὁδὸν γὰρ συναντήσας τῷ ἐπάρχῳ
 Ἀσκληπιάδη εἰς τὸν τῶν εἰδώλων ἀπερχομένῳ ναὸν,
 
-## col. 167  (PDF p. 84, main scan; image PG117_c0167.jpg)
+## col. 168  (PDF p. 84, main scan; image PG117_c0167.jpg)
 
 |ᴬ| ζηλώσας, ἐπειράθη κωλῦσαι αὐτὸν, αἰπὼν, ὅει
 Οὐκ αἰσὶ τὰ εἴξωλα θιοὶ, ἀλλ´ εἷς Θεὸς ὁ τῶν
@@ -4211,7 +4211,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 την ἔπεσεν εἰς τοὺς πόδας αὐτοῦ, καὶ ἐδεήθη εὐτοῦ,
 ἵνα μὴ κατακαῇ· καὶ οὐ κατεκάη. Τότε ἦλθε πρὸς τὸν
 
-## col. 168  (PDF p. 85, main scan; image PG117_c0168.jpg)
+## col. 169  (PDF p. 85, main scan; image PG117_c0168.jpg)
 
 |ᴬ| θασιλέα· ὁ προφῆτης. Καὶ ἀπὸ τότε καταλιπὼν
 τὸν βασιλέα ὁ Ἀβδιοῦ, ἠκολούθει τῷ ἁγίῳ Ἡλίᾳ.
@@ -4267,7 +4267,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 διὰ λόγων ἰσχυρῶν ἀποδεικνύοντας, μηδὲν εἶναι τὰ
 εἴδωλα, μήτε τὸν ἤλιον ἢ τὸ πῦρ θεοὺς, ἀλλὰ
 
-## col. 171  (PDF p. 86, main scan; image PG117_c0171.jpg)
+## col. 172  (PDF p. 86, main scan; image PG117_c0171.jpg)
 
 |ᴬ| κτίσματα καὶ δοῦλα, οὐ μόνον τοῦ Θεοῦ,ἀλλὰ καὶ
 των ἀνθρωτων ( γὰρ ἡμετέραν ὑπηρεσίαν ἔφας
@@ -4324,7 +4324,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μῳ καὶ εἰσῆ ἆθεν εἰς τὰ Ἄγια τῶν ἁγίίων.
 Μετὰ τὸν παράδοξον τόκον τῶν ἁγίων Ἰωακεὶν
 
-## col. 172  (PDF p. 87, main scan; image PG117_c0172.jpg)
+## col. 173  (PDF p. 87, main scan; image PG117_c0172.jpg)
 
 |ᴬ?| καὶ Ἄννης, πληρωθέντος διετοῦς χρόνου ἀπὸ τῆς
 σεπτῆς γεννήσεως τῆς ἐνδόξου Θεοτόκου καὶ ἀειπαρ-
@@ -4381,7 +4381,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 κλέα τὸν σιτοφύλακα Ἑφέσου. Τύπτεται οὖν παρ´
 αὐτοῦ ὁ Ἄρχιππος· καὶ μὴ πεισθεὶς Οῦσαι τοῖς εἰ-
 
-## col. 175  (PDF p. 88, main scan; image PG117_c0175.jpg)
+## col. 176  (PDF p. 88, main scan; image PG117_c0175.jpg)
 
 |ᴬ| δώλοις, εἰς βόθρον ἐμβάλλεται, καὶ χώννυται μένρι
 τοῦ ὁμφαλοῦ. Καὶ ὑπὸ παίδων σχολιτῶν γραφείοις
@@ -4438,7 +4438,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εἶτα καὶ κληρικὸν πεποίηκεν. Ὁκτὼ καὶ δέκα δὲ
 ἑτῶν γενόμενος, ἀπῆλθε προσκυνήσων τοὺς ἁγίους
 
-## col. 176  (PDF p. 89, main scan; image PG117_c0176.jpg)
+## col. 177  (PDF p. 89, main scan; image PG117_c0176.jpg)
 
 |ᴬ| τοπους, καὶ γίνεται διάκονος ὑπὸ Μακαρίου, ἔπι-
 σκόπου Ἱροσολύμων. Εἶτα ὑπέστραψεν εἰς τὸ ἕο-
@@ -4495,7 +4495,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ο μάρτυς Μερκούριος γέγονεν ἐπὶ Δεκίου καὶ
 Βαλεριανοῦ τῶν βασιλέων, ἐκ τῆς Ἀνατολῆς στρα-
 
-## col. 179  (PDF p. 90, main scan; image PG117_c0179.jpg)
+## col. 180  (PDF p. 90, main scan; image PG117_c0179.jpg)
 
 |ᴬ| τιώτης ὧν. Ἀνδραγαθήσας δέ ποτε κατὰ τῶν Βαρ-
 βάρων, ἐνδυναμωθεὶς ὑπὸ ἀγγέλου, προ[σλεκλήθη
@@ -4550,12 +4550,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ Τακώβεω τοῦ Πέοσρει.
 Ὁ πολύαθλος μάρτυς Ἰάκωβος ἐγένατο ἐκ Περ-
 
-## col. 178  (PDF p. 90, main scan; Greek on the Latin side; image PG117_c0178.jpg)
+## col. 179  (PDF p. 90, main scan; Greek on the Latin side; image PG117_c0178.jpg)
 
 ρειαν τῆς Καππαδοκίας, καὶ ἀπεκεφάλισαν. Ὅπου καὶ ἐτέθη τὸ λείψανον αὐτοῦ, ἱάματα πᾶσι τοῖξ
 πιστοῖς παρέχον μέχρι τῆς σήμερον.
 
-## col. 180  (PDF p. 91, main scan; image PG117_c0180.jpg)
+## col. 181  (PDF p. 91, main scan; image PG117_c0180.jpg)
 
 |ᴬ| αίδος, ἐπὶ Θεοδοσίου, βασιλέως Ῥωμαίων· ἀνδρεῖος
 δὲ ὢν καὶ ἔνδοξος, ἐτιμᾶτο παρὰ τοῦ βασιλέως τῶν
@@ -4613,7 +4613,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πολλοῖς ἄλλοις ἐξορισθέντες, ἀπέθανον. Ἀλλὰ καὶ
 Ἰωάννης ἀπὸ λεγαταρίωνν, αἰς Δαφνουσίαν ἐξορισθεὶς.
 
-## col. 183  (PDF p. 92, main scan; image PG117_c0183.jpg)
+## col. 184  (PDF p. 92, main scan; image PG117_c0183.jpg)
 
 |ᴬ?| Ἄθλησις τοῦ ἁγίου μάρτονος Ελοηνάρχου.
 Εἰρήναρχος ὁ μάρτυς ἐγένετο ἀπὸ τῆς πόλεωις
@@ -4669,12 +4669,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ται αὖθις τοὺς πόδας, καὶ τὰς χεῖρας, καὶ τὴν κε-
 φαλὴν· καὶ ἐπὶ τριάκουτα σταδίους ἐλαύναται· ἕως
 
-## col. 182  (PDF p. 92, main scan; Greek on the Latin side; image PG117_c0182.jpg)
+## col. 183  (PDF p. 92, main scan; Greek on the Latin side; image PG117_c0182.jpg)
 
 λιποψωχήσας ἀπὸ τοῦ πολλοῦ δρόμου, καὶ τοῦ τοσούτου κόπου, τὴν μακαρίαν αὐτοῦ ψυχὴν παρέδε τῳ
 Θεῷ, δι´ ὃν ἐμαρτόρησεν.
 
-## col. 184  (PDF p. 93, main scan; image PG117_c0184.jpg)
+## col. 185  (PDF p. 93, main scan; image PG117_c0184.jpg)
 
 Ἄθλησις τοῦ ἁγίου καὶ πονευφήμου ἁποστόλου
 Ἀνδράρυ, ἀδελφοῦ τοῦ μεγάλου Πέτρου.
@@ -4714,7 +4714,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 γένειον μὲν στρογγύλον· ἰσχνὸν] πρόσωπον, ἀπλᾶς τρίχας. Ἦν δὲ καὶ ὑποφάλακρος, καὶ τὴν καφαλὴν
 ἔχων ἐπιμήκη.
 
-## col. 187  (PDF p. 94, main scan; image PG117_c0187.jpg)
+## col. 188  (PDF p. 94, main scan; image PG117_c0187.jpg)
 
 |ᴬ| τῶν Περσῶν· ἦν δὲ λαϊκὸς, ἀλλὰ Χριστιανός. Καὶ
 διὰ τοῦτο πιάσαντες αὐτὸν οἱ Πέρσαι, ἐβασάνισαν
@@ -4768,12 +4768,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 μίλια διακόσια ἐξηκονταπέντε, καὶ ἕδωκε τὴν τρο-
 φὴν τῷ προφήτῃ Δανιὴλ, ἐγκεκλεισμένῳ ἐν τῷ
 
-## col. 186  (PDF p. 94, main scan; Greek on the Latin side; image PG117_c0186.jpg)
+## col. 187  (PDF p. 94, main scan; Greek on the Latin side; image PG117_c0186.jpg)
 
 καὶ αὐτὸ μέλλει ἀναστῆναι μετὰ πάντων, καὶ ἀπολαῦσαι τῆς ἀθανάτου θασιλείας Χριστοῦ τοῦ Θεοῦ
 ἥμων.
 
-## col. 188  (PDF p. 95, main scan; image PG117_c0188.jpg)
+## col. 189  (PDF p. 95, main scan; image PG117_c0188.jpg)
 
 |ᴬ| λάκκῳ. Καὶ πάλιν ἔφθασε, καὶ ἀπακόμισε τοῖς θερι.
 σταῖς ἕτερον ἄριστον, μηδενὶ εἰπὼν τὸ γεγονός. Προ-
@@ -4830,7 +4830,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἰουδαίων· καὶ ὅτι ἀξολοθρυθέντων τῶν Ἐᾶραξων.
 γενήσιται περιούσιος καὸς τοῦ Θεοῦ ἐξ ἐθνῶν· καὶ
 
-## col. 191  (PDF p. 96, main scan; image PG117_c0191.jpg)
+## col. 192  (PDF p. 96, main scan; image PG117_c0191.jpg)
 
 |ᴬ| ἔσται αἰσχύνη μὲν τῶν ἀσεβῶν, δόξα δὲ τῶν ἧς
 καίων· καὶ γενήσεται κριτὴς καὶ βασιλεὺς πάσης
@@ -4882,11 +4882,11 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἔτι τὴν ἡλικίαν, καταλιπὼν καὶ τοὺς γονεῖς καὶ τὸν
 κόσμον, ἀπελθὼν, ἐγένετο μοναχός. Ἐπιθυμῶν δὲ
 
-## col. 190  (PDF p. 96, main scan; Greek on the Latin side; image PG117_c0190.jpg)
+## col. 191  (PDF p. 96, main scan; Greek on the Latin side; image PG117_c0190.jpg)
 
 εὐρὼν, οἰκείαις χαρσὶν ἀπακεφάλισε. Καταρχόμονος δὲ ἐκ τοῦ ὅὄρους, κατεκάη ὁπὸ πυρὸς ἐκ τοῦ οὑρανοῦ
 
-## col. 192  (PDF p. 97, main scan; image PG117_c0192.jpg)
+## col. 193  (PDF p. 97, main scan; image PG117_c0192.jpg)
 
 πλειόνων ἀγώνων, καὶ μείζονος ἀρετῆς, ἀπῆλθε καὶ
 αἰς τὸν μέγαν Εὐθύμιον. Καὶ παρ´ ἐκείνου πέμπεται
@@ -4940,7 +4940,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εχώρησεν, εἰπὼν, ὅτι Ἀληθῶς ἀρχιαρεύς ἐστι. Πολλὰ
 δὲ καὶ ἄλλα μνήμης ἄξια ποιήσας, θανὼν ἐτάφη.
 
-## col. 195  (PDF p. 98, main scan; image PG117_c0195.jpg)
+## col. 196  (PDF p. 98, main scan; image PG117_c0195.jpg)
 
 Ἄθλησις τοῦ ἁγίοιν μάρτυρος Ἀθηνοδώοσω,
 Οὗτος ὁ ἅγιος ἐγένετο ἀπὸ Μεσοποταμίας τῆς
@@ -4996,7 +4996,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 εἰς τὴν λαύραν τοῦ ἐγίου Τάβα. Τοσοῦτον δὸ ἐγόνετο
 ἐνάρετος, ὅτι ποτὲ περιπατῶν, καὶ κοπιάσας, ἐπήρτῃ
 
-## col. 196  (PDF p. 99, main scan; image PG117_c0196.jpg)
+## col. 197  (PDF p. 99, main scan; image PG117_c0196.jpg)
 
 |ᴬ| ὑπὸ δυνάμεως Θεοῦ, καὶ εὑρέθη ἐξαίφνης εἰς τὸ
 κελλίον αὐτοῦ, τῆς ἐν μέσῳ ὁδου ἐχούσης μίλια
@@ -5054,7 +5054,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 σας τὰ λόγια Κυρίου νυκτὸς καὶ ἡμέρας. Τοσοῦτον
 Ξ ἐγένετο ἐνάρετος, καὶ εὐλαβὴς, ὥστε καὶ μαγά-
 
-## col. 199  (PDF p. 100, main scan; image PG117_c0199.jpg)
+## col. 200  (PDF p. 100, main scan; image PG117_c0199.jpg)
 
 |ᴬ| λων χαρισμάτων ἀξιωθῆναι, καὶ πολλὰ θαῦματα
 ποιῆσαι. Διὸ καὶ μετὰ θάνατον Δαμιανοῦ, τοῦ ἁγιαῦ-
@@ -5107,12 +5107,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ Ἀνσι.
 Ἐκ τῆς χάρας τῶν Περσῶν ἐγένοντο οὗτοι οἱ
 
-## col. 198  (PDF p. 100, main scan; Greek on the Latin side; image PG117_c0198.jpg)
+## col. 199  (PDF p. 100, main scan; Greek on the Latin side; image PG117_c0198.jpg)
 
 ἀπὸ τῶν ποδῶν ἕως τῆς κεφαλῆς. Καὶ μετὰ ταῦτα σταυρωθεὶς, καὶ ἥλοις τοὺς πόδας· καὶ τὰς χεῖρας
 ἡλωθεὶς, ἐτελειώθη εὐχαριστῶν τῷ Θεῷ μέχρι τῆς τελευταίας ἀναπνοῆς.
 
-## col. 200  (PDF p. 101, main scan; image PG117_c0200.jpg)
+## col. 201  (PDF p. 101, main scan; image PG117_c0200.jpg)
 
 |ᴬ| ἅγιοι. Ὁ δὲ Αἰθαλὰς ἱρεὺς τῶν εἰδώλων ὑπάρχων
 ἐπιγινώσκει· τὴν εἰς Χριστὸν πίστιν ἄπλ αλτίας
@@ -5169,7 +5169,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἡ θυγάτηρ αὐτοῦ, καὶ μὴ εὑρισκομένης τῆς παρα-
 καταθήκης, ἠρώτησεν ὁ γέρων τὴν νεκράν, καὶ
 
-## col. 203  (PDF p. 102, main scan; image PG117_c0203.jpg)
+## col. 204  (PDF p. 102, main scan; image PG117_c0203.jpg)
 
 Ἄθησις τοῦ ἁγίου μάρτυρος Συνετοῦ.
 Ὁ μάρτυς Συνετὸς, γέγονεν ἐκ τῆς παλαιῆς
@@ -5219,13 +5219,13 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αὐτῆς προαφήτευσεν, ὅτι μέλλει μαρτυρῆσαι ὑπὲρ
 Χριστοῦ. Ὑποστρέψασαι δὲ εἰς τὸν οἶκον ἑαύτων,
 
-## col. 202  (PDF p. 102, main scan; Greek on the Latin side; image PG117_c0202.jpg)
+## col. 203  (PDF p. 102, main scan; Greek on the Latin side; image PG117_c0202.jpg)
 
 Ὡξ Φ οὐκ ἐπείσθη ἀρνήσασθαι τὸν Χριστὸν, μετὰ
 πολλὰς τὰς τιμωρίας τὴν ἱερὰν αὐτοῦ κεφαλὴν ἀπετμήθη, καὶ οὕτω τελειωθεὶς, παρέδωκε τὴ
 μακαρίαν αὐτοῦ ψυχὴν τῷ Κυρίῳ.
 
-## col. 204  (PDF p. 103, main scan; image PG117_c0204.jpg)
+## col. 205  (PDF p. 103, main scan; image PG117_c0204.jpg)
 
 ΞΕ
 ⟦?⟧ ΡΕΕπΗΕ
@@ -5287,7 +5287,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 των σβοτιπτσων.
 Μετὰ τὸ βασανίσαι τοὺς ἁγίους διαφόροις βασά-
 
-## col. 207  (PDF p. 104, main scan; image PG117_c0207.jpg)
+## col. 208  (PDF p. 104, main scan; image PG117_c0207.jpg)
 
 |ᴬ| νοις ὁ Διοκλητιανός, ἐνέῤῥιψε καὶ τὸν ἅγιον Ἀῤ δια.
 νὸν εἰς βαθὺν βόθρον τῆς γῆς δεδεμένον· καὶ ἐσκί-
@@ -5341,12 +5341,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αὐτὸν, καὶ οὕτω παρέδωκε τὸ πνεῦμα αὐτοῦ τῳ
 Κυρίῳ, δι´ ὃν προθύμως ἐμαρτύρησε.
 
-## col. 206  (PDF p. 104, main scan; Greek on the Latin side; image PG117_c0206.jpg)
+## col. 207  (PDF p. 104, main scan; Greek on the Latin side; image PG117_c0206.jpg)
 
 ἄλλοι ἐπίστευσαν. Ὁ δὲ ἅγιος Ἑλευθέριος κατεκόκη τοῖς σπαθίοις· ὁπὸ τῶν δημίων,· καὶ οὕτως
 παράδωκε τὸ πνεῦμα.
 
-## col. 208  (PDF p. 105, main scan; image PG117_c0208.jpg)
+## col. 209  (PDF p. 105, main scan; image PG117_c0208.jpg)
 
 Χνήμη τοῦ ἁγίου προφήήτου Ἀγγτίου.
 Οὗτος ἐγένετο ἐκ τῆς φυλῆς τοῦ Λευΐ· ἐγεν-
@@ -5405,7 +5405,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 καὶ ἐλθὲ εἰς γῆν, ἣν ἐγώ σοι δείξω. «Ἀφῆκεν οὖν
 πεντε, καὶ ἀνελάβετο τὴν γυναῖκα αὔτου Σάσαν,
 
-## col. 211  (PDF p. 106, main scan; image PG117_c0211.jpg)
+## col. 212  (PDF p. 106, main scan; image PG117_c0211.jpg)
 
 |ᴬ| καὶ τὸν ἀνεψιὸν αὐτοῦ Λὼτ, καὶ ἐξενίτευσεν ἀκο-
 λουθῶν τῷ Θεῷ, βλέπων· αὐτὸν ὡς ἠδύνατο, καὶ
@@ -5462,7 +5462,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 δὲ οἱ γονεῖς αὐτοῦ ἕκ προγόνων Χριστιανοί· ἀλλ´ ὁ
 πατὴρ αὐτοῦ ὑπὸ δαιμόνων πλανηθεὶς πρὸς τὴν τῶν
 
-## col. 212  (PDF p. 107, main scan; image PG117_c0212.jpg)
+## col. 213  (PDF p. 107, main scan; image PG117_c0212.jpg)
 
 |ᴬ| Σαρακηνῶν μετετέθη αἰσχρὰν πίστιν· καὶ ἐμαγά-
 ρισε. Ἐποίησε δὲ παιδία ἐπτά· καὶ ἀνέτρεφεν
@@ -5519,7 +5519,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ⟦?⟧ κόφον.
 Τιμόθεος ὁ ἱερομάρτυς ὑπῆρχε μὲν ἐν Μαυριτα-
 
-## col. 215  (PDF p. 108, main scan; image PG117_c0215.jpg)
+## col. 216  (PDF p. 108, main scan; image PG117_c0215.jpg)
 
 |ᴬ| νίᾳ τῇ χώρᾳ· ἐχειροτονήθη δὲ παρὰ τοῦ ἐκεῖσε
 ἐπισκόπου διάκονος τῆς ἐν τῇ νώρᾳ ἐκκλησίας,
@@ -5574,11 +5574,11 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῶν ἁγίων ἀποστόλων, μαθητὴς τοῦ ὁγίου Ἰωάννου
 τοῦ Θεολέφον.
 
-## col. 214  (PDF p. 108, main scan; Greek on the Latin side; image PG117_c0214.jpg)
+## col. 215  (PDF p. 108, main scan; Greek on the Latin side; image PG117_c0214.jpg)
 
 κατατίθησαν ἐν αὐτῇ τῇ χώρᾳ Μλαυριτανίας, ὑπὸ πιστῶν καὶ εὐλαβῶν ἀνδρῶν, εἰς δὐξαν Χριστοῦ τοῦ
 
-## col. 216  (PDF p. 109, main scan; image PG117_c0216.jpg)
+## col. 217  (PDF p. 109, main scan; image PG117_c0216.jpg)
 
 Ἄθησις τῶν ἁγίων μαρτίρων Εὐγενίου, καὶ
 ⟦?⟧ τρκααρίσαι.
@@ -5634,7 +5634,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 παρέδωκε κατὰ τοὺς νόμους εἰς ἐξέτασιν καὶ θάσα-
 τον τῷ μνηστῆρι αὐτῆς, καὶ ἐπάρχῳ. Ὁ δὲ ἔπαρ-
 
-## col. 219  (PDF p. 110, main scan; image PG117_c0219.jpg)
+## col. 220  (PDF p. 110, main scan; image PG117_c0219.jpg)
 
 χος ἔξεσεν ὅλον τὸ σῶμα αὐτῆς, καὶ ἀπὸ τῶν τριχῶν
 ἐκρέμασε. Καὶ ἐξέδειρα τὸ δέρμα τῆς κεφαλῆς αὐ-
@@ -5691,7 +5691,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τὸν, καὶ οὐ συνήρχετο αὐτῷ εἰς συνάρτιαν. Ἡλέει
 δὲ τοὺς πτωχοὺς, καὶ ἐπεσκέπτετο τοὺς ἐν φυλακῇς
 
-## col. 220  (PDF p. 111, main scan; image PG117_c0220.jpg)
+## col. 221  (PDF p. 111, main scan; image PG117_c0220.jpg)
 
 |ᴬ| Διὰ τοῦτο ὑπὸ τοῦ ἀνδρὲς εἰς φυλακὴν ἀποὸῥίπταται.
 Ἐπεὶ δὲ ἐκεῖνος ἀπέθανεν, ἐξελθοῦσα τῆς φυλακῆς,
@@ -5749,7 +5749,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἀιοκλητιανοῦ τοῦ βασιλέως, διὰ τὴν εἰς Χριστὸν ὁμο-
 λογίαν, τὴν κεφαλὴν ἀπετμέθη, πλησίον τῆς λίμνης,
 
-## col. 223  (PDF p. 112, main scan; image PG117_c0223.jpg)
+## col. 224  (PDF p. 112, main scan; image PG117_c0223.jpg)
 
 |ᴬ| ἐν ᾖ κατέμενον αἱ ἅγιαι τρεῖς ἀδαλφαὶ, Ἀγάπη,
 Χιονία, καὶ Εἰρήνη, ματὰ Ζωΐλου τινὸς δούλου τοῦ
@@ -5805,12 +5805,12 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀπεκεφαλίσθησαν, εὐχαριστοῦντες μέχρι τοῦ τέλους
 τῷ Θεῳ.
 
-## col. 222  (PDF p. 112, main scan; Greek on the Latin side; image PG117_c0222.jpg)
+## col. 223  (PDF p. 112, main scan; Greek on the Latin side; image PG117_c0222.jpg)
 
 ἐλεγχθεὶς ὑπὸ Εὐώδου τοῦ πρώτου υἱοῦ αὐτῆς, ὠργίσθη. Καὶ ἀνάψας μεγάλην κάμινον, ἕκαυσεν καὶ
 αὐτὴν καὶ τὰ παιδία αὐτῆς.
 
-## col. 224  (PDF p. 113, main scan; image PG117_c0224.jpg)
+## col. 225  (PDF p. 113, main scan; image PG117_c0224.jpg)
 
 Ἄθλησις τῆς ἁγίας μάρτυρος Εὐγανίας, καὶ τῶν
 σὺν αὐτῃ.
@@ -5866,7 +5866,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τοῦ Χριστοῦ ἀστέρα, ὅτι οὐκ ἐποίει τὴν πορείαν, ὡς
 οἱ λοιποὶ ἀστέρας, ἀπὸ ἀνατολῶν ἐπὶ δύσιν, ἀλλ´ ὡς
 
-## col. 227  (PDF p. 114, main scan; image PG117_c0227.jpg)
+## col. 228  (PDF p. 114, main scan; image PG117_c0227.jpg)
 
 |ᴬ| πρὸς μεσημβρίαν, ἔγνωσαν, ὅτι γέννησιν τοῦ μεγά-
 λου κασιλέως δηλοῖ, καὶ ἠκολούθησαν τῷ ἀστέρι, καὶ
@@ -5916,11 +5916,11 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 αἰς τὸ διακονεῖν τοῖς πιστοῖς ἐν ταῖς τραπέζαις,
 Ὑπάρχων δὲ πλήρης πίστεως, καὶ τοφίας, ἐποίει
 
-## col. 226  (PDF p. 114, main scan; Greek on the Latin side; image PG117_c0226.jpg)
+## col. 227  (PDF p. 114, main scan; Greek on the Latin side; image PG117_c0226.jpg)
 
 Αῖγυπτοι. Ὁ δὲ Ἰυσὴς ἐποίησιν οὕτως, καὶ παραλφξὼν τὸ παιδίον καὶ τὴν μητέρα αὐτοῦ ἀκῆλθαν
 
-## col. 228  (PDF p. 115, main scan; image PG117_c0228.jpg)
+## col. 229  (PDF p. 115, main scan; image PG117_c0228.jpg)
 
 |ᴬ| σημεῖα καὶ τέρατα μεγάλα ἐν τῳ λοῷ, διδάσκων
 αὐτοὺς καὶ εὐαγγελιζόμενος τὰ περὶ τοῦ Χριστου,
@@ -5975,7 +5975,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Ἡ μάρτυς Δόμνα ὑπῆρχεν ἐπὶ Μαξιμιανοῦ τοῦ
 βασιλέως ἐν πόλει Νικομηδείας, ἱέρεια τοῦ ἐν τῷ
 
-## col. 231  (PDF p. 116, main scan; image PG117_c0231.jpg)
+## col. 232  (PDF p. 116, main scan; image PG117_c0231.jpg)
 
 |ᴬ| παλατίῳ δωδεκαθέου. πντυχοῦσα δὲ ταῖς Πράξατι
 τῶν ἁγίων Ἀποστόλων, καὶ ταῖς Ἐπιστολαῖς τοῦ
@@ -19534,7 +19534,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 νεῦν αὐτοῦ ἐναλέξασθαι; εἶναι δὲ τὸν τούτου ἕμφα-
 ειν τοιαύτην· «Ἐμσὶ τῷ αύληκι παρὶ τῆς προ-
 
-## col. 777  (PDF p. 391, main scan; image PG117_c0777.jpg)
+## col. 781  (PDF p. 391, main scan; image PG117_c0777.jpg)
 
 ξαμένα,· πρέσαισι· εούτῳ καταμένας, ταλλξυ σων- ἐ
 είρουσα λόγοιν παιτὸ, Ἰιένυην τε τὸν μάγισερον,
@@ -19573,12 +19573,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 |ᴰ?| χεσθαι, (αὶ τὴν τοῦ αὐτοκράτορος Νικηφόρου τῶν
 ἀνακτόρων μελατῆσαι καθαίρασιν. Ἐντεῦβεν
 
-## col. 780  (PDF p. 392, main scan; image PG117_c0780.jpg)
+## col. 784  (PDF p. 392, main scan; image PG117_c0780.jpg)
 
 ταὶ δὲ πότον ἡ ταύτων ἐπὶ κακῶ σιλλαβεῦσα σερ-
 παραιεχθεὶς, παρῆκε τὸ ξυμάτιεν, ἐν ᾧ τὸ εῶν
 
-## col. 781  (PDF p. 393, main scan; image PG117_c0781.jpg)
+## col. 785  (PDF p. 393, main scan; image PG117_c0781.jpg)
 
 βήσαντες, τὴν ἐκείνου ἄφιξιν προσεβένοντο, παρὶ
 τὰ ὅπαιθρα εἂν βασιλεῖον ὅπαρψων κατασκοπούμα-
@@ -19590,7 +19590,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 γανοτέρᾳ φωνῆ· ἐῤῥεῖτο δὲ πανταχόθευ τῷ αἵματε
 λα παρακελεθαατο. Ὁν ἐλπυσθέντα, ὀκλέζοντέ τε
 
-## col. 784  (PDF p. 394, main scan; image PG117_c0784.jpg)
+## col. 788  (PDF p. 394, main scan; image PG117_c0784.jpg)
 
 |ᴬ| -
 ἐπὶ γόνυ ἐνίστασθαι κατεβλετίαεξ. αὐτε
@@ -19626,7 +19626,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ⟦?⟧ ἀειρῆν. Τοιαῦτην μὲν δὴ ἵικηςθρος ὃ πθεαράτως
 ⟦?⟧ τὴυ ρῦ ζέτυ εἶρε κατασεροφὴν, πάνια μὲν τὸν
 
-## col. 785  (PDF p. 395, main scan; image PG117_c0785.jpg)
+## col. 789  (PDF p. 395, main scan; image PG117_c0785.jpg)
 
 |ᴬ?| τῆς ξνῆς χρόνον εαντήμοντα καὶ ἐπτὲ ἕτη βιαβιεὺς.
 Ξξ Εὲ καὶ μόνους ἐνιαυτοὺς πρὸς μησὶ τέσσαρσι τὴν
@@ -19676,7 +19676,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 καὶ τὸν Ἰυάννην αὐτοκράτορα Ῥωμαίων ὁμοφύνως
 ἐκήρυτεον. Ὁ δὲ τεῦ Εειηφέρου νακρὸς κατὰ τὸ
 
-## col. 788  (PDF p. 396, main scan; image PG117_c0788.jpg)
+## col. 792  (PDF p. 396, main scan; image PG117_c0788.jpg)
 
 |ᴬ| ⟦?⟧ ὕπαιερον ἐκὲ τῆς νιδιος μανημᾶριτς ἕκαίτο· ἕνβεχθε-
 ἣν τοῦ Δακορβρίευ μηυὸς ἡμέρα, Ταββάτῳ· ὃν πρὸὲ
@@ -19703,11 +19703,11 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ⟦?⟧ βεήγσεν ταρισετεπαετ, Καὶ ταρὶ τῦύν τξ ἕεἂνῃ
 ⟦?⟧ πραχβέντοαι, ἃς αατ´ ἐπέεληαιν ἐζεμεσνῆς ἐκλαῖτο
 
-## col. 787  (PDF p. 396, main scan; Greek on the Latin side; image PG117_c0787.jpg)
+## col. 791  (PDF p. 396, main scan; Greek on the Latin side; image PG117_c0787.jpg)
 
 ἂν μὴ λήβης βυθοῖς παραῤῥυς ἔργα βιωφαλῆ καὶ μνήμης ἐτέξιαι
 
-## col. 789  (PDF p. 397, main scan; image PG117_c0789.jpg)
+## col. 793  (PDF p. 397, main scan; image PG117_c0789.jpg)
 
 |ᴬ| «στῆς, ἐποζύυνυται. δς δὲ τοτέρτης φολαιῆς
 τῆς νυκτὸς ἁρχομένης, ἑβδόμης ἡμέρας διαφαιεύ-
@@ -19749,7 +19749,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ἂν ἀναιμωτὶ τὸν Ἰνάννην τῶν ἀρχείων κατέσκασαν·
 τεοντιτὸν ἀξιόχρεων τῶν ὁπ´ ἐκείνῳ τεταγμένων τῶ
 
-## col. 792  (PDF p. 398, main scan; image PG117_c0792.jpg)
+## col. 796  (PDF p. 398, main scan; image PG117_c0792.jpg)
 
 |ᴬ| έραιτον) ἐλλὲ γὰρ, τῇ μαγέθει τοῦ πάθυς τάς
 ξεφίας παταλαμξένει σηκὸν, τῇ τύχῃ καὶ τῇ φορᾷ
@@ -19782,7 +19782,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 διανέκαμπτε, κακῶν ἀπαθής· ἐν ἕλματι ξέ, καὶ
 |ᴰ| σφαιφισμοῖς, καὶ ἀκοντισμοῖς, καὶ τόξων ἐντάσεσι
 
-## col. 793  (PDF p. 399, main scan; image PG117_c0793.jpg)
+## col. 797  (PDF p. 399, main scan; image PG117_c0793.jpg)
 
 τὸ εὐαργετεῖν τεὺς ὁμοφόλοως μοπῆς, κἂν τοὺς βασι-
 Ἀκοὺς θησαυροὺς εἰς τὴν εῶν ἕομένων διανομὴν
@@ -19802,11 +19802,11 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 πεφελήν. Ὁ  Πελόεσατος τὸν τῆς πατριαρχΐας
 ρὅτα θρόνον κατεῖχε. Θεῖός τέ τε ἓν καὶ ζίων τῦ
 
-## col. 796  (PDF p. 400, main scan; image PG117_c0796.jpg)
+## col. 800  (PDF p. 400, main scan; image PG117_c0796.jpg)
 
 ⟦?⟧ σνατες τῷ βααιλαῖ ειλαῖν αἱσηγοῖεο· ἔλλως γὰρ εὐχ
 
-## col. 797  (PDF p. 401, main scan; image PG117_c0797.jpg)
+## col. 801  (PDF p. 401, main scan; image PG117_c0797.jpg)
 
 |ᴬ| ⟦?⟧ Βʹ. Ἐνιαῦτεν ἕιχιρδας ιαρᾶς καὶ ῥεετνης
 ⟦?⟧ στεξέροτες, τὴν προσοῦσσν εὐτξ κτῆσιν Δνέκαξεν
@@ -19823,7 +19823,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 σας τεῖς παλαοῖς ἕθραις τῶν τᾷ ἱερᾷ νόσῳ παρνότ-
 |ᴮ?| ⟦?⟧ των καὶ ἑέρας σθίαςι ταὶ τιέτιαυ τὸν
 
-## col. 801  (PDF p. 403, main scan; image PG117_c0801.jpg)
+## col. 805  (PDF p. 403, main scan; image PG117_c0801.jpg)
 
 ϛʹ. «ξίαν ἀρχὴν ἐξαπίσταρας τὴν ἑιερτέτηυ παὶ
 πρβτην, ἥτις ἓκ τεῦ μὴ ἕντες εἰς τὸ εἶται τὺ τεῦ
@@ -19843,7 +19843,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ⟦?⟧ ἐεὶ τῶν ξώαον ἀιαβιβέζω τῶν ἐκκλησίαστιαδο-
 ὡς μὴ λάθοι κατὰ γωνίαν τὸν βίον διηντλτκὸς, ἂν-
 
-## col. 804  (PDF p. 404, main scan; image PG117_c0804.jpg)
+## col. 808  (PDF p. 404, main scan; image PG117_c0804.jpg)
 
 ϛʹ. Τωάνις ξὰ τῷ αὐακράτορι πολλαῖς ταῖς φροι-
 πίσιν ἐταλαυτεύτεο ἢ διάνοια, οἷᾳ δὴ αρο-
@@ -19861,7 +19861,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τῷ βασλεῖ, ἐμπειρίαν ἕκ πλλῆς μελέτης τῶν ἐγα-
 των ἐκέκτητο. Πρὸς μέντοι τὸν Σφανδοτλέδον.
 
-## col. 805  (PDF p. 405, main scan; image PG117_c0805.jpg)
+## col. 809  (PDF p. 405, main scan; image PG117_c0805.jpg)
 
 τὸν τῆς Ῥωσσικῆς πανοπλίας κατάρχοντα, ἔγνω
 διαπηρυκαθασθαι. Καὶ δὴ πρέσδεις ὡς αὐτὸν ἐκπέμ-
@@ -19897,7 +19897,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τοῦ κατ´ ἐκείνου καιροῦ καταῤῥαγέντων πολέ-
 ἕων, καὶ γενναίων στρατηγῶν δλωλότν, ἰεκηρόρου
 
-## col. 809  (PDF p. 407, main scan; image PG117_c0809.jpg)
+## col. 813  (PDF p. 407, main scan; image PG117_c0809.jpg)
 
 Κοπρωνύμου ἡσσηθῆναι Πυσοὺς, καὶ αὖθις καρὰ
 τοῦ ἐγγόνου αὐτοῦ Κωνστανείνου τοῦ τῆς Αγού-
@@ -19943,7 +19943,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 μὴ λεληθέναι τὸ. ] τοῦ σοῦ πταῖσμα πατρὸς Τγ-
 γορος, ὃς τε τὰς ἐνόρκους σπονδὰς παρὰ φαῦ-
 
-## col. 812  (PDF p. 408, main scan; image PG117_c0812.jpg)
+## col. 816  (PDF p. 408, main scan; image PG117_c0812.jpg)
 
 λον θεμενος, σὺν μεγάλῳ κινήματι καὶ μυρίοις σκά-
 φεσι κατὰ τῆς βασιλευούσης ἐκπλεύσας, μόλις σὺν
@@ -19994,13 +19994,13 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 καλαῖσθαί τα τὸν βαβουλημένον αὐτῷ ἀντιτάττα-
 σθαι· τὸν δὲ Πέτρον, ἀλκῆς καὶ μένους παρ´ ὁπό-
 
-## col. 811  (PDF p. 408, main scan; Greek on the Latin side; image PG117_c0811.jpg)
+## col. 815  (PDF p. 408, main scan; Greek on the Latin side; image PG117_c0811.jpg)
 
 ταγωνζόμενοι· εἰ καὶ αὐτὸς ἐξ ἐγνοίας κατὰ τὰ σκιατραφοῦντα γύναια τὴν Ῥωσσικὴν ἡγεῖται ἀλ-
 κὴν, καὶ, ὥς τιτα νήπια ὑπομάζια μορμολυκείοις τισὶ, ταύταις ταῖς ἐκειλαῖς, ἡμᾶς πειρᾶται Σαδίτ-
 τεσθαι. ε
 
-## col. 813  (PDF p. 409, main scan; image PG117_c0813.jpg)
+## col. 817  (PDF p. 409, main scan; image PG117_c0813.jpg)
 
 νοεαν ὑποπλησβέντα, τὸν ἴππον τε σφοδρῶς κεντρί-
 σαι τεῖς μύοαψι, καὶ τὸ δόρυ πραταιῶς διαγκυλησά-
@@ -20049,7 +20049,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 νιζόμενος. Ἐπλεονέκτει δὲ πλήθει τὸ στράεευμα τῶν
 ἐναντίων ὑπὲρ τοὺς τρισμυρίους τελοῦν· οἱ γὰρ τῷ
 
-## col. 816  (PDF p. 410, main scan; image PG117_c0816.jpg)
+## col. 820  (PDF p. 410, main scan; image PG117_c0816.jpg)
 
 νες τῶν μυρέων ἐτόγνανον. Τῆς δὲ συμπλσκῆς
 γενομένης καρ´ ἀμφοτέριν, ἕπιπτον οἱ νεανικώτα-
@@ -20099,13 +20099,13 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ὁσημέραι γυμνάζεσθαι, ὡς μὴ ἀπόμαχοι εἶεν ἐπὶ
 τὸν τῶν ἀγώνων καιρὸν, μαιονεκτοῦκτες ἐν τῇ μάχῃ
 
-## col. 815  (PDF p. 410, main scan; Greek on the Latin side; image PG117_c0815.jpg)
+## col. 819  (PDF p. 410, main scan; Greek on the Latin side; image PG117_c0815.jpg)
 
 ἀέχεται ξὲ ταύτην παρὰ τὸν αὐχένα ὁ ἵππος, ὃν διαμπαρὰς ἀποτέμιαται· Δ δὲ Εαύθης, ἅμα τῷ ἵπιῳ
 κατανενθεὶς, πρὸς τοῦ Κωνσταντίνου ἐναποσφάττεται.
 «
 
-## col. 817  (PDF p. 411, main scan; image PG117_c0817.jpg)
+## col. 821  (PDF p. 411, main scan; image PG117_c0817.jpg)
 
 ΙΕ. ΟΟΙαʹ. Ἐν ᾧ δὲ ταῦτα Ἰωάννη τῷ βασιλεῖ
 κατὰ τῶν Ἕως διασπούδαστο. Ὡάρδας ὁ Λοὺξ, ὃ
@@ -20136,7 +20136,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 δὲ καὶ χειρῶν ἰσχύῒ μηδειὲ εἴκων τῶν ἐπ´ ἀλπῇ
 καὶ ῥύμῃ μεγαλπυχουμένων ἀνθρῶν. Ἐπαὶ δὲ ἱκα-
 
-## col. 820  (PDF p. 412, main scan; image PG117_c0820.jpg)
+## col. 824  (PDF p. 412, main scan; image PG117_c0820.jpg)
 
 νὸν ὁ Βάρδας παρὶ αὐτὸν ἐώρα στῖφες συνεῤῥυςκὸς,
 ὡς οἷόν τε εἶναι καὶ εἰς συναστεσμὸν ἀῤῥαγη παρα-
@@ -20191,13 +20191,13 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 κτρῶς αὐτοὺς κατακαίνοντες. Τίς γὰρ ἀτέραμνος οὕτω
 καθέστηκεν, ὡς ὑποστῆναι τὴν ῥοπὴν τοῦ ἡματέρου
 
-## col. 819  (PDF p. 412, main scan; Greek on the Latin side; image PG117_c0819.jpg)
+## col. 823  (PDF p. 412, main scan; Greek on the Latin side; image PG117_c0819.jpg)
 
 Θάρθα τοκεεὺς, ἐς μὲν τὴν νῆσον Λέσβον φρουρούμενος, διὰ Σταφένευ δὲ, τοῦ ἑπισκόκου Ἀβάω,
 τοῖς Μακαδόσι κρήματα καὶ τεμὰς ὁπισχνούμενος, καὶ δάχασθαι αὐτὸν ἐκ τῆς νήσου ἀναγόμενου
 προερεπόμενος καὶ συνεπιτίθεσθαι, καὶ συναργάζεσθαι αὐτῷ τὴν τοῦ Τωάννου τῶν ἀνακτορίων καθαί-
 
-## col. 821  (PDF p. 413, main scan; image PG117_c0821.jpg)
+## col. 825  (PDF p. 413, main scan; image PG117_c0821.jpg)
 
 |ᴬ| κινήματος, καὶ φὴ εὐθὺς ὁποθειλάσας πρὸς φυγὴν
 ἐπιβεῖν; Τοιγαροῦν παραινοῦμεν ὁμῖν, πρὸ τῶν
@@ -20232,7 +20232,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ἐπισπομένων συνωμοτῶν ἀπηνῶς καὶ ἀφιλανθρώπως
 χωραῖν συνεῖδε μηκέτι διτμέλλειν ἢ ῥαθυμεῖν
 
-## col. 824  (PDF p. 414, main scan; image PG117_c0824.jpg)
+## col. 828  (PDF p. 414, main scan; image PG117_c0824.jpg)
 
 |ᴬ| ὡς μὴ τῇ τοιαύτῃ ῥᾳστώνῃ καιρὸν σχοίη τὸ τοῦ
 ἀποστάτου ἑταιρικὸν, καὶ πόλαις πορθεῖν, καὶ εἷς
@@ -20259,7 +20259,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 Ἐνεχείριζε δὲ αὐτῳ καὶ τόμους, κατασεσημαμένους
 |ᶜ?| ἐκ χρυσοῦ σφραγῖσι βασιλικαῖς, οἷς ἐνεγέγραπτο εἰ
 
-## col. 825  (PDF p. 415, main scan; image PG117_c0825.jpg)
+## col. 829  (PDF p. 415, main scan; image PG117_c0825.jpg)
 
 ταξιάρχων καὶ στρατηγῶν ταὶ πατριπίοου τιμαί
 Τεύτεις ἐγκαλευσάμανος δεειοῦσθαι τοὺς γνερσιμα-
@@ -20311,7 +20311,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 το κρλνμενον λέοντα κταίτας ἐνηλεῶς, ἐμὲ δὲ
 μάτην παριορίσας, τόν τε φύντα καὶ τὸνὁμαίμονα
 
-## col. 828  (PDF p. 416, main scan; image PG117_c0828.jpg)
+## col. 832  (PDF p. 416, main scan; image PG117_c0828.jpg)
 
 |ᴬ?| ἀφῶς καὶ ἐφιλαντρώαως ἀποτυφλώσας ἐπὶ προφά-
 σαι μηδαμιᾷ, τὸν βίευ ἐβίωτον τίθαμαι. Διὰ ταῦτα
@@ -20347,7 +20347,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 δας ξὲ, τὸν τούτων δρασμὸν ξιαγνοὺς, καὶ ὅπως
 ἀπροφασίστως αὐτοῦ ἀπαῤῥάγησαν, ἤσχαλλεν,
 
-## col. 829  (PDF p. 417, main scan; image PG117_c0829.jpg)
+## col. 833  (PDF p. 417, main scan; image PG117_c0829.jpg)
 
 |ᴬ| ὡς εἰκὸς, καὶ τυὺς ὁπολειφβέντας ἱκατείαις ἐξελι-
 πάρει, μὴ καταπροϊοῦται λέγων αὐτὸν, καὶ ὃν συν-
@@ -20388,7 +20388,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ἑκαυτόν. Ἐέσεον οὖν τῶν φυκτῶν τῶν οἱκαιοτάτωιν
 τριακοσίους ἐς τὸ ἀσφαλὲς ὡπλισμένους ἀνειληφὼς,
 
-## col. 832  (PDF p. 418, main scan; image PG117_c0832.jpg)
+## col. 836  (PDF p. 418, main scan; image PG117_c0832.jpg)
 
 λάθρα τοῦ χάρακος ἕξεισι, καὶ τὴν ἐπὶ εὸ τῶν Τυ-
 κληται, ᾔαι· . ] ὅπαρ, τὸ τῆς τύχης παλίμβο-
@@ -20437,12 +20437,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 θαενὴν, καὶ ἐμηχαναῖν ὅ τι καὶ δρᾶσῃ, καὶ ὅπως
 ἐκφύγο οὕτω θρασὺν ἄνδρα καὶ ἀκαταγένισιεν. Ἤδη
 
-## col. 831  (PDF p. 418, main scan; Greek on the Latin side; image PG117_c0831.jpg)
+## col. 835  (PDF p. 418, main scan; Greek on the Latin side; image PG117_c0831.jpg)
 
 τὰ μὲν τῶν τίσεων χωρία τοιαύτας ἀνέκαθεν τὰς ἐπωνυμίας εἰλήφεσαν. Οὐ παρέλεον δὲ ἴσως δόξει τὸ
 καὶ τὸν τρόπον τῆς τοῦ Λέοντος ἐκτυφλώσεως κατὰ παραδρομὴν ἐξειπεῖν.
 
-## col. 833  (PDF p. 419, main scan; image PG117_c0833.jpg)
+## col. 837  (PDF p. 419, main scan; image PG117_c0833.jpg)
 
 |ᴬ?| δὲ καὶ τῶν ἄλλων ἀπειρηκότων Μυσῶν καὶ πρὸς φυ-
 γαδείαν τρεπομένων, ἀγγελίαν πρός τινος λέγαται
@@ -20488,7 +20488,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τοῦτο . ἸΤ] δυσπραγίαε αὐτὸν περιήλασαν, ὡς
 |ᴰ?| φυγάδα νῦν καθορᾶσθαι τὸν τῆς Ῥωμαϊκῆς καταρ-
 
-## col. 834  (PDF p. 419, main scan; image PG117_c0834.jpg)
+## col. 838  (PDF p. 419, main scan; image PG117_c0834.jpg)
 
 ⟦?⟧ ν φαταει. τίε Ει Χπαππίε α. Ε πλήθει περιαστοι-
 ⟦?⟧ χῆσθαι χρεῶν· εοτίεια Οει , ἄσαιια. Οίασγεσαι. Ἕα-
@@ -20503,7 +20503,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ⟦?⟧ ἀστοιχίζετο, ρτταλα σοσεσ τ γικεοιλασλία τίτιω
 ⟦?⟧ πσίείωτς. ερίτε. εσὴε, τὰ Εεδηὰ ξλιε βαλας κιῦ, ξ
 
-## col. 836  (PDF p. 420, main scan; image PG117_c0836.jpg)
+## col. 840  (PDF p. 420, main scan; image PG117_c0836.jpg)
 
 ἕαντα στρατιᾶς. Ὁ δὲ, ὕθλον τηνάλλως τοὺς τοιού-
 τους λόγους τιθέμενος, πλησιέστερον βει, πλήττειν
@@ -20556,7 +20556,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 κεμίζειν, καὶ χορτάσματα τῶν ὑκοζυγίων, καὶ ἀπο-
 γφῶνια ἕπλα τῇ στοστιᾷ, ὡς μὰ τινος τούεων κατὰ
 
-## col. 837  (PDF p. 421, main scan; image PG117_c0837.jpg)
+## col. 841  (PDF p. 421, main scan; image PG117_c0837.jpg)
 
 |ᴬ| ᾧ δὲ ταῦτα παρασκευάζετο, Θεοβέραν, τὴν τοῦ αὔτο-
 κράτορος Κωνσταντίνου τοῦ Πορφυρογεννήτου παῖδα,
@@ -20579,7 +20579,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τοδαπὴν τοῦ πολαμεῖν ἐμπερίαν, ὁπέτη παρὰ τὰς
 μάχας τοῖς ἀλκιμωτέτοις ἀνράσιν ἐπιιανόηται.
 
-## col. 840  (PDF p. 422, main scan; image PG117_c0840.jpg)
+## col. 844  (PDF p. 422, main scan; image PG117_c0840.jpg)
 
 καίδεκα χωρεῖν ἔνδον ἄνδρας δυνάμενων, σκολεέν τα
 πρησφύγετον κεκτημένον τὴν ἕυεδον, ἐξαυτῆς ἐγαε-
@@ -20610,13 +20610,13 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 κεκλημένον ξισῶν, ἐα τῆς ἕυ κὲν ἐκδιεθεανον, ὑπο-
 βόμενόν τε κατὰ γῆν ἀμηχάνῳ τοῦ Δημιουργου
 
-## col. 839  (PDF p. 422, main scan; Greek on the Latin side; image PG117_c0839.jpg)
+## col. 843  (PDF p. 422, main scan; Greek on the Latin side; image PG117_c0839.jpg)
 
 σοφίᾳ· καὶ αὖθις ἐκ τῶν Κελτιῶν ὁρέων ἕναπιδθοντα, ἐλισσόμανόν τε ἕιὰ τῆς Εὐρώπης, καὶ εἰς
 πέντε τερνόμενὸν στόματα, σὸν ῥοῦν ἐσβάλλειν παρὰ τὸν Πόνεον, ὃς Εβξιτος Διομέζαται. Τιὰς εὸ διαῶν
 τὸυ τὴν Ἐδετὴυ τέμιονεα γῆυ· τυγχέταεν, ὃν καὶ ἢάγγην κικλήσκαιν εἰέθασι παρ´ ᾧ ἐξτυρίακται
 
-## col. 841  (PDF p. 423, main scan; image PG117_c0841.jpg)
+## col. 845  (PDF p. 423, main scan; image PG117_c0841.jpg)
 
 |ᴬ| ἐπὶ τὸν ἕστρον ἀνήχθησαν. τωάννης ξα ὁ αὐτοκρά-
 τωορ, τοῦ τυζαντίου ἐπάραε, ἐς τὴν Ἀριανοῦ σὺν
@@ -20648,7 +20648,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 εἰ ἐξαυτῆς ἀρπάσωμεν τὸν καιρὸν, καὶ ὡς ἔχομαν
 |ᶜ?| τάχους ἐνσκαυααάμενοι, τὴν ἐσισνεομένην ὁδὸς
 
-## col. 844  (PDF p. 424, main scan; image PG117_c0844.jpg)
+## col. 848  (PDF p. 424, main scan; image PG117_c0844.jpg)
 
 |ᴬ| παροθεύσωμεν, πρὸ τοῦ Ταυροσκύθας αἰσθέσθαι τίν
 ἡμῶν ἔφοδον, καὶ εἰς ἀλκὴν κατὰ τὰς βωσχωρίας
@@ -20697,7 +20697,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 |ᴰ| τρισχίλιοι. τὸ ξὲ λοιπὸν στρατιωτικὸν ματὰ τοῦ
 θητιποῦ, φέρον τὰς ἔλαπδλεις καὶ τὰς παντοδα-
 
-## col. 845  (PDF p. 425, main scan; image PG117_c0845.jpg)
+## col. 849  (PDF p. 425, main scan; image PG117_c0845.jpg)
 
 πὰς μηχανὰς, βάδην ἐξᾶπισθεν εἴπτος· ἅμα τῷ
 προέδρῳ Βασιλείῳ, ᾧ τὴν τούτων ὁ βασιλεὺς ἐπέτριψα
@@ -20743,7 +20743,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ἠκροβολίζοντο. Τηνικαῦτα λέγαται καὶ τὸν Πατρίκιον
 ⟦?⟧ Ξʹ. Ε. ΠΕε Α.
 
-## col. 848  (PDF p. 426, main scan; image PG117_c0848.jpg)
+## col. 852  (PDF p. 426, main scan; image PG117_c0848.jpg)
 
 Καλοκύρην, τῇ Πραισθλάδρ ἐπιχριάζοντα, ὅσταρ
 τὴν τωσικὴν πανοπλίαν κατὸ τῶν ἕοτῶν τὸ πρθαι
@@ -20774,7 +20774,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ταῖος νεανίσκος, ἄρτι πυρσαῖς θριεὶν ἐπιχυοάζων
 τὴν γένυν, ἐκ τῆς τῶν Ἀνατολικῶν ὁρμώμενος
 
-## col. 849  (PDF p. 427, main scan; image PG117_c0849.jpg)
+## col. 853  (PDF p. 427, main scan; image PG117_c0849.jpg)
 
 ⟦?⟧ τῆς. Σ σιεεασιτς ἕιομα, μισονζατης ἑπίμλησις, « παρε
 θατίρᾳ μὲν τὸ ξίφος σπασάμενος, τῇ λαιᾷ δὲ τὴν
@@ -20816,7 +20816,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 περιπυκάζοντα, καὶ προσαχθῆναι τῷ βασιλεῖ· ὁ δὲ, τοῦτον δεξάμενος, διὰ τιμῆς ἦγε, κοίρανον Βουλγά
 ων ἀποκαλῶν, φάσιν τα, ἥκειν Νοσοῖς τιμωρήσων, δεινὰ πεπονθόσι πρὸς τῶν Σκυθῶν.
 
-## col. 852  (PDF p. 428, main scan; image PG117_c0852.jpg)
+## col. 856  (PDF p. 428, main scan; image PG117_c0852.jpg)
 
 |ᴬ| μανεῖς ἐποκτείνοντες, τὰ δὲ κρήματα ξιαρπέζονεες.
 Τηνικαῦτα καὶ τῇ βασιλείῳ αὐλῇ προαέβαλλον, ἐν ᾗ
@@ -20861,13 +20861,13 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τῆς χώρας τῆς τῶι Νυσῶν· ἢ, τοῦτο μὴ βοωλομέ-
 νεο·, ἀλλ´ αἰς τὴν σύντροφον αὐθάδτιαν ἀπακλί-
 
-## col. 851  (PDF p. 428, main scan; Greek on the Latin side; image PG117_c0851.jpg)
+## col. 855  (PDF p. 428, main scan; Greek on the Latin side; image PG117_c0851.jpg)
 
 νης ἀφίξεως. β] τῶν Σκυθῶν. Τφέγκελος δὲ παρὰ τὸν Σφενδοσϊλάβον ζχετο, φυγῇ ματ´ ὀλίγων
 κλέψας τὴν συτηρίαν· αὖθις δὲ ἀνηρέθη, ὥσγε μοι ἤδη εἰρήσεται. Ἀλλ´ οὕτω μὲν ἡ Πραισθλάβα, ἐν
 δυσὶν ἡλίοις ἀλοῦσα, ὁπὸ Ῥωμαίοις ἐγένετοι
 
-## col. 853  (PDF p. 429, main scan; image PG117_c0853.jpg)
+## col. 857  (PDF p. 429, main scan; image PG117_c0853.jpg)
 
 νεντος, παντὶ εθένεε ἐπιοῦσαν τὴν Ῥωμαϊκὴν
 ἀμύτεσθαι δύναμιν. Ταῦτα μὲν ἐπαγγέλλειν Σττνδο-
@@ -20893,7 +20893,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 |ᶜ?| γνωσιμαχήσας, καὶ ἀνασκοπήσας, ὡς, εἰ πρὸς
 Ῥεμαίους οἱ ἕυσοὶ ἐποκλίναιαν, εὖκ αἷς καλὸν αὐτῷ
 
-## col. 856  (PDF p. 430, main scan; image PG117_c0856.jpg)
+## col. 860  (PDF p. 430, main scan; image PG117_c0856.jpg)
 
 δεαφάροντας συνειλοθῶνς τῶν Μυσῶν, εἰς τριακοτίους
 ταλευτήσει τὰ πράγμαια, τοὺς γέναι καὶ δυναστείᾳ
@@ -20918,7 +20918,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τωων τῷ βασιλεῖ, αὐθωρὸν κατασπαβίζειν τούτοως
 περοσέτατταν. Οε δὲ, κηξὲν μελλήσαντες, ξίφεσιν
 
-## col. 857  (PDF p. 431, main scan; image PG117_c0857.jpg)
+## col. 861  (PDF p. 431, main scan; image PG117_c0857.jpg)
 
 ἄρδην ἐμέλισαν ἅπαντας. Ἆρτι δὲ τῶν στρατευμά-
 των ἐς τὸν πρὸ τοῦ Δορυστόλου χῶρον συναλθόστεσν.
@@ -20965,7 +20965,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 κράτορα· ὁ δὲ ἀξιωμάτων τότε διανομαῖς καὶ δεξιώσεριν ἑσειάσεων ἐφιλοφρονεῖτο τούτους, καὶ προ-
 υμοτέρους ἐπὶ τὰς μάχας εἱργάζετο.
 
-## col. 861  (PDF p. 433, main scan; image PG117_c0861.jpg)
+## col. 865  (PDF p. 433, main scan; image PG117_c0861.jpg)
 
 τῶν Δειπαίως σε ἐπιβαίναιν, καὶ τοῖς παλεμῖοις ἀνε-
 ⟦?⟧ αγωτῖζασθαι. Ἐι μαῖοι ξὰ, σασωθᾷ τοῖε ὅπλτε-
@@ -21016,7 +21016,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ὁ τοῦ αὐτοκράτορος Νικητόρου ὁμαίμων, ἐπὶ τὴν
 κατὰ Λέσεον!.ΟΟ ἔθήθυμναν ἅμα Νεκηφόρφ
 
-## col. 864  (PDF p. 434, main scan; image PG117_c0864.jpg)
+## col. 868  (PDF p. 434, main scan; image PG117_c0864.jpg)
 
 |ᴬ?| τῷ υἱῷ φρουρούμενος, ὥς μοι ἤδη δεδήλονται, χροσῷ
 τοὺς φρουροὺς διαφθείρας, ἐς ἀποστασίαν ἐπέκλετεν,
@@ -21067,11 +21067,11 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 καλάσας ἐπῄει. Παρὰ Λέοντα ξὲ τὸν Πατρίκον καὶ
 πλωΐρου ἀρουγγάριον ἀφικόμενος, ὃς τότε παρὰ
 
-## col. 863  (PDF p. 434, main scan; Greek on the Latin side; image PG117_c0863.jpg)
+## col. 867  (PDF p. 434, main scan; Greek on the Latin side; image PG117_c0863.jpg)
 
 βασιλικῶν κλαδούχων θωραῖς ὁποποτηεέμενον, κηρῷ τὰς κλαῖς ἑατυποῦν ἕπεισαν, καὶ αὐτοῖς ἐπι-
 
-## col. 865  (PDF p. 435, main scan; image PG117_c0865.jpg)
+## col. 869  (PDF p. 435, main scan; image PG117_c0865.jpg)
 
 |ᴬ| βασιλέως τὴν τοῦ Βυζανείου ἐκενείριστο πρόνοιαν,
 πιάντα τούτῳ δηλοῖ· καὶ ὡς ὁ Κουροπαλάτης ἐκ τῆς
@@ -21088,7 +21088,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 |ᴮ| αʹ. Ἀλλ´ οὕτοω μὲν τῷ βουροπαλάτῃ Λέοντι τὰ
 τῆς τυραννέδες εἰς δεινὸν καὶ ὁλέθριον κατέληἑα
 
-## col. 868  (PDF p. 436, main scan; image PG117_c0868.jpg)
+## col. 872  (PDF p. 436, main scan; image PG117_c0868.jpg)
 
 |ᴬ?| τάλος. Οἱ δὲ Ῥῶς συνασαίσαυτας (αὖ γὰρ ὁ λό-
 γος, ὅθεν ἐξλθη, ἐκέκαισιν), Δπὶ τὸ παβίον ἐξῄεσαν,
@@ -21132,12 +21132,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τὴν τῶν ἐναντίων ῥοαὴν, ἀλλὰ τῷ τοῦ σφῶν στρατη-
 γοῦ πέθαι ἑκτόπως καριαλγήσαντας, τὰ σάκη κάτω
 
-## col. 867  (PDF p. 436, main scan; Greek on the Latin side; image PG117_c0867.jpg)
+## col. 871  (PDF p. 436, main scan; Greek on the Latin side; image PG117_c0867.jpg)
 
 θείους παπαρφνήκει σηκοὺς, βυμοῦ βαρβαριαοῦ γογονὼς παρανάλωμα. Λέγεται· γὰρ πολλοὺς τῶν
 κατὰ Νυτίαν καραΐσαι, καὶ τὰ τούτειν ἕκιπλα ταὶ σκύη τὰ ἱερὰ εἰς ἰιωτικὰ ματασκευάσαι καιμήλια
 
-## col. 869  (PDF p. 437, main scan; image PG117_c0869.jpg)
+## col. 873  (PDF p. 437, main scan; image PG117_c0869.jpg)
 
 |ᴬ| μαβὸν ἄραντας, ἐχώρουν διὲ τοῦ ἅστεις, οὓς ἕπισκῖ.
 κανοι Ῥωμαῖοι ἀπέκτεινον. Ἕδη δὲ νωκτὸς κατα-
@@ -21179,7 +21179,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 κλέψαι τὴν φυγήν· μὴ γὰρ οἵους τε καθεστάναι
 ἑππόταις πανσιδήροις ἀνδράσι συμπλέκεσθαι, ἀπε-
 
-## col. 872  (PDF p. 438, main scan; image PG117_c0872.jpg)
+## col. 876  (PDF p. 438, main scan; image PG117_c0872.jpg)
 
 |ᴬ| βαλόντας καὶ ταῦτα τοὺς πρωταγωνιστὰς, ὃφ´ ὧν
 τὸ στρατόπεδον ἀναῤῥώννυτο, καὶ οἱ θυμοὶ τῶν
@@ -21220,11 +21220,11 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τετάρτην ἥλαυνεν ὁ Ἰούλιος μὴν), παρὶ καταφορὰν
 ἕντος ἡλίου, πανσυδὶ τῆς πόλεως ἐξελθόντες ἱ Ταυ-
 
-## col. 871  (PDF p. 438, main scan; Greek on the Latin side; image PG117_c0871.jpg)
+## col. 875  (PDF p. 438, main scan; Greek on the Latin side; image PG117_c0871.jpg)
 
 εὐσὸ γὰς ἔβιρον ἡρῖν φαύγουσιν ἐς τὴν πατρίδα φοιτῇν, ἀλλ´ ἢ νικῶντας ζῇν, ἢ εὐκλεῶς ταλευτᾷν,
 
-## col. 873  (PDF p. 439, main scan; image PG117_c0873.jpg)
+## col. 877  (PDF p. 439, main scan; image PG117_c0873.jpg)
 
 |ᴬ| ⟦?⟧ τοσκζθαι, πανεὶ σθέναι διακινδνιαόαευ ᾑροῦντο, αἷς
 τἄλαγγα καρταρὰν συνασκίσαντος, καὶ πσοβαλέντας
@@ -21265,7 +21265,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ραττε φάλαγγας. Τοῦτόν φασι μήτε πρότερόν τις εὐ
 |ᴰ?| ἓν τῷ στρατοπέδῳ θεάσασθαι, οὔτ´ αὖθις μετὰ τὴν
 
-## col. 876  (PDF p. 440, main scan; image PG117_c0876.jpg)
+## col. 880  (PDF p. 440, main scan; image PG117_c0876.jpg)
 
 |ᴬ| ἐ μάχην ἑειρακέναι· καίτοι βασιλέως αὐτὸν ἄναψηλαι
 τῶντος, ὡς δυρεαῖς ἐπαξίως φιλοφρονήσαιτο, καὶ »
@@ -21315,12 +21315,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ἀπαλῦσαι, καὶ Μυσίας ἀφέξασθαι, καὶ τρὸς τὴν σφῶν
 ἀναζεῦξει πατρίδα· Ῥμαίους δὲ καραχωρῆσαι
 
-## col. 875  (PDF p. 440, main scan; Greek on the Latin side; image PG117_c0875.jpg)
+## col. 879  (PDF p. 440, main scan; Greek on the Latin side; image PG117_c0875.jpg)
 
 Νθητρὶ τοῦ Θεοῦ καὶ Δεσπότου μου παιθαρχεῖν· φάμενος δὲ τοῦτο εὐθὸς οἶχεσθαι, καὶ οὕτω τὸν ὅπνον
 σπφπτῆναι τῆς παρθένου τῶν ἐφθαλμῶν. Ἀλλὰ τῇ μὲν παρθέτῳ τὸ ὅπαρ ἐς τοῦτο συνεπεραίνετο.
 
-## col. 877  (PDF p. 441, main scan; image PG117_c0877.jpg)
+## col. 881  (PDF p. 441, main scan; image PG117_c0877.jpg)
 
 αὐτοῖς τοῦ ἀπόπλου, καὶ μὴ ἀναγομένοις ἐπιτεθὴ-
 σασθαι ματὰ τῶν πυρφόρων νεῶν (κτόπως γὰς
@@ -21332,7 +21332,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 εἰληφότας τὸν σΐτόν φασιν ἄνδρας δισμυρίους πρὸς
 τοῖς δισχιλίοις, οἳ ἐκ τῶν ἐξήκοντα χιλιάδων
 
-## col. 879  (PDF p. 442, main scan; image PG117_c0879.jpg)
+## col. 883  (PDF p. 442, main scan; image PG117_c0879.jpg)
 
 ⟦?⟧ τίσαρο τετν ειγφλσσθΤ. Β. ) Μιλιονταατία
 |ᴬ| κρι Εαττ. Πεε. Ετεὶ.υ. ἃ, ἀριθμὸν χιλιοντα-
@@ -21341,7 +21341,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 ⟦?⟧ τω τνεν χελεομβὴ, φατρπετ, ρἰτοτ) Ἄσνεντιαντς
 ⟦?⟧ α Ε. ἔραὰς. ἔλτεα. τi ΚτΦ Β, Ε. ἤμε ὕο
 
-## col. 880  (PDF p. 442, main scan; image PG117_c0880.jpg)
+## col. 884  (PDF p. 442, main scan; image PG117_c0880.jpg)
 
 |ᴬ?| τῆς Ῥωσικῆς στρατιᾶς τότε τὸν ὅλεθρον ἔφυγον·
 τὰς γὰρ τριάκοντα καὶ ὀκτὼ χιλιάδας ἡ Ῥωμαϊκὴ
@@ -21392,7 +21392,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 πλὴν τοῦ καθαρὰ εἶναι, διαφυλάττουσα. Ποί ἰεσει-
 ἄεοτι διλλέττοωσα.
 
-## col. 881  (PDF p. 443, main scan; image PG117_c0881.jpg)
+## col. 885  (PDF p. 443, main scan; image PG117_c0881.jpg)
 
 βαιδώρευ μετονομάσας, φυλακήν τε ἀξιόμαχον ταύτῃ
 παραλεπὼν, ματὰ μεγίστων τροπαίων ἐπάνεισιν ἐπὶ
@@ -21433,7 +21433,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τασκάσας εἰς γῆν, καὶ τὴν Μυσίαν Ῥωμαίοις καθυποτάξας, παρὰ τὸ Βυζάντιον ἐπανελθὼν διανεῖ-
 μαζε. καὶ τὸ ὁπήοον δώροις, ὡς εἰκὸς, ἐφιλοφροναῖτο, καὶ θαλείαις ἐθεράπευεν ἑστιάσεσιν.
 
-## col. 884  (PDF p. 444, main scan; image PG117_c0884.jpg)
+## col. 888  (PDF p. 444, main scan; image PG117_c0884.jpg)
 
 τ καὶ σταθηρᾶς αἰθρίας κατὰ τὴν παρίγειον ἡπλωμέ-
 νης, τοῦ Βυζαντίου ἀπάρας ὁ αὐτοκράτωρ κατὰ τῶν
@@ -21480,11 +21480,11 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 |ᴰ?| αἰβεῶς ἡμύνατο, σκνιπῶν αὐτοῖς καὶ κωυώπων σμήνη
 ἀντιστρατεύσας, καὶ φυγόδας παρασκευάσας ἐξαυ-
 
-## col. 883  (PDF p. 444, main scan; Greek on the Latin side; image PG117_c0883.jpg)
+## col. 887  (PDF p. 444, main scan; Greek on the Latin side; image PG117_c0883.jpg)
 
 τῆς, καὶ τούτῳ τῷ τρόπῳ τοὺς δυσμενεῖς καταγωνισάμενος. Ἦν καὶ ἐοίκητον εὖρον ὁ μασιλεὺς, τῶν
 
-## col. 885  (PDF p. 445, main scan; image PG117_c0885.jpg)
+## col. 889  (PDF p. 445, main scan; image PG117_c0885.jpg)
 
 ⟦?⟧ ἔσθ
 ταύτην οἰκούντων δέει τῆς Ῥωμαϊκῆς ἐκστρατείας
@@ -21533,7 +21533,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 φύσιν ἐγγυμνασάμενος, ἀμπεχόνῃ κεχρημένος θέραι
 τε καὶ χειμῶνι μι, καὶ ταύτο μὴ ἀπεκδυόμενοε,
 
-## col. 888  (PDF p. 446, main scan; image PG117_c0888.jpg)
+## col. 892  (PDF p. 446, main scan; image PG117_c0888.jpg)
 
 |ᴬ| ἕως ἂν διεῤῥύη καὶ ἄχρηστος ἐξεγένετο, βρωτῶν δὲ
 μὴ γευόμτνος· ἢ ποτῶν, κλὴν ὕδατος καὶ τῶν ἐς
@@ -21569,7 +21569,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τελῶν ὁ ἀνὴρ, ὡς ἐν καφαλαίῳ αἱπαῖν. Κατὰ τοῦτον δὴ
 τὸν καιρὸν καὶ δίδυμοι ἄνδρες, ἐκ τῆς τῶν
 
-## col. 889  (PDF p. 447, main scan; image PG117_c0889.jpg)
+## col. 893  (PDF p. 447, main scan; image PG117_c0889.jpg)
 
 |ᴬ| Καπλαβοκῶν χώρας ὁρμώμενοι, πολλαχοῦ τῆς Ῥω-
 καϊκῆς ἐπικρατείας ἐφοίτων, οὓς καὶ αὐτὸς ὁ ταῦτα
@@ -21595,7 +21595,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 Τῆς εὐδαίμονος, γάλα τα καὶ μέλι ῥαούσης, προφη-
 τικῦς εἰπαῖν. Ἐνταῦθα φρουρέῳ προσβάλ-
 
-## col. 892  (PDF p. 448, main scan; image PG117_c0892.jpg)
+## col. 896  (PDF p. 448, main scan; image PG117_c0892.jpg)
 
 |ᴬ| λει, τῷ τῇ Σύρᾳ φωνῇ καλουμένῳ Μέμπετζ
 καὶ πολέμῳ καὶ ταῖς παντοδαπαῖς μηχαναῖς πας
@@ -21643,12 +21643,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 εἰς τὴν ἑστεραίαν ἡστιακέναι. Οὓς εῷ ἑόμῳ ὁπν
 ἀλθόντας καὶ πρὸς ἐνώπια τὴν τοῦ Τωτῆ
 
-## col. 891  (PDF p. 448, main scan; Greek on the Latin side; image PG117_c0891.jpg)
+## col. 895  (PDF p. 448, main scan; Greek on the Latin side; image PG117_c0891.jpg)
 
 πολορκαῖ· ἐν ᾖ καὶ τὴν τοῦ Τωτῆρος ἐν εἰκόνι σταύρωσιν εθρηκὼς, καὶ ταύτην ἐκαῖθεν ἀνειληφὼς
 τῷ τοῦ Σωτῆρος ναῷ, ὃν ἐκ βάθρων ἐδείματο, παρακπέμπαι.
 
-## col. 893  (PDF p. 449, main scan; image PG117_c0893.jpg)
+## col. 897  (PDF p. 449, main scan; image PG117_c0893.jpg)
 
 |ᴬ| ταύρωσιν ἐνατεθειμένην ἀθρήσαντας, ξαινῶς
 νιδορεῖσθαι τὸν Ἰουδαῖον, ὡς ἕπσκονδον τῆς σφῶν
@@ -21697,7 +21697,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 νεὶς, ἐφ´ ὅλαις ἡμέραις ἐπεποίητο τὴν ἐπιτολὴν
 ὀγδοήκοντα, ἀπὸ μέσων ἀνίσχων νυκτῶν, καὶ μέχρι
 
-## col. 896  (PDF p. 450, main scan; image PG117_c0896.jpg)
+## col. 900  (PDF p. 450, main scan; image PG117_c0896.jpg)
 
 ⟦?⟧ σσαβηρας ἀρὸας ἕρώφαιος. Βασιλεὺς τα, τὸ ἐσι.
 ηθας τεράστιον εοειξδς, τὺς παρὶ τὴν τῶν μιν
@@ -21749,12 +21749,12 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 καὶ θαλασοοκρατῶν μαγάλα τοὺς ἐμπόρους ἐσίνετο,
 καὶ αὐτὴν ἤδη τὴν βασιλύουσαν, τὰς σιτηγτὺς
 
-## col. 895  (PDF p. 450, main scan; Greek on the Latin side; image PG117_c0895.jpg)
+## col. 899  (PDF p. 450, main scan; Greek on the Latin side; image PG117_c0895.jpg)
 
 ἐμφυλίους στάσεις, καὶ ματαναστάσεις πόλεων καὶ χωρῶν, λιμοὺς καὶ λοιμοὺς, καὶ φρικώδαις σεισμοὸς
 καὶ πανωλαθρίαν σχεδὸν τῆς Ῥωμαϊκῆς ἐπικρατείας, ἅπερ ἡμεῖς ἐκ τῆς τῶν πραγμάτων ἐκεὸ-
 
-## col. 897  (PDF p. 451, main scan; image PG117_c0897.jpg)
+## col. 901  (PDF p. 451, main scan; image PG117_c0897.jpg)
 
 |ᴬ| τορτίδας οὐκ ἐν εἰς αὔτὴν ἐναπλέειν κατὰ τὸ πρό-
 ταρον· ἕως οὗ ἐκ Βυζαντίου πυρφόροι νῆες πρὸς
@@ -21783,7 +21783,7 @@ xκὶ ἄθλησις τῶν ἁγίων τριάκοντα ὀκτὼμορτ
 τῆς στρατιᾶς. Τοίνυν ἐε πρόταρον μὲν τοὺς ἐπὶ χελὸν
 καὶ χερτάσματα τοῦ χάρακος ἐξιόντας ἐνεδρεύσαντες
 
-## col. 900  (PDF p. 452, main scan; image PG117_c0900.jpg)
+## col. 904  (PDF p. 452, main scan; image PG117_c0900.jpg)
 
 |ᴬ| οἱ ζωσαὶ, ἐολὺν φόνον αἰργάσαντο, καὶ πλῆβος
 ὑποζυγίων καὶ ἵππων ἀπήγαγον. Ἔπαιτα τῶν ἄλε-

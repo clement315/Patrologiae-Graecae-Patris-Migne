@@ -2,12 +2,12 @@
 
 pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |ᴰ| = Migne's section letters in the gutter, before the line beside them; |ᴮ?| = letter not found on the image, placed from the quarter height. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-## col. 12  (PDF p. 7, main scan; image PG078_c0012.jpg)
+## col. 13  (PDF p. 7, main scan; image PG078_c0012.jpg)
 
 |ᴬ?| i. Σειρὰ ἑνὸς καὶ πεντήκοντα ὑπομνηματιστῶν εἷς τὴν Ὁκτάτευχον καὶ τὰ τῶν Βασιλειῶν, ἤδη
 πρῶτον τύποις ἐκδοθεῖσα, ἀξιώσει μὲν Γρηγορίου Ἀλεξάνδρου Γκίκα, ἐπιμιελείᾳ δὲ Νικηφό-
 
-## col. 33  (PDF p. 17, main scan; image PG078_c0033.jpg)
+## col. 34  (PDF p. 17, main scan; image PG078_c0033.jpg)
 
 |ᴬ| ⟦?⟧ Εμσιωκλες. ἵίοφρδατεα ολλαιε σαραρξνες ἄσχα ριχκα-
 ⟦?⟧ λοταε. Θαρτογιος ἡτο νίεροταιας ἴατειε,
@@ -19,7 +19,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 πολὺς Θεοδώριτος  ὧν εὑρὺ κλέος κατὰ τὴν ποίη-
 φαιι εαλ Λοσεεωλο; Ὅσοι εἰς τὸν βίον τοῦ Χρυσοστό-
 
-## col. 41  (PDF p. 21, main scan; image PG078_c0041.jpg)
+## col. 42  (PDF p. 21, main scan; image PG078_c0041.jpg)
 
 |ᴬ| ⟦?⟧ ἦαριι. ἮΠα σκῖσχ Κῖε νοςλῖς συμεζμρξμςεΕi καῖ τε
 νας δεινοί εἰσι παραλογιζόμενοι μὲν λαθεῖν, ἀλόντες
@@ -33,7 +33,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὢν συνιδεῖν τὴν ἀπάτην, σοφώτερος δὲ διελέγξαι τὴν
 ἐν τοῖς λόγοις κρυπτομένην δεινότητα.
 
-## col. 47  (PDF p. 24, main scan; image PG078_c0047.jpg)
+## col. 48  (PDF p. 24, main scan; image PG078_c0047.jpg)
 
 Ἐπειδὴ γέγραφας θαυ Ἐπειδὴ γέγραφας θαυ-
 μάζειν, ὅπως τὸ ἱερᾶσθαι μάζειν, ὅπως τὸ ἱερᾶσθαι
@@ -42,7 +42,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 οὐ δεινὸν εἶναι δοκεῖ τῷ ρανόμως χειροτονήσαντι·
 παρανόμως αὐτὸν χει ἀντεπιστέλλω ὅτι σὺ μὲν
 
-## col. 48  (PDF p. 25, main scan; image PG078_c0048.jpg)
+## col. 49  (PDF p. 25, main scan; image PG078_c0048.jpg)
 
 ροτονήσαντι, φήσαιμι ὅτι
 αὐτὸς μὲν ἀπὸ μισοπονή-
@@ -129,7 +129,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὃ πρῶτος πέπονθεν ἄν-
 θρωπος καὶ τῶν ὅρων
 
-## col. 49  (PDF p. 25, main scan; image PG078_c0049.jpg)
+## col. 50  (PDF p. 25, main scan; image PG078_c0049.jpg)
 
 |ᴬ?| έπονθεν τῆς σωτηρίας ἐξέπεσεν,
 εύτερος· ἣν αὐτῷ πάλιν ὁ δεύτερος
@@ -164,7 +164,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἀλλ´ εἰς εὐχαριστίαν καὶ
 |ᶜ?| ἀρετὴν τρέποιντο.
 
-## col. 50  (PDF p. 26, main scan; image PG078_c0050.jpg)
+## col. 51  (PDF p. 26, main scan; image PG078_c0050.jpg)
 
 νόν,· ἀποτριβόμεθα· τὰ
 πταίσματα εἰ δὲ ἀπάνθρω-
@@ -256,7 +256,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῶν ἐνταῦθα μὴ δεδωκό-
 των δίκην τὴν τιμωρίαν.
 
-## col. 51  (PDF p. 26, main scan; image PG078_c0051.jpg)
+## col. 52  (PDF p. 26, main scan; image PG078_c0051.jpg)
 
 |ᴬ?| οὕτως ἐν ἐπιστολαῖς λέγοντα· «Ὥσπερ τὸ σῶμα τοῦ
 Κυρίου ὑποπεσὸν τοῖς ὁδουσι τοῦ ᾅδου φθορὰν μὲν
@@ -268,20 +268,20 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τῆς ψυχῆς οὐσίᾳ δίδοται μόνον, ἀλλὰ καὶ εἰς
 αἰῶνα συμπαραμένει ταῖς τῶν δικαίων ψυχαῖς.»
 
-## col. 52  (PDF p. 27, main scan; image PG078_c0052.jpg)
+## col. 53  (PDF p. 27, main scan; image PG078_c0052.jpg)
 
 «Ἔπιστολαὶ τοῦ ἁγίου Ἰσιδώρου τοῦ Πηλουσιώτου
 εἰς τὴν ἐρμηνείαν τῆς θείας Γραφῆς περὶ τῆς τοῦ
 πτάντος δημιουργίας εἰς τὸν στέφανον ἐνιαυτοῦ καὶ
 
-## col. 55  (PDF p. 28, main scan; image PG078_c0055.jpg)
+## col. 56  (PDF p. 28, main scan; image PG078_c0055.jpg)
 
 «Θολοκ εωρτὶ ν. Ἔπιστολαὶ τοῦ ἁγίου Ται-
 δώρου τοῦ Πηλουσιώτου εἰς τὴν ἑρμηνείαν τῆς θείας
 Τραφῆς· περὶ τῆς τοῦ παντὸς δημιουργίας. θοίελασο
 ορίειολο ρτλινω δει ἐπειδὴ κυκλικόν ἐστι τοῦ χρόνου-
 
-## col. 58  (PDF p. 30, main scan; image PG078_c0058.jpg)
+## col. 59  (PDF p. 30, main scan; image PG078_c0058.jpg)
 
 ⟦?⟧ Ιο Αδλλοίλοοαι Ματαμοταὶ Φααξ οαιαίοᾳο, σιῒ ρισ-
 ⟦?⟧ ἄΗε Μοοὶ θθ, σοροταιας ρ. εδ Μοι
@@ -325,7 +325,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ἐπιστολῶν Ἰσιδώρου τοῦ Πηλουσιώτου. Θοηίλοοι ογῖ-
 ⟦?⟧ σχσίος ἀδὲ οἱ μηζάσῃ,
 
-## col. 79  (PDF p. 40, main scan; image PG078_c0079.jpg)
+## col. 80  (PDF p. 40, main scan; image PG078_c0079.jpg)
 
 ⟦?⟧ Η.» Ο«.; Η. Ὁ, οὉ. έ, εὶ δῆλον μὲν
 |ᴬ| γὰρ ὅτι τῶν μὲν ἀγώνων καὶ τῶν ἄθλων στάδιόν ἐστε
@@ -339,7 +339,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 συλλάβοι, καὶ εἰς ἐν ἀθρήσειεν, οὐδὲ μυριοστῷ μέρει
 τῶν ἐσομένων ἀγαθων εὑρήσει παραπλησίαν· ἀλλὰ
 
-## col. 96  (PDF p. 49, main scan; image PG078_c0096.jpg)
+## col. 97  (PDF p. 49, main scan; image PG078_c0096.jpg)
 
 |ᴬ?| ⟦?⟧ αi. Νοσνε σαοᾷ Ερίιλολος ἀθπιοοελ σκ δο, σαολά
 ⟦?⟧ φυλακτήρια ριᾶ λτε ἵρτίτιε, ἰι ογίειοία αὰ
@@ -349,7 +349,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 ὥσπερ νῦν αἱ γυναῖκες τὰ Εὐαγγέλια τὰ
 μικρά.
 
-## col. 97  (PDF p. 49, main scan; image PG078_c0097.jpg)
+## col. 98  (PDF p. 49, main scan; image PG078_c0097.jpg)
 
 ρον τοῦ πάσχα εἰ πρῶτον τῶν ἀζύμων ἵοίεεο ἵεῖ-
 ροιττει. Ἐσπέρας γὰρ, ρετρῖα, θύοντες τὸ πάσχα τῇ
@@ -359,7 +359,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 τρεῖς νυκτας, οὕτως ἔσται ὁ Υἱὸς τοῦ ἀνθρώπου ἐν
 τῇ καρδίᾳ τῆς γῆς τρεῖς ἡμέρας καὶ τρεῖς νύκτας,
 
-## col. 98  (PDF p. 50, main scan; image PG078_c0098.jpg)
+## col. 99  (PDF p. 50, main scan; image PG078_c0098.jpg)
 
 |ᴬ| ⟦?⟧ εκιρκιαῖταβ. Θριρμῖρες ὁθεαία. Πνογείε κιςἄχα Εχ-
 ἔκτῃ, ἰσαὶε, ὥρᾳ τῆς παρασκευῆς ἐσταυρώθη
@@ -370,7 +370,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 βάτου ὁ τῆς Κυριακῆς ὄρθρος, κατὰ τὸν εὐαγγελιστὴν
 λέγοντα, τῇ ἐπιφωσκούσῃ εἰς μίαν τῶν σαββάτων.
 
-## col. 116  (PDF p. 59, main scan; image PG078_c0116.jpg)
+## col. 117  (PDF p. 59, main scan; image PG078_c0116.jpg)
 
 |ᴬ?| Ὁ πρόσθ´ ἐς αὐγὰς Ὑσίδωρος ἐκδοθείς
 Μλη τιν´ ἦν μὲν Ἰσιδώρου, σῶμα δ´ οὔ.
@@ -380,18 +380,18 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 Τοῦ δόντος εἰς φως Ἰσιδώρου λείψανα,
 Ὅσῳ τὸ σῶμα τῶν μελων ὑπέρτερον;
 
-## col. 120  (PDF p. 61, main scan; image PG078_c0120.jpg)
+## col. 121  (PDF p. 61, main scan; image PG078_c0120.jpg)
 
 ⟦?⟧ ἀἢψοιίγα πεπίαιι τικάθμνι παχείίζμης μίαιογζρῳ.
 
-## col. 124  (PDF p. 63, main scan; Greek on the Latin side; image PG078_c0124.jpg)
+## col. 125  (PDF p. 63, main scan; Greek on the Latin side; image PG078_c0124.jpg)
 
 ⟦?⟧ λοί, ἀαίιαιι ἑηγανιῖς τισια,
 ⟦?⟧ ΞτΕ Εὐαγρλιίο οἱιίσεί ερίετορί.
 ⟦?⟧ ἄκα Θολοτίαιλο ἱ Βαταίθιαιεναι εἰνε τατίοεθιαιε
 παρίε.
 
-## col. 125  (PDF p. 63, main scan; image PG078_c0125.jpg)
+## col. 126  (PDF p. 63, main scan; image PG078_c0125.jpg)
 
 |ᴬ| ⟦?⟧ ΞΦϛ ζρσιζσεζο πσσζιγπιως εἴγο ὄστο ἀσίαιδ-
 ⟦?⟧ Θ. ἴογξ φγρλογξςε συγί,σάσεῖς.
@@ -427,11 +427,11 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 |ᶜ| ⟦?⟧ Ο Οετεία ἀε τοιτωριείτε ἐπ Εεείτεία σταιεαπιί-
 θαιε.
 
-## col. 132  (PDF p. 67, main scan; image PG078_c0132.jpg)
+## col. 133  (PDF p. 67, main scan; image PG078_c0132.jpg)
 
 και, τὸ γὰρ, μηδὲν ἄγαν, μὲ τέρπει.
 
-## col. 139  (PDF p. 70, main scan; image PG078_c0139.jpg)
+## col. 140  (PDF p. 70, main scan; image PG078_c0139.jpg)
 
 ⟦?⟧ σθῃ Θοήψωσι ν νθείθα τίπσσηάθε ειπιιιια νοίοιμω.
 ⟦?⟧ θο]ει ἐρ.ῒ, εἰθ, ἄθυ τῖρ. Α. ἰεό. ο.
@@ -439,7 +439,7 @@ pg_columns.py 1.0. Printed lines kept (hyphens as printed). |ᴬ| |ᴮ| |ᶜ| |�
 |ᴬ| ⟦?⟧ ἄδο ρρμραρίςτπρη πιίεογαδατίε ἕη ζμαθρίο, ὄσηρ φῳ
 ⟦?⟧ ΟΤθ Νεημαλάο μήποτε, τπ εαστίε Πενίε ἰἄεαι
 
-## col. 156  (PDF p. 79, main scan; image PG078_c0156.jpg)
+## col. 157  (PDF p. 79, main scan; image PG078_c0156.jpg)
 
 |ᴬ| Οϛ Αλίά εααι ἐφικτά· αἰἷα δυσέφικτα· αἰία ἀνέφι.
 πρέπει τὰ μήχανα.
