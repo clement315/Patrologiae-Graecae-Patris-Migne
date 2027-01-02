@@ -11,3 +11,7 @@ Repeated column instances discarded in favour of the longest available OCR: 1.
 
 PG 17, cols. 371–520: Commentarius anonymi in Job. No eligible Greek OCR rows.
 PG 17, cols. 615–632: Rufinus, de adulteratione librorum Origenis (Greek excerpts). No eligible Greek OCR rows.
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  supplementum_exegetica_vetus_testamentum: pp. 15-155 (before 15-156)
+  scholia_in_matthaeum: pp. 156-166 (before 157-166)

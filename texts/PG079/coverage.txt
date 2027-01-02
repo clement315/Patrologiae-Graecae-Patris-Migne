@@ -14,3 +14,18 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   272 pages corrected (left column, old number + difference): p19-p300 (-11), p777-p819 (-14)
   1 more repeated pages left out: p769=p777
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  epistolae_1: pp. 35-107 (before 35-116)
+  epistolae_2: pp. 108-200 (before 116-232)
+  epistolae_3: pp. 200-316 (before 232-326); begins in mid-page: Περὶ τοῦ ψευδοπροφήτου Λουκᾶς γράφει, «Παρα-
+  epistolae_4: pp. 316-336 (before 326-336); begins in mid-page: Ἰδοὺ μετὰ τὰς προλαβούσας ἐπιστολὰς καὶ ταύτας
+  de_monachorum_praestantia: pp. 595-611 (before 594-610)
+  tractatus_ad_eulogium: pp. 611-636 (before 610-636); begins in mid-page: Οi τὸν οὐράνιον χῶρον νεμόμενοι τοῖς πόνοις, οὐ
+  de_octo_spiritibus_malitiae: pp. 637-646 (before 636-646)
+  de_oratione: pp. 647-664 (before 646-666)
+  de_malignis_cogitationibus: pp. 664-682 (before 666-682); begins in mid-page: Τῶν ἀντικειμένων δαιμόνων τῇ πρακτικξ, πρῶτοι
+  institutio_ad_monachos: pp. 682-684 (before 682-685)
+  sententiae: pp. 684-689 (before 685-689); begins in mid-page: αʹ. Ὁδὸς εἰς ἀρετὴν, ἡ τοῦ βίου φυγὴ, ἀγαθή τε
+  capita_paraenetica: pp. 689-696 (before 689-697)
+  sermo: pp. 696-704 (before 697-704); begins in mid-page: Τὸ προκείμενον ῥητὸν, κατὰ μὲν τὴν ἱστορίαν,

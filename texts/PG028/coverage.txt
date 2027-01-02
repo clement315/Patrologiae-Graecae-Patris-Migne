@@ -10,3 +10,44 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  de_incarnatione_dei_verbi: pp. 20-22 (before 20-21)
+  de_communi_essentia: pp. 22-47 (before 22-46); begins in mid-page: Α. Περὶ ἐλευθερίας.
+  epistola_catholica: pp. 48-49 (before 47-49)
+  de_incarnatione_2: pp. 52-55 (before 52-54)
+  contra_sabellianos: pp. 55-68 (before 55-67); begins in mid-page: i. Ἰουδαϊσμὸς ἀντικειται πρὸς Ἑλληνισμὸν, καὶ
+  quod_unus_sit_christus: pp. 68-73; begins in mid-page: x. Ἔδει μὲν τοὺς ἅπαξ ἀποπηδήσαντας τῆς Ἑλληνι-
+  in_illud_profecti_in_pagum: pp. 92-100 (before 92-99)
+  de_passione_et_cruce: pp. 100-132; begins in mid-page: Ξ. «Καὶ ἐλθόντες εἰς τόπον λεγόμενον Γολγοθᾶ, β
+  de_virginitate: pp. 133-148 (before 133-147)
+  synopsis_scripturae: pp. 149-226 (before 148-226)
+  disputatio_contra_arium: pp. 227-258 (before 227-257)
+  sermo_contra_omnes_haereses: pp. 258-269; begins in mid-page: ἃ. Τὸ προκείμενον ἀπὸ τοῦ Εὐαγγελίου τοῦ κατὰ
+  liber_de_definitionibus: pp. 274-284 (before 274-282)
+  doctrina_ad_antiochum: pp. 285-302 (before 283-301)
+  quaestiones_ad_antiochum: pp. 306-361 (before 302-361); begins in mid-page: Πρὸς Ἀντίοχον ἄρχοντα, περὶ πλείστων καὶ
+  de_miraculo_beryti: pp. 406-412 (before 406-411)
+  de_passione_imaginis: pp. 412-415; begins in mid-page: i. Ἄρατε τοὺς ὀφθαλμοὺς τῆς διανοίας
+  sermo_contra_latinos: pp. 421-425 (before 421-424)
+  syntagma_doctrinae: pp. 426-434 (before 425-433)
+  epistolae_ad_castorem: pp. 434-462 (before 434-461); begins in mid-page: Ἐπειδή μοι προσέταξας, μακαριώτατε πάτερ Κά-
+  in_nativitatem_praecursoris: pp. 462-466 (before 462-465); begins in mid-page: ν. Χώραν μὲν ἀποχερσωθεῖσαν, καὶ ὀνάγρων κα-
+  in_annuntiationem: pp. 468-479 (before 466-479)
+  in_nativitatem_christi: pp. 489-496 (before 489-495)
+  in_occursum_domini: pp. 496-509; begins in mid-page: Ι. Τὰ τῆς παρούσης ἱερᾶς πανηγύρεως ἡ εὐαγγε-
+  in_caecum_a_nativitate: pp. 510-521 (before 510-520)
+  in_illud_euntes_in_castellum: pp. 521-533 (before 521-532); begins in mid-page: Ἐκ τοῦ κατὰ Ματθαῖον Εὐαγγελίου εἰς τὸ· Πορεύεσθε εἰς τὴν κατέναντι κώμην, καὶ εὐρήσετε ὄνον
+  in_feriam_quartam: pp. 533-536 (before 533-535); begins in mid-page: Α. Τοῦ Σωτῆρος τὰ πάθη, πένθος μὲν Ἰουδαίων, εὔ-
+  in_passionem_domini: pp. 536-540 (before 536-539); begins in mid-page: x. Μέγα μὲν οὐρανὸς δημιούργημα, καὶ τῆς ὁρωμέ-
+  in_patres_et_prophetas: pp. 540-546 (before 540-545); begins in mid-page: ἃ. Ἡ ποδηγοῦσα πίστις εἰς τὴν ὁδὸν τῆς θεογνω-
+  in_sanctum_pascha: pp. 546-555 (before 546-554); begins in mid-page: ἃ. Εἰ ταῖς τῶν ἀγγέλων ἐνῆν πρὸς τὸ παρὸν χρή-
+  in_assumptionem_domini: pp. 555-559; begins in mid-page: i. Ἡ μὲν τῆς ἀναστάσεως μνήμη τὰ κατὰ τοῦ θα-
+  in_andream_et_exhortatorius: pp. 560-566 (before 560-565)
+  de_trinitate_dialogi: pp. 567-653 (before 566-653)
+  contra_macedonianos_dialogi: pp. 654-678 (before 654-677)
+  confutationes_propositionum: pp. 678-706 (before 678-709); begins in mid-page: Τοῦ αὐτοῦ ἐπιστολὴ, προοιμίου δύναμιν ἔχουσα,
+  syntagma_ad_politicum: pp. 707-713 (before 710-713)
+  vita_syncleticae: pp. 753-788 (before 753-787)
+  epistola_ad_episcopum_persarum: pp. 792-793 (before 788-793)
+  sermo_ad_antiochum_ducem: new, pp. 302-306

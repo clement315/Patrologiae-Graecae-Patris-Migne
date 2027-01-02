@@ -12,3 +12,18 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   370 pages corrected (left column, old number + difference): p195-p410 (+4), p437-p517 (+2), p518-p554 (+4), p555 (+6), p556-p652 (+8)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  glaphyra_in_genesim_1: pp. 9-29 (before 9-37)
+  glaphyra_in_genesim_2: pp. 29-59 (before 37-67); begins in mid-page: Πποὶ τοῦ Νῶς καὶ τῆς κισωτοῦ.
+  glaphyra_in_genesim_3: pp. 60-93 (before 67-93)
+  glaphyra_in_genesim_5: pp. 117-146 (before 117-147)
+  glaphyra_in_genesim_6: pp. 146-172 (before 147-174); begins in mid-page: Περὶ τοῦ Ἰωσήφ.
+  glaphyra_in_genesim_7: pp. 172-195 (before 174-195); begins in mid-page: Περὶ τῆς εὐλογίας τῶν «θʹ πατριαοχων.
+  glaphyra_in_exodum_1: pp. 195-211 (before 195-215)
+  glaphyra_in_exodum_2: pp. 211-245 (before 215-255); begins in mid-page: Περὶ τῆς θυσίας τοῦ ἀμνοῦ.
+  glaphyra_in_exodum_3: pp. 245-271 (before 255-279); begins in mid-page: Περὶ τῆς παταχθείσης πέτρας.
+  glaphyra_in_leviticum: pp. 272-297 (before 279-301)
+  glaphyra_in_numeros: pp. 297-323 (before 301-327); begins in mid-page: παρὶ Χροιστοῦ καὶ τῆς Ἰουδείων Συναγωγῆς.
+  glaphyra_in_deuteronomium: pp. 324-341 (before 327-343)
+  in_regum_libros: pp. 342-351 (before 343-352)

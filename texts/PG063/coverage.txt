@@ -13,3 +13,27 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   296 pages corrected (left column, old number + difference): p52-p170 (-2), p173-p174 (-4), p177-p198 (-2), p201 (-4), p202-p214 (-2), p217 (-4), p218 (-2), p221 (-4), p222-p237 (-2), p238-p241 (-4), p242-p245 (-2), p370-p466 (+2), p470 (+8), p471-p852 (+6)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  hom_in_hebraeos_01: pp. 18-27, cols. 13-20 (before 13-21)
+  hom_in_hebraeos_02: pp. 27-35, cols. 19-28 (before 20-29)
+  hom_in_hebraeos_03: pp. 35-44, cols. 27-38 (before 28-39)
+  hom_in_hebraeos_04: pp. 44-52, cols. 37-46 (before 38-46)
+  hom_in_hebraeos_05: pp. 52-60, cols. 45-54 (before 44-55)
+  hom_in_hebraeos_06: pp. 60-67, cols. 53-60 (before 53-61)
+  hom_in_hebraeos_07: pp. 67-75, cols. 59-68 (before 60-69)
+  hom_in_hebraeos_08: pp. 75-83, cols. 67-76 (before 68-77)
+  hom_in_hebraeos_09_18: pp. 83-149, cols. 75-140 (before 76-141)
+  hom_in_hebraeos_19: pp. 149-150, cols. 139-142 (before 140-143)
+  hom_in_hebraeos_20: pp. 153-157, cols. 143-148 (before 144-149)
+  hom_in_hebraeos_21_24: pp. 157-169, cols. 147-160 (before 148-161)
+  hom_in_hebraeos_25_26: pp. 169-193, cols. 159-184 (before 160-185)
+  hom_in_hebraeos_27: pp. 194-201, cols. 185-192 (before 186-193)
+  hom_in_hebraeos_28: pp. 201-213, cols. 191-204 (before 191-205)
+  hom_in_hebraeos_29: pp. 213-217, cols. 203-208 (before 204-208)
+  hom_in_hebraeos_30: pp. 217-221, cols. 207-212 (before 206-212)
+  hom_in_hebraeos_31: pp. 222-229, cols. 213-220 (before 214-221)
+  hom_in_hebraeos_32: pp. 229-233, cols. 219-224 (before 220-225)
+  hom_in_hebraeos_33: pp. 234-241, cols. 225-232 (before 226-231)
+  hom_in_hebraeos_34: pp. 241-370, cols. 231-236 (before 230-458)
+  other_p463: pp. 460-811 (before 463-811); begins in mid-page: αʹ. Οἶμαι πάντας ὑμᾶς ἐπίστασθαι σαφῶς, ὅτι προσ-

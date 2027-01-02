@@ -9,3 +9,17 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  oratio_catechetica: pp. 12-60 (before 12-61)
+  de_pythonissa: pp. 61-64 (before 61-65)
+  contra_eunomium_i: pp. 130-239 (before 129-239)
+  contra_eunomium_iv: pp. 316-346 (before 315-346)
+  contra_eunomium_v: pp. 347-362 (before 346-362)
+  contra_eunomium_vii: pp. 377-390 (before 376-390)
+  contra_eunomium_viii: pp. 391-407 (before 390-407)
+  contra_eunomium_ix: pp. 408-420 (before 407-420)
+  contra_eunomium_x: pp. 421-434 (before 420-434)
+  contra_eunomium_xi: pp. 436-449 (before 434-449)
+  contra_eunomium_xii: pp. 449-461 (before 449-462)
+  ad_theophilum_adversus_apollinaristas: pp. 642-646 (before 642-648)

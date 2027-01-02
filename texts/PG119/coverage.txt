@@ -13,3 +13,10 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   54 pages corrected (left column, old number + difference): p12-p14 (-13), p131-p139 (+4), p205-p230 (+4), p231-p241 (+8), p259-p260 (+4), p261-p262 (-4), p585 (+4)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  oecumenius_in_hebraeos: pp. 147-230 (before 147-232)
+  oecumenius_in_jacobi: pp. 231-262 (before 233-262)
+  officia_ecclesiae_et_series_episcoporum: pp. 462-470; begins in mid-page: Ἀπὸ τοῦ νομίμου βιβλίου· βασιλείου, Κωνσταν-
+  matthaeus_monachus_de_matrimonio: pp. 644-680 (before 644-679)
+  michael_chumnus: pp. 680-681 (before 679-681); begins in mid-page: Ἡ συγγένεια, ὄνομά ἐστι κοινὸν καὶ καθολικόν.

@@ -12,3 +12,7 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   607 pages corrected (left column, old number + difference): p12-p635 (+1523)
   p636-p639: the print numbers these columns 2792a-2792h
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  in_isaiam: pp. 148-598 (before 148-597)
+  epistolae: pp. 598-639 (before 597-639); begins in mid-page: Ἐγὼ μὲν ᾤμην σε τὸν Νεῖλον πάλαι κατειληφέ-

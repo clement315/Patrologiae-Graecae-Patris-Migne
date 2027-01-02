@@ -55,13 +55,13 @@ shells; use a browser.
 
 | State | Volumes |
 |---|---|
-| Uploaded to `texts/` (159 volumes, 2,851 works) | 1–14, 17–161 (86, 87 in parts) and the prose of 16.3 |
+| Uploaded to `texts/` (159 volumes, 2,846 works) | 1–14, 17–161 (86, 87 in parts) and the prose of 16.3 |
 | Hexapla tables uploaded, partly corrected (`scripts/pg_hexapla_publish.py`); open: 2,503 held review items and the Hebrew column of PG 16, six-column arrangement of PG 16 | 15, 16.1–16.3 |
 
 All volumes of the series are read (PG 15 and 16.1–16.3: the Hexapla as tables). Column numbers of all volumes were checked against the page heads on
-2027-01-01 and 2027-01-02 (`docs/column_check/`, `scripts/pg_colmap.tsv`, pg_works 1.83 and 1.84). Next step: limits of
-the works that were set with the old numbers (list in `docs/NOTES.md`, section "Column numbers checked against the page
-heads"). The last 17 volumes (PG 10, 16.3, 18, 19, 23, 24, 151–161) were finished outside the run machine: its `output/`
+2027-01-01 and 2027-01-02 (`docs/column_check/`, `scripts/pg_colmap.tsv`, pg_works 1.83 and 1.84). The limits of the
+works that were set with the old numbers were put right in pg_works 1.85 (`docs/column_check/work_limits.tsv`). Next step: the
+293 works that still begin in the middle of a sentence (`docs/column_check/work_limits_open.tsv`; `docs/NOTES.md`, last section). The last 17 volumes (PG 10, 16.3, 18, 19, 23, 24, 151–161) were finished outside the run machine: its `output/`
 still has the state before the leaves of `docs/column_check/second_scan_leaves.tsv` were added or put right.
 
 Known problems to settle in the works split:

@@ -13,3 +13,7 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   168 pages corrected (left column, old number + difference): p7-p116 (+1), p391-p452 (+4)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  nicephorus_phocas_de_velitatione: pp. 464-503 (before 463-503)
+  michael_hamartolus_epistola: pp. 593-595 (before 591-595)

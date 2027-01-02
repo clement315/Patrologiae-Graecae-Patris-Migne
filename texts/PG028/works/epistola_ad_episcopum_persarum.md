@@ -1,8 +1,8 @@
 # Epistola ad episcopum Persarum
 
-Migne, PG 28, PDF pp. 788-793. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 28, PDF pp. 792-793. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-### [beginning]  (PDF p. 788)
+### [beginning]  (PDF p. 792)
 
 [col. 1565] γαπητῷ πάπᾳ, καὶ τῷ ὑπ´ αὐτὸν πλήρῳ τοῖς τὴν Περσῶν οἰκοῦσι χώραν, Ἀθανάσιος ἐν Κυρίῳ χαίρειν.
 

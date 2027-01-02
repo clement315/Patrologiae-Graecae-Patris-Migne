@@ -15,3 +15,6 @@ Migne columns missing in the scan, filled from archive.org bim_early-english-boo
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  sermo_de_contubernalibus: pp. 406-414 (before 405-414)

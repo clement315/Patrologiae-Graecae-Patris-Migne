@@ -12,3 +12,12 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   195 pages corrected (left column, old number + difference): p73 (-18), p74 (-16), p75 (-18), p76 (-16), p77 (-18), p78 (-16), p79 (-18), p80 (-16), p81 (-18), p82 (-16), p83 (-18), p84 (-16), p85 (-18), p86 (-16), p87 (-18), p88 (-16), p89 (-18), p90 (-16), p91 (-18), p92 (-16), p93 (-18), p94 (-16), p95 (-18), p96 (-16), p97 (-18), p98 (-16), p99 (-18), p303 (-4), p305-p478 (-2)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  de_adoratione_01: pp. 73-114 (before 73-116)
+  de_adoratione_02: pp. 115-140 (before 116-150)
+  de_adoratione_03: pp. 141-162 (before 150-162)
+  de_adoratione_06: pp. 215-252 (before 215-254)
+  de_adoratione_07: pp. 253-280 (before 254-280)
+  de_adoratione_08: pp. 280-309 (before 280-312)
+  de_adoratione_09: pp. 309-340 (before 312-340); begins in mid-page: Περὶ τῆς ἁγίας σκηνῆς, ὅτι τύπος ἦν τῆς ἐν

@@ -12,3 +12,11 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   1 pages corrected (left column, old number + difference): p391 (+4)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  sophronius_epistola_synodica: pp. 187-213 (before 171-213)
+  sophronius_orationes: pp. 214-299 (before 214-300)
+  sophronius_anacreontica: pp. 475-530 (before 474-532)
+  sophronius_triodium: pp. 531-602 (before 532-604)
+  sophronius_commentarius_liturgicus: pp. 602-617 (before 604-621); begins in mid-page: Σωφρονίου πατριάρχου Ἱεροσολύμων λόγος περι-
+  alexander_de_inventione_crucis: pp. 619-655 (before 621-655)

@@ -12,3 +12,11 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   247 pages corrected (left column, old number + difference): p18-p221 (-13), p395 (-4), p560-p573 (+60), p760-p797 (+60)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  in_exodum: pp. 273-362 (before 273-361)
+  in_leviticum: pp. 363-418 (before 361-417)
+  in_numeros: pp. 418-467 (before 417-467); begins in mid-page: Πᾶς ἄρσην, ἀπὸ εἰκοσαέτους καὶ ἐπάνω. Παρα-
+  in_deuteronomium: pp. 468-519 (before 467-519)
+  in_josue: pp. 519-544 (before 519-543); begins in mid-page: Δεινὸν ὀργὴ καὶ ἀπιστία, μὴ συγχωροῦντα τέλους
+  in_judices: pp. 544-563 (before 543-563); begins in mid-page: Τοῖς ἀγνοοῦσι τοῦ παρόντος βιβλίου τὴν δύναμιν,

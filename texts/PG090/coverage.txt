@@ -9,3 +9,8 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  vita_maximi: pp. 41-62 (before 41-61)
+  acta_maximi: pp. 62-118 (before 61-118); begins in mid-page: Αʹ. Τῇ ἡμέρᾳ ᾖ προσωρμίσθησαν ταύτῃ τῇ βασιλευ-
+  capita_quinquies_centena: pp. 595-703 (before 595-704)

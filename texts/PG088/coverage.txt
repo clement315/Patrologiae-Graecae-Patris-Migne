@@ -12,3 +12,10 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   909 pages corrected (left column, old number + difference): p29-p483 (-7), p484-p619 (-23), p655-p668 (-45), p669-p681 (-43), p684-p705 (-47), p708-p711 (-49), p716-p821 (-51), p826-p873 (-55), p878-p901 (-67), p906-p949 (-87), p956-p989 (-99), p994-p1023 (-103), p1024-p1061 (-119)
   46 more repeated pages left out: p476=p484, p485=p477, p486=p478, p487=p479, p488=p480, p489=p481, p490=p482, p491=p483, p682=p680, p683=p681, p706=p704, p713=p709, p822=p818, p823=p819, p872=p878, p874=p868, p875=p869, p876=p870, p877=p871, p879=p873, p896=p906, p897=p907, p902=p892, p903=p893, p904=p894, p905=p895, p908=p898, p909=p899, p910=p900, p911=p901, p950=p944, p951=p945, p952=p946, p953=p947, p954=p948, p955=p949, p992=p988, p993=p989, p1016=p1024, p1025=p1017, p1026=p1018, p1027=p1019, p1028=p1020, p1029=p1021, p1030=p1022, p1031=p1023
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  constantinus_cp_laudatio_martyrum: pp. 244-268 (before 244-270)
+  disputatio_photini_et_pauli: pp. 269-294 (before 270-294)
+  dorotheus_doctrinae: pp. 844-982 (before 844-984)
+  gregorius_antiochenus: pp. 984-1007 (before 984-1010)
+  joannes_jejunator: pp. 1009-1061 (before 1010-1061)

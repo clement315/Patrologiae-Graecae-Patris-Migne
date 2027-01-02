@@ -31,9 +31,7 @@ whole count was fitted to them.
   (pp. 522-525 and 526-529). PG 94, p. 777/778 and similar places follow the print.
 - Canon 1 of the council of 879 (PG 137, cols. 1083-1086) now stands in its place before canon 2; the end of
   Oecumenius on James and the beginning of 1 Peter (PG 119, cols. 507-512) are in the right order again.
-- In several volumes the limits of the works in `works.tsv` had been set with the old numbers. The
-  text there is complete and its columns are right, but a work can begin some columns before or after the
-  file limit (for example PG 69 Leviticus at col. 539, PG 79 Nilus' Epistulae III at col. 365, PG 93 Hesychius).
+- The limits of the works that had been set with the old numbers were set again on 2 January 2027, see below.
 - Still open: single pages in front matter and indices without a legible head.
 
 ## The last 17 volumes (2 January 2027)
@@ -45,6 +43,32 @@ the pages on which the second-scan run had used a wrong leaf (`leaf_before`, `le
 
 `scripts/pg_works.py` 1.84 gives these volumes with the columns of `scripts/pg_colmap.tsv`.
 
+## Limits of the works (2 January 2027)
+
+Where a work began some columns before or after the limit of its file, and where a page stood in two works, the limit was
+set again by the printed titles, the end of the work before it and the first words (`pg_works.py` 1.85).
+
+| | |
+|---|---|
+| `work_limits.tsv` | 316 works in 65 volumes whose pages, columns or first lines changed, old and new |
+| `work_limits_open.tsv` | 293 works in 81 volumes that still begin in the middle of a sentence |
+
+- Moved by whole pages, for example: PG 6 Hermias 1169, PG 69 Glaphyra on Leviticus 539, Numbers 589, Deuteronomy 643,
+  PG 79 Nilus' Epistulae II-IV, PG 93 Hesychius, PG 113 Constantine Porphyrogenitus, PG 132 De rebus Armeniae 1237.
+- PG 28: on 19 pages the lines on one side of a title (mostly the last lines of the work before it) were in no work; they
+  were put back from `PG028_text.txt`. The Sermo ad Antiochum ducem (cols. 589-598) is a work of its own.
+- Lines that were in no work were also put back in PG 19, 31, 86.1, 93, 113, 114, 120, 135 and 147.
+- PG 50 (pp. 226-421) and PG 63 (pp. 27-245): the marks `[col. N]` and the column ranges were one too high (on a few pages one
+  too low); put right on 204 pages from `scripts/pg_colmap.tsv`, which had the right numbers.
+- PG 61: the homilies on 1 Corinthians from the 35th on carried a number one too low; the files were renamed.
+- Six files without a text of their own were removed: PG 93 Vita Joannis Eleemosynarii (repeated pages 816-826, now marked as
+  copies in `scripts/pg_colmap.tsv`), PG 111 Vita Gregorii Nazianzeni, PG 114 3 January, PG 115 2 August, PG 120 Dialogus de
+  Deo, PG 139 Joannes Citri. No Greek of theirs was found on the pages. 2,846 works remain.
+- Left out on purpose: titles and prefaces of editors, and lines of Latin notes read as Greek (PG 37, 50, 87.3, 113, 156, 161).
+- **Still open** (`work_limits_open.tsv`): where a title stands inside a column, the page had been cut at one height across
+  both columns, so some lines of a work stand at the end of the work before it or the other way round. Nothing is lost; for
+  the exact place see `PGxxx_text.txt`. Most are in PG 66, 105, 115, 116, 141 and 150.
+
 # 栏号核对（2027 年 1 月 1 日）
 
 依各页页眉所印栏号重新核对全部栏号：80 卷共改正 13,164 页，另删去扫描中重复的 322 页，次序错乱处依印本复原。
@@ -52,3 +76,11 @@ the pages on which the second-scan run had used a wrong leaf (`leaf_before`, `le
 栏图文件名只是编号，可能仍含旧栏号。
 
 2027 年 1 月 2 日又核对最后 17 卷（PG 10、16.3 散文部分、18、19、23、24、151–161）：改正 5,938 页，删去重复 180 页；主扫描所缺而由第二套扫描补入、以及第二套扫描叶码更正的页，见 `second_scan_leaves.tsv`。
+
+## 作品起讫（2027 年 1 月 2 日）
+
+按旧栏号划分而起讫有误、或同一页同时见于前后两篇的作品，已依印本标题、前篇结尾与本篇首句重新划定（`pg_works.py` 1.85）：
+65 卷 316 条，新旧对照见 `work_limits.tsv`。PG 28 有 19 页未归入任何作品的几行（多为前篇末尾）已补回；PG 61《哥林多前书讲道》第 35 篇以后篇号改正；
+PG 50（扫描 226–421 页）与 PG 63（27–245 页）正文中的栏标多数高一栏，已改正；
+六个没有自己正文的文件删去，现共 2,846 篇。另有 81 卷 293 篇仍从句中开始（标题在栏中间，切分时差几行，文字并未丢失），
+列于 `work_limits_open.tsv`，尚待改正。

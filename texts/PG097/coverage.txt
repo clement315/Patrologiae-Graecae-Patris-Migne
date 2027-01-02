@@ -14,3 +14,7 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   52 pages corrected (left column, old number + difference): p846-p855 (+4), p856-p864 (+8), p871-p909 (+6), p912-p917 (+4)
   4 more repeated pages left out: p865=p871, p910=p908, p918=p916, p922=p912
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  malalas_chronographia: pp. 57-393 (before 56-393)
+  andreas_iambi_ad_agathonem: pp. 793-797; begins in mid-page: Τοῦ ἀγιωτάτου ἀρχιεπισκόπου Κρήτης· Ἴαμβοι,

@@ -9,3 +9,12 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  hom_01_de_jejunio_1: pp. 90-100 (before 90-101)
+  hom_05_in_julittam: pp. 127-139; begins in mid-page: καὶ εἰς τὰ λειπόμενα τῆς προλεχθείσης ὁμι-
+  sermo_de_renuntiatione_saeculi: pp. 321-332; begins in mid-page: καὶ παραίνεσις περὶ ἀποταγῆς βίου, κὶ τελειώ-
+  sermo_de_ascetica_disciplina: pp. 333-335 (before 332-335)
+  sermones_ascetici: pp. 445-455; begins in mid-page: ΡΟΓ ΑκΡθΖ ΛΟΓΟΣ ΑΣΗτΚΟ·.
+  constitutiones_monasticae: pp. 672-728; begins in mid-page: αʹ Περὶ τοῦ δεῖν τὴν εὐχὴν προτιθέναι πάντων.
+  app_in_lacizis: pp. 733-743; begins in mid-page: Α. Ἀνταγωνίζεται ὁ ἐχθρὸς, φιλονεικῶν τῷ ἔξωθεν

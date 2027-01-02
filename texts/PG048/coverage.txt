@@ -10,3 +10,9 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  de_virginitate: pp. 13-76 (before 13-80)
+  de_lazaro_vii: pp. 524-533 (before 524-536)
+  spuria_de_sacerdotio_vii: pp. 548-549 (before 548-552)
+  spuria_christi_discipulum_benignum: pp. 549-553 (before 552-553); begins in mid-page: ὅτι χρὴ τὸν Χοιστοῦ μαθητὴν ἥπιον εἶναι, καὶ μὴ ταχέως ὀργίζεσθαι.

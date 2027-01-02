@@ -1,10 +1,8 @@
 # De sancta Trinitate dialogi V
 
-Migne, PG 28, PDF pp. 566-653. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
+Migne, PG 28, PDF pp. 567-653. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
-### [beginning]  (PDF p. 566)
-
-[col. 1113] τυρων, καὶ πάντων τῶν ἁγίων. Τότε ἐρεῖ ὁ Δεσπότης Χριστὸς, τοῖς ἀγωνισαμένοις διὰ τὸ ὄνομα αὐτοῦ, τοῖς μὴ ὁμόσασι, τοῖς μὴ κλέψασι, τοῖς μὴ πορνεύσασι, τοῖς μὴ ψευσαμένοις, τοῖς μὴ ὀργὴν καὶ λύπην πρὸς τὸν πλησίον ποιήσασι, τοῖς ἐλεήσασι τοὺς πένητας, καὶ μὴ ἀποστρέψασι τὸ πρόσωπον αὐτῶν ἀπ´ αὐτῶν ἀλλήλων. Ὦ ἡ δόξα καὶ τὸ κοάτος εἰς τοὺς αἰῶνας τῶν αἰῶνων. Ἀμήν.
+### [beginning]  (PDF p. 567)
 
 [col. 1116] x. πριστιανος εἶ;
 

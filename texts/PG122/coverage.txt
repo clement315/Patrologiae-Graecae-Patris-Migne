@@ -17,3 +17,6 @@ Greek leaves of the second scan whose words are found on no page (check):
 
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   27 pages corrected (left column, old number + difference): p47-p60 (-4), p81-p82 (+2), p260-p265 (+4), p271-p273 (+2), p391-p396 (+2)
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  psellus_encomium_metaphrastae_collapsio_mors: pp. 463-466 (before 462-466)

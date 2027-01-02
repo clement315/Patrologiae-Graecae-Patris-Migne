@@ -37,7 +37,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.84"
+VERSION = "1.85"
 
 WORKS = {
     10: [
@@ -146,7 +146,7 @@ WORKS = {
         {"slug": "arati_vita", "title": "Arati genus et vita", "col": 0, "pages": [584, 590], "kind": "sections", "cut": True},   # cols 1153-1166
         {"slug": "theodorus_gaza_de_mensibus", "title": "Theodorus Gaza, De mensibus", "col": 0, "pages": [591, 615], "kind": "sections"},   # cols 1167-1216
         {"slug": "maximus_computus_ecclesiasticus", "title": "Maximus Confessor, Computus ecclesiasticus", "col": 0, "pages": [616, 646], "kind": "sections"},   # cols 1217-1278
-        {"slug": "isaacus_argyrus_computus", "title": "Isaacus Argyrus, Computus ecclesiasticus", "col": 0, "pages": [647, 671], "kind": "sections"},   # cols 1279-1328
+        {"slug": "isaacus_argyrus_computus", "title": "Isaacus Argyrus, Computus ecclesiasticus", "col": 0, "pages": [647, 672], "kind": "sections"},   # cols 1279-1328
         {"slug": "andreas_methodus_cycli_solaris_et_lunaris", "title": "Andreas Hierosolymitanus (attributed), Methodus investigandi cycli solis et lunae", "col": 0, "pages": [672, 674], "kind": "sections", "cut": True},   # cols 1329-1334
         {"slug": "aetius_de_significationibus_stellarum", "title": "Aetius, De significationibus stellarum", "col": 0, "pages": [674, 676], "kind": "sections", "cut": True},   # cols 1333-1338
     ],
@@ -182,9 +182,9 @@ WORKS = {
     2: [
         # PG 2: Clementina, Barnabas, Hermas, Testaments of the Twelve Patriarchs, Epistle to Diognetus (from Migne's column table and the running heads; Latin prefaces, the Latin decretals of Anacletus and the indices not included)
         {"slug": "clementina_homiliae_i_x", "title": "Clementina: Epistolae Petri et Clementis ad Jacobum; Homiliae I-X", "col": 0, "pages": [18, 153], "kind": "sections"},
-        {"slug": "clementina_homiliae_xi_xx", "title": "Clementina: Homiliae XI-XX", "col": 0, "pages": [153, 250], "kind": "sections", "cut": True},
-        {"slug": "clementina_epitome", "title": "Clementis epitome de gestis S. Petri", "col": 0, "pages": [250, 319], "kind": "sections", "cut": True},
-        {"slug": "liturgia_et_martyrium_clementis", "title": "Liturgia S. Clementis; Martyrium S. Clementis; Ephraem Chersonensis, De miraculo S. Clementis", "col": 0, "pages": [319, 341], "kind": "sections", "cut": True},
+        {"slug": "clementina_homiliae_xi_xx", "title": "Clementina: Homiliae XI-XX", "col": 0, "pages": [153, 249], "kind": "sections", "cut": True},
+        {"slug": "clementina_epitome", "title": "Clementis epitome de gestis S. Petri", "col": 0, "pages": [250, 319], "kind": "sections"},
+        {"slug": "liturgia_et_martyrium_clementis", "title": "Liturgia S. Clementis; Martyrium S. Clementis; Ephraem Chersonensis, De miraculo S. Clementis", "col": 0, "pages": [326, 341], "kind": "sections"},
         {"slug": "barnabae_epistola", "title": "Epistola catholica S. Barnabae", "col": 0, "pages": [383, 411], "kind": "sections"},
         {"slug": "hermae_pastor", "title": "Hermas, Pastor (with the Appendix)", "col": 0, "pages": [467, 534], "kind": "sections"},
         {"slug": "testamenta_xii_patriarcharum", "title": "Testamenta duodecim patriarcharum", "col": 0, "pages": [534, 598], "kind": "sections", "cut": True},
@@ -226,13 +226,13 @@ WORKS = {
         {"slug": "justinus_cohortatio_ad_graecos", "title": "Justinus (attributed), Cohortatio ad Graecos", "col": 0, "pages": [128, 163], "kind": "sections"},
         {"slug": "justinus_de_monarchia", "title": "Justinus (attributed), De monarchia", "col": 0, "pages": [163, 171], "kind": "sections", "cut": True},
         {"slug": "justinus_apologia_prima", "title": "Justinus Martyr, Apologia prima pro Christianis", "col": 0, "pages": [171, 228], "kind": "sections", "cut": True},
-        {"slug": "justinus_apologia_secunda", "title": "Justinus Martyr, Apologia secunda", "col": 0, "pages": [228, 243], "kind": "sections", "cut": True},
-        {"slug": "justinus_dialogus_cum_tryphone", "title": "Justinus Martyr, Dialogus cum Tryphone Judaeo", "col": 0, "pages": [243, 409], "kind": "sections", "cut": True},
+        {"slug": "justinus_apologia_secunda", "title": "Justinus Martyr, Apologia secunda", "col": 0, "pages": [228, 242], "kind": "sections", "cut": True},
+        {"slug": "justinus_dialogus_cum_tryphone", "title": "Justinus Martyr, Dialogus cum Tryphone Judaeo", "col": 0, "pages": [243, 409], "kind": "sections"},
         {"slug": "tatianus_oratio_ad_graecos", "title": "Tatianus, Oratio adversus Graecos", "col": 0, "pages": [409, 452], "kind": "sections", "cut": True},
         {"slug": "athenagoras_legatio", "title": "Athenagoras, Legatio pro Christianis", "col": 0, "pages": [452, 494], "kind": "sections", "cut": True},
         {"slug": "athenagoras_de_resurrectione", "title": "Athenagoras, De resurrectione mortuorum", "col": 0, "pages": [494, 519], "kind": "sections", "cut": True},
-        {"slug": "theophilus_ad_autolycum", "title": "Theophilus Antiochenus, Ad Autolycum libri III", "col": 0, "pages": [519, 595], "kind": "sections", "cut": True},
-        {"slug": "hermias_irrisio", "title": "Hermias, Irrisio gentilium philosophorum", "col": 0, "pages": [595, 598], "kind": "sections", "cut": True},
+        {"slug": "theophilus_ad_autolycum", "title": "Theophilus Antiochenus, Ad Autolycum libri III", "col": 0, "pages": [519, 591], "kind": "sections", "cut": True},
+        {"slug": "hermias_irrisio", "title": "Hermias, Irrisio gentilium philosophorum", "col": 0, "pages": [592, 598], "kind": "sections"},
         {"slug": "ps_justinus_epistola_ad_zenam", "title": "Pseudo-Justinus, Epistola ad Zenam et Serenum", "col": 0, "pages": [599, 609], "kind": "sections"},
         {"slug": "ps_justinus_expositio_rectae_confessionis", "title": "Pseudo-Justinus, Expositio rectae confessionis", "col": 0, "pages": [609, 628], "kind": "sections", "cut": True},
         {"slug": "ps_justinus_quaestiones_ad_orthodoxos", "title": "Pseudo-Justinus, Quaestiones et responsiones ad orthodoxos", "col": 0, "pages": [628, 708], "kind": "sections", "cut": True},
@@ -503,7 +503,6 @@ WORKS = {
         {"slug": "anonymus_de_papis", "title": "Anonymus, De papis (ex chronico)", "col": 0, "pages": [204, 206], "kind": "sections"},   # cols 407-410
         {"slug": "basilius_neopatrensis_prologus_in_prophetas", "title": "Basilius Neopatrensis, Prologus interpretationis XII prophetarum", "col": 0, "pages": [206, 209], "kind": "sections", "cut": True},   # cols 411-416
         {"slug": "basilius_caesariensis_in_gregorium", "title": "Basilius Caesariensis, Commentaria ad S. Gregorii Nazianzeni orationes (excerpta)", "col": 0, "pages": [209, 209], "kind": "sections", "cut": True},   # cols 417-417
-        {"slug": "gregorius_presbyter_vita_gregorii_nazianzeni", "title": "Gregorius presbyter, Vita S. Gregorii Nazianzeni", "col": 0, "pages": [210, 210], "kind": "sections"},   # cols 418-418
         {"slug": "gregorius_presbyter_oratio_in_patres_nicaenos", "title": "Gregorius presbyter, Oratio in CCCXVIII patres et in Constantinum imperatorem", "col": 0, "pages": [210, 220], "kind": "sections", "cut": True},   # cols 419-438
         {"slug": "vita_lucae_junioris", "title": "Anonymus, Vita S. Lucae Junioris (Steiriotae)", "col": 0, "pages": [221, 240], "kind": "sections"},   # cols 441-478
         {"slug": "theodorus_daphnopates_orationes", "title": "Theodorus Daphnopates, Encomium S. Joannis Baptistae; Oratio in translationem manus S. Praecursoris", "col": 0, "pages": [306, 311], "kind": "sections"},   # cols 611-620
@@ -519,20 +518,20 @@ WORKS = {
         # PG 113: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
         {"slug": "de_thematibus", "title": "Constantinus VII Porphyrogenitus, De thematibus libri II", "col": 0, "pages": [34, 73], "kind": "sections"},   # cols 63-141
         {"slug": "hierocles_synecdemus", "title": "Hierocles grammaticus, Synecdemus", "col": 0, "pages": [73, 82], "kind": "sections", "cut": True},   # cols 142-157
-        {"slug": "de_administrando_imperio", "title": "Constantinus VII Porphyrogenitus, De administrando imperio", "col": 0, "pages": [82, 217], "kind": "sections", "cut": True},   # cols 158-421
-        {"slug": "narratio_de_imagine_edessena", "title": "Constantinus VII Porphyrogenitus (attributed), Narratio de imagine Edessena", "col": 0, "pages": [217, 233], "kind": "sections", "cut": True},   # cols 422-453
-        {"slug": "ecloga_leonis_et_constantini", "title": "Leo III et Constantinus V, Ecloga (Delectus legum compendiarius)", "col": 0, "pages": [233, 290], "kind": "sections", "cut": True},   # cols 454-549
-        {"slug": "constantinus_novellae", "title": "Constantinus VII Porphyrogenitus, Novellae constitutiones", "col": 0, "pages": [290, 319], "kind": "sections", "cut": True},   # cols 550-605
-        {"slug": "de_legationibus_prooemium_dexippus", "title": "Excerpta de legationibus: prooemium; Quomodo oportet legatos admittere; ex Dexippo", "col": 0, "pages": [333, 341], "kind": "sections"},   # cols 634-649
-        {"slug": "de_legationibus_eunapius", "title": "Excerpta de legationibus: ex Eunapio", "col": 0, "pages": [341, 347], "kind": "sections", "cut": True},   # cols 650-662
-        {"slug": "de_legationibus_petrus_patricius", "title": "Excerpta de legationibus: ex Petro Patricio", "col": 0, "pages": [348, 355], "kind": "sections"},   # cols 663-677
-        {"slug": "de_legationibus_priscus", "title": "Excerpta de legationibus: ex Prisco", "col": 0, "pages": [355, 394], "kind": "sections", "cut": True},   # cols 678-754
-        {"slug": "de_legationibus_malchus", "title": "Excerpta de legationibus: ex Malcho", "col": 0, "pages": [395, 413], "kind": "sections"},   # cols 755-790
+        {"slug": "de_administrando_imperio", "title": "Constantinus VII Porphyrogenitus, De administrando imperio", "col": 0, "pages": [82, 213], "kind": "sections", "cut": True},   # cols 158-421
+        {"slug": "narratio_de_imagine_edessena", "title": "Constantinus VII Porphyrogenitus (attributed), Narratio de imagine Edessena", "col": 0, "pages": [214, 231], "kind": "sections"},   # cols 422-453
+        {"slug": "ecloga_leonis_et_constantini", "title": "Leo III et Constantinus V, Ecloga (Delectus legum compendiarius)", "col": 0, "pages": [231, 287], "kind": "sections", "cut": True, "start": "Τενομένη παρὰ Λέοντος καὶ Κωνσταντίνου τῶν"},   # cols 454-549
+        {"slug": "constantinus_novellae", "title": "Constantinus VII Porphyrogenitus, Novellae constitutiones", "col": 0, "pages": [287, 319], "kind": "sections", "cut": True, "start": "σεως συγγενων καὶ κοινωνῶν καὶ ἀναμειγέ"},   # cols 550-605
+        {"slug": "de_legationibus_prooemium_dexippus", "title": "Excerpta de legationibus: prooemium; Quomodo oportet legatos admittere; ex Dexippo", "col": 0, "pages": [331, 339], "kind": "sections"},   # cols 634-649
+        {"slug": "de_legationibus_eunapius", "title": "Excerpta de legationibus: ex Eunapio", "col": 0, "pages": [339, 345], "kind": "sections", "cut": True, "start": "αʹ. Ὅτι τοῦ Ἰουλιανοῦ ἐς τὴν πολεμίαν χωροῦν"},   # cols 650-662
+        {"slug": "de_legationibus_petrus_patricius", "title": "Excerpta de legationibus: ex Petro Patricio", "col": 0, "pages": [346, 352], "kind": "sections"},   # cols 663-677
+        {"slug": "de_legationibus_priscus", "title": "Excerpta de legationibus: ex Prisco", "col": 0, "pages": [353, 392], "kind": "sections"},   # cols 678-754
+        {"slug": "de_legationibus_malchus", "title": "Excerpta de legationibus: ex Malcho", "col": 0, "pages": [393, 413], "kind": "sections"},   # cols 755-790
         {"slug": "de_legationibus_menander", "title": "Excerpta de legationibus: ex Menandro Protectore", "col": 0, "pages": [414, 492], "kind": "sections"},   # cols 791-926
         {"slug": "de_legationibus_theophylactus", "title": "Excerpta de legationibus: ex Theophylacto Simocatta", "col": 0, "pages": [493, 517], "kind": "sections"},   # cols 927-950
         {"slug": "de_virtutibus_argumentum", "title": "Constantinus VII Porphyrogenitus, Argumentum libri I de virtutibus et vitiis", "col": 0, "pages": [518, 519], "kind": "sections"},   # cols 951-954
         {"slug": "vita_niconis", "title": "Vita S. Niconis Metanoeite", "col": 0, "pages": [532, 538], "kind": "sections"},   # cols 975-986
-        {"slug": "theodosius_de_expugnatione_cretae", "title": "Theodosius diaconus, De expugnatione Cretae acroases V", "col": 0, "pages": [543, 577], "kind": "sections"},   # cols 993-1057
+        {"slug": "theodosius_de_expugnatione_cretae", "title": "Theodosius diaconus, De expugnatione Cretae acroases V", "col": 0, "pages": [545, 577], "kind": "sections"},   # cols 993-1057
     ],
     114: [
         # PG 114: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
@@ -543,14 +542,13 @@ WORKS = {
         {"slug": "metaphrastes_epistolae", "title": "Symeon Metaphrastes, Epistolae", "col": 0, "pages": [133, 136], "kind": "sections"},   # cols 227-234
         {"slug": "metaphrastes_epitome_canonum", "title": "Symeon Metaphrastes, Epitome canonum", "col": 0, "pages": [137, 164], "kind": "sections"},   # cols 235-290
         {"slug": "vita_jan_01", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 1, col. 306", "col": 0, "pages": [172, 180], "kind": "sections"},   # cols 306-321
-        {"slug": "vita_jan_03", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 3, col. 322", "col": 0, "pages": [180, 183], "kind": "sections", "cut": True},   # cols 322-328
         {"slug": "vita_jan_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 5, col. 329", "col": 0, "pages": [184, 215], "kind": "sections"},   # cols 329-392
         {"slug": "vita_jan_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 7, col. 393", "col": 0, "pages": [216, 228], "kind": "sections"},   # cols 393-417
         {"slug": "vita_jan_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 9, col. 418", "col": 0, "pages": [228, 234], "kind": "sections", "cut": True},   # cols 418-429
         {"slug": "vita_jan_10", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 10, col. 430", "col": 0, "pages": [234, 246], "kind": "sections", "cut": True},   # cols 430-454
         {"slug": "vita_jan_11", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 11, col. 455", "col": 0, "pages": [247, 296], "kind": "sections"},   # cols 455-553
-        {"slug": "vita_jan_13", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 13, col. 554", "col": 0, "pages": [296, 302], "kind": "sections", "cut": True},   # cols 554-566
-        {"slug": "vita_jan_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 15, col. 567", "col": 0, "pages": [303, 310], "kind": "sections"},   # cols 567-582
+        {"slug": "vita_jan_13", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 13, col. 554", "col": 0, "pages": [296, 301], "kind": "sections", "cut": True},   # cols 554-566
+        {"slug": "vita_jan_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 15, col. 567", "col": 0, "pages": [302, 310], "kind": "sections"},   # cols 567-582
         {"slug": "vita_jan_20", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 20, col. 583", "col": 0, "pages": [311, 385], "kind": "sections"},   # cols 583-734
         {"slug": "vita_jan_22_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 22 (1), col. 735", "col": 0, "pages": [386, 396], "kind": "sections"},   # cols 735-756
         {"slug": "vita_jan_22_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 22 (2), col. 757", "col": 0, "pages": [397, 405], "kind": "sections"},   # cols 757-773
@@ -564,16 +562,16 @@ WORKS = {
         {"slug": "vita_jan_27", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 27, col. 1046", "col": 0, "pages": [545, 630], "kind": "sections", "cut": True},   # cols 1046-1211
         {"slug": "vita_jan_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 28, col. 1212", "col": 0, "pages": [630, 639], "kind": "sections", "cut": True},   # cols 1212-1230
         {"slug": "vita_jan_31", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Januarius, die 31, col. 1231", "col": 0, "pages": [640, 651], "kind": "sections"},   # cols 1231-1253
-        {"slug": "vita_feb_01_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (1), col. 1254", "col": 0, "pages": [651, 659], "kind": "sections", "cut": True},   # cols 1254-1269
-        {"slug": "vita_feb_01_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (2), col. 1270", "col": 0, "pages": [659, 667], "kind": "sections", "cut": True},   # cols 1270-1286
+        {"slug": "vita_feb_01_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (1), col. 1254", "col": 0, "pages": [651, 658], "kind": "sections", "cut": True},   # cols 1254-1269
+        {"slug": "vita_feb_01_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 1 (2), col. 1270", "col": 0, "pages": [659, 667], "kind": "sections"},   # cols 1270-1286
         {"slug": "vita_feb_02_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 2 (1), col. 1287", "col": 0, "pages": [668, 679], "kind": "sections"},   # cols 1287-1310
         {"slug": "vita_feb_02_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 2 (2), col. 1311", "col": 0, "pages": [680, 689], "kind": "sections"},   # cols 1311-1329
         {"slug": "vita_feb_05", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 5, col. 1330", "col": 0, "pages": [689, 697], "kind": "sections", "cut": True},   # cols 1330-1345
         {"slug": "vita_feb_07", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 7, col. 1346", "col": 0, "pages": [697, 709], "kind": "sections", "cut": True},   # cols 1346-1365
-        {"slug": "vita_feb_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 9, col. 1366", "col": 0, "pages": [709, 723], "kind": "sections", "cut": True},   # cols 1366-1374
+        {"slug": "vita_feb_09", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 9, col. 1366", "col": 0, "pages": [710, 723], "kind": "sections"},   # cols 1366-1374
         {"slug": "vita_feb_14", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 14, col. 1375", "col": 0, "pages": [724, 755], "kind": "sections"},   # cols 1375-1437
-        {"slug": "vita_feb_16", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 16, col. 1438", "col": 0, "pages": [755, 760], "kind": "sections", "cut": True},   # cols 1438-1450
-        {"slug": "vita_feb_18", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 18, col. 1451", "col": 0, "pages": [760, 760], "kind": "sections", "cut": True},   # cols 1451-1462
+        {"slug": "vita_feb_16", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 16, col. 1438", "col": 0, "pages": [755, 762], "kind": "sections", "cut": True},   # cols 1438-1450
+        {"slug": "vita_feb_18", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Februarius, die 18, col. 1451", "col": 0, "pages": [762, 767], "kind": "sections", "cut": True, "start": "Αʹ. Ποικίλαι μὲν τοῦ διαβόλου αἱ μηχαναὶ κατὰ"},   # cols 1451-1462
     ],
     115: [
         # PG 115: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
@@ -607,9 +605,8 @@ WORKS = {
         {"slug": "vita_jul_29_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 29 (1), col. 478", "col": 0, "pages": [242, 246], "kind": "sections", "cut": True},   # cols 478-486
         {"slug": "vita_jul_29_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Julius, die 29 (2), col. 487", "col": 0, "pages": [247, 264], "kind": "sections"},   # cols 487-497
         {"slug": "vita_aug_01", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 1, col. 498", "col": 0, "pages": [264, 272], "kind": "sections", "cut": True},   # cols 498-513
-        {"slug": "vita_aug_02", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 2, col. 514", "col": 0, "pages": [272, 276], "kind": "sections", "cut": True},   # cols 514-522
         {"slug": "vita_aug_12", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 12, col. 523", "col": 0, "pages": [277, 280], "kind": "sections"},   # cols 523-529
-        {"slug": "vita_aug_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 15, col. 530", "col": 0, "pages": [280, 298], "kind": "sections", "cut": True},   # cols 530-565
+        {"slug": "vita_aug_15", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 15, col. 530", "col": 0, "pages": [282, 298], "kind": "sections"},   # cols 530-565
         {"slug": "vita_aug_17_a", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 17 (1), col. 566", "col": 0, "pages": [298, 302], "kind": "sections", "cut": True},   # cols 566-574
         {"slug": "vita_aug_17_b", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 17 (2), col. 575", "col": 0, "pages": [303, 312], "kind": "sections"},   # cols 575-594
         {"slug": "vita_aug_19", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis Augustus, die 19, col. 595", "col": 0, "pages": [313, 324], "kind": "sections"},   # cols 595-617
@@ -641,7 +638,7 @@ WORKS = {
         {"slug": "vita_oct_22", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 22, col. 1211", "col": 0, "pages": [643, 662], "kind": "sections"},   # cols 1211-1249
         {"slug": "vita_oct_24", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 24, col. 1250", "col": 0, "pages": [662, 682], "kind": "sections", "cut": True},   # cols 1250-1289
         {"slug": "vita_oct_25", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 25, col. 1290", "col": 0, "pages": [682, 684], "kind": "sections", "cut": True},   # cols 1290-1293
-        {"slug": "vita_oct_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 28, col. 1294", "col": 0, "pages": [684, 692], "kind": "sections", "cut": True},   # cols 1294-1309
+        {"slug": "vita_oct_28", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 28, col. 1294", "col": 0, "pages": [685, 692], "kind": "sections"},   # cols 1294-1309
         {"slug": "vita_oct_30", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 30, col. 1310", "col": 0, "pages": [692, 696], "kind": "sections", "cut": True},   # cols 1310-1318
         {"slug": "vita_oct_31", "title": "Symeon Metaphrastes, Vitae sanctorum: mensis October, die 31, col. 1319", "col": 0, "pages": [697, 700], "kind": "sections"},   # cols 1319-1326
     ],
@@ -696,22 +693,22 @@ WORKS = {
         {"slug": "menologium_basilii_iii", "title": "Menologium Graecorum Basilii imperatoris, pars III", "col": 0, "pages": [166, 309], "kind": "sections"},   # cols 331-613
         {"slug": "basilius_novellae", "title": "Basilius imperator, Novellae constitutiones", "col": 0, "pages": [309, 319], "kind": "sections", "cut": True},   # cols 614-634
         {"slug": "leo_diaconus_historiae", "title": "Leo Diaconus, Historiae libri X", "col": 0, "pages": [330, 463], "kind": "sections"},   # cols 655-925
-        {"slug": "nicephorus_phocas_de_velitatione", "title": "Nicephorus II Phocas, De velitatione bellica", "col": 0, "pages": [463, 503], "kind": "sections", "cut": True},   # cols 926-1006
+        {"slug": "nicephorus_phocas_de_velitatione", "title": "Nicephorus II Phocas, De velitatione bellica", "col": 0, "pages": [464, 503], "kind": "sections"},   # cols 926-1006
         {"slug": "excerpta_ex_historiis_arabum", "title": "Excerpta ex historiis Arabum", "col": 0, "pages": [504, 513], "kind": "sections"},   # cols 1007-1025
         {"slug": "hippolytus_thebanus_fragmenta", "title": "Hippolytus Thebanus, Fragmenta ex Syntagmate chronologico", "col": 0, "pages": [514, 527], "kind": "sections"},   # cols 1027-1054
         {"slug": "georgides_gnomologium", "title": "Georgides monachus, Gnomologium", "col": 0, "pages": [529, 581], "kind": "sections"},   # cols 1058-1162
         {"slug": "ignatius_diaconus_versus", "title": "Ignatius diaconus, Drama de primi parentis lapsu; Carmen in Paulum discipulum; Iambi alphabetici", "col": 0, "pages": [582, 589], "kind": "sections"},   # cols 1163-1177
         {"slug": "nilus_versus_alphabetici", "title": "Nilus, Versus alphabetici", "col": 0, "pages": [589, 589], "kind": "sections", "cut": True},   # cols 1178-1178
         {"slug": "christophorus_exhortatio_ad_judaeos", "title": "Christophorus protoasecretis, Exhortatio ad Judaeos", "col": 0, "pages": [590, 591], "kind": "sections"},   # cols 1179-1181
-        {"slug": "michael_hamartolus_epistola", "title": "Michael Hamartolus, Epistola ad Tyri episcopum", "col": 0, "pages": [591, 595], "kind": "sections", "cut": True},   # cols 1182-1189
+        {"slug": "michael_hamartolus_epistola", "title": "Michael Hamartolus, Epistola ad Tyri episcopum", "col": 0, "pages": [593, 595], "kind": "sections"},   # cols 1182-1189
         {"slug": "anonymus_versus_animae_dolentis", "title": "Anonymus, Versus ex parte animae dolentis", "col": 0, "pages": [595, 597], "kind": "sections", "cut": True},   # cols 1190-1193
     ],
     118: [
         # PG 118: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
         {"slug": "prolegomena_in_acta_et_epistolas", "title": "Prolegomena: epigramma; argumenta in Acta apostolorum; hypothesis epistolarum (iambi)", "col": 0, "pages": [17, 26], "kind": "sections"},   # cols 23-42
         {"slug": "oecumenius_in_acta", "title": "Oecumenius (attributed), Commentaria in Acta apostolorum", "col": 0, "pages": [27, 158], "kind": "sections"},   # cols 43-306
-        {"slug": "euthalius_de_paulo", "title": "Euthalius diaconus, Prologus; Peregrinatio et martyrium Pauli apostoli", "col": 0, "pages": [159, 164], "kind": "sections"},   # cols 307-317
-        {"slug": "oecumenius_in_romanos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Romanos", "col": 0, "pages": [164, 327], "kind": "sections", "cut": True},   # cols 318-634
+        {"slug": "euthalius_de_paulo", "title": "Euthalius diaconus, Prologus; Peregrinatio et martyrium Pauli apostoli", "col": 0, "pages": [159, 163], "kind": "sections"},   # cols 307-317
+        {"slug": "oecumenius_in_romanos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Romanos", "col": 0, "pages": [164, 327], "kind": "sections"},   # cols 318-634
         {"slug": "oecumenius_in_i_corinthios", "title": "Oecumenius (attributed), Commentarius in Epistolam I ad Corinthios", "col": 0, "pages": [328, 466], "kind": "sections"},   # cols 635-908
         {"slug": "oecumenius_in_ii_corinthios", "title": "Oecumenius (attributed), Commentarius in Epistolam II ad Corinthios", "col": 0, "pages": [467, 561], "kind": "sections"},   # cols 909-1089
         {"slug": "oecumenius_in_galatas", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Galatas", "col": 0, "pages": [561, 601], "kind": "sections", "cut": True},   # cols 1090-1165
@@ -727,8 +724,8 @@ WORKS = {
         {"slug": "oecumenius_in_ii_timotheum", "title": "Oecumenius (attributed), Commentarius in Epistolam II ad Timotheum", "col": 0, "pages": [107, 130], "kind": "sections"},   # cols 195-241
         {"slug": "oecumenius_in_titum", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Titum", "col": 0, "pages": [130, 140], "kind": "sections", "cut": True},   # cols 242-261
         {"slug": "oecumenius_in_philemonem", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Philemonem", "col": 0, "pages": [140, 146], "kind": "sections", "cut": True},   # cols 262-278
-        {"slug": "oecumenius_in_hebraeos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Hebraeos", "col": 0, "pages": [147, 232], "kind": "sections"},   # cols 279-450
-        {"slug": "oecumenius_in_jacobi", "title": "Oecumenius (attributed), Commentarius in Epistolam Jacobi", "col": 0, "pages": [233, 262], "kind": "sections"},   # cols 459-509
+        {"slug": "oecumenius_in_hebraeos", "title": "Oecumenius (attributed), Commentarius in Epistolam ad Hebraeos", "col": 0, "pages": [147, 230], "kind": "sections"},   # cols 279-450
+        {"slug": "oecumenius_in_jacobi", "title": "Oecumenius (attributed), Commentarius in Epistolam Jacobi", "col": 0, "pages": [231, 262], "kind": "sections"},   # cols 459-509
         {"slug": "oecumenius_in_i_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam I Petri", "col": 0, "pages": [262, 296], "kind": "sections", "cut": True},   # cols 509-578
         {"slug": "oecumenius_in_ii_petri", "title": "Oecumenius (attributed), Commentarius in Epistolam II Petri", "col": 0, "pages": [296, 316], "kind": "sections", "cut": True},   # cols 578-617
         {"slug": "oecumenius_in_i_joannis", "title": "Oecumenius (attributed), Commentarius in Epistolam I Joannis", "col": 0, "pages": [316, 348], "kind": "sections", "cut": True},   # cols 618-682
@@ -738,19 +735,19 @@ WORKS = {
         {"slug": "synopsis_in_apocalypsin", "title": "Anonymus, Synopsis ex Oecumenio in Apocalypsin", "col": 0, "pages": [368, 370], "kind": "sections", "cut": True},   # cols 722-725
         {"slug": "sententiae_synodales_i", "title": "Sententiae synodales et sanctiones patriarchales, liber I (Joannes Chrysostomus to incerti patriarchae)", "col": 0, "pages": [370, 418], "kind": "sections", "cut": True},   # cols 726-821
         {"slug": "sententiae_synodales_ii", "title": "Sententiae synodales et sanctiones patriarchales, liber II (Nectarius to incerti patriarchae)", "col": 0, "pages": [418, 462], "kind": "sections", "cut": True},   # cols 822-909
-        {"slug": "officia_ecclesiae_et_series_episcoporum", "title": "Officium et definitio patriarchae; Series episcoporum Byzantii; Officia majoris ecclesiae", "col": 0, "pages": [462, 470], "kind": "sections", "cut": True},   # cols 910-925
+        {"slug": "officia_ecclesiae_et_series_episcoporum", "title": "Officium et definitio patriarchae; Series episcoporum Byzantii; Officia majoris ecclesiae", "col": 0, "pages": [462, 470], "kind": "sections", "cut": True, "start": "Ἀπὸ τοῦ νομίμου βιβλίου· βασιλείου, Κωνσταν"},   # cols 910-925
         {"slug": "responsa_episcoporum", "title": "Responsa et sententiae episcoporum (Basilius Achridenus, Nicetas Heracleensis, Demetrius Chomatenus, Joannes Citri, Elias Cretensis, Nicephorus chartophylax, Nicetas Thessalonicensis, Joannes Zonaras)", "col": 0, "pages": [470, 530], "kind": "sections", "cut": True},   # cols 926-1030
         {"slug": "balsamon_responsa", "title": "Theodorus Balsamon, Responsa", "col": 0, "pages": [531, 572], "kind": "sections"},   # cols 1031-1097
         {"slug": "demetrius_syncellus", "title": "Demetrius Syncellus, De nuptiis", "col": 0, "pages": [572, 582], "kind": "sections", "cut": True},   # cols 1098-1118
         {"slug": "basilius_thessalonicensis", "title": "Basilius Thessalonicensis, Responsa", "col": 0, "pages": [583, 586], "kind": "sections"},   # cols 1119-1130
         {"slug": "mandata_metropolitanis", "title": "Mandata quae dantur metropolitanis, archiepiscopis et aliis, cum ordinantur", "col": 0, "pages": [587, 612], "kind": "sections"},   # cols 1131-1161
         {"slug": "balsamon_meditata", "title": "Theodorus Balsamon, Meditata sive responsa", "col": 0, "pages": [612, 644], "kind": "sections", "cut": True},   # cols 1162-1225
-        {"slug": "matthaeus_monachus_de_matrimonio", "title": "Matthaeus monachus, Quaestiones et causae matrimoniales", "col": 0, "pages": [644, 679], "kind": "sections", "cut": True},   # cols 1226-1295
-        {"slug": "michael_chumnus", "title": "Michael Chumnus nomophylax, De gradibus matrimonii", "col": 0, "pages": [679, 681], "kind": "sections", "cut": True},   # cols 1296-1300
+        {"slug": "matthaeus_monachus_de_matrimonio", "title": "Matthaeus monachus, Quaestiones et causae matrimoniales", "col": 0, "pages": [644, 680], "kind": "sections", "cut": True},   # cols 1226-1295
+        {"slug": "michael_chumnus", "title": "Michael Chumnus nomophylax, De gradibus matrimonii", "col": 0, "pages": [680, 681], "kind": "sections", "cut": True, "start": "Ἡ συγγένεια, ὄνομά ἐστι κοινὸν καὶ καθολικόν."},   # cols 1296-1300
     ],
     120: [
         # PG 120: from the DCO column table (docs/dco) and the running heads (IA heads as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
-        {"slug": "vita_nili_junioris", "title": "Anonymus (Bartholomaeus Cryptoferratensis), Vita S. Nili Junioris", "col": 0, "pages": [14, 89], "kind": "sections"},   # cols 16-165
+        {"slug": "vita_nili_junioris", "title": "Anonymus (Bartholomaeus Cryptoferratensis), Vita S. Nili Junioris", "col": 0, "pages": [13, 89], "kind": "sections"},   # cols 16-165
         {"slug": "theodorus_iconiensis_vita_cyrici_julittae", "title": "Theodorus Iconiensis, Vita SS. Cyrici et Julittae", "col": 0, "pages": [89, 93], "kind": "sections", "cut": True},   # cols 166-173
         {"slug": "leo_presbyter_prologi", "title": "Leo presbyter, Prologus ad passionem SS. Rufi et Respicii; Prologus ad vitam S. Joannis Chrysostomi", "col": 0, "pages": [93, 94], "kind": "sections", "cut": True},   # cols 174-176
         {"slug": "epiphanius_vita_deiparae", "title": "Epiphanius monachus, Sermo de vita B. Virginis Deiparae", "col": 0, "pages": [99, 113], "kind": "sections"},   # cols 186-214
@@ -764,7 +761,6 @@ WORKS = {
         {"slug": "symeon_de_alterationibus", "title": "Symeon Novus Theologus, De alterationibus animae et corporis", "col": 0, "pages": [350, 355], "kind": "sections"},   # cols 681-692
         {"slug": "symeon_de_fide", "title": "Symeon Novus Theologus, De fide", "col": 0, "pages": [356, 360], "kind": "sections"},   # cols 693-701
         {"slug": "symeon_de_tribus_modis_orationis", "title": "Symeon Novus Theologus, De tribus modis orationis", "col": 0, "pages": [360, 364], "kind": "sections", "cut": True},   # cols 702-709
-        {"slug": "symeon_dialogus_de_deo", "title": "Dialogus de Deo (appendix ad Symeonem)", "col": 0, "pages": [364, 366], "kind": "sections", "cut": True},   # cols 710-713
         {"slug": "nicetas_nicaenus_de_schismate", "title": "Nicetas chartophylax Nicaenus, De schismate Graecorum", "col": 0, "pages": [366, 368], "kind": "sections", "cut": True},   # cols 714-718
         {"slug": "cerularius_homilia_de_imaginibus", "title": "Michael Cerularius, Homilia in festo restitutionis imaginum", "col": 0, "pages": [371, 376], "kind": "sections"},   # cols 723-734
         {"slug": "cerularius_edicta", "title": "Michael Cerularius, Edictum synodale; alia edicta; Decretum de sacerdotis uxore", "col": 0, "pages": [377, 384], "kind": "sections"},   # cols 735-750
@@ -797,7 +793,7 @@ WORKS = {
         {"slug": "psellus_graecorum_opiniones_de_daemonibus", "title": "Michael Psellus, Graecorum opiniones de daemonibus", "col": 0, "pages": [443, 448], "kind": "sections"},   # cols 875-886
         {"slug": "psellus_de_lapidum_virtutibus", "title": "Michael Psellus, De lapidum virtutibus", "col": 0, "pages": [449, 454], "kind": "sections"},   # cols 887-898
         {"slug": "psellus_epigramma_characteres_hierarchae", "title": "Michael Psellus, Epigramma in Gregorium Nazianzenum; Characteres Gregorii, Basilii, Chrysostomi, Gregorii Nysseni; In tres hierarchas", "col": 0, "pages": [457, 462], "kind": "sections"},   # cols 899-909
-        {"slug": "psellus_encomium_metaphrastae_collapsio_mors", "title": "Michael Psellus, Encomium et officium Symeonis Metaphrastae; In collapsionem templi S. Sophiae; De mortis determinatione", "col": 0, "pages": [462, 466], "kind": "sections", "cut": True},   # cols 910-918
+        {"slug": "psellus_encomium_metaphrastae_collapsio_mors", "title": "Michael Psellus, Encomium et officium Symeonis Metaphrastae; In collapsionem templi S. Sophiae; De mortis determinatione", "col": 0, "pages": [463, 466], "kind": "sections"},   # cols 910-918
         {"slug": "psellus_oblatio_nomocanonis", "title": "Michael Psellus, Oblatio nomocanonis ad Michaelem Ducam", "col": 0, "pages": [467, 469], "kind": "sections"},   # cols 919-923
         {"slug": "psellus_synopsis_legum", "title": "Michael Psellus, Synopsis legum versibus iambicis", "col": 0, "pages": [469, 492], "kind": "sections", "cut": True},   # cols 924-973
         {"slug": "psellus_de_nominibus_actionum_et_legum", "title": "Michael Psellus, De nominibus actionum; De nominibus legum", "col": 0, "pages": [509, 520], "kind": "sections"},   # cols 1007-1029
@@ -910,8 +906,8 @@ WORKS = {
         # PG 131: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
         {"slug": "euthymius_expositio_symboli", "title": "Euthymius Zigabenus, Expositio symboli", "col": 0, "pages": [11, 15], "kind": "sections"},   # cols 9-18
         {"slug": "euthymius_disputatio_de_fide", "title": "Euthymius Zigabenus, Disputatio de fide cum philosopho Saraceno; Dialogus de fide Christianorum", "col": 0, "pages": [16, 25], "kind": "sections"},   # cols 19-38
-        {"slug": "euthymius_confutatio_massalianorum", "title": "Euthymius Zigabenus, Confutatio Massalianorum (Bogomilorum)", "col": 0, "pages": [26, 31], "kind": "sections"},   # cols 39-49
-        {"slug": "euthymius_adversus_phundagiatas", "title": "Euthymius Zigabenus, Adversus Phundagiatas sive Bogomilos", "col": 0, "pages": [31, 35], "kind": "sections", "cut": True},   # cols 50-58
+        {"slug": "euthymius_confutatio_massalianorum", "title": "Euthymius Zigabenus, Confutatio Massalianorum (Bogomilorum)", "col": 0, "pages": [26, 30], "kind": "sections"},   # cols 39-49
+        {"slug": "euthymius_adversus_phundagiatas", "title": "Euthymius Zigabenus, Adversus Phundagiatas sive Bogomilos", "col": 0, "pages": [30, 35], "kind": "sections", "cut": True, "start": "Καθὼς ἐξ αὐτῶν τῶν διδασκάλων ὁποκριθεὶς μαθη"},   # cols 50-58
         {"slug": "anna_comnena_alexias", "title": "Anna Comnena, Alexias libri XV", "col": 0, "pages": [46, 623], "kind": "sections"},   # cols 79-1210
     ],
     132: [
@@ -920,8 +916,8 @@ WORKS = {
         {"slug": "nilus_doxapatrius_de_thronis", "title": "Nilus Doxapatrius, De thronis patriarchalibus", "col": 0, "pages": [591, 606], "kind": "sections"},   # cols 1083-1114
         {"slug": "joannes_antiochenus_de_monasteriis", "title": "Joannes Antiochenus, De monasteriis laicis non tradendis", "col": 0, "pages": [608, 624], "kind": "sections"},   # cols 1118-1149
         {"slug": "joannes_comnenus_novellae", "title": "Joannes Comnenus imperator, Novellae constitutiones", "col": 0, "pages": [624, 626], "kind": "sections", "cut": True},   # cols 1150-1153
-        {"slug": "isaac_armenius_orationes", "title": "Isaac Magnae Armeniae catholicus, Orationes II adversus Armenios", "col": 0, "pages": [627, 678], "kind": "sections"},   # cols 1155-1257
-        {"slug": "isaac_armenius_de_rebus_armeniae", "title": "Narratio de rebus Armeniae", "col": 0, "pages": [678, 682], "kind": "sections", "cut": True},   # cols 1258-1266
+        {"slug": "isaac_armenius_orationes", "title": "Isaac Magnae Armeniae catholicus, Orationes II adversus Armenios", "col": 0, "pages": [627, 668], "kind": "sections"},   # cols 1155-1257
+        {"slug": "isaac_armenius_de_rebus_armeniae", "title": "Narratio de rebus Armeniae", "col": 0, "pages": [668, 682], "kind": "sections", "cut": True, "start": "λιήγησις ἀπὸ τοῦ ἁγίου Γρηγορίου μέχρι τοῦ"},   # cols 1258-1266
     ],
     133: [
         # PG 133: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
@@ -954,8 +950,8 @@ WORKS = {
         {"slug": "eustathius_orationes_in_quadragesimam", "title": "Eustathius Thessalonicensis, Orationes I-IV in S. Quadragesimam", "col": 0, "pages": [298, 381], "kind": "sections"},   # cols 561-728
         {"slug": "eustathius_de_emendanda_vita_monachica", "title": "Eustathius Thessalonicensis, De emendanda vita monachica", "col": 0, "pages": [382, 471], "kind": "sections"},   # cols 729-908
         {"slug": "eustathius_theophilus_et_hierocles", "title": "Eustathius Thessalonicensis, Dialogus Theophilus et Hierocles", "col": 0, "pages": [472, 479], "kind": "sections"},   # cols 909-924
-        {"slug": "eustathius_supplicatio_et_allocutio", "title": "Eustathius Thessalonicensis, Supplicatio Manueli Comneno; Allocutio ad imperatorem Manuelem Comnenum", "col": 0, "pages": [480, 503], "kind": "sections"},   # cols 925-972
-        {"slug": "eustathius_laudatio_funebris_manuelis", "title": "Eustathius Thessalonicensis, Laudatio funebris Manuelis Comneni", "col": 0, "pages": [505, 534], "kind": "sections"},   # cols 973-1030
+        {"slug": "eustathius_supplicatio_et_allocutio", "title": "Eustathius Thessalonicensis, Supplicatio Manueli Comneno; Allocutio ad imperatorem Manuelem Comnenum", "col": 0, "pages": [480, 504], "kind": "sections"},   # cols 925-972
+        {"slug": "eustathius_laudatio_funebris_manuelis", "title": "Eustathius Thessalonicensis, Laudatio funebris Manuelis Comneni", "col": 0, "pages": [504, 534], "kind": "sections", "cut": True, "start": "Τοῦ αὐτοῦ τὸ γραφὲν εἰς τὸν ἀοίδιμον ἐν ἁγίοι"},   # cols 973-1030
         {"slug": "eustathius_epistola_ad_thessalonicenses", "title": "Eustathius Thessalonicensis, Epistola ad Thessalonicenses", "col": 0, "pages": [535, 549], "kind": "sections"},   # cols 1031-1060
     ],
     136: [
@@ -983,8 +979,8 @@ WORKS = {
         {"slug": "balsamon_in_canones_chalcedonensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Chalcedonensis (with Zonaras and Aristenus)", "col": 0, "pages": [200, 259], "kind": "sections"},   # cols 381-500
         {"slug": "balsamon_in_canones_trullani", "title": "Theodorus Balsamon, Commentaria in canones Concilii in Trullo (with Zonaras and Aristenus)", "col": 0, "pages": [260, 454], "kind": "sections"},   # cols 501-874
         {"slug": "balsamon_in_canones_nicaeni_ii", "title": "Theodorus Balsamon, Commentaria in canones Concilii Nicaeni II (with Zonaras and Aristenus)", "col": 0, "pages": [455, 518], "kind": "sections"},   # cols 875-1002
-        {"slug": "balsamon_in_canones_cpolitani_primi_et_secundi", "title": "Theodorus Balsamon, Commentaria in canones Concilii Constantinopolitani primi et secundi (861, 879) (with Zonaras and Aristenus)", "col": 0, "pages": [519, 564], "kind": "sections"},   # cols 1003-1094
-        {"slug": "balsamon_in_canones_carthaginensis_prooemium", "title": "Theodorus Balsamon, Commentaria in canones Concilii Carthaginensis (prooemium) (with Zonaras and Aristenus)", "col": 0, "pages": [565, 605], "kind": "sections"},   # cols 1095-1120
+        {"slug": "balsamon_in_canones_cpolitani_primi_et_secundi", "title": "Theodorus Balsamon, Commentaria in canones Concilii Constantinopolitani primi et secundi (861, 879) (with Zonaras and Aristenus)", "col": 0, "pages": [519, 563], "kind": "sections"},   # cols 1003-1094
+        {"slug": "balsamon_in_canones_carthaginensis_prooemium", "title": "Theodorus Balsamon, Commentaria in canones Concilii Carthaginensis (prooemium) (with Zonaras and Aristenus)", "col": 0, "pages": [564, 605], "kind": "sections"},   # cols 1095-1120
         {"slug": "balsamon_in_canones_ancyrani", "title": "Theodorus Balsamon, Commentaria in canones Concilii Ancyrani (with Zonaras and Aristenus)", "col": 0, "pages": [606, 642], "kind": "sections"},   # cols 1121-1194
         {"slug": "balsamon_in_canones_neocaesariensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Neocaesariensis (with Zonaras and Aristenus)", "col": 0, "pages": [643, 661], "kind": "sections"},   # cols 1195-1232
         {"slug": "balsamon_in_canones_gangrensis", "title": "Theodorus Balsamon, Commentaria in canones Concilii Gangrensis (with Zonaras and Aristenus)", "col": 0, "pages": [662, 681], "kind": "sections"},   # cols 1233-1272
@@ -1005,7 +1001,6 @@ WORKS = {
         # PG 139: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
         {"slug": "isidorus_thessalonicensis_orationes", "title": "Isidorus Thessalonicensis, Orationes", "col": 0, "pages": [3, 81], "kind": "sections"},   # cols 9-165
         {"slug": "nicetas_maroneus_dialogi", "title": "Nicetas Maroneus, Dialogi VI de processione Spiritus Sancti", "col": 0, "pages": [83, 109], "kind": "sections"},   # cols 170-221
-        {"slug": "joannes_citri_et_marcus_responsa", "title": "Joannes Citri, Responsa canonica; Marcus Alexandrinus, Quaestiones et responsa", "col": 0, "pages": [109, 109], "kind": "sections", "cut": True},   # cols 222-222
         {"slug": "joel_chronographia", "title": "Joel, Chronographia compendiaria", "col": 0, "pages": [110, 141], "kind": "sections"},   # cols 223-286
         {"slug": "nicetas_choniates_historia", "title": "Nicetas Choniates, Historia", "col": 0, "pages": [160, 573], "kind": "sections"},   # cols 319-1057
     ],
@@ -1112,7 +1107,7 @@ WORKS = {
     ],
     147: [
         # PG 147: from the DCO column table (docs/dco) and the running heads (IA heads and _page_numbers.json as anchors, see SCAN_FIXES); Latin prefaces, notices, Latin-only works and indices not included
-        {"slug": "callistus_historia_ecclesiastica_xv_xviii", "title": "Nicephorus Callistus Xanthopulus, Historia ecclesiastica, libri XV-XVIII", "col": 0, "pages": [10, 238], "kind": "sections"},   # cols 9-448
+        {"slug": "callistus_historia_ecclesiastica_xv_xviii", "title": "Nicephorus Callistus Xanthopulus, Historia ecclesiastica, libri XV-XVIII", "col": 0, "pages": [9, 238], "kind": "sections"},   # cols 9-448
         {"slug": "callistus_de_episcopis_byzantii", "title": "Nicephorus Callistus Xanthopulus, Enarratio de episcopis Byzantii et de patriarchis Constantinopolitanis", "col": 0, "pages": [239, 248], "kind": "sections"},   # cols 449-468
         {"slug": "callistus_in_mariam_magdalenam", "title": "Nicephorus Callistus Xanthopulus, Sermo in S. Mariam Magdalenam", "col": 0, "pages": [284, 301], "kind": "sections"},   # cols 539-574
         {"slug": "callistus_precationes", "title": "Nicephorus Callistus Xanthopulus, Precationes", "col": 0, "pages": [302, 316], "kind": "sections"},   # cols 575-600
@@ -1222,8 +1217,8 @@ WORKS = {
         {"slug": "palamas_homilia_31", "title": "Gregorius Palamas, Homilia XXXI", "col": 0, "pages": [195, 201], "kind": "sections", "cut": True},   # cols 387-402
         {"slug": "palamas_homilia_32", "title": "Gregorius Palamas, Homilia XXXII", "col": 0, "pages": [201, 206], "kind": "sections", "cut": True},   # cols 401-412
         {"slug": "palamas_homilia_33", "title": "Gregorius Palamas, Homilia XXXIII", "col": 0, "pages": [206, 212], "kind": "sections", "cut": True},   # cols 411-424
-        {"slug": "palamas_homilia_34", "title": "Gregorius Palamas, Homilia XXXIV", "col": 0, "pages": [212, 217], "kind": "sections", "cut": True},   # cols 423-434
-        {"slug": "palamas_homilia_35", "title": "Gregorius Palamas, Homilia XXXV", "col": 0, "pages": [217, 223], "kind": "sections", "cut": True},   # cols 433-450
+        {"slug": "palamas_homilia_34", "title": "Gregorius Palamas, Homilia XXXIV", "col": 0, "pages": [212, 218], "kind": "sections", "cut": True},   # cols 423-434
+        {"slug": "palamas_homilia_35", "title": "Gregorius Palamas, Homilia XXXV", "col": 0, "pages": [218, 223], "kind": "sections", "cut": True, "start": "Εἰς τὴν αὐτὴν τοῦ Κυρίου Μετααιιόοσωσεν· ἐν"},   # cols 433-450
         {"slug": "palamas_homilia_36", "title": "Gregorius Palamas, Homilia XXXVI", "col": 0, "pages": [223, 228], "kind": "sections", "cut": True},   # cols 449-460
         {"slug": "palamas_homilia_37", "title": "Gregorius Palamas, Homilia XXXVII", "col": 0, "pages": [228, 233], "kind": "sections", "cut": True},   # cols 459-474
         {"slug": "palamas_homilia_38", "title": "Gregorius Palamas, Homilia XXXVIII", "col": 0, "pages": [234, 237], "kind": "sections", "cut": True},   # cols 473-486
@@ -1331,7 +1326,7 @@ WORKS = {
         {"slug": "manuel_preces_matutinae", "title": "Manuel II Palaeologus, Oratio propitii principis; Preces matutinae", "col": 0, "pages": [277, 10294], "kind": "sections", "cut": True},   # cols 561-574
         {"slug": "manuel_opuscula_minora", "title": "Manuel II Palaeologus, Capita compunctionis, Descriptio veris, In persona Tamerlanis", "col": 0, "pages": [284, 10298], "kind": "sections"},   # cols 575-584
         {"slug": "anagnostes_de_excidio_thessalonicensi", "title": "Joannes Anagnostes, De excidio Thessalonicensi; Monodia", "col": 0, "pages": [289, 309], "kind": "sections"},   # cols 587-632
-        {"slug": "phrantzes_chronicon_majus", "title": "Georgius Phrantzes, Chronicon majus libri IV", "col": 0, "pages": [310, 506], "kind": "sections"},   # cols 635-1022
+        {"slug": "phrantzes_chronicon_majus", "title": "Georgius Phrantzes, Chronicon majus libri IV", "col": 0, "pages": [312, 506], "kind": "sections"},   # cols 635-1022
         {"slug": "phrantzes_chronicon_minus", "title": "Georgius Phrantzes, Chronicon minus", "col": 0, "pages": [508, 537], "kind": "sections"},   # cols 1025-1080
     ],
     157: [
@@ -1380,7 +1375,7 @@ WORKS = {
         {"slug": "scholarius_de_pace_et_auxilio_patriae", "title": "Georgius Scholarius, De pace deque ferendo patriae auxilio", "col": 0, "pages": [209, 221], "kind": "sections", "cut": True},   # cols 385-406
         {"slug": "scholarius_oratio_i", "title": "Georgius Scholarius, Oratio I ad synodum oecumenicam", "col": 0, "pages": [221, 237], "kind": "sections", "cut": True},   # cols 405-438
         {"slug": "scholarius_oratio_ii", "title": "Georgius Scholarius, Oratio II", "col": 0, "pages": [238, 254], "kind": "sections"},   # cols 439-476
-        {"slug": "scholarius_oratio_iii", "title": "Georgius Scholarius, Oratio III", "col": 0, "pages": [254, 10268], "kind": "sections", "cut": True},   # cols 475-526
+        {"slug": "scholarius_oratio_iii", "title": "Georgius Scholarius, Oratio III", "col": 0, "pages": [254, 279], "kind": "sections", "cut": True},   # cols 475-526
         {"slug": "gennadius_precatio", "title": "Gennadius Scholarius, Precatio ad Dominum nostrum Jesum Christum", "col": 0, "pages": [10268, 280], "kind": "sections"},   # cols 525-528
         {"slug": "marcus_ephesius_verba_morientis_et_responsio_scholarii", "title": "Marcus Ephesius, Verba morientis ad Georgium Scholarium; Responsio Scholarii", "col": 0, "pages": [281, 285], "kind": "sections"},   # cols 529-538
         {"slug": "gennadius_de_praedestinatione_ad_josephum", "title": "Gennadius Scholarius, Epistola de praedestinatione ad Josephum exarchum", "col": 0, "pages": [285, 310], "kind": "sections", "cut": True},   # cols 537-566
@@ -1423,7 +1418,7 @@ WORKS = {
     161: [
         # PG 161: from the DCO column table and the Greek text of the first pages; Latin notices and Latin-only pieces not included
         {"slug": "apostolius_oratio_funebris_in_bessarionem", "title": "Michael Apostolius, Oratio funebris in Bessarionem (Roman column numbers CXXVII-CXL)", "col": 0, "pages": [66, 72], "kind": "sections"},   # cols CXXVII-CXL
-        {"slug": "scholarius_responsio_ad_syllogismos_marci", "title": "Georgius Scholarius, Responsio ad syllogismos Marci Ephesii", "col": 0, "pages": [85, 149], "kind": "sections"},   # cols 9-138
+        {"slug": "scholarius_responsio_ad_syllogismos_marci", "title": "Georgius Scholarius, Responsio ad syllogismos Marci Ephesii", "col": 0, "pages": [86, 149], "kind": "sections"},   # cols 9-138
         {"slug": "bessarion_refutatio_syllogismorum_marci", "title": "Bessarion, Refutatio syllogismorum Marci Ephesii", "col": 0, "pages": [149, 202], "kind": "sections", "cut": True},   # cols 137-244
         {"slug": "bessarion_apologia_inscriptionum_vecci", "title": "Bessarion, Apologia inscriptionum Joannis Vecci adversus Palamam", "col": 0, "pages": [202, 224], "kind": "sections", "cut": True},   # cols 243-288
         {"slug": "planudes_syllogismi_cum_refutatione", "title": "Maximus Planudes, Syllogismi de processione Spiritus Sancti, cum refutationibus Demetrii Cydonii et Bessarionis", "col": 0, "pages": [235, 239], "kind": "sections"},   # cols 309-318
@@ -1445,7 +1440,7 @@ WORKS = {
         {"slug": "lascaris_epistolae_familiares", "title": "Constantinus Lascaris, Epistolae familiares; carmina parentalia", "col": 0, "pages": [559, 565], "kind": "sections"},   # cols 957-970
         {"slug": "theodorus_gaza_laudatio_canis", "title": "Theodorus Gaza, Laudatio canis", "col": 0, "pages": [573, 579], "kind": "sections"},   # cols 985-998
         {"slug": "theodorus_gaza_de_origine_turcarum", "title": "Theodorus Gaza, De origine Turcarum", "col": 0, "pages": [579, 583], "kind": "sections", "cut": True},   # cols 997-1006
-        {"slug": "theodorus_gaza_epistolae", "title": "Theodorus Gaza, Epistolae", "col": 0, "pages": [584, 587], "kind": "sections"},   # cols 1007-1014
+        {"slug": "theodorus_gaza_epistolae", "title": "Theodorus Gaza, Epistolae", "col": 0, "pages": [583, 587], "kind": "sections", "cut": True},   # cols 1007-1014
         {"slug": "callistus_epistola_ad_georgium_disypatum", "title": "Andronicus Callistus, Epistola ad Georgium Palaeologum Disypatum", "col": 0, "pages": [589, 590], "kind": "sections"},   # cols 1017-1020
         {"slug": "novellae_imperatorum_constantinopolitanorum", "title": "Imperatorum Constantinopolitanorum Novellae constitutiones", "col": 0, "pages": [591, 646], "kind": "sections"},   # cols 1021-1132
         {"slug": "callistus_monodia_de_constantinopoli_capta", "title": "Andronicus Callistus, Monodia de Constantinopoli capta", "col": 0, "pages": [646, 651], "kind": "sections", "cut": True},   # cols 1131-1142
@@ -1490,13 +1485,13 @@ WORKS = {
     97: [
         # PG 97: Joannes Malalas, Andreas Cretensis, Theodorus Abucara (from Migne's column table and the running heads; Latin prolegomena, Bentley's letter and the indices not included)
         {"slug": "chronologica_anonymi", "title": "Chronologica anonymi (Excerpta chronologica, printed before Malalas)", "col": 0, "pages": [45, 56], "kind": "sections"},
-        {"slug": "malalas_chronographia", "title": "Joannes Malalas, Chronographia (libri II-XVIII)", "col": 0, "pages": [56, 393], "kind": "sections", "cut": True},
+        {"slug": "malalas_chronographia", "title": "Joannes Malalas, Chronographia (libri II-XVIII)", "col": 0, "pages": [57, 393], "kind": "sections"},
         {"slug": "andreas_orationes", "title": "Andreas Cretensis, Orationes (homiliae) I-XXI", "col": 0, "pages": [439, 723], "kind": "sections"},
         {"slug": "andreas_de_imaginibus_computus", "title": "Andreas Cretensis, De sanctis imaginibus; Computus paschalis", "col": 0, "pages": [723, 725], "kind": "sections", "cut": True},
         {"slug": "andreas_canones_annae_mariae", "title": "Andreas Cretensis, Canones in conceptionem S. Annae et in nativitatem B. Mariae", "col": 0, "pages": [725, 739], "kind": "sections", "cut": True},
         {"slug": "andreas_magnus_canon", "title": "Andreas Cretensis, Magnus canon", "col": 0, "pages": [739, 767], "kind": "sections", "cut": True},
         {"slug": "andreas_canones_triodia_idiomela", "title": "Andreas Cretensis, Canon in Lazarum, Triodia majoris hebdomadae, Canon in mediam Pentecosten, Idiomela", "col": 0, "pages": [767, 793], "kind": "sections", "cut": True},
-        {"slug": "andreas_iambi_ad_agathonem", "title": "Andreas Cretensis, Iambi ad Agathonem", "col": 0, "pages": [793, 797], "kind": "sections", "cut": True},
+        {"slug": "andreas_iambi_ad_agathonem", "title": "Andreas Cretensis, Iambi ad Agathonem", "col": 0, "pages": [793, 797], "kind": "sections", "cut": True, "start": "Τοῦ ἀγιωτάτου ἀρχιεπισκόπου Κρήτης· Ἴαμβοι,"},
         {"slug": "theodorus_abucara_opuscula", "title": "Theodorus Abucara, Opuscula", "col": 0, "pages": [805, 922], "kind": "sections"},
     ],
     98: [
@@ -1514,14 +1509,14 @@ WORKS = {
         {"slug": "pantaleon_sermones", "title": "Pantaleon diaconus CP, Sermones I-V", "col": 0, "pages": [678, 692], "kind": "sections"},
         {"slug": "adrianus_isagoge", "title": "Adrianus monachus, Isagoge ad sacras Scripturas", "col": 0, "pages": [692, 712], "kind": "sections", "cut": True},
         {"slug": "epiphanius_catanensis_sermo", "title": "Epiphanius diaconus Catanensis, Sermo laudatorius (in synodo Nicaena II)", "col": 0, "pages": [713, 723], "kind": "sections"},
-        {"slug": "pachomius_monachus", "title": "Pachomius monachus, De divinarum Scripturarum utilitate; De Cartanitis haereticis; Prologus in grammaticam", "col": 0, "pages": [723, 741], "kind": "sections", "cut": True},
-        {"slug": "philotheus_ascetica", "title": "Philotheus monachus, Ascetica (fragmentum)", "col": 0, "pages": [741, 742], "kind": "sections", "cut": True},
+        {"slug": "pachomius_monachus", "title": "Pachomius monachus, De divinarum Scripturarum utilitate; De Cartanitis haereticis; Prologus in grammaticam", "col": 0, "pages": [723, 740], "kind": "sections", "cut": True},
+        {"slug": "philotheus_ascetica", "title": "Philotheus monachus, Ascetica (fragmentum)", "col": 0, "pages": [741, 742], "kind": "sections"},
         {"slug": "tarasius_opera", "title": "Tarasius CP, Apologeticus ad populum, Epistolae, Homilia in Praesentationem Deiparae", "col": 0, "pages": [768, 816], "kind": "sections"},
     ],
     99: [
         # PG 99: Theodorus Studita (from Migne's column table and the running heads; the Latin prolegomena, the Latin Parva catechesis (cols. 506-687), notices and indices not included)
-        {"slug": "vita_a_michaele", "title": "Michael monachus, Vita S. Theodori Studitae", "col": 0, "pages": [59, 119], "kind": "sections"},
-        {"slug": "vita_altera", "title": "Vita S. Theodori Studitae altera", "col": 0, "pages": [119, 166], "kind": "sections", "cut": True},
+        {"slug": "vita_a_michaele", "title": "Michael monachus, Vita S. Theodori Studitae", "col": 0, "pages": [59, 118], "kind": "sections"},
+        {"slug": "vita_altera", "title": "Vita S. Theodori Studitae altera", "col": 0, "pages": [119, 166], "kind": "sections"},
         {"slug": "antirrhetici_iii", "title": "Theodorus Studita, Antirrhetici adversus iconomachos tres", "col": 0, "pages": [166, 220], "kind": "sections", "cut": True},
         {"slug": "refutatio_poematum_iconomachorum", "title": "Theodorus Studita, Refutatio et subversio impiorum poematum (iconomachorum)", "col": 0, "pages": [220, 241], "kind": "sections", "cut": True},
         {"slug": "problemata_et_capita_adversus_iconomachos", "title": "Theodorus Studita, Problemata ad iconomachos; Adversus iconomachos capita VII; Oratio adversus iconomachos; Epistolae ad Theophilum et ad Platonem", "col": 0, "pages": [241, 255], "kind": "sections", "cut": True},
@@ -1551,14 +1546,14 @@ WORKS = {
     ],
     91: [
         # S. Maximus Confessor II (from the running heads and the Greek titles)
-        {"slug": "opuscula_theologica_et_polemica", "title": "S. Maximus, Opuscula theologica et polemica", "col": 0, "pages": [11, 163], "kind": "sections"},
-        {"slug": "disputatio_cum_pyrrho", "title": "S. Maximus, Disputatio cum Pyrrho", "col": 0, "pages": [163, 199], "kind": "sections"},
-        {"slug": "epistolae", "title": "S. Maximus, Epistolae", "col": 0, "pages": [199, 351], "kind": "sections"},
+        {"slug": "opuscula_theologica_et_polemica", "title": "S. Maximus, Opuscula theologica et polemica", "col": 0, "pages": [11, 161], "kind": "sections"},
+        {"slug": "disputatio_cum_pyrrho", "title": "S. Maximus, Disputatio cum Pyrrho", "col": 0, "pages": [162, 199], "kind": "sections"},
+        {"slug": "epistolae", "title": "S. Maximus, Epistolae", "col": 0, "pages": [200, 351], "kind": "sections"},
         {"slug": "mystagogia", "title": "S. Maximus, Mystagogia", "col": 0, "pages": [351, 387], "kind": "sections", "cut": True},
         {"slug": "loci_communes", "title": "S. Maximus, Loci communes (capita theologica)", "col": 0, "pages": [387, 541], "kind": "sections", "cut": True},
         {"slug": "expositio_fidei_latinorum", "title": "Expositio fidei Latinorum (appended)", "col": 0, "pages": [541, 546], "kind": "sections", "cut": True},
         {"slug": "ambigua", "title": "S. Maximus, Ambigua (de variis difficilibus locis Dionysii et Gregorii, ad Thomam et ad Joannem)", "col": 0, "pages": [546, 752], "kind": "sections", "cut": True},
-        {"slug": "thalassius_de_caritate", "title": "Thalassius abbas, De caritate et continentia centuriae IV", "col": 0, "pages": [752, 780], "kind": "sections", "cut": True},
+        {"slug": "thalassius_de_caritate", "title": "Thalassius abbas, De caritate et continentia centuriae IV", "col": 0, "pages": [752, 779], "kind": "sections", "cut": True},
         {"slug": "theodorus_raithensis", "title": "Theodorus Raithensis, Praeparatio (de incarnatione)", "col": 0, "pages": [780, 806], "kind": "sections"},
     ],
     92: [
@@ -1566,35 +1561,34 @@ WORKS = {
         {"slug": "chronicon_paschale", "title": "Chronicon paschale", "col": 0, "pages": [62, 708], "kind": "sections"},
         {"slug": "pisida_expeditio_persica", "title": "Georgius Pisida, De expeditione Heraclii imperatoris contra Persas", "col": 0, "pages": [733, 768], "kind": "sections"},
         {"slug": "pisida_bellum_avaricum", "title": "Georgius Pisida, Bellum Avaricum", "col": 0, "pages": [768, 785], "kind": "sections", "cut": True},
-        {"slug": "pisida_heraclias", "title": "Georgius Pisida, Heraclias", "col": 0, "pages": [785, 807], "kind": "sections", "cut": True},
-        {"slug": "hymnus_acathistus", "title": "Hymnus acathistus", "col": 0, "pages": [807, 823], "kind": "sections"},
-        {"slug": "pisida_in_resurrectionem", "title": "Georgius Pisida, In sanctam Christi resurrectionem", "col": 0, "pages": [823, 829], "kind": "sections", "cut": True},
-        {"slug": "pisida_hexaemeron", "title": "Georgius Pisida, Hexaemeron (de opificio mundi)", "col": 0, "pages": [829, 967], "kind": "sections"},
-        {"slug": "pisida_de_vanitate_vitae", "title": "Georgius Pisida, De vanitate vitae", "col": 0, "pages": [967, 987], "kind": "sections", "cut": True},
+        {"slug": "pisida_heraclias", "title": "Georgius Pisida, Heraclias", "col": 0, "pages": [785, 803], "kind": "sections", "cut": True},
+        {"slug": "hymnus_acathistus", "title": "Hymnus acathistus", "col": 0, "pages": [804, 822], "kind": "sections"},
+        {"slug": "pisida_in_resurrectionem", "title": "Georgius Pisida, In sanctam Christi resurrectionem", "col": 0, "pages": [823, 829], "kind": "sections"},
+        {"slug": "pisida_hexaemeron", "title": "Georgius Pisida, Hexaemeron (de opificio mundi)", "col": 0, "pages": [829, 965], "kind": "sections"},
+        {"slug": "pisida_de_vanitate_vitae", "title": "Georgius Pisida, De vanitate vitae", "col": 0, "pages": [967, 987], "kind": "sections"},
         {"slug": "pisida_contra_severum", "title": "Georgius Pisida, Contra impium Severum Antiochenum", "col": 0, "pages": [987, 1026], "kind": "sections", "cut": True},
         {"slug": "pisida_vita_anastasii", "title": "Georgius Pisida, Vita et martyrium S. Anastasii Persae", "col": 0, "pages": [1026, 1063], "kind": "sections", "cut": True},
         {"slug": "tzetzes_exegesis", "title": "Ex Isaacii Tzetzae exegesi (fragmentum)", "col": 0, "pages": [1063, 1076], "kind": "sections", "cut": True},
     ],
     93: [
         # Olympiodorus, Hesychius Hierosolymitanus, Leontius Neapolitanus (from the running heads and the Greek titles; Hesychius In Leviticum is Latin only and not included)
-        {"slug": "olympiodorus_in_job", "title": "Olympiodorus Alexandrinus, Commentarii in beatum Job", "col": 0, "pages": [13, 252], "kind": "sections"},
-        {"slug": "olympiodorus_in_ecclesiasten", "title": "Olympiodorus Alexandrinus, Commentarii in Ecclesiasten", "col": 0, "pages": [252, 320], "kind": "sections", "cut": True},
-        {"slug": "olympiodorus_in_jeremiam", "title": "Olympiodorus Alexandrinus, Fragmenta in Jeremiam, Baruch et Threnos", "col": 0, "pages": [320, 397], "kind": "sections", "cut": True},
-        {"slug": "hesychius_fragmenta_in_psalmos", "title": "Hesychius Hierosolymitanus, Fragmenta in Psalmos", "col": 0, "pages": [597, 682], "kind": "sections"},
-        {"slug": "hesychius_in_xii_prophetas", "title": "Hesychius Hierosolymitanus, In XII prophetas minores (capita)", "col": 0, "pages": [682, 714], "kind": "sections", "cut": True},
-        {"slug": "hesychius_quaestiones", "title": "Hesychius Hierosolymitanus, Collectio difficultatum et solutionum", "col": 0, "pages": [714, 742], "kind": "sections", "cut": True},
-        {"slug": "hesychius_sermones", "title": "Hesychius Hierosolymitanus, Sermones", "col": 0, "pages": [742, 750], "kind": "sections", "cut": True},
-        {"slug": "hesychius_de_temperantia", "title": "Hesychius presbyter, De temperantia et virtute centuriae", "col": 0, "pages": [750, 784], "kind": "sections", "cut": True},
-        {"slug": "hesychius_martyrium_longini", "title": "Hesychius Hierosolymitanus, Martyrium S. Longini", "col": 0, "pages": [784, 789], "kind": "sections", "cut": True},
-        {"slug": "leontius_sermo_in_symeonem", "title": "Leontius Neapolitanus, Sermo in Symeonem", "col": 0, "pages": [789, 815], "kind": "sections", "cut": True},
-        {"slug": "leontius_vita_joannis_eleemosynarii", "title": "Leontius Neapolitanus, Vita S. Joannis Eleemosynarii", "col": 0, "pages": [815, 843], "kind": "sections", "cut": True},
-        {"slug": "leontius_vita_symeonis_sali", "title": "Leontius Neapolitanus, Vita S. Symeonis Sali", "col": 0, "pages": [843, 896], "kind": "sections", "cut": True},
+        {"slug": "olympiodorus_in_job", "title": "Olympiodorus Alexandrinus, Commentarii in beatum Job", "col": 0, "pages": [13, 244], "kind": "sections"},
+        {"slug": "olympiodorus_in_ecclesiasten", "title": "Olympiodorus Alexandrinus, Commentarii in Ecclesiasten", "col": 0, "pages": [245, 320], "kind": "sections"},
+        {"slug": "olympiodorus_in_jeremiam", "title": "Olympiodorus Alexandrinus, Fragmenta in Jeremiam, Baruch et Threnos", "col": 0, "pages": [321, 397], "kind": "sections"},
+        {"slug": "hesychius_fragmenta_in_psalmos", "title": "Hesychius Hierosolymitanus, Fragmenta in Psalmos", "col": 0, "pages": [596, 676], "kind": "sections"},
+        {"slug": "hesychius_in_xii_prophetas", "title": "Hesychius Hierosolymitanus, In XII prophetas minores (capita)", "col": 0, "pages": [676, 702], "kind": "sections", "cut": True, "start": "Ἔστι μὲν ἀρχαῖον τοῦτο τοῖς θεοφόροις τὸ σποῦ"},
+        {"slug": "hesychius_quaestiones", "title": "Hesychius Hierosolymitanus, Collectio difficultatum et solutionum", "col": 0, "pages": [702, 730], "kind": "sections", "cut": True, "start": "Τίνι λόγῳ ἀρξάμενος ὁ Μάρκος καὶ εἰπων, Ἀρχὶ"},
+        {"slug": "hesychius_sermones", "title": "Hesychius Hierosolymitanus, Sermones", "col": 0, "pages": [731, 746], "kind": "sections"},
+        {"slug": "hesychius_de_temperantia", "title": "Hesychius presbyter, De temperantia et virtute centuriae", "col": 0, "pages": [746, 778], "kind": "sections", "cut": True, "start": "Πρὸς Θεόδουλον λόγος ψυχωφελὴς περὶ Νήψεως"},
+        {"slug": "hesychius_martyrium_longini", "title": "Hesychius Hierosolymitanus, Martyrium S. Longini", "col": 0, "pages": [779, 786], "kind": "sections"},
+        {"slug": "leontius_sermo_in_symeonem", "title": "Leontius Neapolitanus, Sermo in Symeonem", "col": 0, "pages": [789, 815], "kind": "sections"},
+        {"slug": "leontius_vita_symeonis_sali", "title": "Leontius Neapolitanus, Vita S. Symeonis Sali", "col": 0, "pages": [841, 896], "kind": "sections"},
     ],
     861: [
         # PG 86, pars I (from the running heads and the Greek titles; Latin pieces (Joannes Maxentius) not included)
         {"slug": "timotheus_de_receptione", "title": "Timotheus presbyter CP, De iis qui ad Ecclesiam accedunt", "col": 0, "pages": [12, 43], "kind": "sections"},
-        {"slug": "theodorus_lector_historia", "title": "Theodorus Lector, Excerpta ex historia ecclesiastica", "col": 0, "pages": [100, 139], "kind": "sections"},
-        {"slug": "timotheus_hierosol_in_symeonem", "title": "Timotheus Hierosolymitanus, Oratio in Symeonem", "col": 0, "pages": [139, 146], "kind": "sections", "cut": True},
+        {"slug": "theodorus_lector_historia", "title": "Theodorus Lector, Excerpta ex historia ecclesiastica", "col": 0, "pages": [100, 138], "kind": "sections"},
+        {"slug": "timotheus_hierosol_in_symeonem", "title": "Timotheus Hierosolymitanus, Oratio in Symeonem", "col": 0, "pages": [139, 146], "kind": "sections"},
         {"slug": "dialogus_timothei_et_aquilae", "title": "Dialogus Timothei christiani et Aquilae judaei", "col": 0, "pages": [146, 148], "kind": "sections", "cut": True},
         {"slug": "timotheus_antioch_in_crucem", "title": "Timotheus Antiochenus, In crucem et transfigurationem", "col": 0, "pages": [148, 156], "kind": "sections", "cut": True},
         {"slug": "timotheus_alexandrinus", "title": "Timotheus Alexandrinus, fragmenta", "col": 0, "pages": [156, 165], "kind": "sections", "cut": True},
@@ -1606,7 +1600,7 @@ WORKS = {
         {"slug": "isaac_syrus", "title": "Isaac Syrus, De cogitationibus", "col": 0, "pages": [463, 466], "kind": "sections"},
         {"slug": "barsanuphius_doctrina", "title": "Barsanuphius, Doctrina", "col": 0, "pages": [466, 477], "kind": "sections", "cut": True},
         {"slug": "eustathius_monachus_epistola", "title": "Eustathius monachus, Epistola ad Timotheum scholasticum de duabus naturis", "col": 0, "pages": [477, 497], "kind": "sections", "cut": True},
-        {"slug": "justinianus_imperator", "title": "Justinianus imperator, Scripta (edicta, epistolae, constitutiones)", "col": 0, "pages": [500, 614], "kind": "sections"},
+        {"slug": "justinianus_imperator", "title": "Justinianus imperator, Scripta (edicta, epistolae, constitutiones)", "col": 0, "pages": [499, 614], "kind": "sections"},
         {"slug": "agapetus_capitula", "title": "Agapetus diaconus, Capitula admonitoria ad Justinianum", "col": 0, "pages": [614, 629], "kind": "sections", "cut": True},
         {"slug": "leontius_de_sectis", "title": "Leontius Byzantinus (scholasticus), De sectis", "col": 0, "pages": [629, 666], "kind": "sections", "cut": True},
         {"slug": "leontius_contra_nestorianos_et_eutychianos", "title": "Leontius Byzantinus, Contra Nestorianos et Eutychianos libri III", "col": 0, "pages": [666, 736], "kind": "sections", "cut": True},
@@ -1617,30 +1611,30 @@ WORKS = {
         {"slug": "leontius_contra_monophysitas", "title": "Leontius Hierosolymitanus, Contra Monophysitas (aporiae)", "col": 0, "pages": [11, 77], "kind": "sections"},
         {"slug": "leontius_capita_contra_severum", "title": "Leontius Byzantinus, Triginta capita contra Severum", "col": 0, "pages": [77, 84], "kind": "sections", "cut": True},
         {"slug": "leontius_epilysis", "title": "Leontius Byzantinus, Epilysis (solutio argumentorum Severi)", "col": 0, "pages": [84, 100], "kind": "sections", "cut": True},
-        {"slug": "leontius_adversus_fraudes_apollinaristarum", "title": "Leontius Byzantinus, Adversus fraudes Apollinaristarum", "col": 0, "pages": [100, 136], "kind": "sections", "cut": True},
-        {"slug": "leontius_et_joannes_de_sacris", "title": "Leontius presbyter et Joannes, Rerum sacrarum liber II (fragmenta)", "col": 0, "pages": [136, 185], "kind": "sections"},
+        {"slug": "leontius_adversus_fraudes_apollinaristarum", "title": "Leontius Byzantinus, Adversus fraudes Apollinaristarum", "col": 0, "pages": [100, 134], "kind": "sections", "cut": True},
+        {"slug": "leontius_et_joannes_de_sacris", "title": "Leontius presbyter et Joannes, Rerum sacrarum liber II (fragmenta)", "col": 0, "pages": [135, 185], "kind": "sections"},
         {"slug": "paulus_silentiarius_descriptio_sophiae", "title": "Paulus Silentiarius, Descriptio S. Sophiae", "col": 0, "pages": [186, 252], "kind": "sections"},
         {"slug": "paulus_silentiarius_descriptio_ambonis", "title": "Paulus Silentiarius, Descriptio ambonis", "col": 0, "pages": [252, 263], "kind": "sections", "cut": True},
         {"slug": "eustratius_vita_eutychii", "title": "Eustratius presbyter, Vita Eutychii patriarchae CP", "col": 0, "pages": [263, 319], "kind": "sections", "cut": True},
-        {"slug": "eutychius_de_paschate", "title": "Eutychius Constantinopolitanus, Sermo de Paschate et de eucharistia", "col": 0, "pages": [319, 330], "kind": "sections", "cut": True},
+        {"slug": "eutychius_de_paschate", "title": "Eutychius Constantinopolitanus, Sermo de Paschate et de eucharistia", "col": 0, "pages": [320, 330], "kind": "sections"},
         {"slug": "evagrius_historia_ecclesiastica", "title": "Evagrius Scholasticus, Historia ecclesiastica", "col": 0, "pages": [330, 568], "kind": "sections"},
         {"slug": "eulogius_alexandrinus", "title": "Eulogius Alexandrinus, Sermo in ramos palmarum, capita de duabus naturis, fragmenta", "col": 0, "pages": [581, 608], "kind": "sections"},
         {"slug": "symeon_stylita_junior", "title": "Symeon Stylita junior, Sermones et epistolae", "col": 0, "pages": [608, 734], "kind": "sections"},
-        {"slug": "zacharias_hierosol_epistola", "title": "Zacharias Hierosolymitanus, Epistola", "col": 0, "pages": [734, 742], "kind": "sections"},
+        {"slug": "zacharias_hierosol_epistola", "title": "Zacharias Hierosolymitanus, Epistola", "col": 0, "pages": [738, 741], "kind": "sections"},
         {"slug": "de_persica_captivitate", "title": "Incerti, De Persica captivitate opusculum", "col": 0, "pages": [742, 758], "kind": "sections"},
-        {"slug": "modestus_hierosol", "title": "Modestus Hierosolymitanus, Encomium in sanctas myrophoras et in dormitionem Deiparae", "col": 0, "pages": [758, 781], "kind": "sections"},
-        {"slug": "jobius_monachus", "title": "Jobius monachus, De Verbi incarnatione (fragmentum)", "col": 0, "pages": [781, 786], "kind": "sections"},
+        {"slug": "modestus_hierosol", "title": "Modestus Hierosolymitanus, Encomium in sanctas myrophoras et in dormitionem Deiparae", "col": 0, "pages": [761, 780], "kind": "sections"},
+        {"slug": "jobius_monachus", "title": "Jobius monachus, De Verbi incarnatione (fragmentum)", "col": 0, "pages": [781, 785], "kind": "sections"},
         {"slug": "petrus_laodicenus", "title": "Petrus Laodicenus, Expositio in orationem dominicam", "col": 0, "pages": [786, 791], "kind": "sections"},
     ],
     871: [
         # Procopius Gazaeus, Commentarii in Octateuchum, in Regum et Paralipomenon libros, in Proverbia (from the running heads and the Greek titles)
         {"slug": "in_genesin", "title": "Procopius Gazaeus, Commentarii in Genesin", "col": 0, "pages": [18, 273], "kind": "sections"},
-        {"slug": "in_exodum", "title": "Procopius Gazaeus, Commentarii in Exodum", "col": 0, "pages": [273, 361], "kind": "sections", "cut": True},
-        {"slug": "in_leviticum", "title": "Procopius Gazaeus, Commentarii in Leviticum", "col": 0, "pages": [361, 417], "kind": "sections", "cut": True},
-        {"slug": "in_numeros", "title": "Procopius Gazaeus, Commentarii in Numeros", "col": 0, "pages": [417, 467], "kind": "sections", "cut": True},
-        {"slug": "in_deuteronomium", "title": "Procopius Gazaeus, Commentarii in Deuteronomium", "col": 0, "pages": [467, 519], "kind": "sections", "cut": True},
-        {"slug": "in_josue", "title": "Procopius Gazaeus, Commentarii in Josue", "col": 0, "pages": [519, 543], "kind": "sections", "cut": True},
-        {"slug": "in_judices", "title": "Procopius Gazaeus, Commentarii in Judices (et Ruth)", "col": 0, "pages": [543, 563], "kind": "sections", "cut": True},
+        {"slug": "in_exodum", "title": "Procopius Gazaeus, Commentarii in Exodum", "col": 0, "pages": [273, 362], "kind": "sections", "cut": True},
+        {"slug": "in_leviticum", "title": "Procopius Gazaeus, Commentarii in Leviticum", "col": 0, "pages": [363, 418], "kind": "sections"},
+        {"slug": "in_numeros", "title": "Procopius Gazaeus, Commentarii in Numeros", "col": 0, "pages": [418, 467], "kind": "sections", "cut": True, "start": "Πᾶς ἄρσην, ἀπὸ εἰκοσαέτους καὶ ἐπάνω. Παρα"},
+        {"slug": "in_deuteronomium", "title": "Procopius Gazaeus, Commentarii in Deuteronomium", "col": 0, "pages": [468, 519], "kind": "sections"},
+        {"slug": "in_josue", "title": "Procopius Gazaeus, Commentarii in Josue", "col": 0, "pages": [519, 544], "kind": "sections", "cut": True, "start": "Δεινὸν ὀργὴ καὶ ἀπιστία, μὴ συγχωροῦντα τέλου"},
+        {"slug": "in_judices", "title": "Procopius Gazaeus, Commentarii in Judices (et Ruth)", "col": 0, "pages": [544, 563], "kind": "sections", "cut": True, "start": "Τοῖς ἀγνοοῦσι τοῦ παρόντος βιβλίου τὴν δύναμι"},
         {"slug": "in_1_regnorum", "title": "Procopius Gazaeus, Scholia in I Regnorum", "col": 0, "pages": [563, 583], "kind": "sections", "cut": True},
         {"slug": "in_2_regnorum", "title": "Procopius Gazaeus, Scholia in II Regnorum", "col": 0, "pages": [583, 597], "kind": "sections", "cut": True},
         {"slug": "in_3_regnorum", "title": "Procopius Gazaeus, Scholia in III Regnorum", "col": 0, "pages": [597, 613], "kind": "sections", "cut": True},
@@ -1652,49 +1646,49 @@ WORKS = {
     872: [
         # Procopius Gazaeus (from the running heads and the Greek titles; the Latin supplement to the Proverbs not included)
         {"slug": "in_canticum", "title": "Procopius Gazaeus, Catena in Canticum canticorum", "col": 0, "pages": [12, 129], "kind": "sections"},
-        {"slug": "in_isaiam", "title": "Procopius Gazaeus, Commentarii in Isaiam", "col": 0, "pages": [148, 597], "kind": "sections"},
-        {"slug": "epistolae", "title": "Procopius Gazaeus, Epistolae", "col": 0, "pages": [597, 639], "kind": "sections", "cut": True},
+        {"slug": "in_isaiam", "title": "Procopius Gazaeus, Commentarii in Isaiam", "col": 0, "pages": [148, 598], "kind": "sections"},
+        {"slug": "epistolae", "title": "Procopius Gazaeus, Epistolae", "col": 0, "pages": [598, 639], "kind": "sections", "cut": True, "start": "Ἐγὼ μὲν ᾤμην σε τὸν Νεῖλον πάλαι κατειληφέ"},
     ],
     873: [
         # PG 87, pars III (from the running heads and the Greek titles)
         {"slug": "procopius_panegyricus", "title": "Procopius Gazaeus, Panegyricus in imperatorem Anastasium (et descriptio S. Sophiae)", "col": 0, "pages": [11, 38], "kind": "sections"},
         {"slug": "moschus_pratum_spirituale", "title": "Joannes Moschus, Pratum spirituale", "col": 0, "pages": [39, 170], "kind": "sections"},
-        {"slug": "sophronius_epistola_synodica", "title": "Sophronius Hierosolymitanus, Epistola synodica ad Sergium", "col": 0, "pages": [171, 213], "kind": "sections"},
-        {"slug": "sophronius_orationes", "title": "Sophronius Hierosolymitanus, Orationes", "col": 0, "pages": [214, 300], "kind": "sections"},
+        {"slug": "sophronius_epistola_synodica", "title": "Sophronius Hierosolymitanus, Epistola synodica ad Sergium", "col": 0, "pages": [187, 213], "kind": "sections"},
+        {"slug": "sophronius_orationes", "title": "Sophronius Hierosolymitanus, Orationes", "col": 0, "pages": [214, 299], "kind": "sections"},
         {"slug": "sophronius_miracula_cyri_et_joannis", "title": "Sophronius Hierosolymitanus, Laudes et miracula SS. Cyri et Joannis", "col": 0, "pages": [300, 474], "kind": "sections"},
-        {"slug": "sophronius_anacreontica", "title": "Sophronius Hierosolymitanus, Anacreontica", "col": 0, "pages": [474, 532], "kind": "sections"},
-        {"slug": "sophronius_triodium", "title": "Sophronius Hierosolymitanus, Triodium et alia liturgica", "col": 0, "pages": [532, 604], "kind": "sections"},
-        {"slug": "sophronius_commentarius_liturgicus", "title": "Sophronius Hierosolymitanus, Commentarius liturgicus", "col": 0, "pages": [604, 621], "kind": "sections"},
-        {"slug": "alexander_de_inventione_crucis", "title": "Alexander monachus, De inventione sanctae crucis", "col": 0, "pages": [621, 655], "kind": "sections"},
+        {"slug": "sophronius_anacreontica", "title": "Sophronius Hierosolymitanus, Anacreontica", "col": 0, "pages": [475, 530], "kind": "sections"},
+        {"slug": "sophronius_triodium", "title": "Sophronius Hierosolymitanus, Triodium et alia liturgica", "col": 0, "pages": [531, 602], "kind": "sections"},
+        {"slug": "sophronius_commentarius_liturgicus", "title": "Sophronius Hierosolymitanus, Commentarius liturgicus", "col": 0, "pages": [602, 617], "kind": "sections", "cut": True, "start": "Σωφρονίου πατριάρχου Ἱεροσολύμων λόγος περι"},
+        {"slug": "alexander_de_inventione_crucis", "title": "Alexander monachus, De inventione sanctae crucis", "col": 0, "pages": [619, 655], "kind": "sections"},
     ],
     88: [
         # PG 88 (from the running heads and the Greek titles; Rader's Latin notes, Joannes Raithensis (Latin) and the Latin testimonia not included)
         {"slug": "cosmas_topographia", "title": "Cosmas Indicopleustes, Topographia christiana", "col": 0, "pages": [29, 243], "kind": "sections"},
-        {"slug": "constantinus_cp_laudatio_martyrum", "title": "Constantinus diaconus CP, Laudatio omnium martyrum", "col": 0, "pages": [244, 270], "kind": "sections"},
-        {"slug": "disputatio_photini_et_pauli", "title": "Disputatio Photini manichaei cum Paulo christiano", "col": 0, "pages": [270, 294], "kind": "sections"},
+        {"slug": "constantinus_cp_laudatio_martyrum", "title": "Constantinus diaconus CP, Laudatio omnium martyrum", "col": 0, "pages": [244, 268], "kind": "sections"},
+        {"slug": "disputatio_photini_et_pauli", "title": "Disputatio Photini manichaei cum Paulo christiano", "col": 0, "pages": [269, 294], "kind": "sections"},
         {"slug": "climacus_scala_paradisi", "title": "Joannes Climacus, Scala paradisi (cum vita et scholiis)", "col": 0, "pages": [316, 597], "kind": "sections"},
         {"slug": "climacus_ad_pastorem", "title": "Joannes Climacus, Liber ad pastorem", "col": 0, "pages": [597, 620], "kind": "sections", "cut": True},
         {"slug": "agathias_historiae", "title": "Agathias Scholasticus, Historiae", "col": 0, "pages": [655, 843], "kind": "sections"},
-        {"slug": "dorotheus_doctrinae", "title": "Dorotheus abbas, Doctrinae diversae et epistolae", "col": 0, "pages": [844, 984], "kind": "sections", "cut": True},
-        {"slug": "gregorius_antiochenus", "title": "Gregorius Antiochenus, Orationes et demegoria ad exercitum", "col": 0, "pages": [984, 1010], "kind": "sections"},
-        {"slug": "joannes_jejunator", "title": "Joannes Jejunator, De poenitentia et alia", "col": 0, "pages": [1010, 1061], "kind": "sections"},
+        {"slug": "dorotheus_doctrinae", "title": "Dorotheus abbas, Doctrinae diversae et epistolae", "col": 0, "pages": [844, 982], "kind": "sections", "cut": True},
+        {"slug": "gregorius_antiochenus", "title": "Gregorius Antiochenus, Orationes et demegoria ad exercitum", "col": 0, "pages": [984, 1007], "kind": "sections"},
+        {"slug": "joannes_jejunator", "title": "Joannes Jejunator, De poenitentia et alia", "col": 0, "pages": [1009, 1061], "kind": "sections"},
     ],
     89: [
         # Anastasius Sinaita, Anastasii alii, Antiochus monachus (from the running heads and the Greek titles)
-        {"slug": "anastasius_viae_dux", "title": "Anastasius Sinaita, Viae dux (Hodegos)", "col": 0, "pages": [25, 164], "kind": "sections"},
-        {"slug": "anastasius_quaestiones", "title": "Anastasius Sinaita, Interrogationes et responsiones", "col": 0, "pages": [164, 420], "kind": "sections"},
+        {"slug": "anastasius_viae_dux", "title": "Anastasius Sinaita, Viae dux (Hodegos)", "col": 0, "pages": [25, 162], "kind": "sections"},
+        {"slug": "anastasius_quaestiones", "title": "Anastasius Sinaita, Interrogationes et responsiones", "col": 0, "pages": [163, 420], "kind": "sections"},
         {"slug": "anastasius_de_synaxi", "title": "Anastasius Sinaita, Oratio de sacra synaxi", "col": 0, "pages": [420, 434], "kind": "sections", "cut": True},
         {"slug": "anastasius_in_hexaemeron", "title": "Anastasius Sinaita, Anagogicae contemplationes in Hexaemeron", "col": 0, "pages": [434, 546], "kind": "sections"},
-        {"slug": "anastasius_in_psalmum_vi", "title": "Anastasius Sinaita, Oratio in Psalmum VI", "col": 0, "pages": [546, 582], "kind": "sections"},
-        {"slug": "anastasius_sermones", "title": "Anastasius Sinaita, Sermones", "col": 0, "pages": [582, 610], "kind": "sections"},
-        {"slug": "anastasius_adversus_judaeos", "title": "Anastasius Sinaita, Disputatio adversus Judaeos", "col": 0, "pages": [610, 662], "kind": "sections"},
+        {"slug": "anastasius_in_psalmum_vi", "title": "Anastasius Sinaita, Oratio in Psalmum VI", "col": 0, "pages": [546, 582], "kind": "sections", "cut": True, "start": "Εὐλόγησον, Πάτερ."},
+        {"slug": "anastasius_sermones", "title": "Anastasius Sinaita, Sermones", "col": 0, "pages": [583, 608], "kind": "sections"},
+        {"slug": "anastasius_adversus_judaeos", "title": "Anastasius Sinaita, Disputatio adversus Judaeos", "col": 0, "pages": [609, 662], "kind": "sections"},
         {"slug": "anastasii_antiocheni", "title": "Anastasius I Antiochenus et alii, Orationes, sermones, expositio fidei", "col": 0, "pages": [662, 727], "kind": "sections"},
         {"slug": "antiochus_pandectes", "title": "Antiochus monachus, Pandectes (homiliae CXXX) et exomologesis", "col": 0, "pages": [727, 947], "kind": "sections"},
     ],
     90: [
         # S. Maximus Confessor I (from the running heads and the Greek titles; Combefis' Latin notes not included)
-        {"slug": "vita_maximi", "title": "Vita ac certamen S. Maximi", "col": 0, "pages": [41, 61], "kind": "sections"},
-        {"slug": "acta_maximi", "title": "Acta S. Maximi (relatio motionis, disputatio, epistolae)", "col": 0, "pages": [61, 118], "kind": "sections", "cut": True},
+        {"slug": "vita_maximi", "title": "Vita ac certamen S. Maximi", "col": 0, "pages": [41, 62], "kind": "sections"},
+        {"slug": "acta_maximi", "title": "Acta S. Maximi (relatio motionis, disputatio, epistolae)", "col": 0, "pages": [62, 118], "kind": "sections", "cut": True, "start": "Αʹ. Τῇ ἡμέρᾳ ᾖ προσωρμίσθησαν ταύτῃ τῇ βασιλε"},
         {"slug": "quaestiones_ad_thalassium", "title": "S. Maximus, Quaestiones ad Thalassium (cum scholiis)", "col": 0, "pages": [128, 400], "kind": "sections"},
         {"slug": "quaestiones_et_dubia", "title": "S. Maximus, Quaestiones et dubia", "col": 0, "pages": [400, 435], "kind": "sections", "cut": True},
         {"slug": "expositio_in_psalmum_lix", "title": "S. Maximus, Expositio in Psalmum LIX", "col": 0, "pages": [435, 443], "kind": "sections", "cut": True},
@@ -1702,14 +1696,14 @@ WORKS = {
         {"slug": "liber_asceticus", "title": "S. Maximus, Liber asceticus", "col": 0, "pages": [463, 487], "kind": "sections", "cut": True},
         {"slug": "capita_de_caritate", "title": "S. Maximus, Capita de caritate (centuriae I-IV)", "col": 0, "pages": [487, 548], "kind": "sections", "cut": True},
         {"slug": "capita_theologica_et_oeconomica", "title": "S. Maximus, Capita theologica et oeconomica (centuriae I-II)", "col": 0, "pages": [548, 595], "kind": "sections", "cut": True},
-        {"slug": "capita_quinquies_centena", "title": "S. Maximus, Capitum quinquies centenorum centuriae I-V", "col": 0, "pages": [595, 704], "kind": "sections", "cut": True},
+        {"slug": "capita_quinquies_centena", "title": "S. Maximus, Capitum quinquies centenorum centuriae I-V", "col": 0, "pages": [595, 703], "kind": "sections", "cut": True},
         {"slug": "ad_theopemptum", "title": "S. Maximus, Quaestiones ad Theopemptum", "col": 0, "pages": [704, 708], "kind": "sections"},
         {"slug": "capita_alia", "title": "S. Maximus, Alia capita (ex codicibus Vaticanis) et ex opere dubiorum", "col": 0, "pages": [708, 738], "kind": "sections", "cut": True},
     ],
     81: [
         # Theodoretus Cyrensis II (from the running heads and the Greek titles; Latin prolegomena not included)
         {"slug": "in_canticum", "title": "Theodoretus, Interpretatio in Canticum canticorum", "col": 0, "pages": [21, 115], "kind": "sections"},
-        {"slug": "in_isaiam", "title": "Theodoretus, Interpretatio in Isaiam", "col": 0, "pages": [115, 257], "kind": "sections", "cut": True},
+        {"slug": "in_isaiam", "title": "Theodoretus, Interpretatio in Isaiam", "col": 0, "pages": [115, 256], "kind": "sections", "cut": True},
         {"slug": "in_jeremiam", "title": "Theodoretus, Interpretatio in Jeremiam (cum Baruch et Threnis)", "col": 0, "pages": [257, 415], "kind": "sections"},
         {"slug": "in_ezechielem", "title": "Theodoretus, Interpretatio in Ezechielem", "col": 0, "pages": [415, 655], "kind": "sections", "cut": True},
         {"slug": "in_danielem", "title": "Theodoretus, Commentarius in visiones Danielis", "col": 0, "pages": [655, 800], "kind": "sections", "cut": True},
@@ -1777,8 +1771,8 @@ WORKS = {
         {"slug": "ammonius_fragmenta", "title": "Ammonius Alexandrinus, Fragmenta (in Danielem, in Joannem, in Acta)", "col": 0, "pages": [745, 875], "kind": "sections"},
         {"slug": "gennadius", "title": "Gennadius Constantinopolitanus, Epistola encyclica et fragmenta", "col": 0, "pages": [875, 950], "kind": "sections", "cut": True},
         {"slug": "antipater_homiliae", "title": "Antipater Bostrensis, Homiliae", "col": 0, "pages": [951, 991], "kind": "sections"},
-        {"slug": "joannes_carpathius_ad_monachos", "title": "Joannes Carpathius, Ad monachos in India capita", "col": 0, "pages": [992, 1002], "kind": "sections"},
-        {"slug": "joannes_carpathius_logos_asceticus", "title": "Joannes Carpathius, Sermo asceticus", "col": 0, "pages": [1002, 1003], "kind": "sections", "cut": True},
+        {"slug": "joannes_carpathius_ad_monachos", "title": "Joannes Carpathius, Ad monachos in India capita", "col": 0, "pages": [992, 1001], "kind": "sections"},
+        {"slug": "joannes_carpathius_logos_asceticus", "title": "Joannes Carpathius, Sermo asceticus", "col": 0, "pages": [1002, 1003], "kind": "sections"},
     ],
     78: [
         # S. Isidorus Pelusiota, Zosimus abbas (from the book titles; Latin prolegomena and the Collatio epistolarum not included)
@@ -1791,24 +1785,24 @@ WORKS = {
     ],
     79: [
         # S. Nilus (from the running heads; Suarez' dissertations, pp. 723-789, not included)
-        {"slug": "epistolae_1", "title": "S. Nilus, Epistolarum liber I", "col": 0, "pages": [35, 116], "kind": "sections"},
-        {"slug": "epistolae_2", "title": "S. Nilus, Epistolarum liber II", "col": 0, "pages": [116, 232], "kind": "sections", "cut": True},
-        {"slug": "epistolae_3", "title": "S. Nilus, Epistolarum liber III", "col": 0, "pages": [232, 326], "kind": "sections", "cut": True},
-        {"slug": "epistolae_4", "title": "S. Nilus, Epistolarum liber IV", "col": 0, "pages": [326, 336], "kind": "sections", "cut": True},
+        {"slug": "epistolae_1", "title": "S. Nilus, Epistolarum liber I", "col": 0, "pages": [35, 107], "kind": "sections"},
+        {"slug": "epistolae_2", "title": "S. Nilus, Epistolarum liber II", "col": 0, "pages": [108, 200], "kind": "sections"},
+        {"slug": "epistolae_3", "title": "S. Nilus, Epistolarum liber III", "col": 0, "pages": [200, 316], "kind": "sections", "cut": True, "start": "Περὶ τοῦ ψευδοπροφήτου Λουκᾶς γράφει, «Παρα"},
+        {"slug": "epistolae_4", "title": "S. Nilus, Epistolarum liber IV", "col": 0, "pages": [316, 336], "kind": "sections", "cut": True, "start": "Ἰδοὺ μετὰ τὰς προλαβούσας ἐπιστολὰς καὶ ταύτα"},
         {"slug": "narrationes", "title": "S. Nilus, Narrationes de caede monachorum in monte Sina", "col": 0, "pages": [336, 402], "kind": "sections", "cut": True},
         {"slug": "oratio_in_albianum", "title": "S. Nilus, Oratio in Albianum", "col": 0, "pages": [402, 411], "kind": "sections", "cut": True},
         {"slug": "de_monastica_exercitatione", "title": "S. Nilus, Liber de monastica exercitatione", "col": 0, "pages": [414, 460], "kind": "sections", "cut": True},
         {"slug": "peristeria", "title": "S. Nilus, Peristeria", "col": 0, "pages": [460, 548], "kind": "sections", "cut": True},
         {"slug": "de_voluntaria_paupertate", "title": "S. Nilus, De voluntaria paupertate ad Magnam", "col": 0, "pages": [548, 594], "kind": "sections", "cut": True},
-        {"slug": "de_monachorum_praestantia", "title": "S. Nilus, De monachorum praestantia", "col": 0, "pages": [594, 610], "kind": "sections", "cut": True},
-        {"slug": "tractatus_ad_eulogium", "title": "S. Nilus, Tractatus ad Eulogium monachum", "col": 0, "pages": [610, 636], "kind": "sections", "cut": True},
-        {"slug": "de_octo_spiritibus_malitiae", "title": "S. Nilus, De octo spiritibus malitiae", "col": 0, "pages": [636, 646], "kind": "sections", "cut": True},
-        {"slug": "de_oratione", "title": "S. Nilus (Evagrius), De oratione", "col": 0, "pages": [646, 666], "kind": "sections", "cut": True},
-        {"slug": "de_malignis_cogitationibus", "title": "S. Nilus (Evagrius), De malignis cogitationibus", "col": 0, "pages": [666, 682], "kind": "sections", "cut": True},
-        {"slug": "institutio_ad_monachos", "title": "S. Nilus, Institutio ad monachos", "col": 0, "pages": [682, 685], "kind": "sections", "cut": True},
-        {"slug": "sententiae", "title": "S. Nilus, Sententiae", "col": 0, "pages": [685, 689], "kind": "sections", "cut": True},
-        {"slug": "capita_paraenetica", "title": "S. Nilus, Capita paraenetica", "col": 0, "pages": [689, 697], "kind": "sections", "cut": True},
-        {"slug": "sermo", "title": "S. Nilus, Sermo", "col": 0, "pages": [697, 704], "kind": "sections", "cut": True},
+        {"slug": "de_monachorum_praestantia", "title": "S. Nilus, De monachorum praestantia", "col": 0, "pages": [595, 611], "kind": "sections"},
+        {"slug": "tractatus_ad_eulogium", "title": "S. Nilus, Tractatus ad Eulogium monachum", "col": 0, "pages": [611, 636], "kind": "sections", "cut": True, "start": "Οi τὸν οὐράνιον χῶρον νεμόμενοι τοῖς πόνοις, "},
+        {"slug": "de_octo_spiritibus_malitiae", "title": "S. Nilus, De octo spiritibus malitiae", "col": 0, "pages": [637, 646], "kind": "sections"},
+        {"slug": "de_oratione", "title": "S. Nilus (Evagrius), De oratione", "col": 0, "pages": [647, 664], "kind": "sections"},
+        {"slug": "de_malignis_cogitationibus", "title": "S. Nilus (Evagrius), De malignis cogitationibus", "col": 0, "pages": [664, 682], "kind": "sections", "cut": True, "start": "Τῶν ἀντικειμένων δαιμόνων τῇ πρακτικξ, πρῶτοι"},
+        {"slug": "institutio_ad_monachos", "title": "S. Nilus, Institutio ad monachos", "col": 0, "pages": [682, 684], "kind": "sections", "cut": True},
+        {"slug": "sententiae", "title": "S. Nilus, Sententiae", "col": 0, "pages": [684, 689], "kind": "sections", "cut": True, "start": "αʹ. Ὁδὸς εἰς ἀρετὴν, ἡ τοῦ βίου φυγὴ, ἀγαθή τ"},
+        {"slug": "capita_paraenetica", "title": "S. Nilus, Capita paraenetica", "col": 0, "pages": [689, 696], "kind": "sections", "cut": True},
+        {"slug": "sermo", "title": "S. Nilus, Sermo", "col": 0, "pages": [696, 704], "kind": "sections", "cut": True, "start": "Τὸ προκείμενον ῥητὸν, κατὰ μὲν τὴν ἱστορίαν,"},
         {"slug": "spuria_tractatus_moralis", "title": "Spuria: Tractatus moralis", "col": 0, "pages": [704, 707], "kind": "sections", "cut": True},
         {"slug": "spuria_epicteti_manuale", "title": "Spuria: Epicteti manuale (christianised paraphrase)", "col": 0, "pages": [707, 723], "kind": "sections", "cut": True},
         {"slug": "de_octo_vitiis", "title": "S. Nilus, De octo vitiis", "col": 0, "pages": [790, 821], "kind": "sections"},
@@ -1816,30 +1810,30 @@ WORKS = {
     ],
     80: [
         # Theodoretus Cyrensis I (from the running heads; Latin prolegomena not included)
-        {"slug": "quaestiones_in_genesin", "title": "Theodoretus, Quaestiones in Genesin", "col": 0, "pages": [86, 164], "kind": "sections"},
-        {"slug": "quaestiones_in_exodum", "title": "Theodoretus, Quaestiones in Exodum", "col": 0, "pages": [164, 200], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_leviticum", "title": "Theodoretus, Quaestiones in Leviticum", "col": 0, "pages": [200, 228], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_numeros", "title": "Theodoretus, Quaestiones in Numeros", "col": 0, "pages": [228, 252], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_deuteronomium", "title": "Theodoretus, Quaestiones in Deuteronomium", "col": 0, "pages": [252, 280], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_josue", "title": "Theodoretus, Quaestiones in Josue", "col": 0, "pages": [280, 294], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_judices", "title": "Theodoretus, Quaestiones in Judices", "col": 0, "pages": [294, 310], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_ruth", "title": "Theodoretus, Quaestiones in Ruth", "col": 0, "pages": [310, 317], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_1_regnorum", "title": "Theodoretus, Quaestiones in I Regnorum", "col": 0, "pages": [317, 352], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_2_regnorum", "title": "Theodoretus, Quaestiones in II Regnorum", "col": 0, "pages": [352, 386], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_3_regnorum", "title": "Theodoretus, Quaestiones in III Regnorum", "col": 0, "pages": [386, 429], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_4_regnorum", "title": "Theodoretus, Quaestiones in IV Regnorum", "col": 0, "pages": [429, 452], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_in_paralipomenon", "title": "Theodoretus, Quaestiones in Paralipomenon", "col": 0, "pages": [452, 480], "kind": "sections", "cut": True},
-        {"slug": "interpretatio_in_psalmos", "title": "Theodoretus, Interpretatio in Psalmos", "col": 0, "pages": [480, 1051], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_genesin", "title": "Theodoretus, Quaestiones in Genesin", "col": 0, "pages": [86, 165], "kind": "sections"},
+        {"slug": "quaestiones_in_exodum", "title": "Theodoretus, Quaestiones in Exodum", "col": 0, "pages": [165, 201], "kind": "sections", "cut": True, "start": "Πῶς νοητέον τό· «Χύδαιοι ἐγένοντο;»"},
+        {"slug": "quaestiones_in_leviticum", "title": "Theodoretus, Quaestiones in Leviticum", "col": 0, "pages": [201, 227], "kind": "sections", "cut": True, "start": "Τίνος ἕνεκεν τὰς θυσίας προσέρεσθαι προσ"},
+        {"slug": "quaestiones_in_numeros", "title": "Theodoretus, Quaestiones in Numeros", "col": 0, "pages": [227, 252], "kind": "sections", "cut": True, "start": "Ἵνα τῆς οἰκείας ἐπαγγελίας δείξῃ τὸ ἀληθές. Ὑ"},
+        {"slug": "quaestiones_in_deuteronomium", "title": "Theodoretus, Quaestiones in Deuteronomium", "col": 0, "pages": [253, 280], "kind": "sections"},
+        {"slug": "quaestiones_in_josue", "title": "Theodoretus, Quaestiones in Josue", "col": 0, "pages": [281, 295], "kind": "sections"},
+        {"slug": "quaestiones_in_judices", "title": "Theodoretus, Quaestiones in Judices", "col": 0, "pages": [295, 311], "kind": "sections", "cut": True, "start": "Ὥσπερ τῶν Βασιλειῶν ἡ βίβλος πολλὰ μὲν ἔχει"},
+        {"slug": "quaestiones_in_ruth", "title": "Theodoretus, Quaestiones in Ruth", "col": 0, "pages": [312, 316], "kind": "sections"},
+        {"slug": "quaestiones_in_1_regnorum", "title": "Theodoretus, Quaestiones in I Regnorum", "col": 0, "pages": [316, 350], "kind": "sections", "cut": True, "start": "Ἐπειδὴ τῆς θείας χάριτος ἀπολαύσαντες, Μωσως"},
+        {"slug": "quaestiones_in_2_regnorum", "title": "Theodoretus, Quaestiones in II Regnorum", "col": 0, "pages": [351, 386], "kind": "sections"},
+        {"slug": "quaestiones_in_3_regnorum", "title": "Theodoretus, Quaestiones in III Regnorum", "col": 0, "pages": [386, 424], "kind": "sections", "cut": True},
+        {"slug": "quaestiones_in_4_regnorum", "title": "Theodoretus, Quaestiones in IV Regnorum", "col": 0, "pages": [425, 452], "kind": "sections"},
+        {"slug": "quaestiones_in_paralipomenon", "title": "Theodoretus, Quaestiones in Paralipomenon", "col": 0, "pages": [453, 481], "kind": "sections"},
+        {"slug": "interpretatio_in_psalmos", "title": "Theodoretus, Interpretatio in Psalmos", "col": 0, "pages": [481, 1051], "kind": "sections", "cut": True, "start": "Ἐμοὶ μὲν πρὸ τῶν ἄλλων θείων λογίων καταθύ"},
     ],
     20: [
         # Eusebius Caesariensis II (from the book titles in the main scan)
         {"slug": "historia_ecclesiastica_1", "title": "Historia ecclesiastica I", "col": 9, "pages": [26, 70], "kind": "sections"},
         {"slug": "historia_ecclesiastica_2", "title": "Historia ecclesiastica II", "col": 0, "pages": [70, 111], "kind": "sections", "cut": True},
-        {"slug": "historia_ecclesiastica_3", "title": "Historia ecclesiastica III", "col": 0, "pages": [111, 156], "kind": "sections", "cut": True},
+        {"slug": "historia_ecclesiastica_3", "title": "Historia ecclesiastica III", "col": 0, "pages": [112, 156], "kind": "sections"},
         {"slug": "historia_ecclesiastica_4", "title": "Historia ecclesiastica IV", "col": 0, "pages": [156, 207], "kind": "sections", "cut": True},
         {"slug": "historia_ecclesiastica_5", "title": "Historia ecclesiastica V", "col": 0, "pages": [207, 265], "kind": "sections", "cut": True},
         {"slug": "historia_ecclesiastica_6", "title": "Historia ecclesiastica VI", "col": 0, "pages": [265, 323], "kind": "sections", "cut": True},
-        {"slug": "historia_ecclesiastica_7", "title": "Historia ecclesiastica VII", "col": 0, "pages": [323, 374], "kind": "sections", "cut": True},
+        {"slug": "historia_ecclesiastica_7", "title": "Historia ecclesiastica VII", "col": 0, "pages": [324, 374], "kind": "sections"},
         {"slug": "historia_ecclesiastica_8", "title": "Historia ecclesiastica VIII (with the appendix to book VIII)", "col": 0, "pages": [374, 404], "kind": "sections", "cut": True},
         {"slug": "historia_ecclesiastica_9", "title": "Historia ecclesiastica IX", "col": 0, "pages": [404, 426], "kind": "sections", "cut": True},
         {"slug": "historia_ecclesiastica_10", "title": "Historia ecclesiastica X", "col": 0, "pages": [426, 457], "kind": "sections", "cut": True},
@@ -1863,11 +1857,11 @@ WORKS = {
         {"slug": "praeparatio_evangelica_6", "title": "Praeparatio evangelica VI", "col": 0, "pages": [219, 270], "kind": "sections", "cut": True},
         {"slug": "praeparatio_evangelica_7", "title": "Praeparatio evangelica VII", "col": 0, "pages": [270, 309], "kind": "sections", "cut": True},
         {"slug": "praeparatio_evangelica_8", "title": "Praeparatio evangelica VIII", "col": 0, "pages": [309, 356], "kind": "sections", "cut": True},
-        {"slug": "praeparatio_evangelica_9", "title": "Praeparatio evangelica IX", "col": 0, "pages": [356, 400], "kind": "sections", "cut": True},
-        {"slug": "praeparatio_evangelica_10", "title": "Praeparatio evangelica X", "col": 0, "pages": [400, 438], "kind": "sections", "cut": True},
+        {"slug": "praeparatio_evangelica_9", "title": "Praeparatio evangelica IX", "col": 0, "pages": [356, 399], "kind": "sections", "cut": True},
+        {"slug": "praeparatio_evangelica_10", "title": "Praeparatio evangelica X", "col": 0, "pages": [400, 438], "kind": "sections"},
         {"slug": "praeparatio_evangelica_11", "title": "Praeparatio evangelica XI", "col": 0, "pages": [438, 489], "kind": "sections", "cut": True},
         {"slug": "praeparatio_evangelica_12", "title": "Praeparatio evangelica XII", "col": 0, "pages": [489, 544], "kind": "sections", "cut": True},
-        {"slug": "praeparatio_evangelica_13", "title": "Praeparatio evangelica XIII", "col": 0, "pages": [544, 603], "kind": "sections", "cut": True},
+        {"slug": "praeparatio_evangelica_13", "title": "Praeparatio evangelica XIII", "col": 0, "pages": [545, 603], "kind": "sections"},
         {"slug": "praeparatio_evangelica_14", "title": "Praeparatio evangelica XIV", "col": 0, "pages": [603, 658], "kind": "sections", "cut": True},
         {"slug": "praeparatio_evangelica_15", "title": "Praeparatio evangelica XV", "col": 0, "pages": [658, 717], "kind": "sections", "cut": True},
     ],
@@ -2012,67 +2006,68 @@ WORKS = {
         {"slug": "epistola_ad_marcellinum", "title": "Epistola ad Marcellinum in interpretationem Psalmorum",
          "col": 11, "pages": [11, 28], "kind": "sections"},
         {"slug": "expositiones_in_psalmos", "title": "Argumentum in Psalmos; Expositiones in Psalmos", "col": 55,
-         "pages": [33, 281], "kind": "sections"},
+         "pages": [33, 280], "kind": "sections"},
         {"slug": "fragmenta_in_psalmos", "title": "Fragmenta commentarii in Psalmos", "col": 547,
-         "pages": [281, 302], "kind": "sections", "cut": True},
+         "pages": [281, 302], "kind": "sections"},
         # Greek lemmata with Latin in the same lines on many pages (lower confidence there)
         {"slug": "de_titulis_psalmorum", "title": "De titulis Psalmorum (ed. Antonelli)", "col": 647,
          "pages": [331, 699], "kind": "sections"},
         {"slug": "fragmenta_exegetica", "title": "Fragmenta exegetica (in Job, in Cantica, in Matthaeum, in Lucam, "
-         "in I ad Corinthios)", "col": 1345, "pages": [700, 731], "kind": "sections"},
+         "in I ad Corinthios)", "col": 1345, "pages": [699, 731], "kind": "sections", "cut": True, "start": "ἈλΝΟΓʹ Τό γε μὴν λέγειν τὴν Γραφήν"},
     ],
     28: [
         # S. Athanasius, Opera, pars IV (dubia et spuria).  Works from the running heads of the
         # scan and the titles the layout model finds; "col": left column of the first page
         # (2p - 15 before, 2p - 19 after the copy pp. 407-408); Latin-only pieces excluded
         # (work/PG028/exclude_pages.txt).  A work starting under a title in mid-page is "cut".
-        {"slug": "de_incarnatione_dei_verbi", "title": "De incarnatione Dei Verbi", "col": 25, "pages": [20, 21], "kind": "sections", "cut": True},
-        {"slug": "de_communi_essentia", "title": "De communi essentia Patris et Filii et Spiritus sancti", "col": 29, "pages": [22, 46], "kind": "sections", "cut": True},
-        {"slug": "epistola_catholica", "title": "Epistola catholica", "col": 79, "pages": [47, 49], "kind": "sections", "cut": True},
+        {"slug": "de_incarnatione_dei_verbi", "title": "De incarnatione Dei Verbi", "col": 25, "pages": [20, 22], "kind": "sections", "cut": True},
+        {"slug": "de_communi_essentia", "title": "De communi essentia Patris et Filii et Spiritus sancti", "col": 29, "pages": [22, 47], "kind": "sections", "cut": True, "start": "Α. Περὶ ἐλευθερίας."},
+        {"slug": "epistola_catholica", "title": "Epistola catholica", "col": 79, "pages": [48, 49], "kind": "sections"},
         {"slug": "refutatio_hypocriseos_meletii", "title": "Refutatio hypocriseos Meletii et Eusebii", "col": 85, "pages": [50, 51], "kind": "sections"},
-        {"slug": "de_incarnatione_2", "title": "De incarnatione Dei Verbi (second piece in the running heads)", "col": 89, "pages": [52, 54], "kind": "sections", "cut": True},
-        {"slug": "contra_sabellianos", "title": "Contra Sabellianos", "col": 95, "pages": [55, 67], "kind": "sections", "cut": True},
-        {"slug": "quod_unus_sit_christus", "title": "Quod unus sit Christus", "col": 121, "pages": [68, 73], "kind": "sections", "cut": True},
+        {"slug": "de_incarnatione_2", "title": "De incarnatione Dei Verbi (second piece in the running heads)", "col": 89, "pages": [52, 55], "kind": "sections", "cut": True},
+        {"slug": "contra_sabellianos", "title": "Contra Sabellianos", "col": 95, "pages": [55, 68], "kind": "sections", "cut": True, "start": "i. Ἰουδαϊσμὸς ἀντικειται πρὸς Ἑλληνισμὸν, καὶ"},
+        {"slug": "quod_unus_sit_christus", "title": "Quod unus sit Christus", "col": 121, "pages": [68, 73], "kind": "sections", "cut": True, "start": "x. Ἔδει μὲν τοὺς ἅπαξ ἀποπηδήσαντας τῆς Ἑλλην"},
         {"slug": "de_sabbatis_et_circumcisione", "title": "De sabbatis et circumcisione", "col": 133, "pages": [74, 78], "kind": "sections", "cut": True},
         {"slug": "homilia_de_semente", "title": "Homilia de semente", "col": 143, "pages": [79, 91], "kind": "sections", "cut": True},
-        {"slug": "in_illud_profecti_in_pagum", "title": "In illud: Profecti in pagum", "col": 169, "pages": [92, 99], "kind": "sections"},
-        {"slug": "de_passione_et_cruce", "title": "De passione et cruce Domini", "col": 185, "pages": [100, 132], "kind": "sections", "cut": True},
-        {"slug": "de_virginitate", "title": "De virginitate", "col": 251, "pages": [13, 79], "kind": "sections", "cut": True},
-        {"slug": "synopsis_scripturae", "title": "Synopsis Scripturae sacrae", "col": 281, "pages": [148, 226], "kind": "sections", "cut": True},
-        {"slug": "disputatio_contra_arium", "title": "Disputatio contra Arium (in concilio Nicaeno)", "col": 439, "pages": [227, 257], "kind": "sections", "cut": True},
-        {"slug": "sermo_contra_omnes_haereses", "title": "Sermo contra omnes haereses", "col": 501, "pages": [258, 269], "kind": "sections", "cut": True},
+        {"slug": "in_illud_profecti_in_pagum", "title": "In illud: Profecti in pagum", "col": 169, "pages": [92, 100], "kind": "sections"},
+        {"slug": "de_passione_et_cruce", "title": "De passione et cruce Domini", "col": 185, "pages": [100, 132], "kind": "sections", "cut": True, "start": "Ξ. «Καὶ ἐλθόντες εἰς τόπον λεγόμενον Γολγοθᾶ,"},
+        {"slug": "de_virginitate", "title": "De virginitate", "col": 251, "pages": [133, 148], "kind": "sections", "cut": True},
+        {"slug": "synopsis_scripturae", "title": "Synopsis Scripturae sacrae", "col": 281, "pages": [149, 226], "kind": "sections"},
+        {"slug": "disputatio_contra_arium", "title": "Disputatio contra Arium (in concilio Nicaeno)", "col": 439, "pages": [227, 258], "kind": "sections", "cut": True},
+        {"slug": "sermo_contra_omnes_haereses", "title": "Sermo contra omnes haereses", "col": 501, "pages": [258, 269], "kind": "sections", "cut": True, "start": "ἃ. Τὸ προκείμενον ἀπὸ τοῦ Εὐαγγελίου τοῦ κατὰ"},
         {"slug": "historia_de_melchisedech", "title": "Historia de Melchisedech", "col": 525, "pages": [270, 273], "kind": "sections", "cut": True},
-        {"slug": "liber_de_definitionibus", "title": "Liber de definitionibus", "col": 533, "pages": [274, 282], "kind": "sections", "cut": True},
-        {"slug": "doctrina_ad_antiochum", "title": "Doctrina ad Antiochum ducem", "col": 551, "pages": [283, 301], "kind": "sections", "cut": True},
-        {"slug": "quaestiones_ad_antiochum", "title": "Quaestiones ad Antiochum ducem", "col": 589, "pages": [302, 361], "kind": "sections", "cut": True},
+        {"slug": "liber_de_definitionibus", "title": "Liber de definitionibus", "col": 533, "pages": [274, 284], "kind": "sections", "cut": True},
+        {"slug": "doctrina_ad_antiochum", "title": "Doctrina ad Antiochum ducem", "col": 551, "pages": [285, 302], "kind": "sections"},
+        {"slug": "sermo_ad_antiochum_ducem", "title": "Sermo ad Antiochum ducem (de poenis inferni)", "col": 589, "pages": [302, 306], "kind": "sections"},
+        {"slug": "quaestiones_ad_antiochum", "title": "Quaestiones ad Antiochum ducem", "col": 589, "pages": [306, 361], "kind": "sections", "cut": True, "start": "Πρὸς Ἀντίοχον ἄρχοντα, περὶ πλείστων καὶ"},
         {"slug": "quaestiones_aliae", "title": "Quaestiones in Scripturam, in N. T., in Psalmos, in epistolas Pauli, aliae", "col": 709, "pages": [362, 405], "kind": "sections"},
-        {"slug": "de_miraculo_beryti", "title": "De miraculo Beryti (imago Christi)", "col": 797, "pages": [406, 411], "kind": "sections"},
-        {"slug": "de_passione_imaginis", "title": "De passione imaginis D. N. Jesu Christi", "col": 805, "pages": [412, 415], "kind": "sections", "cut": True},
-        {"slug": "sermo_contra_latinos", "title": "Sermo contra Latinos", "col": 823, "pages": [421, 424], "kind": "sections", "cut": True},
-        {"slug": "syntagma_doctrinae", "title": "Syntagma doctrinae (ad monachos)", "col": 831, "pages": [425, 433], "kind": "sections", "cut": True},
-        {"slug": "epistolae_ad_castorem", "title": "Epistolae ad Castorem", "col": 849, "pages": [434, 461], "kind": "sections", "cut": True},
-        {"slug": "in_nativitatem_praecursoris", "title": "Homilia in nativitatem Praecursoris", "col": 905, "pages": [462, 465], "kind": "sections", "cut": True},
-        {"slug": "in_annuntiationem", "title": "Sermo in annuntiationem Deiparae", "col": 913, "pages": [466, 479], "kind": "sections"},
+        {"slug": "de_miraculo_beryti", "title": "De miraculo Beryti (imago Christi)", "col": 797, "pages": [406, 412], "kind": "sections"},
+        {"slug": "de_passione_imaginis", "title": "De passione imaginis D. N. Jesu Christi", "col": 805, "pages": [412, 415], "kind": "sections", "cut": True, "start": "i. Ἄρατε τοὺς ὀφθαλμοὺς τῆς διανοίας"},
+        {"slug": "sermo_contra_latinos", "title": "Sermo contra Latinos", "col": 823, "pages": [421, 425], "kind": "sections", "cut": True},
+        {"slug": "syntagma_doctrinae", "title": "Syntagma doctrinae (ad monachos)", "col": 831, "pages": [426, 434], "kind": "sections"},
+        {"slug": "epistolae_ad_castorem", "title": "Epistolae ad Castorem", "col": 849, "pages": [434, 462], "kind": "sections", "cut": True, "start": "Ἐπειδή μοι προσέταξας, μακαριώτατε πάτερ Κά"},
+        {"slug": "in_nativitatem_praecursoris", "title": "Homilia in nativitatem Praecursoris", "col": 905, "pages": [462, 466], "kind": "sections", "cut": True, "start": "ν. Χώραν μὲν ἀποχερσωθεῖσαν, καὶ ὀνάγρων κα"},
+        {"slug": "in_annuntiationem", "title": "Sermo in annuntiationem Deiparae", "col": 913, "pages": [468, 479], "kind": "sections"},
         {"slug": "de_descriptione_deiparae", "title": "Sermo de descriptione Deiparae", "col": 943, "pages": [481, 488], "kind": "sections"},
-        {"slug": "in_nativitatem_christi", "title": "Sermo in nativitatem Christi", "col": 959, "pages": [489, 495], "kind": "sections"},
-        {"slug": "in_occursum_domini", "title": "Homilia in occursum Domini", "col": 973, "pages": [496, 509], "kind": "sections", "cut": True},
-        {"slug": "in_caecum_a_nativitate", "title": "Homilia in caecum a nativitate", "col": 1001, "pages": [510, 520], "kind": "sections", "cut": True},
-        {"slug": "in_illud_euntes_in_castellum", "title": "Homilia in illud: Euntes in castellum", "col": 1023, "pages": [521, 532], "kind": "sections", "cut": True},
-        {"slug": "in_feriam_quartam", "title": "Sermo in feriam IV", "col": 1047, "pages": [533, 535], "kind": "sections", "cut": True},
-        {"slug": "in_passionem_domini", "title": "Sermo in passionem Domini", "col": 1053, "pages": [536, 539], "kind": "sections", "cut": True},
-        {"slug": "in_patres_et_prophetas", "title": "Homilia in SS. Patres et prophetas", "col": 1061, "pages": [540, 545], "kind": "sections", "cut": True},
-        {"slug": "in_sanctum_pascha", "title": "Sermo in sanctum Pascha", "col": 1073, "pages": [546, 554], "kind": "sections", "cut": True},
-        {"slug": "in_assumptionem_domini", "title": "Sermo in assumptionem Domini", "col": 1091, "pages": [555, 559], "kind": "sections", "cut": True},
-        {"slug": "in_andream_et_exhortatorius", "title": "Encomium in S. Andream; Sermo exhortatorius", "col": 1101, "pages": [560, 565], "kind": "sections"},
-        {"slug": "de_trinitate_dialogi", "title": "De sancta Trinitate dialogi V", "col": 1113, "pages": [566, 653], "kind": "sections", "cut": True},
-        {"slug": "contra_macedonianos_dialogi", "title": "Contra Macedonianos dialogi II", "col": 1289, "pages": [654, 677], "kind": "sections"},
-        {"slug": "confutationes_propositionum", "title": "Confutationes quarumdam propositionum", "col": 1337, "pages": [678, 709], "kind": "sections", "cut": True},
-        {"slug": "syntagma_ad_politicum", "title": "Syntagma ad quemdam politicum", "col": 1401, "pages": [710, 713], "kind": "sections", "cut": True},
+        {"slug": "in_nativitatem_christi", "title": "Sermo in nativitatem Christi", "col": 959, "pages": [489, 496], "kind": "sections"},
+        {"slug": "in_occursum_domini", "title": "Homilia in occursum Domini", "col": 973, "pages": [496, 509], "kind": "sections", "cut": True, "start": "Ι. Τὰ τῆς παρούσης ἱερᾶς πανηγύρεως ἡ εὐαγγε"},
+        {"slug": "in_caecum_a_nativitate", "title": "Homilia in caecum a nativitate", "col": 1001, "pages": [510, 521], "kind": "sections", "cut": True},
+        {"slug": "in_illud_euntes_in_castellum", "title": "Homilia in illud: Euntes in castellum", "col": 1023, "pages": [521, 533], "kind": "sections", "cut": True, "start": "Ἐκ τοῦ κατὰ Ματθαῖον Εὐαγγελίου εἰς τὸ· Πορεύ"},
+        {"slug": "in_feriam_quartam", "title": "Sermo in feriam IV", "col": 1047, "pages": [533, 536], "kind": "sections", "cut": True, "start": "Α. Τοῦ Σωτῆρος τὰ πάθη, πένθος μὲν Ἰουδαίων, "},
+        {"slug": "in_passionem_domini", "title": "Sermo in passionem Domini", "col": 1053, "pages": [536, 540], "kind": "sections", "cut": True, "start": "x. Μέγα μὲν οὐρανὸς δημιούργημα, καὶ τῆς ὁρωμ"},
+        {"slug": "in_patres_et_prophetas", "title": "Homilia in SS. Patres et prophetas", "col": 1061, "pages": [540, 546], "kind": "sections", "cut": True, "start": "ἃ. Ἡ ποδηγοῦσα πίστις εἰς τὴν ὁδὸν τῆς θεογνω"},
+        {"slug": "in_sanctum_pascha", "title": "Sermo in sanctum Pascha", "col": 1073, "pages": [546, 555], "kind": "sections", "cut": True, "start": "ἃ. Εἰ ταῖς τῶν ἀγγέλων ἐνῆν πρὸς τὸ παρὸν χρή"},
+        {"slug": "in_assumptionem_domini", "title": "Sermo in assumptionem Domini", "col": 1091, "pages": [555, 559], "kind": "sections", "cut": True, "start": "i. Ἡ μὲν τῆς ἀναστάσεως μνήμη τὰ κατὰ τοῦ θα"},
+        {"slug": "in_andream_et_exhortatorius", "title": "Encomium in S. Andream; Sermo exhortatorius", "col": 1101, "pages": [560, 566], "kind": "sections"},
+        {"slug": "de_trinitate_dialogi", "title": "De sancta Trinitate dialogi V", "col": 1113, "pages": [567, 653], "kind": "sections"},
+        {"slug": "contra_macedonianos_dialogi", "title": "Contra Macedonianos dialogi II", "col": 1289, "pages": [654, 678], "kind": "sections"},
+        {"slug": "confutationes_propositionum", "title": "Confutationes quarumdam propositionum", "col": 1337, "pages": [678, 706], "kind": "sections", "cut": True, "start": "Τοῦ αὐτοῦ ἐπιστολὴ, προοιμίου δύναμιν ἔχουσα,"},
+        {"slug": "syntagma_ad_politicum", "title": "Syntagma ad quemdam politicum", "col": 1401, "pages": [707, 713], "kind": "sections"},
         {"slug": "sermo_pro_renuntiantibus", "title": "Sermo pro iis qui saeculo renuntiarunt", "col": 1409, "pages": [714, 719], "kind": "sections", "cut": True},
         {"slug": "doctrina_ad_monachos", "title": "Doctrina ad monachos", "col": 1421, "pages": [720, 726], "kind": "sections"},
         {"slug": "epistolae_liberii_athanasii", "title": "Epistolae Liberii et Athanasii (Greek)", "col": 1441, "pages": [730, 731], "kind": "sections"},
-        {"slug": "vita_syncleticae", "title": "Vita S. Syncleticae", "col": 1487, "pages": [753, 787], "kind": "sections"},
-        {"slug": "epistola_ad_episcopum_persarum", "title": "Epistola ad episcopum Persarum", "col": 1557, "pages": [788, 793], "kind": "sections", "cut": True},
+        {"slug": "vita_syncleticae", "title": "Vita S. Syncleticae", "col": 1487, "pages": [753, 788], "kind": "sections"},
+        {"slug": "epistola_ad_episcopum_persarum", "title": "Epistola ad episcopum Persarum", "col": 1557, "pages": [792, 793], "kind": "sections"},
         {"slug": "symbolum_quicumque", "title": "Symbolum Quicumque (Greek forms)", "col": 1581, "pages": [800, 810], "kind": "sections"},
         {"slug": "de_ratione_paschali", "title": "De ratione Paschali; fragmenta", "col": 1603, "pages": [811, 812], "kind": "sections", "cut": True},
         {"slug": "addenda", "title": "Addenda", "col": 1637, "pages": [828, 831], "kind": "sections"},
@@ -2101,8 +2096,8 @@ WORKS = {
          "pages": [63, 338], "kind": "sections"},
         {"slug": "de_virginitate", "title": "De vera virginitate (ad Letoium)", "col": 669, "pages": [339, 405],
          "kind": "sections"},
-        {"slug": "sermo_de_contubernalibus", "title": "Sermo de contubernalibus", "col": 809, "pages": [405, 414],
-         "kind": "sections", "cut": True},
+        {"slug": "sermo_de_contubernalibus", "title": "Sermo de contubernalibus", "col": 809, "pages": [406, 414],
+         "kind": "sections"},
         {"slug": "eunomii_apologia", "title": "Eunomius, Liber apologeticus", "col": 835, "pages": [418, 434],
          "kind": "sections", "cut": True},
     ],
@@ -2113,11 +2108,11 @@ WORKS = {
         # left column = 2p - 17 (pp. 90-399), 2p - 21 (402-575), 2p - 25 (578-629), 2p - 29 (632-817),
         # 2p - 33 (820-877); the steps are the four pairs of pages photographed twice (SCAN_FIXES).
         # Latin-only pieces (Liturgia Coptica, De consolatione in adversis, ...) are excluded pages.
-        {"slug": "hom_01_de_jejunio_1", "title": "Homilia I de jejunio", "col": 163, "pages": [90, 101], "kind": "sections"},
-        {"slug": "hom_02_de_jejunio_2", "title": "Homilia II de jejunio", "col": 185, "pages": [101, 107], "kind": "sections", "cut": True},
+        {"slug": "hom_01_de_jejunio_1", "title": "Homilia I de jejunio", "col": 163, "pages": [90, 100], "kind": "sections"},
+        {"slug": "hom_02_de_jejunio_2", "title": "Homilia II de jejunio", "col": 185, "pages": [101, 107], "kind": "sections"},
         {"slug": "hom_03_attende_tibi_ipsi", "title": "Homilia III in illud: Attende tibi ipsi", "col": 197, "pages": [107, 117], "kind": "sections", "cut": True},
         {"slug": "hom_04_de_gratiarum_actione", "title": "Homilia IV de gratiarum actione", "col": 217, "pages": [117, 127], "kind": "sections", "cut": True},
-        {"slug": "hom_05_in_julittam", "title": "Homilia V in martyrem Julittam", "col": 237, "pages": [127, 139], "kind": "sections", "cut": True},
+        {"slug": "hom_05_in_julittam", "title": "Homilia V in martyrem Julittam", "col": 237, "pages": [127, 139], "kind": "sections", "cut": True, "start": "καὶ εἰς τὰ λειπόμενα τῆς προλεχθείσης ὁμι"},
         {"slug": "hom_06_destruam_horrea", "title": "Homilia VI in illud Lucae: Destruam horrea mea", "col": 261, "pages": [139, 147], "kind": "sections", "cut": True},
         {"slug": "hom_07_in_divites", "title": "Homilia VII in divites", "col": 277, "pages": [147, 160], "kind": "sections", "cut": True},
         {"slug": "hom_08_in_famem", "title": "Homilia VIII dicta tempore famis et siccitatis", "col": 304, "pages": [160, 173], "kind": "sections", "cut": True},
@@ -2138,25 +2133,25 @@ WORKS = {
         {"slug": "hom_23_in_mamantem", "title": "Homilia XXIII in sanctum martyrem Mamantem", "col": 589, "pages": [303, 308], "kind": "sections", "cut": True},
         {"slug": "hom_24_contra_sabellianos", "title": "Homilia XXIV contra Sabellianos, Arium et Anomoeos", "col": 600, "pages": [308, 318], "kind": "sections", "cut": True},
         {"slug": "praevia_institutio_ascetica", "title": "Praevia institutio ascetica", "col": 619, "pages": [318, 321], "kind": "sections", "cut": True},
-        {"slug": "sermo_de_renuntiatione_saeculi", "title": "Sermo asceticus et exhortatio de renuntiatione saeculi", "col": 625, "pages": [321, 332], "kind": "sections", "cut": True},
-        {"slug": "sermo_de_ascetica_disciplina", "title": "Sermo de ascetica disciplina", "col": 648, "pages": [332, 335], "kind": "sections", "cut": True},
+        {"slug": "sermo_de_renuntiatione_saeculi", "title": "Sermo asceticus et exhortatio de renuntiatione saeculi", "col": 625, "pages": [321, 332], "kind": "sections", "cut": True, "start": "καὶ παραίνεσις περὶ ἀποταγῆς βίου, κὶ τελειώ"},
+        {"slug": "sermo_de_ascetica_disciplina", "title": "Sermo de ascetica disciplina", "col": 648, "pages": [333, 335], "kind": "sections"},
         {"slug": "prooemium_de_judicio_dei", "title": "Prooemium de judicio Dei", "col": 653, "pages": [335, 346], "kind": "sections", "cut": True},
         {"slug": "de_fide", "title": "De fide", "col": 676, "pages": [346, 354], "kind": "sections", "cut": True},
         {"slug": "moralia", "title": "Moralia (with the index of the rules)", "col": 691, "pages": [354, 445], "kind": "sections", "cut": True},
-        {"slug": "sermones_ascetici", "title": "Sermones ascetici I-II", "col": 869, "pages": [445, 455], "kind": "sections", "cut": True},
+        {"slug": "sermones_ascetici", "title": "Sermones ascetici I-II", "col": 869, "pages": [445, 455], "kind": "sections", "cut": True, "start": "ΡΟΓ ΑκΡθΖ ΛΟΓΟΣ ΑΣΗτΚΟ·."},
         {"slug": "regulae_fusius_tractatae", "title": "Regulae fusius tractatae", "col": 889, "pages": [455, 536], "kind": "sections", "cut": True},
         {"slug": "regulae_brevius_tractatae", "title": "Regulae brevius tractatae (with the index of the rules)", "col": 1051, "pages": [536, 667], "kind": "sections", "cut": True},
         {"slug": "poenae_et_epitimia", "title": "Poenae in monachos delinquentes; Epitimia in canonicas", "col": 1305, "pages": [667, 672], "kind": "sections", "cut": True},
-        {"slug": "constitutiones_monasticae", "title": "Constitutiones monasticae (with the index of the chapters)", "col": 1315, "pages": [672, 728], "kind": "sections", "cut": True},
+        {"slug": "constitutiones_monasticae", "title": "Constitutiones monasticae (with the index of the chapters)", "col": 1315, "pages": [672, 728], "kind": "sections", "cut": True, "start": "αʹ Περὶ τοῦ δεῖν τὴν εὐχὴν προτιθέναι πάντων."},
         {"slug": "app_de_spiritu_sancto", "title": "Appendix: Homilia de Spiritu sancto", "col": 1429, "pages": [729, 733], "kind": "sections", "cut": True},
-        {"slug": "app_in_lacizis", "title": "Appendix: Homilia dicta in Lacizis", "col": 1437, "pages": [733, 743], "kind": "sections", "cut": True},
+        {"slug": "app_in_lacizis", "title": "Appendix: Homilia dicta in Lacizis", "col": 1437, "pages": [733, 743], "kind": "sections", "cut": True, "start": "Α. Ἀνταγωνίζεται ὁ ἐχθρὸς, φιλονεικῶν τῷ ἔξωθ"},
         {"slug": "app_in_christi_generationem", "title": "Appendix: Homilia in sanctam Christi generationem", "col": 1457, "pages": [743, 752], "kind": "sections", "cut": True},
         {"slug": "app_de_poenitentia", "title": "Appendix: Homilia de poenitentia", "col": 1475, "pages": [752, 758], "kind": "sections", "cut": True},
         {"slug": "app_adversus_calumniatores", "title": "Appendix: Homilia adversus eos qui per calumniam dicunt dici a nobis deos tres", "col": 1487, "pages": [758, 763], "kind": "sections", "cut": True},
         {"slug": "app_ne_dederis_somnum", "title": "Appendix: Homilia in illud: Ne dederis somnum oculis tuis, and the piece after it", "col": 1497, "pages": [763, 771], "kind": "sections", "cut": True},
         {"slug": "de_baptismo", "title": "De baptismo libri II", "col": 1513, "pages": [771, 831], "kind": "sections", "cut": True},
         {"slug": "liturgia_alexandrina", "title": "Liturgia S. Basilii Alexandrina", "col": 1629, "pages": [831, 844], "kind": "sections", "cut": True},
-        {"slug": "orationes_sive_exorcismi", "title": "Orationes sive exorcismi", "col": 1679, "pages": [856, 859], "kind": "sections", "cut": True},
+        {"slug": "orationes_sive_exorcismi", "title": "Orationes sive exorcismi", "col": 1679, "pages": [856, 859], "kind": "sections"},
         {"slug": "sermo_de_sacerdotum_institutione", "title": "Sermo de sacerdotum institutione; Precatio altera", "col": 1685, "pages": [859, 860], "kind": "sections", "cut": True},
         {"slug": "de_misericordia_et_judicio", "title": "De misericordia et judicio", "col": 1705, "pages": [869, 873], "kind": "sections", "cut": True},
         {"slug": "homilia_consolatoria_ad_aegrotum", "title": "Homilia consolatoria ad aegrotum", "col": 1713, "pages": [873, 877], "kind": "sections", "cut": True},
@@ -2178,8 +2173,8 @@ WORKS = {
         # pairs of pages photographed twice.  Touttee's Dissertationes, Milles' preface and notes, the
         # Descriptio ecclesiae Hierosolymitanae and the Latin notices are excluded pages.
         {"slug": "testimonia_veterum", "title": "Cyrillus: Veterum testimonia; tituli catecheseon", "col": 293, "pages": [152, 170], "kind": "sections"},
-        {"slug": "procatechesis", "title": "Cyrillus: Procatechesis", "col": 331, "pages": [171, 190], "kind": "sections", "cut": True},
-        {"slug": "catecheses_i_xviii", "title": "Cyrillus: Catecheses illuminandorum I-XVIII", "col": 369, "pages": [190, 540], "kind": "sections", "cut": True},
+        {"slug": "procatechesis", "title": "Cyrillus: Procatechesis", "col": 331, "pages": [171, 188], "kind": "sections", "cut": True},
+        {"slug": "catecheses_i_xviii", "title": "Cyrillus: Catecheses illuminandorum I-XVIII", "col": 369, "pages": [190, 540], "kind": "sections"},
         {"slug": "catecheses_mystagogicae", "title": "Cyrillus: Catecheses mystagogicae I-V", "col": 1065, "pages": [540, 575], "kind": "sections", "cut": True},
         {"slug": "homilia_in_paralyticum", "title": "Cyrillus: Homilia in paralyticum", "col": 1131, "pages": [575, 592], "kind": "sections", "cut": True},
         {"slug": "epistola_ad_constantium_et_fragmenta", "title": "Cyrillus: Epistola ad Constantium imperatorem; Fragmenta", "col": 1165, "pages": [592, 605], "kind": "sections", "cut": True},
@@ -2266,7 +2261,7 @@ WORKS = {
         {"slug": "epistolae", "title": "Epistolae (I-CCXLIX, with the Epistolae theologicae)", "col": 21, "pages": [16, 199], "kind": "sections"},
         {"slug": "testamentum", "title": "Testamentum", "col": 389, "pages": [200, 203], "kind": "sections"},
         {"slug": "carmina_dogmatica", "title": "Carmina, liber I, sectio I: Poemata dogmatica", "col": 397, "pages": [204, 266], "kind": "sections"},
-        {"slug": "carmina_moralia", "title": "Carmina, liber I, sectio II: Poemata moralia", "col": 523, "pages": [267, 489], "kind": "sections"},
+        {"slug": "carmina_moralia", "title": "Carmina, liber I, sectio II: Poemata moralia", "col": 523, "pages": [266, 489], "kind": "sections", "cut": True, "start": "Αʹ. Παρθενίης ἔπαινος."},
         {"slug": "carmina_de_seipso", "title": "Carmina, liber II, sectio I: Poemata de seipso", "col": 969, "pages": [490, 730], "kind": "sections"},
         {"slug": "carmina_ad_alios", "title": "Carmina, liber II, sectio II: Poemata quae spectant ad alios", "col": 1451, "pages": [731, 805], "kind": "sections"},
     ],
@@ -2306,31 +2301,31 @@ WORKS = {
         # (title pages) and 675-689 (Variorum notae, index).  Contra Eunomium in Migne's twelve books plus
         # liber XIIb (= book II in Jaeger's edition, against Eunomius' second Apology); each book with its
         # list of chapters.
-        {"slug": "oratio_catechetica", "title": "Oratio catechetica magna", "col": 9, "pages": [12, 61], "kind": "sections"},
-        {"slug": "de_pythonissa", "title": "De pythonissa (De engastrimytho), ad Theodosium episcopum", "col": 107, "pages": [61, 65], "kind": "sections", "cut": True},
-        {"slug": "ad_ablabium_quod_non_sint_tres_dii", "title": "Ad Ablabium, quod non sint tres dii", "col": 115, "pages": [65, 75], "kind": "sections", "cut": True},
+        {"slug": "oratio_catechetica", "title": "Oratio catechetica magna", "col": 9, "pages": [12, 60], "kind": "sections"},
+        {"slug": "de_pythonissa", "title": "De pythonissa (De engastrimytho), ad Theodosium episcopum", "col": 107, "pages": [61, 64], "kind": "sections"},
+        {"slug": "ad_ablabium_quod_non_sint_tres_dii", "title": "Ad Ablabium, quod non sint tres dii", "col": 115, "pages": [65, 75], "kind": "sections"},
         {"slug": "ad_simplicium_de_fide", "title": "Ad Simplicium, de fide", "col": 135, "pages": [75, 80], "kind": "sections", "cut": True},
         {"slug": "contra_fatum", "title": "Contra fatum", "col": 145, "pages": [80, 95], "kind": "sections", "cut": True},
         {"slug": "ad_graecos_ex_communibus_notionibus", "title": "Ad Graecos, ex communibus notionibus", "col": 175, "pages": [95, 101], "kind": "sections", "cut": True},
         {"slug": "de_anima", "title": "De anima (dubium)", "col": 187, "pages": [101, 118], "kind": "sections", "cut": True},
         {"slug": "epistola_canonica_ad_letoium", "title": "Epistola canonica ad Letoium Melitenes episcopum", "col": 221, "pages": [118, 125], "kind": "sections", "cut": True},
         {"slug": "epistolae_ad_petrum", "title": "Contra Eunomium: Gregory's letter to Peter of Sebaste and Peter's reply", "col": 237, "pages": [126, 129], "kind": "sections"},
-        {"slug": "contra_eunomium_i", "title": "Contra Eunomium, liber I (Migne's numbering)", "col": 243, "pages": [129, 239], "kind": "sections", "cut": True},
+        {"slug": "contra_eunomium_i", "title": "Contra Eunomium, liber I (Migne's numbering)", "col": 243, "pages": [130, 239], "kind": "sections"},
         {"slug": "contra_eunomium_ii", "title": "Contra Eunomium, liber II (Migne's numbering)", "col": 463, "pages": [239, 293], "kind": "sections", "cut": True},
         {"slug": "contra_eunomium_iii", "title": "Contra Eunomium, liber III (Migne's numbering)", "col": 571, "pages": [293, 315], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_iv", "title": "Contra Eunomium, liber IV (Migne's numbering)", "col": 615, "pages": [315, 346], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_v", "title": "Contra Eunomium, liber V (Migne's numbering)", "col": 677, "pages": [346, 362], "kind": "sections", "cut": True},
+        {"slug": "contra_eunomium_iv", "title": "Contra Eunomium, liber IV (Migne's numbering)", "col": 615, "pages": [316, 346], "kind": "sections"},
+        {"slug": "contra_eunomium_v", "title": "Contra Eunomium, liber V (Migne's numbering)", "col": 677, "pages": [347, 362], "kind": "sections"},
         {"slug": "contra_eunomium_vi", "title": "Contra Eunomium, liber VI (Migne's numbering)", "col": 709, "pages": [362, 376], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_vii", "title": "Contra Eunomium, liber VII (Migne's numbering)", "col": 737, "pages": [376, 390], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_viii", "title": "Contra Eunomium, liber VIII (Migne's numbering)", "col": 765, "pages": [390, 407], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_ix", "title": "Contra Eunomium, liber IX (Migne's numbering)", "col": 799, "pages": [407, 420], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_x", "title": "Contra Eunomium, liber X (Migne's numbering)", "col": 825, "pages": [420, 434], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_xi", "title": "Contra Eunomium, liber XI (Migne's numbering)", "col": 853, "pages": [434, 449], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_xii", "title": "Contra Eunomium, liber XII (Migne's numbering)", "col": 883, "pages": [449, 462], "kind": "sections", "cut": True},
-        {"slug": "contra_eunomium_xiib", "title": "Contra Eunomium, liber XIIb: In secundum Eunomii librum (Jaeger's book II)", "col": 909, "pages": [462, 568], "kind": "sections", "cut": True},
+        {"slug": "contra_eunomium_vii", "title": "Contra Eunomium, liber VII (Migne's numbering)", "col": 737, "pages": [377, 390], "kind": "sections"},
+        {"slug": "contra_eunomium_viii", "title": "Contra Eunomium, liber VIII (Migne's numbering)", "col": 765, "pages": [391, 407], "kind": "sections"},
+        {"slug": "contra_eunomium_ix", "title": "Contra Eunomium, liber IX (Migne's numbering)", "col": 799, "pages": [408, 420], "kind": "sections"},
+        {"slug": "contra_eunomium_x", "title": "Contra Eunomium, liber X (Migne's numbering)", "col": 825, "pages": [421, 434], "kind": "sections"},
+        {"slug": "contra_eunomium_xi", "title": "Contra Eunomium, liber XI (Migne's numbering)", "col": 853, "pages": [436, 449], "kind": "sections"},
+        {"slug": "contra_eunomium_xii", "title": "Contra Eunomium, liber XII (Migne's numbering)", "col": 883, "pages": [449, 461], "kind": "sections", "cut": True},
+        {"slug": "contra_eunomium_xiib", "title": "Contra Eunomium, liber XIIb: In secundum Eunomii librum (Jaeger's book II)", "col": 909, "pages": [462, 568], "kind": "sections"},
         {"slug": "antirrheticus_adversus_apolinarium", "title": "Antirrheticus adversus Apolinarium", "col": 1123, "pages": [569, 642], "kind": "sections", "cut": True},
-        {"slug": "ad_theophilum_adversus_apollinaristas", "title": "Ad Theophilum, adversus Apollinaristas", "col": 1269, "pages": [642, 648], "kind": "sections", "cut": True},
-        {"slug": "adversus_arium_et_sabellium", "title": "Adversus Arium et Sabellium (dubium)", "col": 1281, "pages": [648, 658], "kind": "sections", "cut": True},
+        {"slug": "ad_theophilum_adversus_apollinaristas", "title": "Ad Theophilum, adversus Apollinaristas", "col": 1269, "pages": [642, 646], "kind": "sections", "cut": True},
+        {"slug": "adversus_arium_et_sabellium", "title": "Adversus Arium et Sabellium (dubium)", "col": 1281, "pages": [648, 658], "kind": "sections"},
         {"slug": "adversus_macedonianos", "title": "Adversus Macedonianos, de Spiritu sancto", "col": 1301, "pages": [658, 674], "kind": "sections", "cut": True},
     ],
     46: [
@@ -2339,37 +2334,37 @@ WORKS = {
         # column = 2p - 15 (pp. 13-597).  Excluded pages: 1-12 (title pages, Monitum), 125 (notices on the Ad
         # Eustathium de Trinitate = PG 32 Basil ep. 189, and the Ad Tatianum de anima), 277 (notices on three
         # pieces printed in other volumes), 598-649 (Variorum notae, indexes).
-        {"slug": "de_anima_et_resurrectione", "title": "De anima et resurrectione (Macrinia)", "col": 11, "pages": [13, 88], "kind": "sections"},
-        {"slug": "de_infantibus_praemature_abreptis", "title": "De infantibus praemature abreptis", "col": 161, "pages": [88, 104], "kind": "sections", "cut": True},
+        {"slug": "de_anima_et_resurrectione", "title": "De anima et resurrectione (Macrinia)", "col": 11, "pages": [13, 87], "kind": "sections"},
+        {"slug": "de_infantibus_praemature_abreptis", "title": "De infantibus praemature abreptis", "col": 161, "pages": [88, 104], "kind": "sections"},
         {"slug": "testimonia_adversus_judaeos", "title": "Testimonia adversus Judaeos (dubium)", "col": 193, "pages": [104, 124], "kind": "sections", "cut": True},
         {"slug": "ad_harmonium_de_professione_christiana", "title": "Ad Harmonium, quid nomen professiove Christianorum sibi velit", "col": 237, "pages": [126, 133], "kind": "sections"},
         {"slug": "de_perfectione", "title": "De perfectione, ad Olympium monachum", "col": 251, "pages": [133, 151], "kind": "sections", "cut": True},
         {"slug": "de_instituto_christiano", "title": "De instituto christiano", "col": 287, "pages": [151, 161], "kind": "sections", "cut": True},
         {"slug": "adversus_eos_qui_castigationes_aegre_ferunt", "title": "Adversus eos qui castigationes aegre ferunt", "col": 307, "pages": [161, 166], "kind": "sections", "cut": True},
         {"slug": "de_virginitate", "title": "De virginitate", "col": 317, "pages": [166, 215], "kind": "sections", "cut": True},
-        {"slug": "adversus_eos_qui_differunt_baptismum", "title": "Adversus eos qui differunt baptismum", "col": 415, "pages": [215, 224], "kind": "sections", "cut": True},
-        {"slug": "contra_usurarios", "title": "Contra usurarios", "col": 433, "pages": [224, 234], "kind": "sections", "cut": True},
-        {"slug": "de_beneficentia", "title": "De beneficentia (De pauperibus amandis I)", "col": 453, "pages": [234, 243], "kind": "sections", "cut": True},
-        {"slug": "in_illud_quatenus_uni_ex_his", "title": "In illud: Quatenus uni ex his fecistis (De pauperibus amandis II)", "col": 471, "pages": [243, 252], "kind": "sections", "cut": True},
+        {"slug": "adversus_eos_qui_differunt_baptismum", "title": "Adversus eos qui differunt baptismum", "col": 415, "pages": [215, 223], "kind": "sections", "cut": True},
+        {"slug": "contra_usurarios", "title": "Contra usurarios", "col": 433, "pages": [224, 234], "kind": "sections"},
+        {"slug": "de_beneficentia", "title": "De beneficentia (De pauperibus amandis I)", "col": 453, "pages": [234, 242], "kind": "sections", "cut": True},
+        {"slug": "in_illud_quatenus_uni_ex_his", "title": "In illud: Quatenus uni ex his fecistis (De pauperibus amandis II)", "col": 471, "pages": [243, 252], "kind": "sections"},
         {"slug": "contra_fornicarios", "title": "Contra fornicarios", "col": 489, "pages": [252, 256], "kind": "sections", "cut": True},
         {"slug": "de_mortuis", "title": "De mortuis", "col": 497, "pages": [256, 276], "kind": "sections", "cut": True},
         {"slug": "contra_manichaeos_syllogismi", "title": "Contra Manichaeos syllogismi decem", "col": 541, "pages": [278, 279], "kind": "sections"},
-        {"slug": "in_suam_ordinationem", "title": "In suam ordinationem", "col": 543, "pages": [279, 296], "kind": "sections", "cut": True},
-        {"slug": "in_diem_luminum", "title": "In diem luminum (In baptismum Christi)", "col": 577, "pages": [296, 307], "kind": "sections", "cut": True},
+        {"slug": "in_suam_ordinationem", "title": "In suam ordinationem", "col": 543, "pages": [279, 295], "kind": "sections", "cut": True},
+        {"slug": "in_diem_luminum", "title": "In diem luminum (In baptismum Christi)", "col": 577, "pages": [296, 307], "kind": "sections"},
         {"slug": "in_sanctum_pascha_orationes_v", "title": "In sanctum Pascha et de tridui spatio orationes V", "col": 599, "pages": [307, 352], "kind": "sections", "cut": True},
-        {"slug": "in_ascensionem_christi", "title": "In ascensionem Christi", "col": 689, "pages": [352, 355], "kind": "sections", "cut": True},
-        {"slug": "de_spiritu_sancto_in_pentecosten", "title": "De Spiritu sancto, sive in Pentecosten", "col": 695, "pages": [355, 358], "kind": "sections", "cut": True},
-        {"slug": "in_sanctum_stephanum_i", "title": "In sanctum Stephanum I", "col": 701, "pages": [358, 368], "kind": "sections", "cut": True},
-        {"slug": "in_sanctum_stephanum_ii", "title": "In sanctum Stephanum II", "col": 721, "pages": [368, 375], "kind": "sections", "cut": True},
+        {"slug": "in_ascensionem_christi", "title": "In ascensionem Christi", "col": 689, "pages": [352, 354], "kind": "sections", "cut": True},
+        {"slug": "de_spiritu_sancto_in_pentecosten", "title": "De Spiritu sancto, sive in Pentecosten", "col": 695, "pages": [355, 358], "kind": "sections"},
+        {"slug": "in_sanctum_stephanum_i", "title": "In sanctum Stephanum I", "col": 701, "pages": [358, 367], "kind": "sections", "cut": True},
+        {"slug": "in_sanctum_stephanum_ii", "title": "In sanctum Stephanum II", "col": 721, "pages": [368, 375], "kind": "sections"},
         {"slug": "de_sancto_theodoro", "title": "De sancto Theodoro martyre", "col": 735, "pages": [375, 382], "kind": "sections", "cut": True},
-        {"slug": "in_xl_martyres_i", "title": "In XL martyres I (Ia-Ib)", "col": 749, "pages": [382, 394], "kind": "sections", "cut": True},
-        {"slug": "in_xl_martyres_ii", "title": "In XL martyres II", "col": 773, "pages": [394, 401], "kind": "sections", "cut": True},
+        {"slug": "in_xl_martyres_i", "title": "In XL martyres I (Ia-Ib)", "col": 749, "pages": [382, 393], "kind": "sections", "cut": True},
+        {"slug": "in_xl_martyres_ii", "title": "In XL martyres II", "col": 773, "pages": [394, 401], "kind": "sections"},
         {"slug": "in_basilium_fratrem", "title": "In Basilium fratrem", "col": 787, "pages": [401, 417], "kind": "sections", "cut": True},
         {"slug": "de_vita_ephraem", "title": "De vita S. Ephraem Syri", "col": 819, "pages": [417, 433], "kind": "sections", "cut": True},
         {"slug": "in_meletium", "title": "Oratio funebris in Meletium episcopum", "col": 851, "pages": [433, 439], "kind": "sections", "cut": True},
         {"slug": "in_pulcheriam", "title": "Oratio consolatoria in Pulcheriam", "col": 863, "pages": [439, 446], "kind": "sections", "cut": True},
-        {"slug": "in_flacillam", "title": "Oratio funebris in Flacillam imperatricem", "col": 877, "pages": [446, 454], "kind": "sections", "cut": True},
-        {"slug": "de_vita_gregorii_thaumaturgi", "title": "De vita S. Gregorii Thaumaturgi", "col": 893, "pages": [454, 487], "kind": "sections", "cut": True},
+        {"slug": "in_flacillam", "title": "Oratio funebris in Flacillam imperatricem", "col": 877, "pages": [446, 453], "kind": "sections", "cut": True},
+        {"slug": "de_vita_gregorii_thaumaturgi", "title": "De vita S. Gregorii Thaumaturgi", "col": 893, "pages": [454, 487], "kind": "sections"},
         {"slug": "vita_macrinae", "title": "Vita S. Macrinae", "col": 959, "pages": [487, 507], "kind": "sections", "cut": True},
         {"slug": "epistolae", "title": "Epistolae", "col": 1000, "pages": [507, 570], "kind": "sections", "cut": True},
         {"slug": "in_diem_natalem_christi", "title": "In diem natalem Christi", "col": 1127, "pages": [571, 583], "kind": "sections"},
@@ -2399,7 +2394,7 @@ WORKS = {
         # S. Joannes Chrysostomus II: De virginitate, De sacerdotio, Contra Anomoeos, Adversus Judaeos, De Lazaro; spuria.  Main scan IA patrologiae_cursus_completus_gr_vol_048;
         # Greek and Latin pages alternate under the same columns (Latin excluded and dropped); works
         # begin under titles in mid-page, so every work after the first is "cut".
-        {"slug": "de_virginitate", "title": "De virginitate", "col": 533, "pages": [13, 80], "kind": "sections"},
+        {"slug": "de_virginitate", "title": "De virginitate", "col": 533, "pages": [13, 76], "kind": "sections"},
         {"slug": "ad_viduam_juniorem", "title": "Ad viduam juniorem", "col": 599, "pages": [80, 89], "kind": "sections"},
         {"slug": "de_non_iterando_conjugio", "title": "De non iterando conjugio", "col": 609, "pages": [89, 103], "kind": "sections", "cut": True},
         {"slug": "de_sacerdotio_i", "title": "De sacerdotio I", "col": 623, "pages": [104, 112], "kind": "sections"},
@@ -2438,12 +2433,12 @@ WORKS = {
         {"slug": "de_lazaro_iv", "title": "De Lazaro IV", "col": 1005, "pages": [485, 497], "kind": "sections", "cut": True},
         {"slug": "de_lazaro_v", "title": "De Lazaro V", "col": 1017, "pages": [497, 508], "kind": "sections", "cut": True},
         {"slug": "de_lazaro_vi", "title": "De Lazaro VI", "col": 1027, "pages": [508, 524], "kind": "sections", "cut": True},
-        {"slug": "de_lazaro_vii", "title": "De Lazaro VII", "col": 1043, "pages": [524, 536], "kind": "sections", "cut": True},
-        {"slug": "spuria_quod_non_oportet_ridere", "title": "Spuria: Quod non oportet ridere et jocari (ascetam)", "col": 1055, "pages": [536, 540], "kind": "sections", "cut": True},
+        {"slug": "de_lazaro_vii", "title": "De Lazaro VII", "col": 1043, "pages": [524, 533], "kind": "sections", "cut": True},
+        {"slug": "spuria_quod_non_oportet_ridere", "title": "Spuria: Quod non oportet ridere et jocari (ascetam)", "col": 1055, "pages": [536, 540], "kind": "sections"},
         {"slug": "spuria_de_jejunio_et_eleemosyna", "title": "Spuria: De jejunio et eleemosyna", "col": 1059, "pages": [540, 544], "kind": "sections", "cut": True},
         {"slug": "spuria_theodori_lapsi_epistola", "title": "Dubia: Theodori lapsi epistola ad Chrysostomum", "col": 1063, "pages": [544, 548], "kind": "sections", "cut": True},
-        {"slug": "spuria_de_sacerdotio_vii", "title": "Spuria: De sacerdotio VII", "col": 1067, "pages": [548, 552], "kind": "sections", "cut": True},
-        {"slug": "spuria_christi_discipulum_benignum", "title": "Spuria: Christi discipulum benignum esse debere", "col": 1071, "pages": [552, 553], "kind": "sections", "cut": True},
+        {"slug": "spuria_de_sacerdotio_vii", "title": "Spuria: De sacerdotio VII", "col": 1067, "pages": [548, 549], "kind": "sections", "cut": True},
+        {"slug": "spuria_christi_discipulum_benignum", "title": "Spuria: Christi discipulum benignum esse debere", "col": 1071, "pages": [549, 553], "kind": "sections", "cut": True, "start": "ὅτι χρὴ τὸν Χοιστοῦ μαθητὴν ἥπιον εἶναι, καὶ "},
         {"slug": "spuria_simulata_figura_fugienda", "title": "Spuria: Hoti epiplaston schema... (simulata figura fugienda)", "col": 1073, "pages": [553, 556], "kind": "sections", "cut": True},
         {"slug": "spuria_contra_judaeos_gentiles_haereticos", "title": "Spuria: Contra Judaeos, gentiles et haereticos", "col": 1075, "pages": [556, 561], "kind": "sections", "cut": True},
         {"slug": "spuria_de_fide_et_lege_naturae", "title": "Spuria: De fide et lege naturae", "col": 1081, "pages": [561, 568], "kind": "sections", "cut": True},
@@ -2483,20 +2478,20 @@ WORKS = {
         {"slug": "de_laudibus_pauli_vi", "title": "De laudibus S. Pauli VI", "col": 501, "pages": [98, 105], "kind": "sections", "cut": True},
         {"slug": "de_laudibus_pauli_vii", "title": "De laudibus S. Pauli VII", "col": 507, "pages": [105, 113], "kind": "sections", "cut": True},
         {"slug": "de_s_meletio", "title": "De S. Meletio Antiocheno", "col": 515, "pages": [113, 117], "kind": "sections", "cut": True},
-        {"slug": "in_s_lucianum", "title": "In S. Lucianum martyrem", "col": 519, "pages": [117, 126], "kind": "sections", "cut": True},
-        {"slug": "in_s_babylam", "title": "In S. Babylam", "col": 527, "pages": [126, 130], "kind": "sections", "cut": True},
+        {"slug": "in_s_lucianum", "title": "In S. Lucianum martyrem", "col": 519, "pages": [117, 122], "kind": "sections", "cut": True},
+        {"slug": "in_s_babylam", "title": "In S. Babylam", "col": 527, "pages": [126, 130], "kind": "sections"},
         {"slug": "de_s_babyla_contra_julianum", "title": "De S. Babyla contra Julianum et gentiles", "col": 533, "pages": [130, 169], "kind": "sections", "cut": True},
-        {"slug": "in_juventinum_et_maximinum", "title": "In SS. Juventinum et Maximinum", "col": 571, "pages": [169, 177], "kind": "sections", "cut": True},
-        {"slug": "de_s_pelagia", "title": "De S. Pelagia virgine et martyre", "col": 579, "pages": [177, 185], "kind": "sections", "cut": True},
-        {"slug": "in_s_ignatium", "title": "In S. Ignatium martyrem", "col": 587, "pages": [185, 194], "kind": "sections", "cut": True},
+        {"slug": "in_juventinum_et_maximinum", "title": "In SS. Juventinum et Maximinum", "col": 571, "pages": [169, 174], "kind": "sections", "cut": True},
+        {"slug": "de_s_pelagia", "title": "De S. Pelagia virgine et martyre", "col": 579, "pages": [177, 181], "kind": "sections"},
+        {"slug": "in_s_ignatium", "title": "In S. Ignatium martyrem", "col": 587, "pages": [185, 194], "kind": "sections"},
         {"slug": "in_s_eustathium", "title": "In S. Eustathium Antiochenum", "col": 597, "pages": [194, 202], "kind": "sections", "cut": True},
         {"slug": "in_s_romanum_i", "title": "In S. Romanum martyrem I", "col": 605, "pages": [202, 209], "kind": "sections", "cut": True},
         {"slug": "in_s_romanum_ii", "title": "In S. Romanum martyrem II", "col": 611, "pages": [209, 214], "kind": "sections", "cut": True},
         {"slug": "in_maccabaeos_i", "title": "In sanctos Maccabaeos I", "col": 617, "pages": [214, 221], "kind": "sections", "cut": True},
         {"slug": "in_maccabaeos_ii", "title": "In sanctos Maccabaeos II", "col": 623, "pages": [221, 222], "kind": "sections", "cut": True},
         {"slug": "in_maccabaeos_iii", "title": "In sanctos Maccabaeos III", "col": 625, "pages": [225, 226], "kind": "sections"},
-        {"slug": "de_ss_bernice_et_prosdoce", "title": "De SS. Bernice et Prosdoce virginibus et Domnina", "col": 629, "pages": [226, 238], "kind": "sections", "cut": True},
-        {"slug": "in_quatriduanum_lazarum", "title": "In quatriduanum Lazarum; De sanctis martyribus (not separated)", "col": 641, "pages": [238, 250], "kind": "sections", "cut": True},
+        {"slug": "de_ss_bernice_et_prosdoce", "title": "De SS. Bernice et Prosdoce virginibus et Domnina", "col": 629, "pages": [226, 237], "kind": "sections", "cut": True},
+        {"slug": "in_quatriduanum_lazarum", "title": "In quatriduanum Lazarum; De sanctis martyribus (not separated)", "col": 641, "pages": [238, 250], "kind": "sections"},
         {"slug": "non_esse_ad_gratiam_concionandum", "title": "Non esse ad gratiam concionandum", "col": 653, "pages": [250, 258], "kind": "sections", "cut": True},
         {"slug": "in_martyres", "title": "Homilia in martyres", "col": 661, "pages": [261, 262], "kind": "sections"},
         {"slug": "in_s_julianum", "title": "In S. Julianum martyrem", "col": 665, "pages": [262, 273], "kind": "sections", "cut": True},
@@ -2523,8 +2518,8 @@ WORKS = {
         {"slug": "spuria_homilia_mellontos", "title": "Spuria: Homilia (inc. Mellontos, agapetoi, tou koinou Soteros)", "col": 795, "pages": [393, 398], "kind": "sections", "cut": True},
         {"slug": "spuria_in_joannem_prodromum", "title": "Spuria: In S. Joannem Prodromum", "col": 801, "pages": [398, 402], "kind": "sections", "cut": True},
         {"slug": "spuria_in_theophania", "title": "Spuria: In sancta Theophania", "col": 805, "pages": [402, 413], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_venerabilem_crucem", "title": "Spuria: In venerabilem crucem", "col": 815, "pages": [414, 418], "kind": "sections"},
-        {"slug": "spuria_in_triduanam_resurrectionem", "title": "Spuria: In triduanam resurrectionem Domini", "col": 821, "pages": [418, 421], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_venerabilem_crucem", "title": "Spuria: In venerabilem crucem", "col": 815, "pages": [413, 417], "kind": "sections", "cut": True, "start": "καὶ ζωοποιὸν σταυρὸν, καὶ περὶ τῆς τῶν ρώτων "},
+        {"slug": "spuria_in_triduanam_resurrectionem", "title": "Spuria: In triduanam resurrectionem Domini", "col": 821, "pages": [418, 421], "kind": "sections"},
     ],
     51: [
         # S. Joannes Chrysostomus III/3: homilies on passages of Scripture (De mutatione nominum, In principium
@@ -2584,15 +2579,15 @@ WORKS = {
         {"slug": "epistolae", "title": "Epistolae: ad Olympiadem XVII, ad diversos CCXLII (with the letter of Constantius presbyter)", "col": 549, "pages": [168, 364], "kind": "sections"},
         {"slug": "ad_caesarium_monachum", "title": "Epistola ad Caesarium monachum (Greek fragments)", "col": 757, "pages": [374, 378], "kind": "sections"},
         {"slug": "laus_diodori_episcopi", "title": "Laus Diodori episcopi", "col": 761, "pages": [378, 382], "kind": "sections", "cut": True},
-        {"slug": "in_sanctum_pascha", "title": "Spuria: In sanctum Pascha", "col": 765, "pages": [382, 390], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_ascensionem_i", "title": "Spuria: In ascensionem D. N. Jesu Christi", "col": 773, "pages": [390, 409], "kind": "sections", "cut": True},
+        {"slug": "in_sanctum_pascha", "title": "Spuria: In sanctum Pascha", "col": 765, "pages": [382, 389], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_ascensionem_i", "title": "Spuria: In ascensionem D. N. Jesu Christi", "col": 773, "pages": [390, 409], "kind": "sections"},
         {"slug": "spuria_in_ascensionem_ii", "title": "Spuria: In ascensionem, homilia I", "col": 791, "pages": [409, 410], "kind": "sections", "cut": True},
         {"slug": "spuria_in_ascensionem_iii", "title": "Spuria: In ascensionem", "col": 793, "pages": [410, 417], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_ascensionem_iv", "title": "Spuria: In ascensionem, sermo", "col": 799, "pages": [417, 421], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_pentecosten_i", "title": "Spuria: In Pentecosten, sermo I", "col": 803, "pages": [421, 425], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_ascensionem_iv", "title": "Spuria: In ascensionem, sermo", "col": 799, "pages": [417, 418], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_pentecosten_i", "title": "Spuria: In Pentecosten, sermo I", "col": 803, "pages": [421, 425], "kind": "sections"},
         {"slug": "spuria_in_pentecosten_ii", "title": "Spuria: In sanctam Pentecosten, sermo II", "col": 807, "pages": [425, 430], "kind": "sections", "cut": True},
-        {"slug": "spuria_de_spiritu_sancto", "title": "Spuria: Homilia de Spiritu sancto", "col": 813, "pages": [430, 445], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_memoriam_martyrum", "title": "Spuria: In memoriam martyrum", "col": 827, "pages": [445, 453], "kind": "sections", "cut": True},
+        {"slug": "spuria_de_spiritu_sancto", "title": "Spuria: Homilia de Spiritu sancto", "col": 813, "pages": [430, 442], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_memoriam_martyrum", "title": "Spuria: In memoriam martyrum", "col": 827, "pages": [445, 453], "kind": "sections"},
         {"slug": "spuria_in_adorationem_crucis", "title": "Spuria: In adorationem venerandae crucis", "col": 835, "pages": [453, 457], "kind": "sections", "cut": True},
         {"slug": "spuria_de_cruce_non_erubescendo", "title": "Spuria: Non erubescendum esse de cruce", "col": 841, "pages": [458, 461], "kind": "sections"},
     ],
@@ -2608,7 +2603,7 @@ WORKS = {
         {"slug": "hom_in_genesim_07", "title": "Homiliae in Genesim VII", "col": 61, "pages": [63, 71], "kind": "sections", "cut": True},
         {"slug": "hom_in_genesim_08", "title": "Homiliae in Genesim VIII", "col": 69, "pages": [71, 78], "kind": "sections", "cut": True},
         {"slug": "hom_in_genesim_09", "title": "Homiliae in Genesim IX", "col": 75, "pages": [78, 83], "kind": "sections", "cut": True},
-        {"slug": "hom_in_genesim_10", "title": "Homiliae in Genesim X", "col": 81, "pages": [83, 91], "kind": "sections", "cut": True},
+        {"slug": "hom_in_genesim_10", "title": "Homiliae in Genesim X", "col": 81, "pages": [83, 91], "kind": "sections", "cut": True, "start": "Ποοτροπὴ πρὸς τοὺς ἑρυθριῶντας μετὰ τὴν ὁστία"},
         {"slug": "hom_in_genesim_11", "title": "Homiliae in Genesim XI", "col": 89, "pages": [91, 99], "kind": "sections", "cut": True},
         {"slug": "hom_in_genesim_12", "title": "Homiliae in Genesim XII", "col": 97, "pages": [99, 106], "kind": "sections", "cut": True},
         {"slug": "hom_in_genesim_13", "title": "Homiliae in Genesim XIII", "col": 105, "pages": [107, 111], "kind": "sections"},
@@ -2705,7 +2700,7 @@ WORKS = {
         {"slug": "in_psalmum_109", "title": "Expositio in Psalmum CIX", "col": 263, "pages": [256, 272], "kind": "sections", "cut": True},
         {"slug": "in_psalmum_110", "title": "Expositio in Psalmum CX", "col": 279, "pages": [272, 281], "kind": "sections", "cut": True},
         {"slug": "in_psalmum_111", "title": "Expositio in Psalmum CXI", "col": 289, "pages": [281, 292], "kind": "sections", "cut": True},
-        {"slug": "in_psalmum_112", "title": "Expositio in Psalmum CXII", "col": 299, "pages": [292, 296], "kind": "sections", "cut": True},
+        {"slug": "in_psalmum_112", "title": "Expositio in Psalmum CXII", "col": 299, "pages": [292, 296], "kind": "sections", "cut": True, "start": "γος· οὐδὲ γὰρ τὸ τυχὸν πρᾶγμά ἐστιν, ἀλλὰ θυσ"},
         {"slug": "in_psalmum_113", "title": "Expositio in Psalmum CXIII", "col": 303, "pages": [296, 305], "kind": "sections", "cut": True},
         {"slug": "in_psalmum_114_115", "title": "Expositio in Psalmos CXIV-CXV (later starts not recognised; one file)", "col": 315, "pages": [308, 320], "kind": "sections"},
         {"slug": "in_psalmum_116_117_119", "title": "Expositio in Psalmos CXVI-CXVII, CXIX (later starts not recognised; one file)", "col": 327, "pages": [320, 336], "kind": "sections", "cut": True},
@@ -2732,7 +2727,7 @@ WORKS = {
         {"slug": "in_psalmum_147_148", "title": "Expositio in Psalmos CXLVII-CXLVIII (later starts not recognised; one file)", "col": 477, "pages": [469, 484], "kind": "sections", "cut": True},
         {"slug": "in_psalmum_149", "title": "Expositio in Psalmum CXLIX", "col": 493, "pages": [485, 488], "kind": "sections"},
         {"slug": "in_psalmum_150", "title": "Expositio in Psalmum CL", "col": 495, "pages": [488, 509], "kind": "sections", "cut": True},
-        {"slug": "spuria_in_psalmos_monitum_et_protheoria", "title": "Spuria in Psalmos: Latin monitum, protheoria and following pieces (cols. 517-548)", "col": 517, "pages": [509, 541], "kind": "sections", "cut": True},
+        {"slug": "spuria_in_psalmos_monitum_et_protheoria", "title": "Spuria in Psalmos: Latin monitum, protheoria and following pieces (cols. 517-548)", "col": 517, "pages": [512, 541], "kind": "sections"},
         {"slug": "spuria_in_psalmum_13", "title": "Spuria: In Psalmum XIII and following pieces", "col": 549, "pages": [541, 585], "kind": "sections", "cut": True},
         {"slug": "spuria_in_illud_vovete_et_reddite", "title": "Spuria: Sermo in illud: Vovete et reddite (Ps 75) and following pieces", "col": 593, "pages": [585, 621], "kind": "sections", "cut": True},
         {"slug": "spuria_post_admonitionem", "title": "Spuria and dubia after the Latin admonitio (cols. 629-674)", "col": 629, "pages": [621, 668], "kind": "sections", "cut": True},
@@ -2901,8 +2896,8 @@ WORKS = {
         {"slug": "hom_in_joannem_47", "title": "Homiliae in Joannem XLVII", "col": 261, "pages": [262, 270], "kind": "sections", "cut": True},
         {"slug": "hom_in_joannem_48", "title": "Homiliae in Joannem XLVIII", "col": 269, "pages": [270, 274], "kind": "sections", "cut": True},
         {"slug": "hom_in_joannem_49", "title": "Homiliae in Joannem XLIX", "col": 273, "pages": [274, 278], "kind": "sections", "cut": True},
-        {"slug": "hom_in_joannem_50", "title": "Homiliae in Joannem L", "col": 277, "pages": [278, 285], "kind": "sections", "cut": True},
-        {"slug": "hom_in_joannem_51", "title": "Homiliae in Joannem LI", "col": 283, "pages": [285, 286], "kind": "sections", "cut": True},
+        {"slug": "hom_in_joannem_50", "title": "Homiliae in Joannem L", "col": 277, "pages": [278, 282], "kind": "sections", "cut": True},
+        {"slug": "hom_in_joannem_51", "title": "Homiliae in Joannem LI", "col": 283, "pages": [285, 286], "kind": "sections"},
         {"slug": "hom_in_joannem_52", "title": "Homiliae in Joannem LII", "col": 287, "pages": [289, 293], "kind": "sections"},
         {"slug": "hom_in_joannem_53", "title": "Homiliae in Joannem LIII", "col": 291, "pages": [293, 297], "kind": "sections", "cut": True},
         {"slug": "hom_in_joannem_54", "title": "Homiliae in Joannem LIV", "col": 295, "pages": [297, 302], "kind": "sections", "cut": True},
@@ -3028,7 +3023,7 @@ WORKS = {
         {"slug": "hom_in_romanos_19", "title": "Homiliae in Epistolam ad Romanos XIX", "col": 583, "pages": [586, 598], "kind": "sections", "cut": True},
         {"slug": "hom_in_romanos_20", "title": "Homiliae in Epistolam ad Romanos XX", "col": 595, "pages": [598, 603], "kind": "sections", "cut": True},
         {"slug": "hom_in_romanos_21", "title": "Homiliae in Epistolam ad Romanos XXI", "col": 601, "pages": [603, 611], "kind": "sections", "cut": True},
-        {"slug": "hom_in_romanos_22_24", "title": "Homiliae in Epistolam ad Romanos XXII-XXIV (the starts in between were not recognised; one file)", "col": 611, "pages": [611, 630], "kind": "sections", "cut": True},
+        {"slug": "hom_in_romanos_22_24", "title": "Homiliae in Epistolam ad Romanos XXII-XXIV (the starts in between were not recognised; one file)", "col": 611, "pages": [611, 630], "kind": "sections", "cut": True, "start": "Εὐλογεοῖτε τοὺς διώκοντας ὁμᾶς· εὐλογεῖτε, κα"},
         {"slug": "hom_in_romanos_25", "title": "Homiliae in Epistolam ad Romanos XXV", "col": 629, "pages": [630, 639], "kind": "sections", "cut": True},
         {"slug": "hom_in_romanos_26", "title": "Homiliae in Epistolam ad Romanos XXVI", "col": 639, "pages": [639, 646], "kind": "sections", "cut": True},
         {"slug": "hom_in_romanos_27", "title": "Homiliae in Epistolam ad Romanos XXVII", "col": 645, "pages": [646, 651], "kind": "sections", "cut": True},
@@ -3047,11 +3042,11 @@ WORKS = {
         {"slug": "hom_in_1_cor_05_16", "title": "Homiliae in Epistolam I ad Corinthios V-XVI (the starts in between were not recognised; one file)", "col": 39, "pages": [46, 146], "kind": "sections", "cut": True},
         {"slug": "hom_in_1_cor_17_20", "title": "Homiliae in Epistolam I ad Corinthios XVII-XX (the starts in between were not recognised; one file)", "col": 139, "pages": [146, 175], "kind": "sections", "cut": True},
         {"slug": "hom_in_1_cor_21_31", "title": "Homiliae in Epistolam I ad Corinthios XXI-XXXI (the starts in between were not recognised; one file)", "col": 169, "pages": [175, 270], "kind": "sections", "cut": True},
-        {"slug": "hom_in_1_cor_32_34", "title": "Homiliae in Epistolam I ad Corinthios XXXII-XXXIV (the starts in between were not recognised; one file)", "col": 263, "pages": [270, 311], "kind": "sections", "cut": True},
-        {"slug": "hom_in_1_cor_35", "title": "Homiliae in Epistolam I ad Corinthios XXXV", "col": 305, "pages": [311, 322], "kind": "sections", "cut": True},
-        {"slug": "hom_in_1_cor_36", "title": "Homiliae in Epistolam I ad Corinthios XXXVI", "col": 315, "pages": [322, 327], "kind": "sections", "cut": True},
-        {"slug": "hom_in_1_cor_37", "title": "Homiliae in Epistolam I ad Corinthios XXXVII", "col": 321, "pages": [327, 338], "kind": "sections", "cut": True},
-        {"slug": "hom_in_1_cor_38_39", "title": "Homiliae in Epistolam I ad Corinthios XXXVIII-XXXIX (the starts in between were not recognised; one file)", "col": 331, "pages": [338, 354], "kind": "sections", "cut": True},
+        {"slug": "hom_in_1_cor_32_35", "title": "Homiliae in Epistolam I ad Corinthios XXXII-XXXV (the starts in between were not recognised; one file)", "col": 263, "pages": [270, 311], "kind": "sections", "cut": True},
+        {"slug": "hom_in_1_cor_36", "title": "Homiliae in Epistolam I ad Corinthios XXXVI", "col": 305, "pages": [311, 322], "kind": "sections", "cut": True},
+        {"slug": "hom_in_1_cor_37", "title": "Homiliae in Epistolam I ad Corinthios XXXVII", "col": 315, "pages": [322, 327], "kind": "sections", "cut": True},
+        {"slug": "hom_in_1_cor_38", "title": "Homiliae in Epistolam I ad Corinthios XXXVIII", "col": 321, "pages": [327, 338], "kind": "sections", "cut": True},
+        {"slug": "hom_in_1_cor_39", "title": "Homiliae in Epistolam I ad Corinthios XXXIX", "col": 331, "pages": [338, 354], "kind": "sections", "cut": True},
         {"slug": "hom_in_1_cor_40", "title": "Homiliae in Epistolam I ad Corinthios XL", "col": 347, "pages": [354, 359], "kind": "sections", "cut": True},
         {"slug": "hom_in_1_cor_41", "title": "Homiliae in Epistolam I ad Corinthios XLI", "col": 355, "pages": [362, 367], "kind": "sections"},
         {"slug": "hom_in_1_cor_42", "title": "Homiliae in Epistolam I ad Corinthios XLII", "col": 361, "pages": [367, 374], "kind": "sections", "cut": True},
@@ -3227,7 +3222,7 @@ WORKS = {
         {"slug": "homiliae_xi_07", "title": "Homiliae XI nunc primum editae VII", "col": 0, "pages": [404, 411], "kind": "sections"},
         {"slug": "homiliae_xi_08_11", "title": "Homiliae XI nunc primum editae VIII-XI (the starts in between were not recognised; one file)", "col": 0, "pages": [411, 455], "kind": "sections", "cut": True},
         {"slug": "other_p455", "title": "Opera: In illud: In principio erat Verbum, and following pieces", "col": 0, "pages": [455, 460], "kind": "sections", "cut": True},
-        {"slug": "other_p463", "title": "Opera: Eclogae ex diversis homiliis (one file)", "col": 0, "pages": [463, 811], "kind": "sections"},
+        {"slug": "other_p463", "title": "Opera: Eclogae ex diversis homiliis (one file)", "col": 0, "pages": [460, 811], "kind": "sections", "cut": True, "start": "αʹ. Οἶμαι πάντας ὑμᾶς ἐπίστασθαι σαφῶς, ὅτι π"},
         {"slug": "other_p811", "title": "Opera: Liturgia S. Joannis Chrysostomi (with the pieces up to p. 847)", "col": 0, "pages": [811, 848], "kind": "sections", "cut": True},
         {"slug": "other_p848", "title": "Opera: De patientia et de consummatione huius saeculi", "col": 0, "pages": [848, 852], "kind": "sections", "cut": True},
     ],
@@ -3280,15 +3275,15 @@ WORKS = {
     68: [
         # S. Cyrillus Alexandrinus I: De adoratione et cultu in spiritu et veritate.  Book starts from the running heads of the IA text
         # layer (the book titles were not recognised; a start may lie a few lines before the page named)
-        {"slug": "de_adoratione_01", "title": "De adoratione et cultu in spiritu et veritate I", "col": 0, "pages": [73, 116], "kind": "sections"},
-        {"slug": "de_adoratione_02", "title": "De adoratione et cultu in spiritu et veritate II", "col": 0, "pages": [116, 150], "kind": "sections", "cut": True},
-        {"slug": "de_adoratione_03", "title": "De adoratione et cultu in spiritu et veritate III", "col": 0, "pages": [150, 162], "kind": "sections", "cut": True},
+        {"slug": "de_adoratione_01", "title": "De adoratione et cultu in spiritu et veritate I", "col": 0, "pages": [73, 114], "kind": "sections"},
+        {"slug": "de_adoratione_02", "title": "De adoratione et cultu in spiritu et veritate II", "col": 0, "pages": [115, 140], "kind": "sections"},
+        {"slug": "de_adoratione_03", "title": "De adoratione et cultu in spiritu et veritate III", "col": 0, "pages": [141, 162], "kind": "sections"},
         {"slug": "de_adoratione_04", "title": "De adoratione et cultu in spiritu et veritate IV", "col": 0, "pages": [162, 191], "kind": "sections", "cut": True},
         {"slug": "de_adoratione_05", "title": "De adoratione et cultu in spiritu et veritate V", "col": 0, "pages": [191, 215], "kind": "sections", "cut": True},
-        {"slug": "de_adoratione_06", "title": "De adoratione et cultu in spiritu et veritate VI", "col": 0, "pages": [215, 254], "kind": "sections", "cut": True},
-        {"slug": "de_adoratione_07", "title": "De adoratione et cultu in spiritu et veritate VII", "col": 0, "pages": [254, 280], "kind": "sections", "cut": True},
-        {"slug": "de_adoratione_08", "title": "De adoratione et cultu in spiritu et veritate VIII", "col": 0, "pages": [280, 312], "kind": "sections", "cut": True},
-        {"slug": "de_adoratione_09", "title": "De adoratione et cultu in spiritu et veritate IX", "col": 0, "pages": [312, 340], "kind": "sections", "cut": True},
+        {"slug": "de_adoratione_06", "title": "De adoratione et cultu in spiritu et veritate VI", "col": 0, "pages": [215, 252], "kind": "sections", "cut": True},
+        {"slug": "de_adoratione_07", "title": "De adoratione et cultu in spiritu et veritate VII", "col": 0, "pages": [253, 280], "kind": "sections"},
+        {"slug": "de_adoratione_08", "title": "De adoratione et cultu in spiritu et veritate VIII", "col": 0, "pages": [280, 309], "kind": "sections", "cut": True},
+        {"slug": "de_adoratione_09", "title": "De adoratione et cultu in spiritu et veritate IX", "col": 0, "pages": [309, 340], "kind": "sections", "cut": True, "start": "Περὶ τῆς ἁγίας σκηνῆς, ὅτι τύπος ἦν τῆς ἐν"},
         {"slug": "de_adoratione_10", "title": "De adoratione et cultu in spiritu et veritate X", "col": 0, "pages": [340, 380], "kind": "sections", "cut": True},
         {"slug": "de_adoratione_11", "title": "De adoratione et cultu in spiritu et veritate XI", "col": 0, "pages": [380, 408], "kind": "sections", "cut": True},
         {"slug": "de_adoratione_12", "title": "De adoratione et cultu in spiritu et veritate XII", "col": 0, "pages": [408, 439], "kind": "sections", "cut": True},
@@ -3301,21 +3296,21 @@ WORKS = {
     69: [
         # S. Cyrillus Alexandrinus II: Glaphyra in Pentateuchum, In Regum libros, Explanatio in Psalmos.  Starts from the running
         # heads of the IA text layer
-        {"slug": "glaphyra_in_genesim_1", "title": "Glaphyra in Genesim I", "col": 9, "pages": [9, 37], "kind": "sections"},
-        {"slug": "glaphyra_in_genesim_2", "title": "Glaphyra in Genesim II", "col": 0, "pages": [37, 67], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_genesim_3", "title": "Glaphyra in Genesim III", "col": 0, "pages": [67, 93], "kind": "sections", "cut": True},
+        {"slug": "glaphyra_in_genesim_1", "title": "Glaphyra in Genesim I", "col": 9, "pages": [9, 29], "kind": "sections"},
+        {"slug": "glaphyra_in_genesim_2", "title": "Glaphyra in Genesim II", "col": 0, "pages": [29, 59], "kind": "sections", "cut": True, "start": "Πποὶ τοῦ Νῶς καὶ τῆς κισωτοῦ."},
+        {"slug": "glaphyra_in_genesim_3", "title": "Glaphyra in Genesim III", "col": 0, "pages": [60, 93], "kind": "sections"},
         {"slug": "glaphyra_in_genesim_4", "title": "Glaphyra in Genesim IV", "col": 0, "pages": [93, 117], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_genesim_5", "title": "Glaphyra in Genesim V", "col": 0, "pages": [117, 147], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_genesim_6", "title": "Glaphyra in Genesim VI", "col": 0, "pages": [147, 174], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_genesim_7", "title": "Glaphyra in Genesim VII", "col": 0, "pages": [174, 195], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_exodum_1", "title": "Glaphyra in Exodum I", "col": 0, "pages": [195, 215], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_exodum_2", "title": "Glaphyra in Exodum II", "col": 0, "pages": [215, 255], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_exodum_3", "title": "Glaphyra in Exodum III", "col": 0, "pages": [255, 279], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_leviticum", "title": "Glaphyra in Leviticum", "col": 0, "pages": [279, 301], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_numeros", "title": "Glaphyra in Numeros", "col": 0, "pages": [301, 327], "kind": "sections", "cut": True},
-        {"slug": "glaphyra_in_deuteronomium", "title": "Glaphyra in Deuteronomium", "col": 0, "pages": [327, 343], "kind": "sections", "cut": True},
-        {"slug": "in_regum_libros", "title": "Fragmenta in libros Regnorum", "col": 0, "pages": [343, 352], "kind": "sections", "cut": True},
-        {"slug": "explanatio_in_psalmos", "title": "Explanatio in Psalmos (with the pieces printed after it)", "col": 0, "pages": [352, 652], "kind": "sections", "cut": True},
+        {"slug": "glaphyra_in_genesim_5", "title": "Glaphyra in Genesim V", "col": 0, "pages": [117, 146], "kind": "sections", "cut": True},
+        {"slug": "glaphyra_in_genesim_6", "title": "Glaphyra in Genesim VI", "col": 0, "pages": [146, 172], "kind": "sections", "cut": True, "start": "Περὶ τοῦ Ἰωσήφ."},
+        {"slug": "glaphyra_in_genesim_7", "title": "Glaphyra in Genesim VII", "col": 0, "pages": [172, 195], "kind": "sections", "cut": True, "start": "Περὶ τῆς εὐλογίας τῶν «θʹ πατριαοχων."},
+        {"slug": "glaphyra_in_exodum_1", "title": "Glaphyra in Exodum I", "col": 0, "pages": [195, 211], "kind": "sections", "cut": True},
+        {"slug": "glaphyra_in_exodum_2", "title": "Glaphyra in Exodum II", "col": 0, "pages": [211, 245], "kind": "sections", "cut": True, "start": "Περὶ τῆς θυσίας τοῦ ἀμνοῦ."},
+        {"slug": "glaphyra_in_exodum_3", "title": "Glaphyra in Exodum III", "col": 0, "pages": [245, 271], "kind": "sections", "cut": True, "start": "Περὶ τῆς παταχθείσης πέτρας."},
+        {"slug": "glaphyra_in_leviticum", "title": "Glaphyra in Leviticum", "col": 0, "pages": [272, 297], "kind": "sections"},
+        {"slug": "glaphyra_in_numeros", "title": "Glaphyra in Numeros", "col": 0, "pages": [297, 323], "kind": "sections", "cut": True, "start": "παρὶ Χροιστοῦ καὶ τῆς Ἰουδείων Συναγωγῆς."},
+        {"slug": "glaphyra_in_deuteronomium", "title": "Glaphyra in Deuteronomium", "col": 0, "pages": [324, 341], "kind": "sections"},
+        {"slug": "in_regum_libros", "title": "Fragmenta in libros Regnorum", "col": 0, "pages": [342, 351], "kind": "sections"},
+        {"slug": "explanatio_in_psalmos", "title": "Explanatio in Psalmos (with the pieces printed after it)", "col": 0, "pages": [352, 652], "kind": "sections"},
     ],
     70: [
         # S. Cyrillus Alexandrinus III: Commentarius in Isaiam prophetam, books I-V (from the book titles, ΒΙΒΛΙΟΝ ...)
@@ -3357,28 +3352,28 @@ WORKS = {
     74: [
         # S. Cyrillus Alexandrinus VII: In Joannem VII-XII, fragments on Acts and the Epistles
         {"slug": "in_joannem_7_8_fragmenta", "title": "Commentarius in Joannis Evangelium VII-VIII (fragmenta)", "col": 9, "pages": [10, 57], "kind": "sections"},
-        {"slug": "in_joannem_9", "title": "Commentarius in Joannis Evangelium IX", "col": 0, "pages": [57, 146], "kind": "sections", "cut": True},
+        {"slug": "in_joannem_9", "title": "Commentarius in Joannis Evangelium IX", "col": 0, "pages": [58, 146], "kind": "sections"},
         {"slug": "in_joannem_10", "title": "Commentarius in Joannis Evangelium X", "col": 0, "pages": [146, 228], "kind": "sections", "cut": True},
         {"slug": "in_joannem_11", "title": "Commentarius in Joannis Evangelium XI", "col": 0, "pages": [228, 319], "kind": "sections", "cut": True},
         {"slug": "in_joannem_12", "title": "Commentarius in Joannis Evangelium XII", "col": 0, "pages": [319, 393], "kind": "sections", "cut": True},
         {"slug": "in_acta_fragmenta", "title": "Fragmenta in Acta Apostolorum", "col": 0, "pages": [394, 402], "kind": "sections"},
         {"slug": "in_epistolam_ad_romanos", "title": "Explanatio in Epistolam ad Romanos", "col": 0, "pages": [402, 443], "kind": "sections", "cut": True},
         {"slug": "in_epistolam_1_ad_corinthios", "title": "Explanatio in Epistolam I ad Corinthios", "col": 0, "pages": [443, 475], "kind": "sections", "cut": True},
-        {"slug": "in_epistolam_2_ad_corinthios", "title": "Explanatio in Epistolam II ad Corinthios", "col": 0, "pages": [475, 494], "kind": "sections", "cut": True},
-        {"slug": "in_epistolam_ad_hebraeos", "title": "Explanatio in Epistolam ad Hebraeos (with other fragments)", "col": 0, "pages": [494, 520], "kind": "sections", "cut": True},
+        {"slug": "in_epistolam_2_ad_corinthios", "title": "Explanatio in Epistolam II ad Corinthios", "col": 0, "pages": [475, 493], "kind": "sections", "cut": True},
+        {"slug": "in_epistolam_ad_hebraeos", "title": "Explanatio in Epistolam ad Hebraeos (with other fragments)", "col": 0, "pages": [494, 520], "kind": "sections"},
         {"slug": "in_epistolas_catholicas_fragmenta", "title": "Fragmenta in Epistolas catholicas", "col": 0, "pages": [521, 529], "kind": "sections"},
     ],
     75: [
         # S. Cyrillus Alexandrinus VIII: Thesaurus, De Trinitate dialogi, christological treatises
         {"slug": "thesaurus", "title": "Thesaurus de sancta et consubstantiali Trinitate", "col": 9, "pages": [10, 332], "kind": "sections"},
         {"slug": "de_trinitate_dialogus_1", "title": "De sancta et consubstantiali Trinitate, dialogus I (with the prologue)", "col": 0, "pages": [333, 361], "kind": "sections"},
-        {"slug": "de_trinitate_dialogus_2", "title": "De sancta et consubstantiali Trinitate, dialogus II", "col": 0, "pages": [361, 401], "kind": "sections", "cut": True},
-        {"slug": "de_trinitate_dialogus_3", "title": "De sancta et consubstantiali Trinitate, dialogus III", "col": 0, "pages": [401, 432], "kind": "sections", "cut": True},
+        {"slug": "de_trinitate_dialogus_2", "title": "De sancta et consubstantiali Trinitate, dialogus II", "col": 0, "pages": [361, 397], "kind": "sections", "cut": True},
+        {"slug": "de_trinitate_dialogus_3", "title": "De sancta et consubstantiali Trinitate, dialogus III", "col": 0, "pages": [398, 432], "kind": "sections"},
         {"slug": "de_trinitate_dialogus_4", "title": "De sancta et consubstantiali Trinitate, dialogus IV", "col": 0, "pages": [432, 467], "kind": "sections", "cut": True},
         {"slug": "de_trinitate_dialogus_5", "title": "De sancta et consubstantiali Trinitate, dialogus V", "col": 0, "pages": [467, 503], "kind": "sections", "cut": True},
         {"slug": "de_trinitate_dialogus_6", "title": "De sancta et consubstantiali Trinitate, dialogus VI", "col": 0, "pages": [503, 539], "kind": "sections", "cut": True},
-        {"slug": "de_trinitate_dialogus_7", "title": "De sancta et consubstantiali Trinitate, dialogus VII", "col": 0, "pages": [539, 564], "kind": "sections", "cut": True},
-        {"slug": "capita_de_spiritu_sancto", "title": "Capita argumentorum de Spiritu sancto", "col": 0, "pages": [564, 575], "kind": "sections", "cut": True},
+        {"slug": "de_trinitate_dialogus_7", "title": "De sancta et consubstantiali Trinitate, dialogus VII", "col": 0, "pages": [540, 564], "kind": "sections"},
+        {"slug": "capita_de_spiritu_sancto", "title": "Capita argumentorum de Spiritu sancto", "col": 0, "pages": [565, 575], "kind": "sections"},
         {"slug": "de_sancta_trinitate", "title": "De sancta et vivifica Trinitate", "col": 0, "pages": [576, 593], "kind": "sections"},
         {"slug": "de_incarnatione_unigeniti", "title": "De incarnatione Unigeniti", "col": 0, "pages": [593, 621], "kind": "sections", "cut": True},
         {"slug": "quod_unus_sit_christus", "title": "Quod unus sit Christus", "col": 0, "pages": [621, 675], "kind": "sections", "cut": True},
@@ -3467,10 +3462,10 @@ WORKS = {
          "pages": [16, 36], "kind": "sections"},
         {"slug": "de_sacris_jejuniis", "title": "De sacris jejuniis", "col": 63, "pages": [37, 44], "kind": "sections",
          "cut": True},
-        {"slug": "de_octo_spiritibus_nequitiae", "title": "De octo spiritibus nequitiae", "col": 79, "pages": [45, 48],
+        {"slug": "de_octo_spiritibus_nequitiae", "title": "De octo spiritibus nequitiae", "col": 79, "pages": [45, 47],
          "kind": "sections"},
         {"slug": "de_virtutibus_et_vitiis", "title": "De virtutibus et vitiis", "pages": [48, 54],
-         "kind": "sections", "cut": True},
+         "kind": "sections"},
         {"slug": "institutio_elementaris", "title": "Institutio elementaris ad dogmata", "col": 99, "pages": [55, 61],
          "kind": "chapters"},
         {"slug": "contra_acephalos", "title": "De natura composita contra Acephalos", "col": 111, "pages": [61, 68],

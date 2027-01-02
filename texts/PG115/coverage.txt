@@ -18,3 +18,8 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   28 pages corrected (left column, old number + difference): p9-p26 (-5), p311-p318 (-4), p333 (-24), p471-p474 (+60)
   2 more repeated pages left out: p319=p305, p325=p311
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  vita_aug_02: removed: empty file; Latin only in Migne
+  vita_aug_15: pp. 282-298 (before 280-298)
+  vita_oct_28: pp. 685-692 (before 684-692)

@@ -14,3 +14,12 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   35 pages corrected (left column, old number + difference): p17-p41 (-21), p89-p90 (-2), p299-p317 (+2)
   4 more repeated pages left out: p74=p72, p87=p85, p91=p89, p92=p90
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  vita_jan_03: removed: empty file; Latin only in Migne
+  vita_jan_13: pp. 296-301 (before 296-302)
+  vita_jan_15: pp. 302-310 (before 303-310)
+  vita_feb_01_a: pp. 651-658 (before 651-659)
+  vita_feb_09: pp. 710-723 (before 709-723)
+  vita_feb_16: pp. 755-762 (before 755-760)
+  vita_feb_18: pp. 762-767 (before 760-760); begins in mid-page: Αʹ. Ποικίλαι μὲν τοῦ διαβόλου αἱ μηχαναὶ κατὰ

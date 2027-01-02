@@ -15,3 +15,15 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   46 pages corrected (left column, old number + difference): p12-p18 (-7), p20-p51 (-3), p536-p553 (-20)
   2 more repeated pages left out: p526=p536, p532=p522
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  de_administrando_imperio: pp. 82-213 (before 82-217)
+  narratio_de_imagine_edessena: pp. 214-231 (before 217-233)
+  ecloga_leonis_et_constantini: pp. 231-287 (before 233-290); begins in mid-page: Τενομένη παρὰ Λέοντος καὶ Κωνσταντίνου τῶν
+  constantinus_novellae: pp. 287-319 (before 290-319); begins in mid-page: σεως συγγενων καὶ κοινωνῶν καὶ ἀναμειγέ-
+  de_legationibus_prooemium_dexippus: pp. 331-339 (before 333-341)
+  de_legationibus_eunapius: pp. 339-345 (before 341-347); begins in mid-page: αʹ. Ὅτι τοῦ Ἰουλιανοῦ ἐς τὴν πολεμίαν χωροῦν-
+  de_legationibus_petrus_patricius: pp. 346-352 (before 348-355)
+  de_legationibus_priscus: pp. 353-392 (before 355-394)
+  de_legationibus_malchus: pp. 393-413 (before 395-413)
+  theodosius_de_expugnatione_cretae: pp. 545-577 (before 543-577)

@@ -14,3 +14,7 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   29 pages corrected (left column, old number + difference): p10-p39 (-9), p44 (-13), p60-p80 (-31), p487-p492 (+4)
   2 more repeated pages left out: p42=p44, p49=p37
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  isaac_armenius_orationes: pp. 627-668 (before 627-678)
+  isaac_armenius_de_rebus_armeniae: pp. 668-682 (before 678-682); begins in mid-page: λιήγησις ἀπὸ τοῦ ἁγίου Γρηγορίου μέχρι τοῦ

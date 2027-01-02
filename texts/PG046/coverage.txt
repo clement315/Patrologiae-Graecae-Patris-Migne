@@ -9,3 +9,13 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  de_anima_et_resurrectione: pp. 13-87 (before 13-88)
+  adversus_eos_qui_differunt_baptismum: pp. 215-223 (before 215-224)
+  de_beneficentia: pp. 234-242 (before 234-243)
+  in_suam_ordinationem: pp. 279-295 (before 279-296)
+  in_ascensionem_christi: pp. 352-354 (before 352-355)
+  in_sanctum_stephanum_i: pp. 358-367 (before 358-368)
+  in_xl_martyres_i: pp. 382-393 (before 382-394)
+  in_flacillam: pp. 446-453 (before 446-454)

@@ -12,3 +12,7 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   759 pages corrected (left column, old number + difference): p13-p43 (-11), p100-p471 (-39), p478-p595 (-51), p602-p915 (-63), p920-p931 (-75)
   18 more repeated pages left out: p472=p466, p473=p467, p474=p468, p475=p469, p476=p470, p477=p471, p596=p590, p597=p591, p598=p592, p599=p593, p600=p594, p601=p595, p914=p920, p916=p922, p917=p923, p918=p912, p919=p913, p921=p915
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  theodorus_lector_historia: pp. 100-138 (before 100-139)
+  justinianus_imperator: pp. 499-614 (before 500-614)

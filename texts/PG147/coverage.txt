@@ -15,3 +15,6 @@ Greek leaves of the second scan whose words are found on no page (check):
 Column numbers checked against the printed page heads (2027-01-01; scripts/pg_colmap.tsv, docs/column_check/):
   5 pages corrected (left column, old number + difference): p9 (-7), p10-p11 (+2), p10673-p10674 (-74)
   1 more repeated pages left out: p13=p15
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  callistus_historia_ecclesiastica_xv_xviii: pp. 9-238 (before 10-238)

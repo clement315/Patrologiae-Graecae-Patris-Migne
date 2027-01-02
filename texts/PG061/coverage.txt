@@ -9,3 +9,10 @@ Gaps in the Migne column sequence (running heads):
 
 Greek leaves of the second scan whose words are found on no page (check):
   none
+
+Limits of works set again (2027-01-02, pg_works.py 1.85; all changes: docs/column_check/work_limits.tsv):
+  hom_in_1_cor_32_35 (before: hom_in_1_cor_32_34): pp. 270-311
+  hom_in_1_cor_36 (before: hom_in_1_cor_35): pp. 311-322
+  hom_in_1_cor_37 (before: hom_in_1_cor_36): pp. 322-327
+  hom_in_1_cor_38 (before: hom_in_1_cor_37): pp. 327-338
+  hom_in_1_cor_39 (before: hom_in_1_cor_38_39): pp. 338-354

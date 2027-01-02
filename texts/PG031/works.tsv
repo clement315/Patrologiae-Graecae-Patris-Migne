@@ -1,5 +1,5 @@
 slug	title	pdf_pages	migne_cols	units	lines
-hom_01_de_jejunio_1	Homilia I de jejunio	90-101	163-186	1	522
+hom_01_de_jejunio_1	Homilia I de jejunio	90-100	163-184	1	473
 hom_02_de_jejunio_2	Homilia II de jejunio	101-107	185-198	1	332
 hom_03_attende_tibi_ipsi	Homilia III in illud: Attende tibi ipsi	107-117	197-218	1	533
 hom_04_de_gratiarum_actione	Homilia IV de gratiarum actione	117-127	217-238	1	507
@@ -25,7 +25,7 @@ hom_23_in_mamantem	Homilia XXIII in sanctum martyrem Mamantem	303-308	589-600	1	
 hom_24_contra_sabellianos	Homilia XXIV contra Sabellianos, Arium et Anomoeos	308-318	599-620	1	483
 praevia_institutio_ascetica	Praevia institutio ascetica	318-321	619-626	1	161
 sermo_de_renuntiatione_saeculi	Sermo asceticus et exhortatio de renuntiatione saeculi	321-332	625-648	1	546
-sermo_de_ascetica_disciplina	Sermo de ascetica disciplina	332-335	647-654	1	167
+sermo_de_ascetica_disciplina	Sermo de ascetica disciplina	333-335	649-654	1	130
 prooemium_de_judicio_dei	Prooemium de judicio Dei	335-346	653-676	1	574
 de_fide	De fide	346-354	675-692	1	414
 moralia	Moralia (with the index of the rules)	354-445	691-870	220	4238

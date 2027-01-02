@@ -1,4 +1,4 @@
-# Homiliae in Epistolam I ad Corinthios XXXII-XXXIV (the starts in between were not recognised; one file)
+# Homiliae in Epistolam I ad Corinthios XXXII-XXXV (the starts in between were not recognised; one file)
 
 Migne, PG 61, PDF pp. 270-311. [col. N] = start of Migne column N. ⟦?⟧ = uncertain line. Uncorrected OCR.
 
