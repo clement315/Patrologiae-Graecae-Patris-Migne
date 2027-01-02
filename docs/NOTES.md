@@ -134,7 +134,7 @@ Chronological notes on decisions, test runs and errors found while building the 
 - Work starts were checked on the first lines of the start pages; most are right to the page, some start one page late or early where a work begins low on a page (these carry "cut").
 
 ## PG 111-120: upload (2026-12-18)
-- works_111_120.sh run on 2026-12-18, checked by Haowen. Work columns now agree with the DCO tables to within a column or two (PG 113 Theodosius, De expugnatione Cretae, starts at col. 1009 against 993 in the DCO table: few running heads there).
+- works_111_120.sh run and checked on 2026-12-18. Work columns now agree with the DCO tables to within a column or two (PG 113 Theodosius, De expugnatione Cretae, starts at col. 1009 against 993 in the DCO table: few running heads there).
 - Works with fewer than 20 Greek lines are left out of `works/` and `works.tsv` (their text stays in `PGxxx_text.txt`): PG 111 Theodorus Daphnopates, PG 113 Vita S. Niconis, PG 115 vita_apr_01 and vita_aug_17_b, PG 116 vita_dec_21, PG 117 Excerpta ex historiis Arabum, PG 120 Nicetas, Contra Latinos and John the Deacon, De oeconomia (Latin only or Greek lost in the scan).
 - READMEs: 99 volumes, 1989 works.
 
