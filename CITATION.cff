@@ -21,7 +21,7 @@ keywords:
 references:
   - type: book
     title: "Patrologiae cursus completus, series Graeca"
-    editors:
+    authors:
       - family-names: Migne
         given-names: Jacques-Paul
     publisher:
@@ -30,7 +30,7 @@ references:
       name: Paris
     year: 1857
     notes: "161 vols. in 166, Paris 1857-1866; public domain."
-  - type: dataset
+  - type: data
     title: "Patrologia Graeca (OCR ground truth)"
     authors:
       - family-names: Vidal-Gorène
