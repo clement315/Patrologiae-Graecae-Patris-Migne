@@ -1,5 +1,7 @@
 # Patrologiae Graecae Patris Migne
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25899919.svg)](https://doi.org/10.5281/zenodo.25899919)
+
 *English · Deutsch*
 
 OCR pipeline and Greek text of J.-P. Migne, *Patrologiae cursus completus, series Graeca* (PG):
@@ -275,8 +277,13 @@ Texte weiter überarbeitet werden. Die Schaltfläche „Cite this repository“ 
 [`CITATION.cff`](CITATION.cff).
 
 > clement315, *Patrologiae Graecae Patris Migne: OCR pipeline and Greek text of the Patrologia
-> Graeca*, GitHub repository, commit ⟨hash⟩, https://github.com/clement315/Patrologiae-Graecae-Patris-Migne
-> (accessed ⟨date⟩ · abgerufen am ⟨Datum⟩).
+> Graeca*, version 1.0.0, Zenodo, 2027, https://doi.org/10.5281/zenodo.25899920.
+
+This DOI stands for version 1.0.0; [10.5281/zenodo.25899919](https://doi.org/10.5281/zenodo.25899919)
+always leads to the latest version. For a later state of the repository give the commit and the date of
+access instead · Diese DOI bezeichnet Version 1.0.0; [10.5281/zenodo.25899919](https://doi.org/10.5281/zenodo.25899919)
+führt immer zur neuesten Version. Für einen späteren Stand des Repositoriums nennen Sie stattdessen Commit
+und Zugriffsdatum.
 
 A single edition / eine einzelne Ausgabe:
 

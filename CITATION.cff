@@ -9,6 +9,14 @@ url: "https://github.com/clement315/Patrologiae-Graecae-Patris-Migne"
 license: CC-BY-4.0
 version: "1.0.0"
 date-released: 2027-01-02
+doi: 10.5281/zenodo.25899920
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25899920
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25899919
+    description: "All versions (leads to the latest one)"
 abstract: >-
   Greek text of J.-P. Migne, Patrologiae cursus completus, series Graeca (Paris 1857-1866), made by OCR (kraken) from public-domain scans: 159 volumes and the prose part of PG 16.3, divided into 2,846 works with Migne's column numbers (about 4.8 million lines), and Origen's Hexapla (PG 15-16) as tables with references to Field's edition. Except for PG 9, whose transcription was reviewed against the facsimile, and the partly corrected Hexapla, the texts are uncorrected OCR: a searchable reading and research aid, not a critical edition. A general index of authors and works in Latin and Chinese (PDF) and the scripts of the pipeline are included.
 keywords:
