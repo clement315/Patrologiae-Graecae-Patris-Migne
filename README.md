@@ -247,6 +247,18 @@ Die Spaltenzahlen wurden im Januar 2027 an den gedruckten Zahlen der Kopfzeilen 
 in 80 Bänden berichtigt, siehe [`docs/column_check/`](docs/column_check)). Der Name eines Spaltenbilds ist nur
 eine Kennung und kann noch die frühere Spaltenzahl enthalten.
 
+### General index · Gesamtregister · 总目索引
+
+[*Patrologiæ Græcæ Indices* / 希腊教父全集总目索引](docs/index/PG_Indices_ed3_2027.pdf) (PDF, 508 pages, edited by
+Clemence, 3rd edition, January 2027) lists the authors and works of PG 1–161 by volume and column,
+with Latin and Chinese names and titles, indexes of authors and works, and references to modern
+critical editions. Sources and limits: [`docs/index/README.md`](docs/index/README.md).
+
+*Deutsch:* Das Gesamtregister (PDF, 508 Seiten, herausgegeben von Clemence, 3. Auflage, Januar 2027)
+verzeichnet die Autoren und Werke von PG 1–161 nach Band und Spalte, mit lateinischen und chinesischen
+Namen und Titeln, Autoren- und Werkregister und Hinweisen auf moderne kritische Ausgaben. Grundlage und
+Grenzen: [`docs/index/README.md`](docs/index/README.md).
+
 ## How to cite · Zitiervorschlag
 
 Cite the Greek text by **Migne's volume, column and section letter** (e.g. PG 8, 64 B), which

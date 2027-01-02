@@ -259,3 +259,7 @@ Chronological notes on decisions, test runs and errors found while building the 
 - `works.tsv`: the number of units was counted again in 11 volumes (82, 83, 85, 86.1, 88, 91, 92, 97, 122, 146).
 - PG 93 pp. 816-826 are copies of pp. 796-810 (second scan) and are left out. PG 113: the beginning of Malchus (col. 755) was not recognised by the layout step; the work begins with col. 757. PG 50: col. 527 (beginning of In S. Babylam) is missing in the text.
 - Open: 293 works in 81 volumes still begin in the middle of a sentence, a few lines too early or too late (`docs/column_check/work_limits_open.tsv`). Cause: the title stands inside one column and the page was cut at one height across both.
+
+## General index added (2027-01-02)
+- `docs/index/PG_Indices_ed3_2027.pdf`: Patrologiæ Græcæ Indices, 3rd edition (Latin – Chinese), added unchanged as supplied by the owner; described in `docs/index/README.md`. Its entries were not compared with `texts/PGxxx/works.tsv`.
+- `*.pdf` is in `.gitignore`: a new edition has to be added with `git add -f`.
