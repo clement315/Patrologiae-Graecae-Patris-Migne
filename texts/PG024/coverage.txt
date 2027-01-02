@@ -1,0 +1,12 @@
+pg_works.py 1.84
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+0 second copies of a page dropped: -
+left out (blank, unusable or repeated page): p19, p20, p21
+columns of 610 pages from pg_colmap.tsv; 7 repeated pages left out, 6 positions changed: p12=p22, p18=p28, p23=p13, p24=p14, p25=p15, p26=p16, p27=p17
+
+Gaps in the Migne column sequence (running heads):
+  none
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

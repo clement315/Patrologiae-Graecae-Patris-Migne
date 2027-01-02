@@ -1,0 +1,233 @@
+volume	pdf_page	left_col	leaf_before	leaf_used	note
+10	125	223	117	115	wrong leaf, read again from the right one
+10	126	225	118	116	wrong leaf, read again from the right one
+10	127	227	119	117	wrong leaf, read again from the right one
+10	128	229	120	118	wrong leaf, read again from the right one
+10	725	1403	709	707	wrong leaf, read again from the right one
+10	727	1407	709	711	wrong leaf, read again from the right one
+10	729	1411	711		wrong leaf, no right one: main scan only
+10	10119	231		119	leaf added (page missing in the main scan)
+10	10120	233		120	leaf added (page missing in the main scan)
+10	10471	931		471	leaf added (page missing in the main scan)
+10	10472	933		472	leaf added (page missing in the main scan)
+19	159	303	156		wrong leaf, no right one: main scan only
+19	160	305	157		wrong leaf, no right one: main scan only
+19	185	355	187		wrong leaf, no right one: main scan only
+19	186	357	186		wrong leaf, no right one: main scan only
+19	237	459	229		wrong leaf, no right one: main scan only
+19	238	461	230		wrong leaf, no right one: main scan only
+24	19		17		wrong leaf, no right one: main scan only
+24	20		18		wrong leaf, no right one: main scan only
+156	287	583	298	299	wrong leaf, read again from the right one
+156	369	759	397	397	text of another leaf had been put here, read again
+156	10222	433		222	leaf added (page missing in the main scan)
+156	10224	437		224	leaf added (page missing in the main scan)
+156	10226	441		226	leaf added (page missing in the main scan)
+156	10230	449		230	leaf added (page missing in the main scan)
+156	10234	457		234	leaf added (page missing in the main scan)
+156	10236	461		236	leaf added (page missing in the main scan)
+156	10240	469		240	leaf added (page missing in the main scan)
+156	10244	473		244	leaf added (page missing in the main scan)
+156	10254	493		254	leaf added (page missing in the main scan)
+156	10262	509		262	leaf added (page missing in the main scan)
+156	10266	517		266	leaf added (page missing in the main scan)
+156	10270	525		270	leaf added (page missing in the main scan)
+156	10274	533		274	leaf added (page missing in the main scan)
+156	10294	573		294	leaf added (page missing in the main scan)
+156	10298	581		298	leaf added (page missing in the main scan)
+156	10304	593		304	leaf added (page missing in the main scan)
+156	10322	629		322	leaf added (page missing in the main scan)
+156	10324	633		324	leaf added (page missing in the main scan); no Greek
+156	10344	673		344	leaf added (page missing in the main scan)
+156	10366	717		366	leaf added (page missing in the main scan)
+156	10390	745		390	leaf added (page missing in the main scan)
+156	10398	761		398	leaf added (page missing in the main scan)
+156	10402	769		402	leaf added (page missing in the main scan)
+156	10404	773		404	leaf added (page missing in the main scan)
+156	10456	857		456	leaf added (page missing in the main scan)
+157	17	15	17	11	wrong leaf, read again from the right one
+157	18		18	12	wrong leaf, read again from the right one
+157	19	19	19	13	wrong leaf, read again from the right one
+157	70	137	71	72	wrong leaf, read again from the right one
+157	71	139	72	73	wrong leaf, read again from the right one
+157	77	155	79	81	wrong leaf, read again from the right one
+157	81	169	86	88	wrong leaf, read again from the right one
+157	123	245	125	126	wrong leaf, read again from the right one
+157	124	249	126	128	wrong leaf, read again from the right one
+157	125	253	131	130	wrong leaf, read again from the right one
+157	139	273	141	140	wrong leaf, read again from the right one
+157	142	281	145	144	wrong leaf, read again from the right one
+157	144	289	147	148	wrong leaf, read again from the right one
+157	148	309	157	158	wrong leaf, read again from the right one
+157	149	317	166	162	wrong leaf, read again from the right one
+157	152	337	173	172	wrong leaf, read again from the right one
+157	156	349	177	178	wrong leaf, read again from the right one
+157	160	369	180	188	wrong leaf, read again from the right one
+157	200		221	219	wrong leaf, read again from the right one
+157	564	1171	637	629	wrong leaf, read again from the right one
+157	10021	35		21	leaf added (page missing in the main scan)
+157	10061	115		61	leaf added (page missing in the main scan)
+157	10062	117		62	leaf added (page missing in the main scan)
+157	10063	119		63	leaf added (page missing in the main scan)
+157	10065	123		65	leaf added (page missing in the main scan)
+157	10066	125		66	leaf added (page missing in the main scan)
+157	10069	131		69	leaf added (page missing in the main scan); no Greek
+157	10070	133		70	leaf added (page missing in the main scan)
+157	10079	151		79	leaf added (page missing in the main scan)
+157	10080	153		80	leaf added (page missing in the main scan)
+157	10103	199		103	leaf added (page missing in the main scan)
+157	10109	211		109	leaf added (page missing in the main scan); no Greek
+157	10123	239		123	leaf added (page missing in the main scan)
+157	10133	259		133	leaf added (page missing in the main scan)
+157	10135	263		135	leaf added (page missing in the main scan); no Greek
+157	10139	271		139	leaf added (page missing in the main scan); no Greek
+157	10141	275		141	leaf added (page missing in the main scan)
+157	10145	283		145	leaf added (page missing in the main scan)
+157	10147	287		147	leaf added (page missing in the main scan)
+157	10149	291		149	leaf added (page missing in the main scan)
+157	10151	295		151	leaf added (page missing in the main scan); no Greek
+157	10153	299		153	leaf added (page missing in the main scan)
+157	10154	301		154	leaf added (page missing in the main scan)
+157	10155	303		155	leaf added (page missing in the main scan); no Greek
+157	10157	307		157	leaf added (page missing in the main scan)
+157	10159	311		159	leaf added (page missing in the main scan); no Greek
+157	10160	313		160	leaf added (page missing in the main scan); no Greek
+157	10161	315		161	leaf added (page missing in the main scan)
+157	10163	319		163	leaf added (page missing in the main scan)
+157	10164	321		164	leaf added (page missing in the main scan); no Greek
+157	10165	323		165	leaf added (page missing in the main scan); no Greek
+157	10166	325		166	leaf added (page missing in the main scan)
+157	10169	331		169	leaf added (page missing in the main scan)
+157	10170	333		170	leaf added (page missing in the main scan); no Greek
+157	10171	335		171	leaf added (page missing in the main scan); no Greek
+157	10173	339		173	leaf added (page missing in the main scan); no Greek
+157	10177	347		177	leaf added (page missing in the main scan)
+157	10179	351		179	leaf added (page missing in the main scan)
+157	10180	353		180	leaf added (page missing in the main scan)
+157	10200	393		200	leaf added (page missing in the main scan)
+157	10207	407		207	leaf added (page missing in the main scan); no Greek
+157	10208	409		208	leaf added (page missing in the main scan)
+157	10223	439		223	leaf added (page missing in the main scan)
+157	10225	443		225	leaf added (page missing in the main scan)
+157	10228	449		228	leaf added (page missing in the main scan)
+157	10230	453		230	leaf added (page missing in the main scan)
+157	10253	499		253	leaf added (page missing in the main scan)
+157	10275	543		275	leaf added (page missing in the main scan)
+157	10291	575		291	leaf added (page missing in the main scan)
+157	10293	579		293	leaf added (page missing in the main scan)
+157	10295	583		295	leaf added (page missing in the main scan)
+157	10381	727		381	leaf added (page missing in the main scan)
+157	10389	743		389	leaf added (page missing in the main scan); no Greek
+157	10390	745		390	leaf added (page missing in the main scan); no Greek
+157	10391	747		391	leaf added (page missing in the main scan); no Greek
+157	10401	767		401	leaf added (page missing in the main scan)
+157	10403	771		403	leaf added (page missing in the main scan)
+157	10405	775		405	leaf added (page missing in the main scan)
+157	10409	783		409	leaf added (page missing in the main scan)
+157	10411	787		411	leaf added (page missing in the main scan)
+157	10413	791		413	leaf added (page missing in the main scan)
+157	10416	797		416	leaf added (page missing in the main scan)
+157	10418	801		418	leaf added (page missing in the main scan)
+157	10437	835		437	leaf added (page missing in the main scan)
+157	10438	837		438	leaf added (page missing in the main scan)
+157	10443	847		443	leaf added (page missing in the main scan)
+157	10447	855		447	leaf added (page missing in the main scan)
+157	10455	867		455	leaf added (page missing in the main scan)
+157	10457	871		457	leaf added (page missing in the main scan)
+157	10458	873		458	leaf added (page missing in the main scan)
+157	10491	919		491	leaf added (page missing in the main scan)
+157	10493	923		493	leaf added (page missing in the main scan)
+157	10495	927		495	leaf added (page missing in the main scan)
+157	10501	939		501	leaf added (page missing in the main scan)
+157	10505	943		505	leaf added (page missing in the main scan)
+157	10521	971		521	leaf added (page missing in the main scan)
+157	10523	975		523	leaf added (page missing in the main scan)
+157	10525	979		525	leaf added (page missing in the main scan)
+157	10529	987		529	leaf added (page missing in the main scan)
+157	10533	995		533	leaf added (page missing in the main scan)
+157	10539	1007		539	leaf added (page missing in the main scan)
+157	10541	1011		541	leaf added (page missing in the main scan)
+157	10543	1015		543	leaf added (page missing in the main scan)
+157	10545	1019		545	leaf added (page missing in the main scan)
+157	10551	1031		551	leaf added (page missing in the main scan)
+157	10553	1035		553	leaf added (page missing in the main scan)
+157	10567	1047		567	leaf added (page missing in the main scan)
+157	10569	1051		569	leaf added (page missing in the main scan)
+157	10572	1057		572	leaf added (page missing in the main scan)
+157	10578	1069		578	leaf added (page missing in the main scan)
+157	10580	1073		580	leaf added (page missing in the main scan)
+157	10581	1075		581	leaf added (page missing in the main scan)
+157	10583	1079		583	leaf added (page missing in the main scan)
+157	10585	1083		585	leaf added (page missing in the main scan)
+157	10586	1085		586	leaf added (page missing in the main scan)
+157	10587	1087		587	leaf added (page missing in the main scan)
+157	10588	1089		588	leaf added (page missing in the main scan)
+157	10595	1103		595	leaf added (page missing in the main scan)
+157	10599	1111		599	leaf added (page missing in the main scan)
+157	10601	1115		601	leaf added (page missing in the main scan)
+157	10603	1119		603	leaf added (page missing in the main scan)
+157	10611	1135		611	leaf added (page missing in the main scan)
+157	10613	1139		613	leaf added (page missing in the main scan)
+157	10614	1141		614	leaf added (page missing in the main scan)
+157	10615	1143		615	leaf added (page missing in the main scan)
+157	10617	1147		617	leaf added (page missing in the main scan)
+157	10621	1155		621	leaf added (page missing in the main scan)
+157	10623	1159		623	leaf added (page missing in the main scan)
+157	10625	1163		625	leaf added (page missing in the main scan)
+157	10637	1187		637	leaf added (page missing in the main scan)
+159	111	213	110	113	wrong leaf, read again from the right one
+159	127	245	127	129	wrong leaf, read again from the right one
+159	137	265	140	139	wrong leaf, read again from the right one
+159	139	269	140	141	wrong leaf, read again from the right one
+159	143	277	140	145	wrong leaf, read again from the right one
+159	163	317	163	165	wrong leaf, read again from the right one
+159	173	337	166	175	wrong leaf, read again from the right one
+159	203	397	204	205	wrong leaf, read again from the right one
+159	211	417	214	215	wrong leaf, read again from the right one
+159	217	429	222	221	wrong leaf, read again from the right one
+159	229	449	241	231	wrong leaf, read again from the right one
+159	249	489	252	253	wrong leaf, read again from the right one
+159	253	497	258	257	wrong leaf, read again from the right one
+159	259	509	258	263	wrong leaf, read again from the right one
+159	267	525	262	271	wrong leaf, read again from the right one
+159	269	529	272	273	wrong leaf, read again from the right one
+159	270	531	273	274	wrong leaf, read again from the right one
+159	271	533	262	275	wrong leaf, read again from the right one
+159	275	541	278	279	wrong leaf, read again from the right one
+159	281	555	288	288	text of another leaf had been put here, read again
+159	282	557	289		wrong leaf, no right one: main scan only
+159	283	559	290		wrong leaf, no right one: main scan only
+159	572	1145	596	581	wrong leaf, read again from the right one
+159	588	1177	583	597	wrong leaf, read again from the right one
+159	610	1221	609	619	wrong leaf, read again from the right one
+159	691	1383	700		wrong leaf, no right one: main scan only
+159	695	1391	703		wrong leaf, no right one: main scan only
+159	10060	107		60	leaf added (page missing in the main scan)
+159	10061	109		61	leaf added (page missing in the main scan)
+159	10067	121		67	leaf added (page missing in the main scan)
+159	10068	123		68	leaf added (page missing in the main scan)
+159	10069	125		69	leaf added (page missing in the main scan)
+159	10073	133		73	leaf added (page missing in the main scan)
+159	10085	157		85	leaf added (page missing in the main scan)
+159	10087	161		87	leaf added (page missing in the main scan)
+159	10089	165		89	leaf added (page missing in the main scan)
+159	10208	403		208	leaf added (page missing in the main scan)
+159	10209	405		209	leaf added (page missing in the main scan)
+159	10285	553		285	leaf added (page missing in the main scan)
+160	13		13	11	wrong leaf, read again from the right one
+160	149	283	148	147	wrong leaf, read again from the right one
+160	150	285	149	148	wrong leaf, read again from the right one
+160	151	287	150	149	wrong leaf, read again from the right one
+160	492	929	469	470	wrong leaf, read again from the right one
+160	493	931	470	471	wrong leaf, read again from the right one
+160	494	933	471	472	wrong leaf, read again from the right one
+160	10015	19		15	leaf added (page missing in the main scan)
+160	10017	23		17	leaf added (page missing in the main scan)
+160	10150	289		150	leaf added (page missing in the main scan)
+160	10230	449		230	leaf added (page missing in the main scan)
+160	10232	453		232	leaf added (page missing in the main scan)
+160	10260	509		260	leaf added (page missing in the main scan)
+160	10268	525		268	leaf added (page missing in the main scan)
+160	10438	865		438	leaf added (page missing in the main scan)
+16.3	10326	3019		326	leaf added (page missing in the main scan)
+16.3	10327	3021		327	leaf added (page missing in the main scan)

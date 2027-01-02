@@ -51,18 +51,18 @@ volumes: IA advancedsearch `title:(patrologiae) AND volume:N`, verify `TOMUS …
 PG too; their IA OCR has no Greek. archive.org is **not** reachable from cloud
 shells; use a browser.
 
-## 4. Status (2026-12-28)
+## 4. Status (2027-01-02)
 
 | State | Volumes |
 |---|---|
-| Uploaded to `texts/` (143 volumes, 2,508 works) | 1–9, 11–14, 17, 20–22, 25–150 (86, 87 in parts) |
-| OCR running (`batch_151_161.sh`, downloads first with `pg_fetch.py`): 151–155 read, 156 second scan half read, 157–161 to run (30 December) | 151–161 |
-| Scripts ready, OCR to run after 151–161 (`batch_10_24.sh`, pg_works 1.82) | 10, 18, 19, 23, 24, and the prose pages of 16.3 (internal number 163: Philosophumena) |
+| Uploaded to `texts/` (159 volumes, 2,851 works) | 1–14, 17–161 (86, 87 in parts) and the prose of 16.3 |
 | Hexapla tables uploaded, partly corrected (`scripts/pg_hexapla_publish.py`); open: 2,503 held review items and the Hebrew column of PG 16, six-column arrangement of PG 16 | 15, 16.1–16.3 |
 
-Column numbers of all uploaded volumes were checked against the page heads on 2027-01-01 (`docs/column_check/`,
-`scripts/pg_colmap.tsv`, pg_works 1.83). Next step: limits of the works that were set with the old numbers (list in
-`docs/NOTES.md`, last section). New volumes: check the count against the heads before the upload.
+All volumes of the series are read (PG 15 and 16.1–16.3: the Hexapla as tables). Column numbers of all volumes were checked against the page heads on
+2027-01-01 and 2027-01-02 (`docs/column_check/`, `scripts/pg_colmap.tsv`, pg_works 1.83 and 1.84). Next step: limits of
+the works that were set with the old numbers (list in `docs/NOTES.md`, section "Column numbers checked against the page
+heads"). The last 17 volumes (PG 10, 16.3, 18, 19, 23, 24, 151–161) were finished outside the run machine: its `output/`
+still has the state before the leaves of `docs/column_check/second_scan_leaves.tsv` were added or put right.
 
 Known problems to settle in the works split:
 - PG 41: provisional columns ~+37 too high before p. 473 (IA head p. 473 = col. 907); Google heads read badly → anchors needed.

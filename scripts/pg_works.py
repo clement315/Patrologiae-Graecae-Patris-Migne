@@ -37,32 +37,139 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pg_structure as S  # noqa: E402
 
-VERSION = "1.83"
+VERSION = "1.84"
 
 WORKS = {
     10: [
-        # Pre-Nicene writers: Julius Africanus, Hippolytus, Gregory Thaumaturgus, Dionysius of Alexandria, Archelaus, Pamphilus and others.  Main scan IA patrologiae_cursus_completus_gr_vol_010_1; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_10_provisional", "title": "PG 10: Pre-Nicene writers: Julius Africanus, Hippolytus, Gregory Thaumaturgus, Dionysius of Alexandria, Archelaus, Pamphilus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 839], "kind": "sections"},
+        # PG 10: from the DCO column table and the Greek text of the first pages; Latin notices, letters of the popes, prolegomena (Fabricius, Ruggeri) and the Latin Acta Archelai not included
+        {"slug": "caius_fragmenta", "title": "Caius Romanus, Fragmenta (Dialogus adversus Proclum; Adversus Artemonem)", "col": 0, "pages": [20, 24], "kind": "sections"},   # cols 25-34
+        {"slug": "africanus_ad_aristidem", "title": "Julius Africanus, Epistola ad Aristidem de genealogia Christi", "col": 0, "pages": [33, 39], "kind": "sections"},   # cols 51-64
+        {"slug": "africanus_chronographiae_fragmenta", "title": "Julius Africanus, Chronographiae fragmenta", "col": 0, "pages": [40, 54], "kind": "sections"},   # cols 65-94
+        {"slug": "africanus_narratio_de_rebus_persicis", "title": "Julius Africanus (attributed), Narratio de iis quae Christo nato in Persia acciderunt", "col": 0, "pages": [56, 61], "kind": "sections"},   # cols 97-108
+        {"slug": "asterius_urbanus_contra_montanistas", "title": "Asterius Urbanus (Anonymus apud Eusebium), Fragmenta contra Montanistas", "col": 0, "pages": [80, 85], "kind": "sections"},   # cols 145-156
+        {"slug": "alexander_hierosolymitanus_fragmenta", "title": "Alexander Hierosolymitanus, Fragmenta epistolarum", "col": 0, "pages": [115, 116], "kind": "sections"},   # cols 203-206
+        {"slug": "anatolius_arithmetica_fragmenta", "title": "Anatolius Laodicensis, Fragmenta ex libris Arithmeticorum", "col": 0, "pages": [10119, 129], "kind": "sections"},   # cols 231-236
+        {"slug": "theognostus_fragmenta", "title": "Theognostus Alexandrinus, Fragmenta Hypotyposeon", "col": 0, "pages": [131, 132], "kind": "sections"},   # cols 239-242
+        {"slug": "pierius_fragmenta", "title": "Pierius Alexandrinus, Fragmenta", "col": 0, "pages": [133, 134], "kind": "sections"},   # cols 243-246
+        {"slug": "malchion_epistola_contra_paulum_samosatenum", "title": "Malchion Antiochenus, Epistola synodi Antiochenae contra Paulum Samosatenum; fragmenta", "col": 0, "pages": [136, 140], "kind": "sections"},   # cols 249-260
+        {"slug": "hippolytus_acta_graeca", "title": "Acta Graeca S. Hippolyti et sociorum", "col": 0, "pages": [287, 296], "kind": "sections"},   # cols 551-570
+        {"slug": "hippolytus_testimonia_veterum", "title": "Testimonia veterum de S. Hippolyto", "col": 0, "pages": [296, 302], "kind": "sections", "cut": True},   # cols 569-582
+        {"slug": "hippolytus_in_genesim", "title": "Hippolytus Romanus, Fragmenta in Genesim", "col": 0, "pages": [303, 314], "kind": "sections"},   # cols 583-606
+        {"slug": "hippolytus_in_numeros_et_reges", "title": "Hippolytus Romanus, Fragmenta in Numeros et Reges", "col": 0, "pages": [314, 315], "kind": "sections", "cut": True},   # cols 605-608
+        {"slug": "hippolytus_in_psalmos", "title": "Hippolytus Romanus, Fragmenta in Psalmos", "col": 0, "pages": [315, 319], "kind": "sections", "cut": True},   # cols 607-616
+        {"slug": "hippolytus_in_proverbia", "title": "Hippolytus Romanus, Fragmenta in Proverbia", "col": 0, "pages": [319, 325], "kind": "sections", "cut": True},   # cols 615-628
+        {"slug": "hippolytus_in_canticum", "title": "Hippolytus Romanus, Fragmenta in Canticum canticorum", "col": 0, "pages": [326, 326], "kind": "sections"},   # cols 629-630
+        {"slug": "hippolytus_in_isaiam", "title": "Hippolytus Romanus, Fragmenta in Isaiam", "col": 0, "pages": [326, 327], "kind": "sections", "cut": True, "start": "Ἰππολύτου ἐπισκόπου Ῥώμης, περὶ Ἐζεκίου"},   # cols 629-632
+        {"slug": "hippolytus_in_jeremiam_et_ezechielem", "title": "Hippolytus Romanus, Fragmenta in Jeremiam et Ezechielem", "col": 0, "pages": [327, 328], "kind": "sections", "cut": True},   # cols 631-634
+        {"slug": "hippolytus_in_danielem", "title": "Hippolytus Romanus, Fragmenta in Danielem", "col": 0, "pages": [329, 346], "kind": "sections"},   # cols 635-670
+        {"slug": "hippolytus_scholia_in_danielem", "title": "Hippolytus Romanus, Scholia in Danielem", "col": 0, "pages": [346, 355], "kind": "sections", "cut": True},   # cols 669-688
+        {"slug": "hippolytus_in_susannam", "title": "Hippolytus Romanus, Fragmenta in Susannam", "col": 0, "pages": [356, 360], "kind": "sections"},   # cols 689-698
+        {"slug": "hippolytus_fragmenta_alia_exegetica", "title": "Hippolytus Romanus, Fragmenta alia in Danielem, Matthaeum, Lucam, Joannem", "col": 0, "pages": [360, 362], "kind": "sections", "cut": True},   # cols 697-702
+        {"slug": "hippolytus_dubia_in_psalmos", "title": "Hippolytus Romanus (dubium), Fragmenta in Psalmos", "col": 0, "pages": [367, 374], "kind": "sections"},   # cols 711-726
+        {"slug": "hippolytus_de_antichristo", "title": "Hippolytus Romanus, Demonstratio de Christo et Antichristo", "col": 0, "pages": [374, 405], "kind": "sections", "cut": True},   # cols 725-788
+        {"slug": "hippolytus_adversus_judaeos", "title": "Hippolytus Romanus, Demonstratio adversus Judaeos", "col": 0, "pages": [405, 408], "kind": "sections", "cut": True},   # cols 787-794
+        {"slug": "hippolytus_adversus_graecos", "title": "Hippolytus Romanus, Adversus Graecos (De causa universi)", "col": 0, "pages": [409, 412], "kind": "sections"},   # cols 795-802
+        {"slug": "hippolytus_contra_noetum", "title": "Hippolytus Romanus, Contra haeresin Noeti", "col": 0, "pages": [413, 426], "kind": "sections"},   # cols 803-830
+        {"slug": "hippolytus_contra_beronem", "title": "Hippolytus Romanus (attributed), Contra Beronem et Heliconem", "col": 0, "pages": [426, 437], "kind": "sections", "cut": True},   # cols 829-852
+        {"slug": "hippolytus_in_sancta_theophania", "title": "Hippolytus Romanus (attributed), Sermo in sancta Theophania", "col": 0, "pages": [437, 442], "kind": "sections", "cut": True},   # cols 851-862
+        {"slug": "hippolytus_fragmenta_sermonum", "title": "Hippolytus Romanus, Fragmenta sermonum et aliorum scriptorum", "col": 0, "pages": [442, 446], "kind": "sections", "cut": True},   # cols 861-870
+        {"slug": "hippolytus_narratio_de_virgine_corinthiaca", "title": "Hippolytus (attributed), Narratio de virgine Corinthiaca et de Magistriano", "col": 0, "pages": [447, 448], "kind": "sections"},   # cols 871-874
+        {"slug": "hippolytus_de_consummatione_mundi", "title": "Hippolytus (spurium), De consummatione mundi, de Antichristo et secundo adventu", "col": 0, "pages": [463, 485], "kind": "sections"},   # cols 903-952
+        {"slug": "hippolytus_de_xii_apostolis_et_lxx_discipulis", "title": "Hippolytus (spurium), De duodecim apostolis; De LXX apostolis", "col": 0, "pages": [485, 488], "kind": "sections", "cut": True},   # cols 951-958
+        {"slug": "gregorius_testimonia_veterum", "title": "Testimonia veterum de S. Gregorio Thaumaturgo", "col": 0, "pages": [496, 500], "kind": "sections"},   # cols 973-982
+        {"slug": "gregorius_expositio_fidei", "title": "Gregorius Thaumaturgus, Expositio fidei", "col": 0, "pages": [502, 503], "kind": "sections"},   # cols 985-988
+        {"slug": "gregorius_metaphrasis_in_ecclesiasten", "title": "Gregorius Thaumaturgus, Metaphrasis in Ecclesiasten", "col": 0, "pages": [504, 518], "kind": "sections"},   # cols 989-1018
+        {"slug": "gregorius_epistola_canonica", "title": "Gregorius Thaumaturgus, Epistola canonica, cum commentariis Balsamonis et Zonarae", "col": 0, "pages": [519, 541], "kind": "sections"},   # cols 1019-1048
+        {"slug": "gregorius_in_origenem_oratio_panegyrica", "title": "Gregorius Thaumaturgus, In Origenem oratio panegyrica", "col": 0, "pages": [534, 575], "kind": "sections"},   # cols 1049-1104
+        {"slug": "gregorius_kata_meros_pistis", "title": "Gregorius Thaumaturgus (Apollinaris), Expositio fidei kata meros", "col": 0, "pages": [576, 585], "kind": "sections"},   # cols 1105-1124
+        {"slug": "gregorius_fragmentum_de_fide", "title": "Gregorius Thaumaturgus (dubium), Fragmentum de fide", "col": 0, "pages": [585, 585], "kind": "sections", "cut": True},   # cols 1123-1126
+        {"slug": "gregorius_capitula_xii_de_fide", "title": "Gregorius Thaumaturgus (dubium), Capitula duodecim de fide", "col": 0, "pages": [587, 591], "kind": "sections"},   # cols 1127-1136
+        {"slug": "gregorius_de_anima_ad_tatianum", "title": "Gregorius Thaumaturgus (dubium), Disputatio de anima ad Tatianum", "col": 0, "pages": [592, 596], "kind": "sections"},   # cols 1137-1146
+        {"slug": "gregorius_homilia_i_in_annuntiationem", "title": "Gregorius Thaumaturgus (spurium), Homilia I in Annuntiationem", "col": 0, "pages": [596, 600], "kind": "sections", "cut": True},   # cols 1145-1154
+        {"slug": "gregorius_homilia_ii_in_annuntiationem", "title": "Gregorius Thaumaturgus (spurium), Homilia II in Annuntiationem", "col": 0, "pages": [601, 608], "kind": "sections"},   # cols 1155-1170
+        {"slug": "gregorius_homilia_iii_in_annuntiationem", "title": "Gregorius Thaumaturgus (spurium), Homilia III in Annuntiationem", "col": 0, "pages": [609, 612], "kind": "sections"},   # cols 1171-1178
+        {"slug": "gregorius_homilia_iv_in_theophania", "title": "Gregorius Thaumaturgus (spurium), Homilia IV in sancta Theophania", "col": 0, "pages": [612, 618], "kind": "sections", "cut": True},   # cols 1177-1190
+        {"slug": "gregorius_fragmentum_in_matthaeum", "title": "Gregorius Thaumaturgus, Fragmentum in Matthaeum 6,22-23", "col": 0, "pages": [618, 618], "kind": "sections", "cut": True},   # cols 1189-1190
+        {"slug": "gregorius_in_omnes_sanctos", "title": "Gregorius Thaumaturgus (spurium), Sermo in omnes sanctos", "col": 0, "pages": [622, 625], "kind": "sections"},   # cols 1197-1204
+        {"slug": "dionysius_de_promissionibus", "title": "Dionysius Alexandrinus, Fragmenta ex libris De promissionibus", "col": 0, "pages": [642, 648], "kind": "sections"},   # cols 1237-1250
+        {"slug": "dionysius_de_natura", "title": "Dionysius Alexandrinus, Fragmenta ex libris De natura", "col": 0, "pages": [648, 658], "kind": "sections", "cut": True},   # cols 1249-1270
+        {"slug": "dionysius_adversus_sabellium", "title": "Dionysius Alexandrinus, Fragmentum adversus Sabellium", "col": 0, "pages": [658, 659], "kind": "sections", "cut": True},   # cols 1269-1272
+        {"slug": "dionysius_ad_basilidem", "title": "Dionysius Alexandrinus, Epistola canonica ad Basilidem, cum commentariis", "col": 0, "pages": [659, 668], "kind": "sections", "cut": True},   # cols 1271-1290
+        {"slug": "dionysius_epistolae", "title": "Dionysius Alexandrinus, Epistolae", "col": 0, "pages": [669, 695], "kind": "sections"},   # cols 1291-1344
+        {"slug": "macarius_magnes_fragmenta", "title": "Macarius Magnes, Fragmenta (cum dissertatione Crusii)", "col": 0, "pages": [712, 726], "kind": "sections"},   # cols 1377-1406
+        {"slug": "archelaus_acta_disputationis_graeca", "title": "Archelaus, Acta disputationis cum Manete: the parts preserved in Greek", "col": 0, "pages": [740, 748], "kind": "sections"},   # cols 1433-1450
+        {"slug": "archelaus_disputationis_fragmentum", "title": "Archelaus Mesopotamiae, Actorum disputationis cum Manete fragmentum Graecum", "col": 0, "pages": [786, 787], "kind": "sections"},   # cols 1525-1528
+        {"slug": "pamphilus_acta", "title": "Acta passionis S. Pamphili et sociorum (Eusebius, De martyribus Palaestinae)", "col": 0, "pages": [790, 798], "kind": "sections"},   # cols 1533-1550
+        {"slug": "pamphilus_expositio_capitum_actuum", "title": "Pamphilus Caesariensis (attributed), Expositio capitum Actuum apostolorum", "col": 0, "pages": [798, 802], "kind": "sections", "cut": True},   # cols 1549-1558
+        {"slug": "phileas_ad_thmuitas", "title": "Phileas Thmuitanus, Excerptum ex epistola ad Thmuitas", "col": 0, "pages": [804, 806], "kind": "sections"},   # cols 1561-1566
+        {"slug": "dionysius_in_ecclesiasten", "title": "Dionysius Alexandrinus, Commentarius in principium Ecclesiastae", "col": 0, "pages": [812, 817], "kind": "sections"},   # cols 1577-1588
+        {"slug": "dionysius_in_lucam", "title": "Dionysius Alexandrinus, Interpretatio in Lucam 22,42-48; fragmenta", "col": 0, "pages": [818, 824], "kind": "sections"},   # cols 1589-1602
     ],
     18: [
-        # Methodius, Alexander of Lycopolis, Peter and Alexander of Alexandria, Didymus and others.  Main scan IA patrologiae_cursus_completus_gr_vol_018; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_18_provisional", "title": "PG 18: Methodius, Alexander of Lycopolis, Peter and Alexander of Alexandria, Didymus and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 703], "kind": "sections"},
+        # PG 18: the DCO has no table for PG 18: from the running heads and the Greek text of the first pages; Latin notices, Allatius' and Holstenius' notes and the Syriac Sermo de anima et corpore not included
+        {"slug": "methodius_testimonia_veterum", "title": "Testimonia veterum de S. Methodio", "col": 0, "pages": [14, 18], "kind": "sections"},   # cols 17-26
+        {"slug": "methodius_symposium", "title": "Methodius Olympius, Convivium decem virginum", "col": 0, "pages": [19, 115], "kind": "sections"},   # cols 27-220
+        {"slug": "methodius_de_libero_arbitrio", "title": "Methodius Olympius, De libero arbitrio", "col": 0, "pages": [125, 138], "kind": "sections"},   # cols 239-266
+        {"slug": "methodius_de_resurrectione", "title": "Methodius Olympius, De resurrectione", "col": 0, "pages": [138, 170], "kind": "sections", "cut": True, "start": "Οὐκ ἐποίησε κακὸν ὁ Θεός"},   # cols 265-330
+        {"slug": "methodius_de_creatis", "title": "Methodius Olympius, De creatis", "col": 0, "pages": [171, 177], "kind": "sections"},   # cols 331-344
+        {"slug": "methodius_adversus_porphyrium", "title": "Methodius Olympius, Fragmenta adversus Porphyrium", "col": 0, "pages": [178, 178], "kind": "sections"},   # cols 345-346
+        {"slug": "methodius_de_symeone_et_anna", "title": "Methodius (spurium), Sermo de Symeone et Anna", "col": 0, "pages": [179, 196], "kind": "sections"},   # cols 347-382
+        {"slug": "methodius_in_ramos_palmarum", "title": "Methodius (spurium), In ramos palmarum", "col": 0, "pages": [197, 204], "kind": "sections"},   # cols 383-398
+        {"slug": "methodius_de_cruce", "title": "Methodius, De cruce et passione Domini", "col": 0, "pages": [204, 207], "kind": "sections", "cut": True},   # cols 397-404
+        {"slug": "methodius_fragmenta_alia", "title": "Methodius Olympius, Fragmenta alia", "col": 0, "pages": [207, 209], "kind": "sections", "cut": True},   # cols 403-408
+        {"slug": "alexander_lycopolitanus_contra_manichaeos", "title": "Alexander Lycopolitanus, De placitis Manichaeorum", "col": 0, "pages": [211, 229], "kind": "sections"},   # cols 411-448
+        {"slug": "petrus_epistola_canonica", "title": "Petrus Alexandrinus, Epistola canonica, cum commentariis Balsamonis et Zonarae", "col": 0, "pages": [239, 261], "kind": "sections"},   # cols 467-508
+        {"slug": "petrus_fragmenta", "title": "Petrus Alexandrinus, Fragmenta", "col": 0, "pages": [262, 269], "kind": "sections"},   # cols 509-524
+        {"slug": "alexander_ad_alexandrum_constantinopolitanum", "title": "Alexander Alexandrinus, Epistola ad Alexandrum Constantinopolitanum", "col": 0, "pages": [281, 293], "kind": "sections"},   # cols 547-572
+        {"slug": "alexander_epistola_encyclica", "title": "Alexander Alexandrinus, Epistola encyclica", "col": 0, "pages": [293, 298], "kind": "sections", "cut": True},   # cols 571-582
+        {"slug": "alexander_depositio_arii", "title": "Alexander Alexandrinus, Depositio Arii", "col": 0, "pages": [298, 298], "kind": "sections", "cut": True},   # cols 581-582
+        {"slug": "alexander_ad_aeglonem", "title": "Alexander Alexandrinus, Ad Aeglonem fragmentum", "col": 0, "pages": [299, 299], "kind": "sections"},   # cols 583-584
+        {"slug": "eustathius_de_engastrimytho", "title": "Eustathius Antiochenus, De engastrimytho contra Origenem", "col": 0, "pages": [314, 344], "kind": "sections"},   # cols 613-674
+        {"slug": "eustathius_allocutio_ad_imperatorem", "title": "Eustathius Antiochenus (spurium), Allocutio ad imperatorem Constantinum", "col": 0, "pages": [344, 345], "kind": "sections", "cut": True},   # cols 673-676
+        {"slug": "eustathius_fragmenta", "title": "Eustathius Antiochenus, Fragmenta exegetica et dogmatica", "col": 0, "pages": [345, 356], "kind": "sections", "cut": True},   # cols 675-698
+        {"slug": "eustathius_in_hexaemeron", "title": "Eustathius Antiochenus (spurium), Commentarius in Hexaemeron", "col": 0, "pages": [361, 404], "kind": "sections"},   # cols 707-794
+        {"slug": "titus_adversus_manichaeos", "title": "Titus Bostrensis, Adversus Manichaeos libri III", "col": 0, "pages": [542, 635], "kind": "sections"},   # cols 1069-1256
+        {"slug": "titus_adversus_manichaeos_supplementa", "title": "Titus Bostrensis, Adversus Manichaeos, argumentum et fragmenta", "col": 0, "pages": [636, 639], "kind": "sections"},   # cols 1257-1264
+        {"slug": "titus_in_ramos_palmarum", "title": "Titus Bostrensis (spurium), Oratio in ramos palmarum", "col": 0, "pages": [639, 646], "kind": "sections", "cut": True},   # cols 1263-1278
+        {"slug": "eugenius_expositio_fidei", "title": "Eugenius diaconus, Expositio fidei ad Athanasium", "col": 0, "pages": [658, 660], "kind": "sections"},   # cols 1301-1306
+        {"slug": "theodorus_heracleensis_in_isaiam", "title": "Theodorus Heracleensis, Fragmenta in Isaiam", "col": 0, "pages": [662, 696], "kind": "sections"},   # cols 1309-1378
     ],
     19: [
-        # Eusebius of Caesarea I: Chronicon; Geminus, Hipparchus, Theodore Gaza, Isaac Argyrus and other chronological writings (Petavius).  Main scan IA patrologiae_cursus_completus_gr_vol_019; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_19_provisional", "title": "PG 19: Eusebius of Caesarea I: Chronicon; Geminus, Hipparchus, Theodore Gaza, Isaac Argyrus and other chronological writings (Petavius) (provisional, to be split after the OCR)", "col": 0, "pages": [1, 749], "kind": "sections"},
+        # PG 19: from the DCO column table and the running heads; the Armenian-Latin Chronicon only with its Greek fragments; Latin dissertations of Petavius and calendars not included
+        {"slug": "eusebius_testimonia_veterum", "title": "Veterum testimonia pro Eusebio et contra Eusebium", "col": 0, "pages": [44, 56], "kind": "sections"},   # cols 73-98
+        {"slug": "eusebius_chronicon", "title": "Eusebius Caesariensis, Chronicorum libri II, fragmenta Graeca", "col": 0, "pages": [59, 300], "kind": "sections"},   # cols 103-598
+        {"slug": "geminus_elementa_astronomiae", "title": "Geminus, Elementa astronomiae", "col": 0, "pages": [381, 441], "kind": "sections"},   # cols 747-868
+        {"slug": "ptolemaeus_de_apparentiis", "title": "Ptolemaeus, De apparentiis inerrantium", "col": 0, "pages": [442, 459], "kind": "sections"},   # cols 869-904
+        {"slug": "achilles_tatius_isagoge_in_aratum", "title": "Achilles Tatius, Isagoge ad Arati Phaenomena", "col": 0, "pages": [474, 508], "kind": "sections"},   # cols 933-1002
+        {"slug": "hipparchus_in_arati_et_eudoxi_phaenomena", "title": "Hipparchus Bithynus, In Arati et Eudoxi Phaenomena enarrationum libri III", "col": 0, "pages": [508, 575], "kind": "sections", "cut": True},   # cols 1001-1136
+        {"slug": "anonymus_ad_arati_phaenomena", "title": "Incerti auctoris Isagoge ad Arati Phaenomena", "col": 0, "pages": [575, 584], "kind": "sections", "cut": True, "start": "Τὴν μὲν δεῖξιν τῶν φαινομένων"},   # cols 1135-1154
+        {"slug": "arati_vita", "title": "Arati genus et vita", "col": 0, "pages": [584, 590], "kind": "sections", "cut": True},   # cols 1153-1166
+        {"slug": "theodorus_gaza_de_mensibus", "title": "Theodorus Gaza, De mensibus", "col": 0, "pages": [591, 615], "kind": "sections"},   # cols 1167-1216
+        {"slug": "maximus_computus_ecclesiasticus", "title": "Maximus Confessor, Computus ecclesiasticus", "col": 0, "pages": [616, 646], "kind": "sections"},   # cols 1217-1278
+        {"slug": "isaacus_argyrus_computus", "title": "Isaacus Argyrus, Computus ecclesiasticus", "col": 0, "pages": [647, 671], "kind": "sections"},   # cols 1279-1328
+        {"slug": "andreas_methodus_cycli_solaris_et_lunaris", "title": "Andreas Hierosolymitanus (attributed), Methodus investigandi cycli solis et lunae", "col": 0, "pages": [672, 674], "kind": "sections", "cut": True},   # cols 1329-1334
+        {"slug": "aetius_de_significationibus_stellarum", "title": "Aetius, De significationibus stellarum", "col": 0, "pages": [674, 676], "kind": "sections", "cut": True},   # cols 1333-1338
     ],
     23: [
-        # Eusebius of Caesarea V: Commentaria in Psalmos.  Main scan IA patrologiae_cursus_completus_gr_vol_023; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_23_provisional", "title": "PG 23: Eusebius of Caesarea V: Commentaria in Psalmos (provisional, to be split after the OCR)", "col": 0, "pages": [1, 733], "kind": "sections"},
+        # PG 23: from the DCO column table
+        {"slug": "eusebius_in_psalmos", "title": "Eusebius Caesariensis, Commentarii in Psalmos (Ps. 1-118, with the prefaces)", "col": 0, "pages": [40, 725], "kind": "sections"},   # cols 65-1396
     ],
     24: [
-        # Eusebius of Caesarea VI: Commentaria in Isaiam, in Lucam, Contra Marcellum, De ecclesiastica theologia and others.  Main scan IA patrologiae_cursus_completus_gr_vol_024; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_24_provisional", "title": "PG 24: Eusebius of Caesarea VI: Commentaria in Isaiam, in Lucam, Contra Marcellum, De ecclesiastica theologia and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 627], "kind": "sections"},
+        # PG 24: from the DCO column table; the twelve Latin opuscula not included
+        {"slug": "eusebius_in_psalmos_supplementum", "title": "Eusebius Caesariensis, Commentariorum in Psalmos supplementum (Ps. 119-150)", "col": 0, "pages": [22, 55], "kind": "sections"},   # cols 9-76
+        {"slug": "eusebius_in_proverbia", "title": "Eusebius Caesariensis, Fragmenta in Proverbia", "col": 0, "pages": [55, 56], "kind": "sections", "cut": True},   # cols 75-78
+        {"slug": "eusebius_in_isaiam", "title": "Eusebius Caesariensis, Commentarii in Isaiam", "col": 0, "pages": [58, 280], "kind": "sections"},   # cols 81-526
+        {"slug": "eusebius_in_danielem", "title": "Eusebius Caesariensis, Fragmenta in Danielem", "col": 0, "pages": [280, 281], "kind": "sections", "cut": True},   # cols 525-528
+        {"slug": "eusebius_in_lucam", "title": "Eusebius Caesariensis, Commentarii in Lucam", "col": 0, "pages": [282, 320], "kind": "sections"},   # cols 529-606
+        {"slug": "eusebius_in_hebraeos", "title": "Eusebius Caesariensis, Fragmentum in Epistolam ad Hebraeos", "col": 0, "pages": [320, 320], "kind": "sections", "cut": True, "start": "Λέχεται γὰρ κατα"},   # cols 605-606
+        {"slug": "eusebius_de_theophania", "title": "Eusebius Caesariensis, De theophania fragmenta", "col": 0, "pages": [322, 362], "kind": "sections"},   # cols 609-690
+        {"slug": "eusebius_de_solemnitate_paschali", "title": "Eusebius Caesariensis, De solemnitate paschali", "col": 0, "pages": [364, 370], "kind": "sections"},   # cols 693-706
+        {"slug": "eusebius_contra_marcellum", "title": "Eusebius Caesariensis, Contra Marcellum libri II", "col": 0, "pages": [371, 430], "kind": "sections"},   # cols 707-826
+        {"slug": "eusebius_de_ecclesiastica_theologia", "title": "Eusebius Caesariensis, De ecclesiastica theologia libri III", "col": 0, "pages": [430, 540], "kind": "sections", "cut": True},   # cols 825-1046
     ],
     163: [
-        # Philosophumena (Hippolytus, Refutatio omnium haeresium).  Main scan IA patrologiae_cursus_completus_gr_vol_016c; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "philosophumena_provisional", "title": "PG 16.3: Philosophumena (Hippolytus, Refutatio omnium haeresium) (provisional, to be split after the OCR)", "col": 0, "pages": [335, 523], "kind": "sections"},
+        # PG 16.3 (internal number 163): Philosophumena (PG 16.3, cols. 3017-3454); the title page and the Hexapla pages not included
+        {"slug": "hippolytus_refutatio_omnium_haeresium", "title": "Hippolytus Romanus (under Origen's name), Refutatio omnium haeresium (Philosophumena), libri I, IV-X", "col": 0, "pages": [340, 581], "kind": "sections"},   # cols 3017-3454
     ],
     1: [
         # PG 1: Clement of Rome, Apostolic Constitutions (from Migne's column table and the running heads; the Latin prolegomena, the Syriac Epistolae ad virgines in Latin, the Latin Decretals and Rufinus' Latin Recognitiones not included)
@@ -1081,48 +1188,267 @@ WORKS = {
         {"slug": "palamas_prosopopoeiae", "title": "Gregorius Palamas, Prosopopoeiae (Animae accusatio et corporis defensio)", "col": 0, "pages": [702, 714], "kind": "sections"},   # cols 1347-1372
     ],
     151: [
-        # Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents.  Main scan IA PatrologiaGraeca Vol. 151; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_151_provisional", "title": "PG 151: Gregory Palamas II; Tomi synodici in causa Palamitarum and other documents (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+        # PG 151: from the DCO column table, one file per homily; Latin notices, Barlaam's Latin letters and Ethica and the index of the homilies not included
+        {"slug": "palamas_homilia_01", "title": "Gregorius Palamas, Homilia I", "col": 0, "pages": [5, 9], "kind": "sections", "cut": True},   # cols 9-18
+        {"slug": "palamas_homilia_02", "title": "Gregorius Palamas, Homilia II", "col": 0, "pages": [9, 16], "kind": "sections", "cut": True},   # cols 17-32
+        {"slug": "palamas_homilia_03", "title": "Gregorius Palamas, Homilia III", "col": 0, "pages": [16, 26], "kind": "sections", "cut": True},   # cols 31-48
+        {"slug": "palamas_homilia_04", "title": "Gregorius Palamas, Homilia IV", "col": 0, "pages": [26, 34], "kind": "sections", "cut": True},   # cols 47-64
+        {"slug": "palamas_homilia_05", "title": "Gregorius Palamas, Homilia V", "col": 0, "pages": [34, 40], "kind": "sections", "cut": True},   # cols 63-76
+        {"slug": "palamas_homilia_06", "title": "Gregorius Palamas, Homilia VI", "col": 0, "pages": [40, 46], "kind": "sections", "cut": True},   # cols 75-88
+        {"slug": "palamas_homilia_07", "title": "Gregorius Palamas, Homilia VII", "col": 0, "pages": [46, 49], "kind": "sections", "cut": True},   # cols 87-94
+        {"slug": "palamas_homilia_08", "title": "Gregorius Palamas, Homilia VIII", "col": 0, "pages": [49, 54], "kind": "sections", "cut": True},   # cols 93-104
+        {"slug": "palamas_homilia_09", "title": "Gregorius Palamas, Homilia IX", "col": 0, "pages": [54, 60], "kind": "sections", "cut": True},   # cols 103-112
+        {"slug": "palamas_homilia_10", "title": "Gregorius Palamas, Homilia X", "col": 0, "pages": [60, 66], "kind": "sections", "cut": True},   # cols 111-124
+        {"slug": "palamas_homilia_11", "title": "Gregorius Palamas, Homilia XI", "col": 0, "pages": [66, 77], "kind": "sections", "cut": True},   # cols 123-146
+        {"slug": "palamas_homilia_12", "title": "Gregorius Palamas, Homilia XII", "col": 0, "pages": [77, 83], "kind": "sections", "cut": True},   # cols 145-158
+        {"slug": "palamas_homilia_13", "title": "Gregorius Palamas, Homilia XIII", "col": 0, "pages": [83, 87], "kind": "sections", "cut": True},   # cols 157-166
+        {"slug": "palamas_homilia_14", "title": "Gregorius Palamas, Homilia XIV", "col": 0, "pages": [87, 93], "kind": "sections", "cut": True},   # cols 165-178
+        {"slug": "palamas_homilia_15", "title": "Gregorius Palamas, Homilia XV", "col": 0, "pages": [93, 99], "kind": "sections", "cut": True},   # cols 177-190
+        {"slug": "palamas_homilia_16", "title": "Gregorius Palamas, Homilia XVI", "col": 0, "pages": [99, 114], "kind": "sections", "cut": True},   # cols 189-220
+        {"slug": "palamas_homilia_17", "title": "Gregorius Palamas, Homilia XVII", "col": 0, "pages": [114, 122], "kind": "sections", "cut": True},   # cols 219-236
+        {"slug": "palamas_homilia_18", "title": "Gregorius Palamas, Homilia XVIII", "col": 0, "pages": [122, 128], "kind": "sections", "cut": True},   # cols 235-248
+        {"slug": "palamas_homilia_19", "title": "Gregorius Palamas, Homilia XIX", "col": 0, "pages": [128, 137], "kind": "sections", "cut": True},   # cols 247-266
+        {"slug": "palamas_homilia_20", "title": "Gregorius Palamas, Homilia XX", "col": 0, "pages": [137, 142], "kind": "sections", "cut": True},   # cols 265-276
+        {"slug": "palamas_homilia_21", "title": "Gregorius Palamas, Homilia XXI", "col": 0, "pages": [142, 147], "kind": "sections", "cut": True},   # cols 275-286
+        {"slug": "palamas_homilia_22", "title": "Gregorius Palamas, Homilia XXII", "col": 0, "pages": [147, 153], "kind": "sections", "cut": True},   # cols 285-298
+        {"slug": "palamas_homilia_23", "title": "Gregorius Palamas, Homilia XXIII", "col": 0, "pages": [153, 158], "kind": "sections", "cut": True},   # cols 297-308
+        {"slug": "palamas_homilia_24", "title": "Gregorius Palamas, Homilia XXIV", "col": 0, "pages": [158, 164], "kind": "sections", "cut": True},   # cols 307-320
+        {"slug": "palamas_homilia_25", "title": "Gregorius Palamas, Homilia XXV", "col": 0, "pages": [164, 170], "kind": "sections", "cut": True},   # cols 319-332
+        {"slug": "palamas_homilia_26", "title": "Gregorius Palamas, Homilia XXVI", "col": 0, "pages": [170, 175], "kind": "sections", "cut": True},   # cols 331-342
+        {"slug": "palamas_homilia_27", "title": "Gregorius Palamas, Homilia XXVII", "col": 0, "pages": [175, 180], "kind": "sections", "cut": True},   # cols 341-354
+        {"slug": "palamas_homilia_28", "title": "Gregorius Palamas, Homilia XXVIII", "col": 0, "pages": [180, 185], "kind": "sections", "cut": True},   # cols 353-364
+        {"slug": "palamas_homilia_29", "title": "Gregorius Palamas, Homilia XXIX", "col": 0, "pages": [185, 191], "kind": "sections", "cut": True},   # cols 363-376
+        {"slug": "palamas_homilia_30", "title": "Gregorius Palamas, Homilia XXX", "col": 0, "pages": [191, 195], "kind": "sections", "cut": True},   # cols 375-388
+        {"slug": "palamas_homilia_31", "title": "Gregorius Palamas, Homilia XXXI", "col": 0, "pages": [195, 201], "kind": "sections", "cut": True},   # cols 387-402
+        {"slug": "palamas_homilia_32", "title": "Gregorius Palamas, Homilia XXXII", "col": 0, "pages": [201, 206], "kind": "sections", "cut": True},   # cols 401-412
+        {"slug": "palamas_homilia_33", "title": "Gregorius Palamas, Homilia XXXIII", "col": 0, "pages": [206, 212], "kind": "sections", "cut": True},   # cols 411-424
+        {"slug": "palamas_homilia_34", "title": "Gregorius Palamas, Homilia XXXIV", "col": 0, "pages": [212, 217], "kind": "sections", "cut": True},   # cols 423-434
+        {"slug": "palamas_homilia_35", "title": "Gregorius Palamas, Homilia XXXV", "col": 0, "pages": [217, 223], "kind": "sections", "cut": True},   # cols 433-450
+        {"slug": "palamas_homilia_36", "title": "Gregorius Palamas, Homilia XXXVI", "col": 0, "pages": [223, 228], "kind": "sections", "cut": True},   # cols 449-460
+        {"slug": "palamas_homilia_37", "title": "Gregorius Palamas, Homilia XXXVII", "col": 0, "pages": [228, 233], "kind": "sections", "cut": True},   # cols 459-474
+        {"slug": "palamas_homilia_38", "title": "Gregorius Palamas, Homilia XXXVIII", "col": 0, "pages": [234, 237], "kind": "sections", "cut": True},   # cols 473-486
+        {"slug": "palamas_homilia_39", "title": "Gregorius Palamas, Homilia XXXIX", "col": 0, "pages": [238, 241], "kind": "sections", "cut": True},   # cols 485-496
+        {"slug": "palamas_homilia_40", "title": "Gregorius Palamas, Homilia XL", "col": 0, "pages": [241, 250], "kind": "sections", "cut": True},   # cols 495-514
+        {"slug": "palamas_homilia_41", "title": "Gregorius Palamas, Homilia XLI", "col": 0, "pages": [250, 256], "kind": "sections", "cut": True},   # cols 513-526
+        {"slug": "palamas_homilia_42", "title": "Gregorius Palamas, Homilia XLII", "col": 0, "pages": [256, 261], "kind": "sections", "cut": True},   # cols 525-536
+        {"slug": "palamas_homilia_43", "title": "Gregorius Palamas, Homilia XLIII", "col": 0, "pages": [261, 267], "kind": "sections", "cut": True},   # cols 535-548
+        {"slug": "philotheus_encomium_palamae", "title": "Philotheus Constantinopolitanus, Encomium S. Gregorii Palamae", "col": 0, "pages": [268, 318], "kind": "sections"},   # cols 551-656
+        {"slug": "nilus_encomium_palamae", "title": "Nilus Constantinopolitanus, Encomium S. Gregorii Palamae", "col": 0, "pages": [318, 329], "kind": "sections", "cut": True},   # cols 655-678
+        {"slug": "tomus_synodicus_i_contra_barlaam_et_acindynum", "title": "Tomus synodicus I contra Barlaam et Acindynum (1341)", "col": 0, "pages": [330, 338], "kind": "sections"},   # cols 679-692
+        {"slug": "tomus_synodicus_ii_contra_prochorum_cydonium", "title": "Tomus synodicus II contra Prochorum Cydonium (1368)", "col": 0, "pages": [339, 350], "kind": "sections"},   # cols 693-716
+        {"slug": "tomus_synodicus_iii_contra_barlaamitas", "title": "Tomus synodicus III contra Barlaamitas et Acindynianos (1351)", "col": 0, "pages": [351, 374], "kind": "sections"},   # cols 717-764
+        {"slug": "palamas_confessio_fidei", "title": "Gregorius Palamas, Confessio fidei", "col": 0, "pages": [374, 376], "kind": "sections", "cut": True, "start": "Εἷς Θεὸς πρὸ πάντων"},   # cols 763-768
+        {"slug": "relatio_pontificum_ad_annam_palaeologinam", "title": "Relatio pontificum ad Annam Palaeologinam", "col": 0, "pages": [376, 377], "kind": "sections", "cut": True, "start": "Κρατίστὴ καὶ ἄγία"},   # cols 767-770
+        {"slug": "cantacuzenus_rescriptum_contra_calecam", "title": "Joannes Cantacuzenus, Rescriptum confirmans synodalem sententiam contra Joannem Calecam", "col": 0, "pages": [377, 389], "kind": "sections", "cut": True},   # cols 769-774
+        {"slug": "philotheus_contra_gregoram", "title": "Philotheus Constantinopolitanus, Contra Gregoram antirrhetici libri XII", "col": 0, "pages": [389, 573], "kind": "sections", "cut": True},   # cols 773-1138
+        {"slug": "philotheus_appendix_contra_gregoram", "title": "Philotheus Constantinopolitanus, Contra Gregoram: sermones additi", "col": 0, "pages": [574, 589], "kind": "sections"},   # cols 1139-1170
+        {"slug": "philotheus_epilogus", "title": "Philotheus Constantinopolitanus, Contra Gregoram: epilogus", "col": 0, "pages": [589, 597], "kind": "sections", "cut": True, "start": "Ἀλλὰ καιρὸς ἂν ειη"},   # cols 1169-1186
+        {"slug": "acindynus_de_essentia_et_operatione", "title": "Gregorius Acindynus, De essentia et operatione Dei libri II", "col": 0, "pages": [600, 625], "kind": "sections"},   # cols 1191-1242
+        {"slug": "barlaamus_de_papae_principatu", "title": "Barlaamus Calaber, Liber de primatu papae", "col": 0, "pages": [632, 644], "kind": "sections"},   # cols 1255-1280
     ],
     152: [
-        # Manuel Calecas, Contra Graecorum errores; John Cyparissiotes.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_152; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_152_provisional", "title": "PG 152: Manuel Calecas, Contra Graecorum errores; John Cyparissiotes (provisional, to be split after the OCR)", "col": 0, "pages": [1, 737], "kind": "sections"},
+        # PG 152: from the DCO column table; Calecas' Contra Graecorum errores and the Decades of Cyparissiotes are printed in Latin only and not included
+        {"slug": "calecas_adversus_graecos_liber_iv", "title": "Manuel Calecas, Adversus errores Graecorum liber IV (the parts printed in Greek)", "col": 0, "pages": [114, 141], "kind": "sections"},   # cols 227-282
+        {"slug": "calecas_de_essentia_et_operatione", "title": "Manuel Calecas, De essentia et operatione", "col": 0, "pages": [142, 214], "kind": "sections"},   # cols 283-428
+        {"slug": "calecas_de_fide_deque_principiis", "title": "Manuel Calecas, De fide deque principiis catholicae fidei", "col": 0, "pages": [215, 331], "kind": "sections"},   # cols 429-662
+        {"slug": "cyparissiotes_palamiticarum_transgressionum_sermo_i", "title": "Joannes Cyparissiotes, Palamiticarum transgressionum sermo I", "col": 0, "pages": [332, 349], "kind": "sections"},   # cols 663-698
+        {"slug": "cyparissiotes_contra_palamitarum_ecclesiam", "title": "Joannes Cyparissiotes, Palamiticam Ecclesiam non esse Christi Ecclesiam (sermo IV)", "col": 0, "pages": [350, 369], "kind": "sections"},   # cols 699-738
+        {"slug": "matthaeus_cantacuzenus_in_canticum", "title": "Matthaeus Cantacuzenus, Commentarius in Canticum canticorum", "col": 0, "pages": [499, 542], "kind": "sections"},   # cols 997-1084
+        {"slug": "joannes_glycys_acta_patriarchica", "title": "Joannes XIII Glycys, Constitutiones et acta patriarchalia", "col": 0, "pages": [543, 579], "kind": "sections"},   # cols 1085-1158
+        {"slug": "esaias_acta_patriarchica", "title": "Esaias Constantinopolitanus, Constitutiones et acta patriarchalia", "col": 0, "pages": [580, 607], "kind": "sections"},   # cols 1159-1214
+        {"slug": "joannes_calecas_acta_patriarchica", "title": "Joannes XIV Calecas, Constitutiones et acta patriarchalia", "col": 0, "pages": [608, 642], "kind": "sections"},   # cols 1215-1284
+        {"slug": "isidorus_acta_patriarchica", "title": "Isidorus I Constantinopolitanus, Constitutiones et acta patriarchalia", "col": 0, "pages": [642, 651], "kind": "sections", "cut": True},   # cols 1283-1302
+        {"slug": "callistus_et_philotheus_acta_patriarchica", "title": "Callistus I et Philotheus Constantinopolitani, Constitutiones et acta patriarchalia", "col": 0, "pages": [652, 730], "kind": "sections"},   # cols 1303-1460
     ],
     153: [
-        # John VI Cantacuzenus I: Historiae, libri I-III.  Main scan IA patrologiaecurs36hopfgoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_153_provisional", "title": "PG 153: John VI Cantacuzenus I: Historiae, libri I-III (provisional, to be split after the OCR)", "col": 0, "pages": [1, 685], "kind": "sections"},
+        # PG 153: from the DCO column table; Latin prolegomena not included
+        {"slug": "cantacuzenus_historiae_i_iii", "title": "Joannes VI Cantacuzenus, Historiarum libri I-III", "col": 0, "pages": [28, 667], "kind": "sections"},   # cols 41-1300
     ],
     154: [
-        # John VI Cantacuzenus II: Historiae (end); Apologiae and Orationes contra Mahometem.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_154; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_154_provisional", "title": "PG 154: John VI Cantacuzenus II: Historiae (end); Apologiae and Orationes contra Mahometem (provisional, to be split after the OCR)", "col": 0, "pages": [1, 653], "kind": "sections"},
+        # PG 154: from the DCO column table; Latin notices and the index not included
+        {"slug": "cantacuzenus_historiae_iv", "title": "Joannes VI Cantacuzenus, Historiarum liber IV", "col": 0, "pages": [8, 183], "kind": "sections"},   # cols 15-370
+        {"slug": "cantacuzenus_contra_sectam_mahometicam_apologiae", "title": "Joannes VI Cantacuzenus, Contra sectam Mahometicam apologiae IV", "col": 0, "pages": [184, 290], "kind": "sections"},   # cols 371-584
+        {"slug": "cantacuzenus_contra_mahometem_orationes", "title": "Joannes VI Cantacuzenus, Contra Mahometem orationes IV", "col": 0, "pages": [290, 344], "kind": "sections", "cut": True},   # cols 583-692
+        {"slug": "christodulus_prooemium_tomi_et_tomus", "title": "Christodulus monachus (Joannes Cantacuzenus), Prooemium tomi contra Barlaam et Acindynum; Tomus synodi", "col": 0, "pages": [345, 352], "kind": "sections"},   # cols 693-708
+        {"slug": "philotheus_in_exaltationem_crucis", "title": "Philotheus Constantinopolitanus, Sermo in exaltationem S. Crucis", "col": 0, "pages": [358, 363], "kind": "sections"},   # cols 719-730
+        {"slug": "philotheus_de_mandatis", "title": "Philotheus Constantinopolitanus, De mandatis D. N. Jesu Christi", "col": 0, "pages": [363, 371], "kind": "sections", "cut": True},   # cols 729-746
+        {"slug": "philotheus_ordo_sacri_ministerii", "title": "Philotheus Constantinopolitanus, Ordo sacri ministerii", "col": 0, "pages": [371, 381], "kind": "sections", "cut": True},   # cols 745-766
+        {"slug": "philotheus_laudatio_trium_hierarcharum", "title": "Philotheus Constantinopolitanus, Laudatio SS. Basilii, Gregorii Theologi et Joannis Chrysostomi", "col": 0, "pages": [382, 408], "kind": "sections"},   # cols 767-820
+        {"slug": "philotheus_refutatio_anathematismorum_harmenopuli", "title": "Philotheus Constantinopolitanus, Refutatio anathematismorum ab Harmenopulo scriptorum", "col": 0, "pages": [409, 411], "kind": "sections"},   # cols 821-826
+        {"slug": "paulus_patriarcha_epistola_de_palamitis", "title": "Paulus patriarcha Constantinopolitanus, Epistola ad papam Urbanum V de Palamitis", "col": 0, "pages": [416, 417], "kind": "sections"},   # cols 835-838
+        {"slug": "cydonius_adversus_palamam", "title": "Demetrius Cydonius, Adversus Gregorium Palamam", "col": 0, "pages": [417, 430], "kind": "sections", "cut": True},   # cols 837-864
+        {"slug": "cydonius_de_processione_spiritus_sancti", "title": "Demetrius Cydonius, De processione Spiritus Sancti", "col": 0, "pages": [430, 477], "kind": "sections", "cut": True},   # cols 863-958
+        {"slug": "cydonius_ad_romaeos_deliberativa", "title": "Demetrius Cydonius, Oratio pro subsidio Latinorum (Ad Romaeos deliberativa)", "col": 0, "pages": [479, 502], "kind": "sections"},   # cols 961-1008
+        {"slug": "cydonius_de_non_reddenda_callipoli", "title": "Demetrius Cydonius, Oratio de non reddenda Callipoli", "col": 0, "pages": [503, 516], "kind": "sections"},   # cols 1009-1036
+        {"slug": "richardus_confutatio_alcorani", "title": "Richardus (Ricoldus), Confutatio legis Mahometicae, interprete Demetrio Cydonio", "col": 0, "pages": [517, 574], "kind": "sections"},   # cols 1037-1152
+        {"slug": "confessio_fidei_saracenis_facta", "title": "Christianae fidei confessio facta Saracenis", "col": 0, "pages": [574, 583], "kind": "sections", "cut": True},   # cols 1151-1170
+        {"slug": "cydonius_de_contemnenda_morte", "title": "Demetrius Cydonius, De contemnenda morte", "col": 0, "pages": [583, 604], "kind": "sections", "cut": True},   # cols 1169-1212
+        {"slug": "cydonius_epistola", "title": "Demetrius Cydonius, Epistola", "col": 0, "pages": [605, 606], "kind": "sections"},   # cols 1213-1216
+        {"slug": "maximus_chrysoberga_de_processione", "title": "Maximus Chrysoberga, Ad Cretenses de processione Spiritus Sancti", "col": 0, "pages": [607, 613], "kind": "sections"},   # cols 1217-1230
+        {"slug": "philotheus_selymbriensis_in_agathonicum", "title": "Philotheus Selymbriensis, Oratio in S. Agathonicum", "col": 0, "pages": [613, 617], "kind": "sections", "cut": True},   # cols 1229-1238
+        {"slug": "philotheus_sigillium", "title": "Philotheus Constantinopolitanus, Litterae patriarchales (addenda)", "col": 0, "pages": [618, 620], "kind": "sections"},   # cols 1239-1244
+        {"slug": "joannes_v_palaeologus_professio_fidei", "title": "Joannes V Palaeologus, Professio fidei Romae facta", "col": 0, "pages": [647, 652], "kind": "sections"},   # cols 1297-1308
     ],
     155: [
-        # Symeon of Thessalonica: Dialogus contra haereses, De sacramentis, De sacra liturgia and other writings.  Main scan IA PatrologiaGraeca Vol. 155; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_155_provisional", "title": "PG 155: Symeon of Thessalonica: Dialogus contra haereses, De sacramentis, De sacra liturgia and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 999], "kind": "sections"},
+        # PG 155: from the DCO column table; Latin notices and indices not included
+        {"slug": "dositheus_epistola_dedicatoria_et_praefatio", "title": "Dositheus Hierosolymitanus, Epistola dedicatoria et praefatio in Symeonem", "col": 0, "pages": [19, 22], "kind": "sections"},   # cols 25-32
+        {"slug": "symeon_dialogus_contra_haereses", "title": "Symeon Thessalonicensis, Dialogus contra omnes haereses", "col": 0, "pages": [23, 94], "kind": "sections"},   # cols 33-176
+        {"slug": "symeon_de_sacramentis", "title": "Symeon Thessalonicensis, De sacramentis", "col": 0, "pages": [94, 125], "kind": "sections", "cut": True},   # cols 175-238
+        {"slug": "symeon_de_sacro_ritu_unguenti", "title": "Symeon Thessalonicensis, De sacro ritu sancti unguenti", "col": 0, "pages": [125, 132], "kind": "sections", "cut": True},   # cols 237-252
+        {"slug": "symeon_de_sacra_liturgia", "title": "Symeon Thessalonicensis, De sacra liturgia", "col": 0, "pages": [133, 159], "kind": "sections"},   # cols 253-306
+        {"slug": "symeon_de_sacro_templo", "title": "Symeon Thessalonicensis, De sacro templo et ejus consecratione", "col": 0, "pages": [159, 187], "kind": "sections", "cut": True},   # cols 305-362
+        {"slug": "symeon_de_sacris_ordinationibus", "title": "Symeon Thessalonicensis, De sacris ordinationibus", "col": 0, "pages": [187, 241], "kind": "sections", "cut": True},   # cols 361-470
+        {"slug": "symeon_de_poenitentia", "title": "Symeon Thessalonicensis, De poenitentia", "col": 0, "pages": [241, 258], "kind": "sections", "cut": True},   # cols 469-504
+        {"slug": "symeon_de_matrimonio", "title": "Symeon Thessalonicensis, De honesto et legitimo conjugio", "col": 0, "pages": [258, 264], "kind": "sections", "cut": True},   # cols 503-516
+        {"slug": "symeon_de_ritu_sancti_olei", "title": "Symeon Thessalonicensis, De sacro ritu sancti olei", "col": 0, "pages": [264, 274], "kind": "sections", "cut": True},   # cols 515-536
+        {"slug": "symeon_de_sacra_precatione", "title": "Symeon Thessalonicensis, De sacra precatione", "col": 0, "pages": [274, 341], "kind": "sections", "cut": True},   # cols 535-670
+        {"slug": "symeon_de_ordine_sepulturae", "title": "Symeon Thessalonicensis, De fine et ordine sepulturae", "col": 0, "pages": [341, 354], "kind": "sections", "cut": True},   # cols 669-696
+        {"slug": "symeon_expositio_de_divino_templo", "title": "Symeon Thessalonicensis, Expositio de divino templo", "col": 0, "pages": [355, 389], "kind": "sections"},   # cols 697-750
+        {"slug": "symeon_expositio_symboli", "title": "Symeon Thessalonicensis, Expositio sacri Symboli", "col": 0, "pages": [390, 415], "kind": "sections"},   # cols 751-802
+        {"slug": "symeon_expositio_vocum_symboli", "title": "Symeon Thessalonicensis, Expositio de sacri Symboli vocibus et dictis", "col": 0, "pages": [416, 423], "kind": "sections"},   # cols 803-818
+        {"slug": "symeon_articuli_fidei", "title": "Symeon Thessalonicensis, Articuli fidei Christianae", "col": 0, "pages": [424, 429], "kind": "sections"},   # cols 819-830
+        {"slug": "symeon_responsiones_ad_gabrielem", "title": "Symeon Thessalonicensis, Responsiones ad Gabrielem Pentapolitanum", "col": 0, "pages": [429, 490], "kind": "sections", "cut": True},   # cols 829-952
+        {"slug": "symeon_de_sacerdotio", "title": "Symeon Thessalonicensis, De sacerdotio ad monachum", "col": 0, "pages": [491, 502], "kind": "sections"},   # cols 953-976
     ],
     156: [
-        # Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes and others.  Main scan IA patrologiaecurs95migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_156_provisional", "title": "PG 156: Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 557], "kind": "sections"},
+        # PG 156: from the DCO column table and the running heads; Latin notices, the Latin Oratio in dormitionem Deiparae and the indices not included
+        {"slug": "chrysoloras_ad_joannem_imperatorem", "title": "Manuel Chrysoloras, Epistola ad Joannem imperatorem (Comparatio veteris et novae Romae)", "col": 0, "pages": [17, 32], "kind": "sections"},   # cols 23-54
+        {"slug": "chrysoloras_ad_joannem_chrysoloram", "title": "Manuel Chrysoloras, Epistola ad Joannem Chrysoloram", "col": 0, "pages": [32, 34], "kind": "sections", "cut": True},   # cols 53-58
+        {"slug": "chrysoloras_ad_demetrium_chrysoloram", "title": "Manuel Chrysoloras, Epistola ad Demetrium Chrysoloram", "col": 0, "pages": [34, 35], "kind": "sections", "cut": True, "start": "Χρυσολωρᾶς ἀημητρίῳ"},   # cols 57-60
+        {"slug": "cananus_de_bello_constantinopolitano", "title": "Joannes Cananus, De bello Constantinopolitano", "col": 0, "pages": [36, 46], "kind": "sections"},   # cols 61-82
+        {"slug": "manuel_ad_andream_asanem_de_insomniis", "title": "Manuel II Palaeologus, Epistola ad Andream Asanem de insomniis", "col": 0, "pages": [49, 51], "kind": "sections"},   # cols 87-92
+        {"slug": "manuel_dialogi_cum_mahometano", "title": "Manuel II Palaeologus, Dialogi cum Mahometano: praefatio, dialogi I-II", "col": 0, "pages": [68, 92], "kind": "sections"},   # cols 125-174
+        {"slug": "manuel_laudatio_funebris_theodori", "title": "Manuel II Palaeologus, Laudatio funebris Theodori despotae (cum argumento)", "col": 0, "pages": [93, 161], "kind": "sections"},   # cols 175-308
+        {"slug": "manuel_praecepta_educationis_regiae", "title": "Manuel II Palaeologus, Praecepta educationis regiae", "col": 0, "pages": [164, 199], "kind": "sections"},   # cols 313-384
+        {"slug": "manuel_oratio_i", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio I", "col": 0, "pages": [200, 212], "kind": "sections"},   # cols 385-410
+        {"slug": "manuel_oratio_ii", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio II", "col": 0, "pages": [212, 217], "kind": "sections", "cut": True},   # cols 409-420
+        {"slug": "manuel_oratio_iii", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio III", "col": 0, "pages": [217, 10226], "kind": "sections", "cut": True},   # cols 419-442
+        {"slug": "manuel_oratio_iv", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio IV", "col": 0, "pages": [10226, 10236], "kind": "sections", "cut": True},   # cols 441-462
+        {"slug": "manuel_oratio_v", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio V", "col": 0, "pages": [10236, 242], "kind": "sections", "cut": True},   # cols 461-484
+        {"slug": "manuel_oratio_vi", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio VI", "col": 0, "pages": [242, 260], "kind": "sections", "cut": True},   # cols 483-528
+        {"slug": "manuel_oratio_vii", "title": "Manuel II Palaeologus, Orationes ethico-politicae: Oratio VII", "col": 0, "pages": [260, 275], "kind": "sections", "cut": True},   # cols 527-558
+        {"slug": "manuel_epilogus_epistolaris", "title": "Manuel II Palaeologus, Epilogus epistolaris", "col": 0, "pages": [275, 277], "kind": "sections", "cut": True},   # cols 557-562
+        {"slug": "manuel_preces_matutinae", "title": "Manuel II Palaeologus, Oratio propitii principis; Preces matutinae", "col": 0, "pages": [277, 10294], "kind": "sections", "cut": True},   # cols 561-574
+        {"slug": "manuel_opuscula_minora", "title": "Manuel II Palaeologus, Capita compunctionis, Descriptio veris, In persona Tamerlanis", "col": 0, "pages": [284, 10298], "kind": "sections"},   # cols 575-584
+        {"slug": "anagnostes_de_excidio_thessalonicensi", "title": "Joannes Anagnostes, De excidio Thessalonicensi; Monodia", "col": 0, "pages": [289, 309], "kind": "sections"},   # cols 587-632
+        {"slug": "phrantzes_chronicon_majus", "title": "Georgius Phrantzes, Chronicon majus libri IV", "col": 0, "pages": [310, 506], "kind": "sections"},   # cols 635-1022
+        {"slug": "phrantzes_chronicon_minus", "title": "Georgius Phrantzes, Chronicon minus", "col": 0, "pages": [508, 537], "kind": "sections"},   # cols 1025-1080
     ],
     157: [
-        # George Codinus: De officiis, Excerpta de antiquitatibus Constantinopolitanis; Ducas, Historia Byzantina.  Main scan IA patrologicursus98migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_157_provisional", "title": "PG 157: George Codinus: De officiis, Excerpta de antiquitatibus Constantinopolitanis; Ducas, Historia Byzantina (provisional, to be split after the OCR)", "col": 0, "pages": [1, 618], "kind": "sections"},
+        # PG 157: from the DCO column table and the running heads; the Latin notes of Gretser and Goar (cols. 123-428) and the indices not included
+        {"slug": "codinus_de_officiis", "title": "Georgius Codinus Curopalates (attributed), De officiis magnae Ecclesiae et aulae Constantinopolitanae", "col": 0, "pages": [16, 66], "kind": "sections"},   # cols 25-122
+        {"slug": "codinus_de_originibus_constantinopolitanis", "title": "Georgius Codinus (attributed), De originibus Constantinopolitanis", "col": 0, "pages": [202, 329], "kind": "sections"},   # cols 435-634
+        {"slug": "codinus_de_annorum_et_imperatorum_serie", "title": "Georgius Codinus (attributed), De annorum et imperatorum serie ab orbe condito", "col": 0, "pages": [330, 338], "kind": "sections"},   # cols 635-652
+        {"slug": "incerti_enarrationes_chronographicae", "title": "Incerti auctoris breves enarrationes chronographicae", "col": 0, "pages": [338, 381], "kind": "sections", "cut": True, "start": "ὅτι ὁ ἅγιος Μώκιος πρώην"},   # cols 651-724
+        {"slug": "de_sepulcris_imperatorum", "title": "De sepulcris imperatorum quae sunt in templo sanctorum Apostolorum", "col": 0, "pages": [382, 388], "kind": "sections"},   # cols 725-740
+        {"slug": "ducas_historia_byzantina", "title": "Ducas Michael, Historia Byzantina", "col": 0, "pages": [390, 555], "kind": "sections"},   # cols 749-1166
+        {"slug": "chronicon_breve", "title": "Chronicon breve", "col": 0, "pages": [556, 570], "kind": "sections"},   # cols 1167-1184
     ],
     158: [
-        # Michael Glycas: Annales, Epistolae; John Argyropulos and others.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_158; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_158_provisional", "title": "PG 158: Michael Glycas: Annales, Epistolae; John Argyropulos and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 587], "kind": "sections"},
+        # PG 158: from the DCO column table; Latin dissertation, Latin-only pieces and the index not included
+        {"slug": "glycas_annales", "title": "Michael Glycas, Annales", "col": 0, "pages": [35, 339], "kind": "sections"},   # cols 9-622
+        {"slug": "glycas_epistolae", "title": "Michael Glycas, Epistolae", "col": 0, "pages": [353, 507], "kind": "sections"},   # cols 649-958
+        {"slug": "joannes_diaconus_hadrianopolitanus", "title": "Joannes diaconus Hadrianopolitanus, Versus et epistola", "col": 0, "pages": [509, 513], "kind": "sections"},   # cols 961-970
+        {"slug": "esaias_cyprius_epistola_ad_nicolaum_sclengiam", "title": "Esaias Cyprius, Epistola ad Nicolaum Sclengiam de processione Spiritus Sancti", "col": 0, "pages": [514, 516], "kind": "sections"},   # cols 971-976
+        {"slug": "hilarion_de_pane_azymo", "title": "Hilarion monachus, Sermo de pane fermentato et azymo", "col": 0, "pages": [517, 520], "kind": "sections"},   # cols 977-984
+        {"slug": "argyropulus_de_processione_spiritus_sancti", "title": "Joannes Argyropulus, De processione Spiritus Sancti", "col": 0, "pages": [524, 532], "kind": "sections"},   # cols 991-1008
+        {"slug": "agallianus_de_providentia_et_epistolae", "title": "Theodorus Agallianus, Refutatio Joannis Argyropuli", "col": 0, "pages": [534, 554], "kind": "sections"},   # cols 1011-1052
+        {"slug": "josephus_methonensis_confessio", "title": "Josephus Constantinopolitanus patriarcha, Confessio", "col": 0, "pages": [554, 555], "kind": "sections", "cut": True},   # cols 1051-1054
+        {"slug": "job_monachus_adversus_latinos", "title": "Job monachus, Adversus Latinos", "col": 0, "pages": [555, 556], "kind": "sections", "cut": True},   # cols 1053-1056
+        {"slug": "anonymus_de_mahomete", "title": "Anonymus, Vita Mahometis", "col": 0, "pages": [567, 568], "kind": "sections"},   # cols 1077-1080
     ],
     159: [
-        # Laonicus Chalcocondyles: Historiae; Leunclavius, Annales sultanorum; Leonard of Chios and others.  Main scan IA patrologiaecurs86migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_159_provisional", "title": "PG 159: Laonicus Chalcocondyles: Historiae; Leunclavius, Annales sultanorum; Leonard of Chios and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 727], "kind": "sections"},
+        # PG 159: from the DCO column table; Leunclavius' Latin works and the other Latin-only pieces not included
+        {"slug": "chalcocondyles_historiae", "title": "Laonicus Chalcocondyles, Historiarum de origine ac rebus gestis Turcarum libri X", "col": 0, "pages": [20, 281], "kind": "sections"},   # cols 13-556
+        {"slug": "plusiadenus_de_differentiis", "title": "Joannes Plusiadenus (Josephus Methonensis), De differentiis inter Graecos et Latinos (Disceptatio pro concilio Florentino)", "col": 0, "pages": [479, 511], "kind": "sections"},   # cols 959-1024
+        {"slug": "plusiadenus_responsio_ad_marcum_eugenicum", "title": "Joannes Plusiadenus (Josephus Methonensis), Responsio ad libellum Marci Eugenici", "col": 0, "pages": [511, 546], "kind": "sections", "cut": True},   # cols 1023-1094
+        {"slug": "plusiadenus_canon_in_synodum_florentinam", "title": "Joannes Plusiadenus (Josephus Methonensis), Canon in synodum Florentinam", "col": 0, "pages": [547, 550], "kind": "sections"},   # cols 1095-1102
+        {"slug": "plusiadenus_synaxarium_synodi_florentinae", "title": "Joannes Plusiadenus (Josephus Methonensis), Synaxarium synodi Florentinae", "col": 0, "pages": [550, 552], "kind": "sections", "cut": True, "start": "Ἡ ἁγία αὕτη καὶ μεγάλη σύνοδος γέγονεν"},   # cols 1101-1106
+        {"slug": "plusiadenus_expositio_pro_synodo_florentina", "title": "Joannes Plusiadenus (Josephus Methonensis), Expositio pro sancta et oecumenica synodo Florentina", "col": 0, "pages": [554, 696], "kind": "sections"},   # cols 1109-1394
     ],
     160: [
-        # Gregory Mammas; Gennadius Scholarius; George Gemistus Plethon and others.  Main scan IA patrologiaecurs121migngoog; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_160_provisional", "title": "PG 160: Gregory Mammas; Gennadius Scholarius; George Gemistus Plethon and others (provisional, to be split after the OCR)", "col": 0, "pages": [1, 661], "kind": "sections"},
+        # PG 160: from the DCO column table and the Greek text of the first pages; Latin notices not included
+        {"slug": "gregorius_mammas_apologia_contra_ephesii_confessionem", "title": "Gregorius Mammas, Apologia contra Ephesii confessionem", "col": 0, "pages": [12, 60], "kind": "sections"},   # cols 13-110
+        {"slug": "gregorius_mammas_responsio_ad_epistolam_ephesii", "title": "Gregorius Mammas, Responsio ad epistolam encyclicam Marci Ephesii", "col": 0, "pages": [61, 109], "kind": "sections"},   # cols 111-204
+        {"slug": "gregorius_mammas_ad_imperatorem_trapezuntium", "title": "Gregorius Mammas, Ad imperatorem Trapezuntium", "col": 0, "pages": [110, 131], "kind": "sections"},   # cols 205-248
+        {"slug": "historia_patriarchica_excerptum_de_gennadio", "title": "Excerptum ex patriarchica Constantinopoleos historia de Gennadio", "col": 0, "pages": [162, 165], "kind": "sections"},   # cols 311-318
+        {"slug": "gennadius_confessio_fidei_i", "title": "Gennadius Scholarius, Confessio fidei prior (dialogus)", "col": 0, "pages": [166, 172], "kind": "sections"},   # cols 319-332
+        {"slug": "gennadius_confessio_fidei_ii", "title": "Gennadius Scholarius, Confessio fidei posterior", "col": 0, "pages": [183, 192], "kind": "sections"},   # cols 333-352
+        {"slug": "gennadius_de_sacramentali_corpore", "title": "Gennadius Scholarius, Homilia de sacramentali corpore Christi", "col": 0, "pages": [192, 203], "kind": "sections", "cut": True},   # cols 351-374
+        {"slug": "gennadius_alia_homilia_de_eucharistia", "title": "Gennadius Scholarius, De eodem argumento homilia altera", "col": 0, "pages": [204, 206], "kind": "sections"},   # cols 375-380
+        {"slug": "scholarius_orationes_praefatio", "title": "Georgius Scholarius, Orationes in synodo Florentina habitae: praefatio", "col": 0, "pages": [207, 209], "kind": "sections"},   # cols 381-386
+        {"slug": "scholarius_de_pace_et_auxilio_patriae", "title": "Georgius Scholarius, De pace deque ferendo patriae auxilio", "col": 0, "pages": [209, 221], "kind": "sections", "cut": True},   # cols 385-406
+        {"slug": "scholarius_oratio_i", "title": "Georgius Scholarius, Oratio I ad synodum oecumenicam", "col": 0, "pages": [221, 237], "kind": "sections", "cut": True},   # cols 405-438
+        {"slug": "scholarius_oratio_ii", "title": "Georgius Scholarius, Oratio II", "col": 0, "pages": [238, 254], "kind": "sections"},   # cols 439-476
+        {"slug": "scholarius_oratio_iii", "title": "Georgius Scholarius, Oratio III", "col": 0, "pages": [254, 10268], "kind": "sections", "cut": True},   # cols 475-526
+        {"slug": "gennadius_precatio", "title": "Gennadius Scholarius, Precatio ad Dominum nostrum Jesum Christum", "col": 0, "pages": [10268, 280], "kind": "sections"},   # cols 525-528
+        {"slug": "marcus_ephesius_verba_morientis_et_responsio_scholarii", "title": "Marcus Ephesius, Verba morientis ad Georgium Scholarium; Responsio Scholarii", "col": 0, "pages": [281, 285], "kind": "sections"},   # cols 529-538
+        {"slug": "gennadius_de_praedestinatione_ad_josephum", "title": "Gennadius Scholarius, Epistola de praedestinatione ad Josephum exarchum", "col": 0, "pages": [285, 310], "kind": "sections", "cut": True},   # cols 537-566
+        {"slug": "gennadius_de_deo_uno_in_trinitate", "title": "Gennadius Scholarius, De Deo in Trinitate uno adversus atheos et polytheistas", "col": 0, "pages": [311, 325], "kind": "sections"},   # cols 567-596
+        {"slug": "scholarius_epistola_ad_plethonem", "title": "Georgius Scholarius, Epistola ad Plethonem", "col": 0, "pages": [327, 343], "kind": "sections"},   # cols 599-632
+        {"slug": "gennadius_ad_josephum_exarchum", "title": "Gennadius Scholarius, Epistola ad Josephum exarchum de libro Gemisti", "col": 0, "pages": [344, 351], "kind": "sections"},   # cols 633-648
+        {"slug": "gennadius_contra_acindynistas", "title": "Gennadius Scholarius, Responsio ad amicum contra Acindynistas", "col": 0, "pages": [352, 359], "kind": "sections"},   # cols 649-664
+        {"slug": "scholarius_de_processione_spiritus_sancti", "title": "Georgius Scholarius, De processione Spiritus Sancti", "col": 0, "pages": [360, 384], "kind": "sections"},   # cols 665-714
+        {"slug": "scholarius_de_additione_ad_symbolum", "title": "Georgius Scholarius, De additione ad Symbolum", "col": 0, "pages": [384, 393], "kind": "sections", "cut": True},   # cols 713-732
+        {"slug": "scholarius_de_haeresi_simoniaca", "title": "Georgius Scholarius, De haeresi Simoniaca", "col": 0, "pages": [393, 396], "kind": "sections", "cut": True},   # cols 731-738
+        {"slug": "scholarius_de_jejunio_sabbatino", "title": "Georgius Scholarius, De jejunio Sabbatino Latinorum", "col": 0, "pages": [396, 399], "kind": "sections", "cut": True},   # cols 737-744
+        {"slug": "scholarius_ad_marcum_ephesi", "title": "Georgius Scholarius, Epistola ad Marcum Ephesi metropolitam; fragmenta", "col": 0, "pages": [399, 401], "kind": "sections", "cut": True},   # cols 743-748
+        {"slug": "gennadius_et_notaras_epistolae_amoebaeae", "title": "Gennadius et Lucas Notaras, Epistolae amoebaeae", "col": 0, "pages": [401, 411], "kind": "sections", "cut": True},   # cols 747-768
+        {"slug": "gennadius_expositio_inscriptionis_sepulcri_constantini", "title": "Gennadius Scholarius, Expositio litterarum in sepulcro Constantini Magni", "col": 0, "pages": [411, 412], "kind": "sections", "cut": True},   # cols 767-770
+        {"slug": "charitonymus_laudatio_plethonis", "title": "Hieronymus Charitonymus, Laudatio Plethonis", "col": 0, "pages": [432, 435], "kind": "sections"},   # cols 805-812
+        {"slug": "gregorius_monachus_monodia_in_plethonem", "title": "Gregorius monachus, Monodia in Plethonem", "col": 0, "pages": [435, 439], "kind": "sections", "cut": True},   # cols 811-820
+        {"slug": "pletho_de_rebus_peloponnesiacis_i", "title": "Georgius Gemistus Pletho, De rebus Peloponnesiacis oratio I", "col": 0, "pages": [440, 449], "kind": "sections"},   # cols 821-840
+        {"slug": "pletho_de_rebus_peloponnesiacis_ii", "title": "Georgius Gemistus Pletho, De rebus Peloponnesiacis oratio II", "col": 0, "pages": [450, 10438], "kind": "sections"},   # cols 841-866
+        {"slug": "pletho_de_virtutibus", "title": "Georgius Gemistus Pletho, De virtutibus", "col": 0, "pages": [10438, 469], "kind": "sections", "cut": True, "start": "Ἀρετή ἐστιν ἕξις"},   # cols 865-882
+        {"slug": "pletho_de_platonis_et_aristotelis_differentia", "title": "Georgius Gemistus Pletho, De Platonicae et Aristotelicae philosophiae differentia", "col": 0, "pages": [473, 492], "kind": "sections"},   # cols 889-934
+        {"slug": "pletho_laudatio_funebris_cleopae", "title": "Georgius Gemistus Pletho, Laudatio funebris Cleopae", "col": 0, "pages": [497, 513], "kind": "sections"},   # cols 939-952
+        {"slug": "pletho_laudatio_funebris_helenae", "title": "Georgius Gemistus Pletho, Laudatio funebris Helenae Palaeologinae", "col": 0, "pages": [513, 516], "kind": "sections", "cut": True},   # cols 951-958
+        {"slug": "pletho_de_legibus_fragmenta", "title": "Georgius Gemistus Pletho, Fragmenta ex libro De legibus", "col": 0, "pages": [516, 524], "kind": "sections", "cut": True},   # cols 957-974
+        {"slug": "pletho_zoroastreorum_et_platonicorum_dogmatum_compendium", "title": "Georgius Gemistus Pletho, Zoroastreorum et Platonicorum dogmatum compendium", "col": 0, "pages": [524, 524], "kind": "sections", "cut": True},   # cols 973-974
+        {"slug": "pletho_contra_dogma_latinorum", "title": "Georgius Gemistus Pletho, Contra dogma Latinorum de processione Spiritus Sancti", "col": 0, "pages": [525, 537], "kind": "sections"},   # cols 975-980
+        {"slug": "pletho_contra_scholarium_pro_platone", "title": "Georgius Gemistus Pletho, Contra Scholarii defensionem Aristotelis", "col": 0, "pages": [538, 557], "kind": "sections"},   # cols 981-1020
+        {"slug": "camariota_synopsis_rhetoricae", "title": "Matthaeus Camariota, Synopsis rhetoricae", "col": 0, "pages": [558, 579], "kind": "sections"},   # cols 1021-1060
+        {"slug": "camariota_lamentatio_de_cpoli_capta", "title": "Matthaeus Camariota, Lamentatio de Constantinopoli capta", "col": 0, "pages": [579, 584], "kind": "sections", "cut": True, "start": "Οὐ θρηνήσω μου"},   # cols 1059-1070
+        {"slug": "marcus_eugenicus_de_corpore_et_sanguine_christi", "title": "Marcus Eugenicus, De corpore et sanguine Christi", "col": 0, "pages": [589, 594], "kind": "sections"},   # cols 1079-1090
+        {"slug": "marcus_eugenicus_epistolae", "title": "Marcus Eugenicus, Epistolae ad Georgium Scholarium, ad Theophanem; De additamento in Symbolo; epigrammata", "col": 0, "pages": [595, 601], "kind": "sections"},   # cols 1091-1104
+        {"slug": "gennadius_de_divina_providentia_i", "title": "Gennadius Scholarius, De divina providentia et praedestinatione liber I", "col": 0, "pages": [602, 612], "kind": "sections"},   # cols 1105-1126
+        {"slug": "gennadius_de_divina_providentia_iii", "title": "Gennadius Scholarius, De divina providentia liber III", "col": 0, "pages": [612, 618], "kind": "sections", "cut": True},   # cols 1125-1138
+        {"slug": "gennadius_de_divina_providentia_iv", "title": "Gennadius Scholarius, De divina providentia liber IV", "col": 0, "pages": [618, 624], "kind": "sections", "cut": True},   # cols 1137-1150
+        {"slug": "gennadius_de_divina_providentia_v", "title": "Gennadius Scholarius, De divina providentia liber V", "col": 0, "pages": [624, 627], "kind": "sections", "cut": True},   # cols 1149-1156
+        {"slug": "gennadius_de_christi_humanatione", "title": "Gennadius Scholarius, De Christi humanatione", "col": 0, "pages": [628, 630], "kind": "sections"},   # cols 1157-1162
+        {"slug": "marcus_eugenicus_expositio_officii_ecclesiastici", "title": "Marcus Eugenicus, Expositio officii ecclesiastici", "col": 0, "pages": [631, 646], "kind": "sections"},   # cols 1163-1194
+        {"slug": "marcus_eugenicus_de_vitae_termino", "title": "Marcus Eugenicus, Epistola de vitae termino ad Isidorum", "col": 0, "pages": [646, 649], "kind": "sections", "cut": True},   # cols 1193-1200
+        {"slug": "nicolaus_v_epistola_ad_constantinum", "title": "Nicolaus V papa, Epistola ad Constantinum Palaeologum (Graece)", "col": 0, "pages": [650, 655], "kind": "sections"},   # cols 1201-1212
     ],
     161: [
-        # Bessarion: Refutatio capitum Marci Ephesii, Apologia inscriptionum Vecci and other writings.  Main scan IA bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1866_161; Greek and Latin in parallel columns - provisional, split after the OCR (DCO column table)
-        {"slug": "opera_vol_161_provisional", "title": "PG 161: Bessarion: Refutatio capitum Marci Ephesii, Apologia inscriptionum Vecci and other writings (provisional, to be split after the OCR)", "col": 0, "pages": [1, 653], "kind": "sections"},
+        # PG 161: from the DCO column table and the Greek text of the first pages; Latin notices and Latin-only pieces not included
+        {"slug": "apostolius_oratio_funebris_in_bessarionem", "title": "Michael Apostolius, Oratio funebris in Bessarionem (Roman column numbers CXXVII-CXL)", "col": 0, "pages": [66, 72], "kind": "sections"},   # cols CXXVII-CXL
+        {"slug": "scholarius_responsio_ad_syllogismos_marci", "title": "Georgius Scholarius, Responsio ad syllogismos Marci Ephesii", "col": 0, "pages": [85, 149], "kind": "sections"},   # cols 9-138
+        {"slug": "bessarion_refutatio_syllogismorum_marci", "title": "Bessarion, Refutatio syllogismorum Marci Ephesii", "col": 0, "pages": [149, 202], "kind": "sections", "cut": True},   # cols 137-244
+        {"slug": "bessarion_apologia_inscriptionum_vecci", "title": "Bessarion, Apologia inscriptionum Joannis Vecci adversus Palamam", "col": 0, "pages": [202, 224], "kind": "sections", "cut": True},   # cols 243-288
+        {"slug": "planudes_syllogismi_cum_refutatione", "title": "Maximus Planudes, Syllogismi de processione Spiritus Sancti, cum refutationibus Demetrii Cydonii et Bessarionis", "col": 0, "pages": [235, 239], "kind": "sections"},   # cols 309-318
+        {"slug": "bessarion_ad_alexium_lascarin", "title": "Bessarion, De processione Spiritus Sancti ad Alexium Lascarin Philanthropinum", "col": 0, "pages": [241, 283], "kind": "sections"},   # cols 321-406
+        {"slug": "bessarion_epistola_encyclica", "title": "Bessarion, Epistola encyclica ad Graecos", "col": 0, "pages": [305, 321], "kind": "sections"},   # cols 449-482
+        {"slug": "bessarion_epitome_asceticorum_basilii", "title": "Bessarion, Epitome asceticorum S. Basilii", "col": 0, "pages": [343, 345], "kind": "sections"},   # cols 525-530
+        {"slug": "bessarion_oratio_ad_synodum", "title": "Bessarion, Oratio (concio) in synodo habita", "col": 0, "pages": [346, 351], "kind": "sections"},   # cols 531-542
+        {"slug": "bessarion_oratio_dogmatica_de_unione", "title": "Bessarion, Oratio dogmatica pro unione", "col": 0, "pages": [352, 386], "kind": "sections"},   # cols 543-612
+        {"slug": "bessarion_in_obitum_theodorae", "title": "Bessarion, In obitum Theodorae Augustae", "col": 0, "pages": [391, 391], "kind": "sections"},   # cols 621-622
+        {"slug": "bessarion_epistolae", "title": "Bessarion, Epistolae", "col": 0, "pages": [419, 453], "kind": "sections"},   # cols 677-746
+        {"slug": "georgius_trapezuntius_de_processione", "title": "Georgius Trapezuntius, De processione Spiritus Sancti", "col": 0, "pages": [465, 494], "kind": "sections"},   # cols 769-828
+        {"slug": "georgius_trapezuntius_de_una_ecclesia", "title": "Georgius Trapezuntius, De processione Spiritus Sancti et de una sancta catholica Ecclesia", "col": 0, "pages": [495, 514], "kind": "sections"},   # cols 829-868
+        {"slug": "georgius_trapezuntius_ad_imperatorem", "title": "Georgius Trapezuntius, Ad imperatorem ut in Italiam ad synodum proficiscatur", "col": 0, "pages": [528, 534], "kind": "sections"},   # cols 895-908
+        {"slug": "lascaris_epistola_ad_gatum", "title": "Constantinus Lascaris, Epistola ad Joannem Gatum", "col": 0, "pages": [537, 538], "kind": "sections"},   # cols 913-916
+        {"slug": "lascaris_gesta_petri_et_pauli", "title": "Gesta sanctorum apostolorum Petri et Pauli (ed. Constantinus Lascaris)", "col": 0, "pages": [545, 546], "kind": "sections"},   # cols 929-932
+        {"slug": "lascaris_prooemium_grammaticae", "title": "Constantinus Lascaris, Prooemium ad libros de grammatica", "col": 0, "pages": [546, 550], "kind": "sections", "cut": True},   # cols 931-940
+        {"slug": "lascaris_de_quinto_smyrnaeo", "title": "Constantinus Lascaris, Epistola ad Ximenium et argumenta librorum Quinti Smyrnaei", "col": 0, "pages": [550, 555], "kind": "sections", "cut": True},   # cols 939-950
+        {"slug": "lascaris_de_poeta", "title": "Constantinus Lascaris, De poeta; epistolae ad discipulos", "col": 0, "pages": [556, 558], "kind": "sections"},   # cols 951-956
+        {"slug": "lascaris_epistolae_familiares", "title": "Constantinus Lascaris, Epistolae familiares; carmina parentalia", "col": 0, "pages": [559, 565], "kind": "sections"},   # cols 957-970
+        {"slug": "theodorus_gaza_laudatio_canis", "title": "Theodorus Gaza, Laudatio canis", "col": 0, "pages": [573, 579], "kind": "sections"},   # cols 985-998
+        {"slug": "theodorus_gaza_de_origine_turcarum", "title": "Theodorus Gaza, De origine Turcarum", "col": 0, "pages": [579, 583], "kind": "sections", "cut": True},   # cols 997-1006
+        {"slug": "theodorus_gaza_epistolae", "title": "Theodorus Gaza, Epistolae", "col": 0, "pages": [584, 587], "kind": "sections"},   # cols 1007-1014
+        {"slug": "callistus_epistola_ad_georgium_disypatum", "title": "Andronicus Callistus, Epistola ad Georgium Palaeologum Disypatum", "col": 0, "pages": [589, 590], "kind": "sections"},   # cols 1017-1020
+        {"slug": "novellae_imperatorum_constantinopolitanorum", "title": "Imperatorum Constantinopolitanorum Novellae constitutiones", "col": 0, "pages": [591, 646], "kind": "sections"},   # cols 1021-1132
+        {"slug": "callistus_monodia_de_constantinopoli_capta", "title": "Andronicus Callistus, Monodia de Constantinopoli capta", "col": 0, "pages": [646, 651], "kind": "sections", "cut": True},   # cols 1131-1142
     ],
     101: [
         # PG 101: Photius I (from Migne's column table and the running heads; the Latin prolegomena, Stewart's dissertation (Latin) and the indices not included)
@@ -3239,6 +3565,25 @@ WORKS = {
 #   same_scan: the second scan is the same digitisation (copies found by their text; column
 #            numbers from sparse running heads of 2-4 digits, single changes confirmed by 3 of 4)
 SCAN_FIXES = {
+    # PG 10, 18, 19, 23, 24, 16.3, 151-161 (pg_works 1.84): columns, repeated pages and page order from pg_colmap.tsv
+    # (read from the page heads); here only the pages left out (Roman column numbers, Syriac, Hexapla table)
+    160: {"in_order": True, "drop": [], "cols": {}},
+    24: {"in_order": True, "drop": [19, 20, 21], "cols": {}},
+    18: {"in_order": True, "drop": [300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311], "cols": {}},
+    19: {"in_order": True, "drop": [], "cols": {}},
+    23: {"in_order": True, "drop": [], "cols": {}},
+    153: {"in_order": True, "drop": [], "cols": {}},
+    151: {"in_order": True, "drop": [], "cols": {}},
+    152: {"in_order": True, "drop": [], "cols": {}},
+    154: {"in_order": True, "drop": [], "cols": {}},
+    155: {"in_order": True, "drop": [], "cols": {}},
+    158: {"in_order": True, "drop": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34], "cols": {}},
+    161: {"in_order": True, "drop": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 73, 74, 75, 76, 77, 78, 79, 80, 81], "cols": {}},
+    10: {"in_order": True, "drop": [], "cols": {}},
+    163: {"in_order": True, "drop": [3, 333, 334, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595], "cols": {}},
+    156: {"in_order": True, "drop": [], "cols": {}},
+    159: {"in_order": True, "drop": [10], "cols": {}},
+    157: {"in_order": True, "drop": [603, 604, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618], "cols": {}},
     # PG 34, 39-43, 65, 66, 105-110 (pg_works 1.80): columns read from the running heads of the main scan and checked against the
     # second scan; ids 10000+n in "order" are leaves n of the second scan that fill gaps of the main scan (works_34_110.sh)
     34: {"in_order": True, "drop": [], "cols": {10: 1, 214: 409, 232: 445, 234: 449, 420: 821, 430: 841, 436: 853, 442: 865, 454: 889, 463: 907, 477: 935, 507: 995}},
@@ -3754,6 +4099,19 @@ def text_cut_index(items):
     for k, it in enumerate(items[:-1]):
         if it["kind"] == "line" and re.search(r"Ἀμήν\.?\s*$", it["text"]):
             return k + 1
+    return None
+
+
+def text_start(items, words):
+    """(1.84) "start" of a work in the table: the opening words as the OCR has them.  Index of the line
+    (reading order) that holds them, accents and spaces aside; None if they are not found."""
+    def plain(t):
+        t = unicodedata.normalize("NFD", t.lower())
+        return "".join(c for c in t if c.isalpha() and not unicodedata.combining(c)).replace("ς", "σ")
+    w = plain(words)
+    for k, it in enumerate(items):
+        if it["kind"] == "line" and w in plain(it["text"]):
+            return k
     return None
 
 
@@ -4278,7 +4636,12 @@ def main():
             moved = [p for p, q in zip(order, new) if p != q]
             order = new
         report.append(f"columns of {sum(p in left for p in order)} pages from pg_colmap.tsv; "
-                      f"{len(again)} repeated pages left out, {len(moved)} positions changed")
+                      f"{len(again)} repeated pages left out, {len(moved)} positions changed"
+                      + (": " + ", ".join(f"p{p}=p{copies[p]}" for p in sorted(again)) if again else ""))
+        seq = sorted(set(left.values()))
+        gap = [(a, b) for a, b in zip(seq, seq[1:]) if 2 < b - a]
+        if gap and collections.Counter(b - a for a, b in zip(seq, seq[1:])).most_common(1)[0][0] == 2:
+            report.append("columns without a page (missing in the scans, or Latin only): " + ", ".join(f"{a + 2}-{b - 1}" for a, b in gap))
     try:   # page -> left/right Migne column, for checking against the running heads
         pc = Path(args.root) / "output" / f"PG{args.vol:03d}" / "works"
         pc.mkdir(parents=True, exist_ok=True)
@@ -4351,7 +4714,11 @@ def main():
         # a work that starts under its title in mid-page, and a page shared with the next work
         items_w = dict(items_of)
         first, last = w["pages"]
-        if w.get("cut") and first in items_w:
+        if w.get("cut") and w.get("start") and first in items_w and text_start(items_of[first], w["start"]) is not None:
+            k = text_start(items_of[first], w["start"])
+            items_w[first] = items_of[first][k:]
+            wrep.append(f"p{first}: work starts at its opening words (line {k})")
+        elif w.get("cut") and first in items_w:
             g = title_gap(layouts.get(base.get(first), {}).get(first), SCAN_FIXES.get(args.vol, {}).get("min_gap", 300))
             if g:
                 # the text below the title; title blocks inside the gap are section headings
@@ -4368,7 +4735,10 @@ def main():
                 wrep.append(f"p{first}: no break before the work's title found - whole page kept")
         i = next((j for j, x in enumerate(all_works) if x["slug"] == w["slug"]), None)
         nxt = all_works[i + 1] if i is not None and i + 1 < len(all_works) else None
-        if nxt and nxt.get("cut") and nxt["pages"][0] == last and last in items_w:
+        if nxt and nxt.get("cut") and nxt["pages"][0] == last and last in items_w and nxt.get("start") \
+                and text_start(items_w[last], nxt["start"]) is not None:
+            items_w[last] = items_w[last][:text_start(items_w[last], nxt["start"])]
+        elif nxt and nxt.get("cut") and nxt["pages"][0] == last and last in items_w:
             g = title_gap(layouts.get(base.get(last), {}).get(last), SCAN_FIXES.get(args.vol, {}).get("min_gap", 300))
             if g:
                 items_w[last] = [it for it in items_of[last] if it["y"] < g[0]]

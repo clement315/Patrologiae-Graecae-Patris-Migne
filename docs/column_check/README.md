@@ -36,8 +36,19 @@ whole count was fitted to them.
   file limit (for example PG 69 Leviticus at col. 539, PG 79 Nilus' Epistulae III at col. 365, PG 93 Hesychius).
 - Still open: single pages in front matter and indices without a legible head.
 
+## The last 17 volumes (2 January 2027)
+
+PG 10, 16.3 (prose), 18, 19, 23, 24 and 151–161 were checked in the same way before their upload: 5,938 pages
+corrected, 180 repeated pages left out (the numbers above do not include them).
+`second_scan_leaves.tsv` lists the leaves of the second scans that were added where the main scan lacks a page, and
+the pages on which the second-scan run had used a wrong leaf (`leaf_before`, `leaf_used`; empty = none).
+
+`scripts/pg_works.py` 1.84 gives these volumes with the columns of `scripts/pg_colmap.tsv`.
+
 # 栏号核对（2027 年 1 月 1 日）
 
 依各页页眉所印栏号重新核对全部栏号：80 卷共改正 13,159 页，另删去扫描中重复的 323 页，次序错乱处依印本复原。
 逐段新旧对照见 `corrected_pages.tsv`；`scripts/pg_colmap.tsv` 为页码与栏号对照，重跑 `pg_works.py` 1.83 可得相同结果。
 栏图文件名只是编号，可能仍含旧栏号。
+
+2027 年 1 月 2 日又核对最后 17 卷（PG 10、16.3 散文部分、18、19、23、24、151–161）：改正 5,938 页，删去重复 180 页；主扫描所缺而由第二套扫描补入、以及第二套扫描叶码更正的页，见 `second_scan_leaves.tsv`。

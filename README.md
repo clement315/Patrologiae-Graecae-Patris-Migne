@@ -32,10 +32,10 @@ Requests).
 
 ## Texts · Texte
 
-Greek text of 143 volumes, split into 2508 works with Migne column numbers, in
+Greek text of 159 volumes and of the prose part of PG 16.3, split into 2851 works with Migne column numbers, in
 [`texts/`](texts) (format: [`texts/README.md`](texts/README.md)).
 
-*Deutsch:* Griechischer Text von 143 Bänden, gegliedert in 2508 Werke mit Mignes Spaltenzählung, in
+*Deutsch:* Griechischer Text von 159 Bänden und des Prosateils von PG 16.3, gegliedert in 2851 Werke mit Mignes Spaltenzählung, in
 [`texts/`](texts) (Format: [`texts/README.md`](texts/README.md)).
 
 | Volume / Band | Contents / Inhalt | Works / Werke | PDF pages / PDF-Seiten | Lines / Zeilen | Mean line confidence / mittlere Zeilenkonfidenz |
@@ -49,14 +49,20 @@ Greek text of 143 volumes, split into 2508 works with Migne column numbers, in
 | [PG 7](texts/PG007) | Irenaeus, Adversus haereses I–V (the Greek parts; the work survives mostly in Latin) and Greek fragments (main scan only) | 6 | 1,023 | 7,745 | 0.9632 |
 | [PG 8](texts/PG008) | Clement of Alexandria I: Protrepticus, Paedagogus, Stromata I–IV | 3 | 667 | 23,156 | 0.9888 |
 | [PG 9](texts/PG009) | Clement of Alexandria II: Stromata V–VIII, Quis dives salvetur, Excerpta ex Theodoto, Eclogae propheticae, fragments | 5 | 379 | 14,334 | 0.9861 |
+| [PG 10](texts/PG010) | Fathers of the third century: Caius; Julius Africanus; Asterius Urbanus; Alexander of Jerusalem, Anatolius, Theognostus, Pierius, Malchion (fragments); Hippolytus: fragments on Scripture, De antichristo, Contra Noetum and other works, with the doubtful and spurious pieces; Gregory Thaumaturgus; Dionysius of Alexandria; Macarius Magnes (fragments); Archelaus (the Greek parts); Pamphilus; Phileas (two scans; cols. 231–234 and 931–934 taken from the second scan; what Migne prints in Latin only is not included) | 62 | 517 | 20,193 | 0.9700 |
 | [PG 11](texts/PG011) | Origen I: On First Principles (Greek excerpts), On Prayer, Exhortation to Martyrdom, Against Celsus, other works | 7 | 786 | 33,597 | 0.9854 |
 | [PG 12](texts/PG012) | Origen II: Greek Old Testament exegesis, from Genesis to the Psalms | 16 | 397 | 19,261 | 0.9761 |
 | [PG 13](texts/PG013) | Origen III: Greek Old Testament fragments, Commentary on Matthew, and Luke material printed in this volume | 11 | 645 | 27,726 | 0.9839 |
 | [PG 14](texts/PG014) | Origen IV: Commentary on John, Acts fragments and Philocalia (Latin Romans commentary excluded) | 3 | 410 | 20,074 | 0.9839 |
+| [PG 16.3](texts/PG016_3) | Hippolytus (printed under Origen): Refutatio omnium haeresium (Philosophumena), cols. 3017–3454 (two scans; cols. 3057–3058 missing in both). Origen's Hexapla from the same volume: see below | 1 | 218 | 10,219 | 0.9780 |
 | [PG 17](texts/PG017) | Origen VII: exegetical supplements and fragments, including Greek quotations in Huet's Origeniana | 7 | 349 | 11,498 | 0.9624 |
+| [PG 18](texts/PG018) | Methodius of Olympus: Symposium, De libero arbitrio, De resurrectione, homilies, fragments; Alexander of Lycopolis; Peter of Alexandria; Alexander of Alexandria; Eustathius of Antioch: De engastrimytho, In Hexaemeron, fragments; Titus of Bostra, Adversus Manichaeos; Theodore of Heraclea, In Isaiam (two scans; the Syriac pages, cols. 585–608, not included) | 26 | 618 | 27,866 | 0.9695 |
+| [PG 19](texts/PG019) | Eusebius of Caesarea I: Chronicon (the Greek fragments); ancient works on astronomy and the calendar: Geminus, Ptolemy, Achilles Tatius, Hipparchus, Theodore Gaza, Maximus' Computus ecclesiasticus, Isaac Argyrus and others (two scans) | 13 | 540 | 20,942 | 0.9692 |
 | [PG 20](texts/PG020) | Eusebius of Caesarea II: Historia ecclesiastica I–X, Vita Constantini I–IV, Constantine's Oratio ad sanctorum coetum, De laudibus Constantini, De martyribus Palaestinae | 19 | 759 | 27,300 | 0.9884 |
 | [PG 21](texts/PG021) | Eusebius of Caesarea III: Praeparatio evangelica I–XV | 15 | 747 | 33,774 | 0.9817 |
 | [PG 22](texts/PG022) | Eusebius of Caesarea IV: Demonstratio evangelica I–X, Contra Hieroclem, Quaestiones evangelicae, Eclogae propheticae, Ex vitis prophetarum | 15 | 649 | 33,735 | 0.9855 |
+| [PG 23](texts/PG023) | Eusebius of Caesarea V: Commentarii in Psalmos, Ps. 1–118, with the prefaces (two scans; repeated leaves dropped) | 1 | 680 | 37,775 | 0.9803 |
+| [PG 24](texts/PG024) | Eusebius of Caesarea VI: supplement to the Commentary on the Psalms, Commentary on Isaiah, fragments on Proverbs, Daniel, Luke and Hebrews, De theophania, De solemnitate paschali, Contra Marcellum, De ecclesiastica theologia (two scans; repeated leaves dropped) | 10 | 515 | 26,570 | 0.9828 |
 | [PG 25](texts/PG025) | Athanasius I | 15 | 458 | 21,799 | 0.9897 |
 | [PG 26](texts/PG026) | Athanasius II | 22 | 637 | 26,518 | 0.9885 |
 | [PG 27](texts/PG027) | Athanasius III | 5 | 669 | 33,355 | 0.9734 |
@@ -186,6 +192,17 @@ Greek text of 143 volumes, split into 2508 works with Migne column numbers, in
 | [PG 148](texts/PG148) | Nicephorus Gregoras I: Historia Byzantina I–XXIV (two scans; repeated leaves dropped) | 1 | 693 | 33,792 | 0.9788 |
 | [PG 149](texts/PG149) | Nicephorus Gregoras II: Historia Byzantina XXV–XXXVII and minor works; Nilus Cabasilas; Matthew Caryophylles; Theodore Meliteniotes; George Lapithes (two scans; repeated leaves dropped) | 13 | 512 | 28,676 | 0.9710 |
 | [PG 150](texts/PG150) | Constantine Harmenopulus; Macarius Chrysocephalus; Manuel Calecas (parts); Theophanes of Nicaea; Nicholas Cabasilas; Gregory Acindynus; Gregory Palamas; Gregory of Sinai (main scan only; repeated leaves dropped) | 31 | 635 | 33,921 | 0.9770 |
+| [PG 151](texts/PG151) | Gregory Palamas: homilies I–XLIII, Confessio fidei; encomia of Palamas by Philotheus and Nilus; the three synodal tomes; Philotheus, Contra Gregoram; Gregory Acindynus; Barlaam (one scan; 32 columns missing, see `coverage.txt`; repeated leaves dropped) | 56 | 622 | 52,021 | 0.9527 |
+| [PG 152](texts/PG152) | Manuel Calecas; John Cyparissiotes (the Greek parts); Matthew Cantacuzenus, In Canticum; patriarchal acts of John XIII Glycys, Isaiah, John XIV Calecas, Isidore I, Callistus I and Philotheus (one microfilm scan) | 11 | 489 | 34,352 | 0.9532 |
+| [PG 153](texts/PG153) | John VI Cantacuzenus, Historiae I–III (two scans) | 1 | 625 | 31,063 | 0.9841 |
+| [PG 154](texts/PG154) | John VI Cantacuzenus: Historiae IV, Contra sectam Mahometicam, Contra Mahometem; Philotheus; Demetrius Cydonius; Ricoldus, Confutatio Alcorani in Cydonius' translation; Maximus Chrysoberges; Philotheus of Selymbria (one microfilm scan; cols. 163–166 missing) | 22 | 612 | 32,759 | 0.9555 |
+| [PG 155](texts/PG155) | Symeon of Thessalonica (one scan; repeated leaves dropped) | 18 | 496 | 27,435 | 0.9596 |
+| [PG 156](texts/PG156) | Manuel Chrysoloras; John Cananus; Manuel II Palaeologus; John Anagnostes; George Phrantzes (Sphrantzes), Chronicon majus and minus (two scans; 24 leaves taken from the second scan; repeated leaves dropped) | 21 | 510 | 30,541 | 0.9800 |
+| [PG 157](texts/PG157) | George Codinus (attributed): De officiis, De originibus Constantinopolitanis and other works; Ducas, Historia Byzantina; Chronicon breve (two scans; 93 leaves taken from the second scan) | 7 | 548 | 22,515 | 0.9552 |
+| [PG 158](texts/PG158) | Michael Glycas: Annales, Epistulae; John Argyropulus; Theodore Agallianus; minor authors of the fifteenth century (one microfilm scan of poor quality; cols. 139–142 missing) | 10 | 490 | 20,838 | 0.9156 |
+| [PG 159](texts/PG159) | Laonicus Chalcocondyles, Historiae I–X; John Plusiadenus (Joseph of Methone) on the Council of Florence (two scans; 12 leaves taken from the second scan) | 6 | 502 | 26,468 | 0.9730 |
+| [PG 160](texts/PG160) | Gregory Mammas; Gennadius II (George Scholarius); George Gemistus Pletho; Matthew Camariotes; Mark Eugenicus; Nicholas V (two scans; 8 leaves taken from the second scan; repeated leaves dropped) | 51 | 558 | 36,052 | 0.9824 |
+| [PG 161](texts/PG161) | Bessarion; George of Trebizond; Constantine Lascaris; Theodore Gaza; Andronicus Callistus; Novellae of the emperors (one microfilm scan of poor quality) | 27 | 464 | 22,953 | 0.9254 |
 
 ### Hexapla (PG 15–16)
 
@@ -204,7 +221,7 @@ korrigierte OCR, mit Verweis auf Fields Ausgabe. Der Stand der Prüfung steht in
 
 ### Column concordance · Spaltenkonkordanz
 
-For PG 1–7, 20, 21, 22, 34, 39–43, 65, 66, 78–93 and 97–150, `texts/PGxxx/columns/` also holds the Greek text column by
+For PG 1–7, 10, 16.3 (prose), 18–24, 34, 39–43, 65, 66, 78–93 and 97–161, `texts/PGxxx/columns/` also holds the Greek text column by
 column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 
 - `PGxxx_columns.md`: the Greek text of every Migne column, printed lines kept, with Migne's
@@ -221,7 +238,7 @@ The column numbers were checked against the numbers printed at the head of the p
 (13,159 pages in 80 volumes corrected, see [`docs/column_check/`](docs/column_check)). The name of a
 column image is only an identifier; it may contain the number the column had before this check.
 
-*Deutsch:* Für PG 1–7, 20, 21, 22, 34, 39–43, 65, 66, 78–93 und 97–150 enthält `texts/PGxxx/columns/` den griechischen Text
+*Deutsch:* Für PG 1–7, 10, 16.3 (Prosa), 18–24, 34, 39–43, 65, 66, 78–93 und 97–161 enthält `texts/PGxxx/columns/` den griechischen Text
 zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den gedruckten Zeilen und
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit

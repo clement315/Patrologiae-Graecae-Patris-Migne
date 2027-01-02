@@ -1,0 +1,57 @@
+slug	title	pdf_pages	migne_cols	units	lines
+palamas_homilia_01	Gregorius Palamas, Homilia I	5-9	9-18	1	238
+palamas_homilia_02	Gregorius Palamas, Homilia II	9-16	17-32	1	448
+palamas_homilia_03	Gregorius Palamas, Homilia III	16-26	31-48	1	512
+palamas_homilia_04	Gregorius Palamas, Homilia IV	26-34	47-64	1	512
+palamas_homilia_05	Gregorius Palamas, Homilia V	34-40	63-76	1	394
+palamas_homilia_06	Gregorius Palamas, Homilia VI	40-46	75-88	1	390
+palamas_homilia_07	Gregorius Palamas, Homilia VII	46-49	87-94	1	203
+palamas_homilia_08	Gregorius Palamas, Homilia VIII	49-54	93-104	1	342
+palamas_homilia_09	Gregorius Palamas, Homilia IX	54-60	103-112	1	283
+palamas_homilia_10	Gregorius Palamas, Homilia X	60-66	111-124	1	395
+palamas_homilia_11	Gregorius Palamas, Homilia XI	66-77	123-146	1	666
+palamas_homilia_12	Gregorius Palamas, Homilia XII	77-83	145-158	1	403
+palamas_homilia_13	Gregorius Palamas, Homilia XIII	83-87	157-166	1	286
+palamas_homilia_14	Gregorius Palamas, Homilia XIV	87-93	165-178	1	396
+palamas_homilia_15	Gregorius Palamas, Homilia XV	93-99	177-190	1	393
+palamas_homilia_16	Gregorius Palamas, Homilia XVI	99-114	189-220	1	896
+palamas_homilia_17	Gregorius Palamas, Homilia XVII	114-122	219-236	1	512
+palamas_homilia_18	Gregorius Palamas, Homilia XVIII	122-128	235-248	1	391
+palamas_homilia_19	Gregorius Palamas, Homilia XIX	128-137	247-266	1	566
+palamas_homilia_20	Gregorius Palamas, Homilia XX	137-142	265-276	1	342
+palamas_homilia_21	Gregorius Palamas, Homilia XXI	142-147	275-286	1	339
+palamas_homilia_22	Gregorius Palamas, Homilia XXII	147-153	285-298	1	395
+palamas_homilia_23	Gregorius Palamas, Homilia XXIII	153-158	297-308	1	339
+palamas_homilia_24	Gregorius Palamas, Homilia XXIV	158-164	307-320	1	391
+palamas_homilia_25	Gregorius Palamas, Homilia XXV	164-170	319-332	1	388
+palamas_homilia_26	Gregorius Palamas, Homilia XXVI	170-175	331-342	1	334
+palamas_homilia_27	Gregorius Palamas, Homilia XXVII	175-180	341-354	1	336
+palamas_homilia_28	Gregorius Palamas, Homilia XXVIII	180-185	353-364	1	332
+palamas_homilia_29	Gregorius Palamas, Homilia XXIX	185-191	363-376	1	390
+palamas_homilia_30	Gregorius Palamas, Homilia XXX	191-195	375-388	1	281
+palamas_homilia_31	Gregorius Palamas, Homilia XXXI	195-201	387-402	1	392
+palamas_homilia_32	Gregorius Palamas, Homilia XXXII	201-206	401-412	1	338
+palamas_homilia_33	Gregorius Palamas, Homilia XXXIII	206-212	411-424	1	396
+palamas_homilia_34	Gregorius Palamas, Homilia XXXIV	212-217	423-434	1	339
+palamas_homilia_35	Gregorius Palamas, Homilia XXXV	217-223	433-450	1	364
+palamas_homilia_36	Gregorius Palamas, Homilia XXXVI	223-228	449-460	1	337
+palamas_homilia_37	Gregorius Palamas, Homilia XXXVII	228-233	459-470	1	340
+palamas_homilia_38	Gregorius Palamas, Homilia XXXVIII	234-237	475-484	1	226
+palamas_homilia_39	Gregorius Palamas, Homilia XXXIX	238-241	487-496	1	227
+palamas_homilia_40	Gregorius Palamas, Homilia XL	241-250	495-514	1	563
+palamas_homilia_41	Gregorius Palamas, Homilia XLI	250-256	513-526	1	405
+palamas_homilia_42	Gregorius Palamas, Homilia XLII	256-261	525-536	1	350
+palamas_homilia_43	Gregorius Palamas, Homilia XLIII	261-267	535-548	1	407
+philotheus_encomium_palamae	Philotheus Constantinopolitanus, Encomium S. Gregorii Palamae	268-318	551-656	1	5695
+nilus_encomium_palamae	Nilus Constantinopolitanus, Encomium S. Gregorii Palamae	318-329	655-678	1	1327
+tomus_synodicus_i_contra_barlaam_et_acindynum	Tomus synodicus I contra Barlaam et Acindynum (1341)	330-338	679-692	1	731
+tomus_synodicus_ii_contra_prochorum_cydonium	Tomus synodicus II contra Prochorum Cydonium (1368)	339-350	693-716	1	1290
+tomus_synodicus_iii_contra_barlaamitas	Tomus synodicus III contra Barlaamitas et Acindynianos (1351)	351-374	717-764	1	2170
+palamas_confessio_fidei	Gregorius Palamas, Confessio fidei	374-376	763-768	1	304
+relatio_pontificum_ad_annam_palaeologinam	Relatio pontificum ad Annam Palaeologinam	376-377	767-770	1	210
+cantacuzenus_rescriptum_contra_calecam	Joannes Cantacuzenus, Rescriptum confirmans synodalem sententiam contra Joannem Calecam	377-389	769-774	1	279
+philotheus_contra_gregoram	Philotheus Constantinopolitanus, Contra Gregoram antirrhetici libri XII	389-573	773-1138	2	20662
+philotheus_appendix_contra_gregoram	Philotheus Constantinopolitanus, Contra Gregoram: sermones additi	574-589	1139-1170	1	1825
+philotheus_epilogus	Philotheus Constantinopolitanus, Contra Gregoram: epilogus	589-597	1169-1186	1	1012
+acindynus_de_essentia_et_operatione	Gregorius Acindynus, De essentia et operatione Dei libri II	600-625	1191-1242	4	1359
+barlaamus_de_papae_principatu	Barlaamus Calaber, Liber de primatu papae	632-644	1255-1280	2	570

@@ -8,7 +8,8 @@ Montfaucon's edition, arranged by C. L. F. Drach and reprinted by Migne: Ezekiel
 - **To be checked again:** 547 further items were passed without a note; a sample showed that many of them do not agree with the print. Their OCR text is kept and they are listed in `PG016_3_review_held.tsv`.
 - **Hebrew:** machine reading (tesseract), not checked; no six-column arrangement yet.
 - The Latin tables and Montfaucon's notes are not included.
-- The Philosophumena (cols. 3009 ff.), printed in the same volume, are not here yet.
+- The Philosophumena (cols. 3017–3454), printed in the same volume, are in `works/`, `columns/` and `PG016_3_text.txt`:
+  uncorrected OCR, file format as in the other volumes (see [`texts/README.md`](../README.md)).
 
 | File | Contents |
 |---|---|

@@ -1,0 +1,13 @@
+pg_works.py 1.84
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+11 second copies of a page dropped: p22=p16, p88=p82, p91=p85, p203=p201, p486=p484, p501=p499, p542=p538, p543=p539, p545=p543, p565=p559, p566=p560
+left out (blank, unusable or repeated page): p603, p604, p607, p608, p609, p610, p611, p612, p613, p614, p615, p616, p617, p618
+columns of 610 pages from pg_colmap.tsv; 60 repeated pages left out, 610 positions changed: p13=p17, p126=p134, p128=p123, p132=p125, p157=p164, p158=p165, p177=p175, p212=p221, p216=p226, p219=p229, p220=p230, p223=p213, p224=p214, p225=p215, p227=p217, p228=p218, p243=p250, p244=p251, p247=p263, p248=p265, p249=p242, p252=p245, p253=p260, p254=p246, p255=p262, p256=p263, p257=p264, p258=p265, p259=p267, p261=p246, p268=p275, p271=p278, p273=p280, p276=p269, p277=p270, p279=p272, p308=p316, p309=p317, p313=p321, p314=p322, p318=p310, p319=p311, p320=p312, p323=p315, p348=p355, p356=p349, p358=p350, p361=p351, p362=p352, p363=p353, p364=p354, p506=p511, p509=p515, p513=p507, p514=p508, p547=p540, p548=p541, p563=p571, p564=p558, p568=p561
+columns without a page (missing in the scans, or Latin only): 1219-1220, 1227-1228, 1239-1240, 1257-1260
+
+Gaps in the Migne column sequence (running heads):
+  none
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none

@@ -1,0 +1,11 @@
+pg_works.py 1.84
+
+page order: 0 places where the scan order was corrected; 0 page(s) kept in PDF position (doubtful match: -)
+13 second copies of a page dropped: p14=p12, p69=p67, p70=p68, p212=p210, p213=p211, p277=p275, p278=p276, p288=p286, p289=p287, p297=p295, p298=p296, p567=p565, p568=p566
+columns of 612 pages from pg_colmap.tsv; 33 repeated pages left out, 602 positions changed: p169=p179, p170=p180, p173=p183, p174=p184, p175=p185, p177=p187, p178=p168, p181=p171, p182=p172, p186=p176, p290=p299, p293=p302, p294=p283, p295=p286, p296=p287, p300=p291, p301=p292, p499=p509, p502=p492, p506=p496, p507=p497, p508=p498, p510=p500, p526=p536, p527=p537, p528=p538, p534=p544, p535=p525, p539=p529, p540=p530, p541=p531, p542=p532, p543=p533
+
+Gaps in the Migne column sequence (running heads):
+  none
+
+Greek leaves of the second scan whose words are found on no page (check):
+  none
