@@ -8,8 +8,8 @@ whole count was fitted to them.
 | | |
 |---|---|
 | Volumes with corrected numbers | 80 |
-| Pages corrected | 13,159 |
-| Repeated pages found and left out | 323 (most in PG 92, 88, 85, 86.1, 140) |
+| Pages corrected | 13,164 |
+| Repeated pages found and left out | 322 (most in PG 92, 88, 85, 86.1, 140) |
 | Volumes in which passages were put back into the order of the print | 25 |
 
 - `corrected_pages.tsv`: every stretch of pages with its old and new left column.
@@ -47,7 +47,7 @@ the pages on which the second-scan run had used a wrong leaf (`leaf_before`, `le
 
 # 栏号核对（2027 年 1 月 1 日）
 
-依各页页眉所印栏号重新核对全部栏号：80 卷共改正 13,159 页，另删去扫描中重复的 323 页，次序错乱处依印本复原。
+依各页页眉所印栏号重新核对全部栏号：80 卷共改正 13,164 页，另删去扫描中重复的 322 页，次序错乱处依印本复原。
 逐段新旧对照见 `corrected_pages.tsv`；`scripts/pg_colmap.tsv` 为页码与栏号对照，重跑 `pg_works.py` 1.83 可得相同结果。
 栏图文件名只是编号，可能仍含旧栏号。
 

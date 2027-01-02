@@ -181,7 +181,7 @@ Greek text of 159 volumes and of the prose part of PG 16.3, split into 2851 work
 | [PG 137](texts/PG137) | Theodore Balsamon I: Commentaries on the canons of the Apostles and the Councils (two scans; repeated leaves dropped) | 15 | 736 | 35,529 | 0.9796 |
 | [PG 138](texts/PG138) | Theodore Balsamon II: Commentaries on the canons of Carthage and the canonical letters; Responsa ad Marcum, Meditata, Collectio constitutionum, Epistolae (two scans; repeated leaves dropped) | 6 | 687 | 34,935 | 0.9692 |
 | [PG 139](texts/PG139) | Isidore of Thessalonica, Orationes; Nicetas of Maroneia, Dialogi; Joel, Chronographia; Nicetas Choniates I: Historia (two scans; repeated leaves dropped, about 15 leaves missing in the scan) | 5 | 517 | 26,917 | 0.9766 |
-| [PG 140](texts/PG140) | Nicetas Choniates II: Thesaurus (Greek excerpts); Michael Acominatus; Theodore of Alania; Theodore of Andida; Germanus II; Theodore II Lascaris; Constantine Acropolita; Arsenius Autorianus; George Acropolita, Annales; Nicephorus Chumnus; Constitutio Cypria (two scans; repeated leaves dropped, several leaves missing in the scan) | 17 | 685 | 32,330 | 0.9532 |
+| [PG 140](texts/PG140) | Nicetas Choniates II: Thesaurus (Greek excerpts); Michael Acominatus; Theodore of Alania; Theodore of Andida; Germanus II; Theodore II Lascaris; Constantine Acropolita; Arsenius Autorianus; George Acropolita, Annales; Nicephorus Chumnus; Constitutio Cypria (two scans; repeated leaves dropped, several leaves missing in the scan) | 17 | 686 | 32,391 | 0.9532 |
 | [PG 141](texts/PG141) | John XI Veccus; Constantine Meliteniotes; George Metochites (main scan only; repeated leaves dropped, about 3 leaves missing in the scan) | 21 | 697 | 37,747 | 0.9732 |
 | [PG 142](texts/PG142) | Gregory (George) of Cyprus; Athanasius I of Constantinople, Epistolae; Nicephorus Blemmydes (microfilm scan only; repeated leaves dropped) | 19 | 681 | 37,614 | 0.9383 |
 | [PG 143](texts/PG143) | Ephraemius, Caesares; Theoleptus of Philadelphia; George Pachymeres I: Michael Palaeologus (two scans; repeated leaves dropped) | 4 | 484 | 19,873 | 0.9598 |
@@ -235,7 +235,7 @@ column (made by [`scripts/pg_columns.py`](scripts/pg_columns.py)):
 The column images themselves are not in the repository.
 
 The column numbers were checked against the numbers printed at the head of the pages in January 2027
-(13,159 pages in 80 volumes corrected, see [`docs/column_check/`](docs/column_check)). The name of a
+(13,164 pages in 80 volumes corrected, see [`docs/column_check/`](docs/column_check)). The name of a
 column image is only an identifier; it may contain the number the column had before this check.
 
 *Deutsch:* Für PG 1–7, 10, 16.3 (Prosa), 18–24, 34, 39–43, 65, 66, 78–93 und 97–161 enthält `texts/PGxxx/columns/` den griechischen Text
@@ -243,7 +243,7 @@ zusätzlich Spalte für Spalte: `PGxxx_columns.md` (Text jeder Spalte mit den ge
 Mignes Abschnittsbuchstaben A–D; `|ᴮ?|` = nach der Viertelhöhe gesetzt, ⟦?⟧ = unsichere Zeile),
 `PGxxx_columns.tsv` (eine Zeile je Spalte) und `PGxxx_lines.jsonl` (eine Zeile je Druckzeile mit
 Konfidenz und Position). Die Spaltenbilder selbst sind nicht im Repositorium.
-Die Spaltenzahlen wurden im Januar 2027 an den gedruckten Zahlen der Kopfzeilen geprüft (13.159 Seiten
+Die Spaltenzahlen wurden im Januar 2027 an den gedruckten Zahlen der Kopfzeilen geprüft (13.164 Seiten
 in 80 Bänden berichtigt, siehe [`docs/column_check/`](docs/column_check)). Der Name eines Spaltenbilds ist nur
 eine Kennung und kann noch die frühere Spaltenzahl enthalten.
 
